@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:01:10.985979+00:00",
+  "generatedAt": "2026-11-28T22:31:00.015708+00:00",
   "sites": {
     "rosario3": [
       {
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Estudiantes pierde ante Palmeiras en la gran final de la Copa Libertadores",
+        "title": "Estudiantes no pudo ante Palmeiras, que es el nuevo campeón de la Copa Libertadores",
         "link": "https://www.rosario3.com/deportes/estudiantes-y-palmeiras-se-enfrentan-este-sabado-en-la-gran-final-de-la-copa-libertadores-a-que-hora-formaciones-y-donde-verlo-en-vivo-20261128-0006.html",
         "image": "https://www.rosario3.com/__export/1795900870402/sites/rosario3/img/2026/11/28/est.jpg_628315661.jpg",
-        "summary": "El encuentro, que está programado para las 17 (hora de Argentina), se llevará a cabo en el Estadio Centenario de la ciudad uruguaya de Montevideo. Los detalles",
+        "summary": "El equipo brasileño consigue su cuarto título en el torneo más importante de Sudámerica gracias al gol del paraguayo Sosa. Venía de ser finalista la edición pasada y ahora pudo coronar. El Pincha también tiene cuatro coronas",
         "pubDate": "2026-11-28T11:51:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Estudiantes luchó hasta el final, pero cayó con Palmeiras y no pudo alzar la Copa Libertadores",
+        "link": "https://www.lacapital.com.ar/ovacion/estudiantes-lucho-el-final-pero-cayo-palmeiras-y-no-pudo-alzar-la-copa-libertadores-n10294726.html",
+        "image": "https://media.lacapital.com.ar/p/f2a3357c87ef0877f7a7af408a817fdf/adjuntos/203/imagenes/103/559/0103559301/final.jpeg",
+        "summary": "En una final más luchada que jugada, Estudiantes perdió por la mínima diferencia ante Palmeiras y no pudo coronarse en la Copa Libertadores",
+        "pubDate": "2026-11-28T22:16:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Del caso de Rocío Robles a las denuncias contra parteras en Rosario: \"Ahora tienen que aparecer las madres\"",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8116c8fcc9bc5d08f9456ba1591df3c9/adjuntos/203/imagenes/103/120/0103120831/1200x675/smart/image-60.png",
         "summary": "Lo divulgó el periodista Nicolás Wiñaski en su programa en el canal América 2. El diálogo es con el directivo de un club no identificado",
         "pubDate": "2026-11-28T18:27:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Xuxa vendrá a la Argentina su show de despedida a finales de 2027",
-        "link": "https://www.lacapital.com.ar/zoom/xuxa-vendra-la-argentina-su-show-despedida-finales-2027-n10294712.html",
-        "image": "https://media.lacapital.com.ar/p/9657736fa7a1f8a52a0196c245f8075a/adjuntos/203/imagenes/103/297/0103297308/1200x675/smart/image-2026-07-28t120046840.jpg",
-        "summary": "Aunque todavía no dio detalles, la Reina de los Bajitos confirmó que llegará al país con su exitoso gira \"El último vuelo de la nave\"",
-        "pubDate": "2026-11-28T18:26:00+00:00",
         "approxTime": false
       }
     ]
