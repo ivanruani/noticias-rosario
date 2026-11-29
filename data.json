@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-28T23:30:54.944235+00:00",
+  "generatedAt": "2026-11-29T00:01:07.431329+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Almaceneros de Rosario alertan por el cierre de comercios históricos: \"El día 15 uno nota que los bolsillos están exhaustos\"",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/almaceneros-de-rosario-alertan-por-el-cierre-de-comercios-historicos-el-dia-15-uno-nota-que-los-bolsillos-estan-exhaustos-20261128-0029.html",
+        "image": "https://www.rosario3.com/__export/1795903622130/sites/rosario3/img/2024/08/04/ventas_almacen.jpg_1825222445.jpg",
+        "summary": "La caída del consumo en la segunda quincena, el aumento de la morosidad, la disminución de stocks y las nuevas subas de precios en alimentos y bebidas golpean a los comercios de cercanía, mientras la actividad minorista local enfrenta costos fijos elevados y cautela de cara al…",
+        "pubDate": "2026-11-28T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Se fugó y luego fue aprehendido el adolescente que mató a su madre en Villa Gobernador Gálvez: la familia expresó su temor",
         "link": "https://www.rosario3.com/policiales/se-fugo-y-luego-fue-aprehendido-el-adolescente-que-mato-a-su-madre-en-villa-gobernador-galvez-la-familia-expreso-su-temor-20261128-0025.html",
         "image": "https://www.rosario3.com/__export/1795891365792/sites/rosario3/img/2026/11/28/rosalia_la_roza_justicia.jpg_672794304.jpg",
         "summary": "El joven de 16 años había escapado el domingo de la tutela de su padre y fue aprehendido este viernes en Alvear. Los familiares de Rosalía La Roza denunciaron que no respeta las restricciones impuestas y manifestaron su preocupación. En junio había sido liberado tras permanecer…",
-        "pubDate": "2026-11-28T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Un conductor, que circulaba en contramano por el centro, dio positivo de alcoholemia y otro terminó en el Heca tras chocar en el sudoeste",
-        "link": "https://www.rosario3.com/informaciongeneral/un-conductor-que-circulaba-en-contramano-por-el-centro-dio-positivo-de-alcoholemia-y-otro-termino-en-el-heca-tras-chocar-en-el-sudoeste-20261128-0018.html",
-        "image": "https://www.rosario3.com/__export/1795879491187/sites/rosario3/img/2026/11/28/whatsapp_image_2026-11-28_at_11-47-14_-1-_version1795879490689.jpeg_1825222445.jpeg",
-        "summary": "Los dos episodios ocurrieron este sábado por la mañana en Rosario. El primer automovilista registró 1,16 gramos de alcohol en sangre durante un control en Alvear y Santa Fe. El segundo chocó contra una columna de alumbrado público en bulevar Avellaneda al 4800 y sufrió…",
         "pubDate": "2026-11-28T11:59:00+00:00",
         "approxTime": true
       },
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Un conductor, que circulaba en contramano por el centro, dio positivo de alcoholemia y otro terminó en el Heca tras chocar en el sudoeste",
+        "link": "https://www.rosario3.com/informaciongeneral/un-conductor-que-circulaba-en-contramano-por-el-centro-dio-positivo-de-alcoholemia-y-otro-termino-en-el-heca-tras-chocar-en-el-sudoeste-20261128-0018.html",
+        "image": "https://www.rosario3.com/__export/1795879491187/sites/rosario3/img/2026/11/28/whatsapp_image_2026-11-28_at_11-47-14_-1-_version1795879490689.jpeg_1825222445.jpeg",
+        "summary": "Los dos episodios ocurrieron este sábado por la mañana en Rosario. El primer automovilista registró 1,16 gramos de alcohol en sangre durante un control en Alvear y Santa Fe. El segundo chocó contra una columna de alumbrado público en bulevar Avellaneda al 4800 y sufrió…",
+        "pubDate": "2026-11-28T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Franco Colapinto no tuvo una buena clasificación y largará 14° el Gran Premio de Qatar",
         "link": "https://www.rosario3.com/deportes/colapinto-va-por-la-consolidacion-cuando-vuelve-a-correr-tras-brillar-en-las-vegas-20261123-0032.html",
         "image": "https://www.rosario3.com/__export/1795895127871/sites/rosario3/img/2026/11/28/colapinto-2.jpg_2106848869.jpg",
         "summary": "El argentino quedó dos posiciones por detrás en la grilla de largada con respecto a su compañero de Alpine, en una jornada en la que la escudería no tuvo un buen rendimiento en Lusail",
-        "pubDate": "2026-11-23T11:49:00+00:00",
+        "pubDate": "2026-11-23T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,29 +125,38 @@
         "link": "https://www.rosario3.com/policiales/detuvieron-al-hombre-que-le-pego-al-empleado-de-un-quiosco-que-le-nego-el-ingreso-al-bano-se-entrego-con-su-abogada-20261128-0015.html",
         "image": "https://www.rosario3.com/__export/1795877063126/sites/rosario3/img/2026/11/28/agresion_francia_1000_quiosco.jpg_672794304.jpg",
         "summary": "El video de la brutal agresión en un quiosco de Francia al 1000 se viralizó y permitió identificar al atacante, que tendría entrenamiento en artes marciales. Tras un allanamiento a su casa y una orden de detención, el hombre se entregó en la sede de la PDI junto con su abogada…",
-        "pubDate": "2026-11-28T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Murió una motociclista de 31 años que había chocado con un auto en el centro de Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/murio-una-motociclista-de-31-anos-que-habia-chocado-con-un-auto-en-el-centro-de-rosario-20261128-0013.html",
-        "image": "https://www.rosario3.com/__export/1795875300458/sites/rosario3/img/2026/11/28/whatsapp_image_2026-11-28_at_10_55_02_version1795875299817.jpeg_1825222445.jpeg",
-        "summary": "Ariana Melisa Ponche había protagonizado el siniestro vial el domingo 22 de noviembre en Córdoba y Pueyrredón. Fue trasladada al Heca con un traumatismo de cráneo y falleció este viernes por la noche",
         "pubDate": "2026-11-28T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Los exfutbolistas presidentes, una tendencia que empieza a expandirse en el fútbol argentino",
-        "link": "https://www.rosario3.com/deportes/los-exfutbolistas-presidentes-una-tendencia-que-empieza-a-expandirse-en-el-futbol-argentino-20261127-0065.html",
-        "image": "https://www.rosario3.com/__export/1790368512600/sites/rosario3/img/2026/09/25/veron.jpg_506286608.jpg",
-        "summary": "Cinco exjugadores profesionales conducen, exitosamente en la mayoría de los casos, a las instituciones en las que jugaron y de las que en algunos casos son ídolos",
-        "pubDate": "2026-11-27T11:46:00+00:00",
+        "title": "Colón jugará la semifinal por el ascenso a Primera frente a Tristán Suárez",
+        "link": "https://www.rosario3.com/deportes/colon-jugara-la-semifinal-por-el-ascenso-a-primera-frente-a-tristan-suarez-20261128-0011.html",
+        "image": "https://www.rosario3.com/__export/1795872765585/sites/rosario3/img/2026/11/28/colon.jpg_2106848869.jpg",
+        "summary": "A falta de tan solo un equipo, los cruces en busca de la final serían: Atlanta Vs. Deportivo Madryn o Gimnasia y Esgrima de Jujuy. Colón Vs. Tristán Suárez",
+        "pubDate": "2026-11-28T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "En Central están concentrados, con el regreso de un futbolista después de un largo tiempo",
+        "link": "https://www.lacapital.com.ar/ovacion/en-central-estan-concentrados-el-regreso-un-futbolista-despues-un-largo-tiempo-n10294722.html",
+        "image": "https://media.lacapital.com.ar/p/93d810e971d80a805b9d75d21102bf23/adjuntos/203/imagenes/103/559/0103559232/concentra.jpeg",
+        "summary": "El técnico canalla no les confirmó el equipo a los jugadores. Entre los citados apareció Ávila y también Cantizano, ya recuperado de una lesión de rodilla",
+        "pubDate": "2026-11-28T23:48:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Waterpolo: Provincial no da nada por cerrado y estiró la final de la Liga de Honor a tercer partido",
+        "link": "https://www.lacapital.com.ar/ovacion/waterpolo-provincial-no-da-nada-cerrado-y-estiro-la-final-la-liga-honor-tercer-partido-n10294758.html",
+        "image": "https://media.lacapital.com.ar/p/eebffb5badf5665d92b9659cc133c72b/adjuntos/203/imagenes/103/559/0103559548/1200x675/smart/dsc07012jpg.jpeg",
+        "summary": "El Rojo del parque Independencia superó en el segundo partido a Gimnasia y ahora todo se define la semana que viene en Provincial",
+        "pubDate": "2026-11-28T23:36:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El tiempo en Rosario: el fin de semana cierra a pleno sol y con más calor",
@@ -152,7 +170,7 @@
         "source": "La Capital",
         "title": "Germán Martínez pidió la renuncia de Quirno por la estrategia oficial sobre Malvinas",
         "link": "https://www.lacapital.com.ar/politica/german-martinez-pidio-la-renuncia-quirno-la-estrategia-oficial-malvinas-n10294748.html",
-        "image": "https://media.lacapital.com.ar/p/68f8c6520815e1e0c2fa60cf6dc7018a/adjuntos/203/imagenes/102/301/0102301558/1200x675/smart/german-martinez-3-jpg.jpg",
+        "image": "https://media.lacapital.com.ar/p/df5ed24ca89443bd1c4bd84bf852c690/adjuntos/203/imagenes/101/286/0101286420/1200x675/smart/gmjpg.jpg",
         "summary": "El jefe del bloque de Unión por la Patria en Diputados calificó de “rotundo fracaso” la movida diplomática del gobierno tras el fallo del Tribunal del Mar",
         "pubDate": "2026-11-28T22:50:00+00:00",
         "approxTime": false
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/aa6a2669c46d81c9ff4ee835c63c6bc3/adjuntos/203/imagenes/103/559/0103559174/1200x675/smart/image.png",
         "summary": "El Reino Unido celebró que el Tribunal del Mar rechazara dictar medidas provisionales contra el proyecto petrolero Sea Lion en el archipiélago austral",
         "pubDate": "2026-11-28T19:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Diego Peretti fue incluido en la denuncia penal contra Hernán Casciari por estafa",
-        "link": "https://www.lacapital.com.ar/zoom/diego-peretti-fue-incluido-la-denuncia-penal-contra-hernan-casciari-estafa-n10294715.html",
-        "image": "https://media.lacapital.com.ar/p/8c15203135e77bee54f29b91da0cc963/adjuntos/203/imagenes/103/127/0103127258/1200x675/smart/peretti.jpg",
-        "summary": "El actor, que protagonizó y codirigió la película “Muerte de un comediante”, fue incorporado en la ampliación de la acusación",
-        "pubDate": "2026-11-28T19:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El hipódromo llevará el nombre de un jockey que ganó más de 3.300 carreras en Rosario y rompió un récord Guinness",
-        "link": "https://www.lacapital.com.ar/ovacion/el-hipodromo-llevara-el-nombre-un-jockey-que-gano-mas-3300-carreras-rosario-y-rompio-un-record-guinness-n10294590.html",
-        "image": "https://media.lacapital.com.ar/p/397bb5b7bceee3d5c0505ba39ed84db7/adjuntos/203/imagenes/020/161/0020161870/1200x675/smart/hipodromojpg.jpg",
-        "summary": "Ángel Oscar Baratucci es una de las máximas figuras del turf argentino. El Concejo Municipal definió que el hipódromo del parque Independencia lleve su nombre",
-        "pubDate": "2026-11-28T19:16:00+00:00",
         "approxTime": false
       }
     ]
