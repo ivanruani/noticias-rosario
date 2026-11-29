@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:01:01.998103+00:00",
+  "generatedAt": "2026-11-29T18:30:56.166443+00:00",
   "sites": {
     "rosario3": [
       {
@@ -40,10 +40,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Elecciones en España con participación récord: largas filas y una convocatoria “masiva” a las urnas",
+        "title": "Elecciones en España con participación récord: la mayor convocatoria en los últimos 40 años",
         "link": "https://www.rosario3.com/informaciongeneral/elecciones-en-espana-con-participacion-record-largas-filas-y-una-convocatoria-masiva-a-las-urnas-20261129-0016.html",
         "image": "https://www.rosario3.com/__export/1795968738018/sites/rosario3/img/2026/11/29/espaxa_1_version1795968737612.jpg_1753201588.jpg",
-        "summary": "Para las 14 (hora local) de este domingo ya había emitido su voto el 45,75 por ciento del electorado. La marca de 16.449.927 electores superaba en casi seis puntos a la cifra alcanzada en el mismo plazo en los comicios de 2023",
+        "summary": "Para las 18 (hora local) de este domingo, ya había emitido su voto casi el 70 por ciento del electorado, por encima del 63,45 por ciento de los comicios celebrados en 1996, según datos del Ministerio del Interior",
         "pubDate": "2026-11-29T11:56:00+00:00",
         "approxTime": true
       },
@@ -76,29 +76,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Jockey derrotó a Náutico y se coronó campeón del futsal rosarino",
-        "link": "https://www.rosario3.com/deportes/jockey-derroto-a-nautico-y-se-corono-campeon-del-futsal-rosarino-20261129-0020.html",
-        "image": "https://www.rosario3.com/__export/1795973162412/sites/rosario3/img/2026/11/29/jcr.jpg_928314580.jpg",
-        "summary": "El verdiblanco se quedó con la victoria en el Estadio Cubierno Claudio Newell por 4 a 2 con goles de Baronio por duplicado, Peters y Campodónico. Es el noveno título de Jockey en el futsal de la ciudad",
+        "title": "Fórmula 1: Franco Colapinto terminó 13° en el Gran Premio de Qatar y Antonelli volvió a ganar",
+        "link": "https://www.rosario3.com/deportes/tras-problemas-en-la-q2-franco-colapinto-va-por-la-remontada-en-el-gran-premio-de-qatar-20261129-0005.html",
+        "image": "https://www.rosario3.com/__export/1795975124821/sites/rosario3/img/2026/11/29/colapinto-qatar.jpg_928314580.jpg",
+        "summary": "El piloto argentino superó a su compañero Pierre Gasly luego de una sólida gestión de neumáticos en el circuito de Lusail. Andrea Kimi Antonelli conquistó su décimo triunfo del año, escoltado por George Russell y Oscar Piastri",
         "pubDate": "2026-11-29T11:52:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Franco Colapinto va por la remontada en el Gran Premio de Qatar",
-        "link": "https://www.rosario3.com/deportes/tras-problemas-en-la-q2-franco-colapinto-va-por-la-remontada-en-el-gran-premio-de-qatar-20261129-0005.html",
-        "image": "https://www.rosario3.com/__export/1795959035994/sites/rosario3/img/2026/11/29/alpine_version1795959035535.jpg_734311245.jpg",
-        "summary": "El piloto pilarse largó desde el 14º lugar este domingo en el Circuito Internacional de Lusail. Su compañero de Alpine, el francés Pierre Gasly, partió 12º, mientras que británico George Russell (Mercedes) lo hizo en primer lugar",
+        "title": "Jockey derrotó a Náutico y se coronó campeón del futsal rosarino",
+        "link": "https://www.rosario3.com/deportes/jockey-derroto-a-nautico-y-se-corono-campeon-del-futsal-rosarino-20261129-0020.html",
+        "image": "https://www.rosario3.com/__export/1795973162412/sites/rosario3/img/2026/11/29/jcr.jpg_928314580.jpg",
+        "summary": "El verdiblanco se quedó con la victoria en el Estadio Cubierno Claudio Newell por 4 a 2 con goles de Baronio por duplicado, Peters y Campodónico. Es el noveno título de Jockey en el futsal de la ciudad",
         "pubDate": "2026-11-29T11:51:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El clima en Rosario: domingo con más de 30 grados y el calor seguirá hasta el martes",
-        "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-un-domingo-de-34-grados-y-el-calor-seguira-hasta-el-martes-20261129-0001.html",
-        "image": "https://www.rosario3.com/__export/1795951796662/sites/rosario3/img/2026/11/29/calor_rosario.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico anticipaba para la jornada una máxima de 34 ºC, que este martes podría llegar a los 35 ºC. Para ese día se anticipan tormentas y viento sur, con un descenso de la temperatura desde el miércoles",
-        "pubDate": "2026-11-29T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -107,6 +98,15 @@
         "link": "https://www.rosario3.com/informaciongeneral/58-anos-unr-historias-que-construyen-universidad-20261129-0015.html",
         "image": "https://www.rosario3.com/__export/1795967581360/sites/rosario3/img/2026/11/29/unr.jpg_1825222445.jpg",
         "summary": "La Universidad Nacional de Rosario celebró sus 58 años distinguiendo a miembros destacados de la comunidad universitaria por su valiosa contribución al fortalecimiento de la educación pública y su impacto en la sociedad",
+        "pubDate": "2026-11-29T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Santa Fe limpia 36 canales troncales en toda la provincia ante el pronóstico de lluvias por El Niño",
+        "link": "https://www.rosario3.com/informaciongeneral/santa-fe-limpia-36-canales-troncales-en-toda-la-provincia-ante-el-pronostico-de-lluvias-por-el-nino-20261129-0006.html",
+        "image": "https://www.rosario3.com/__export/1795959891875/sites/rosario3/img/2026/11/29/0.jpeg_1825222445.jpeg",
+        "summary": "La Provincia informó que ya se intervinieron 270 kilómetros de canales en las regiones norte, centro y sur, con 24 máquinas distribuidas en distintos frentes de trabajo. El plan también contempla la instalación de 43 dispositivos de monitoreo hídrico para obtener datos en tiempo…",
         "pubDate": "2026-11-29T11:49:00+00:00",
         "approxTime": true
       },
@@ -121,19 +121,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Menos de un mes para la Navidad: Río encendió su tradicional árbol flotante, que celebra 30 años de historia",
-        "link": "https://www.rosario3.com/informaciongeneral/menos-de-un-mes-para-la-navidad-rio-encendio-su-tradicional-arbol-flotante-que-celebra-30-anos-de-historia-20261129-0014.html",
-        "image": "https://www.rosario3.com/__export/1795966292969/sites/rosario3/img/2026/11/29/arbol_rio_version1795966292479.jpg_1753201588.jpg",
-        "summary": "El último sábado, se prendieron los más de 20 kilómetros de luces de LED de la estructura de 60 metros de altura. La primera versión del “árvore da lagoa”, emplazado en la laguna Rodrigo de Freitas, se encendió el 25 de noviembre de 1996. Las imáganes",
+        "title": "Con una semifinal confirmada, cómo quedó el cuadro de los playoffs del Torneo Clausura 2026",
+        "link": "https://www.rosario3.com/deportes/con-una-semifinal-confirmada-como-quedo-el-cuadro-de-los-playoffs-del-torneo-clausura-2026-20261129-0021.html",
+        "image": "https://www.rosario3.com/__export/1795973981627/sites/rosario3/img/2026/11/29/torneo-clausura.jpg_928314580.jpg",
+        "summary": "River venció 1-0 a Instituto en Córdoba e Independiente hizo lo propio por penales ante Vélez en Liniers. Este domingo se completan los cuartos de final con Rosario Central ante Barracas Central y Boca frente a Gimnasia",
         "pubDate": "2026-11-29T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Sofía Jujuy Jiménez reveló el sexo de su bebé: \"Ni te conozco y ya te amo\"",
-        "link": "https://www.rosario3.com/ocio/sofia-jujuy-jimenez-revelo-el-sexo-de-su-bebe-ni-te-conozco-y-ya-te-amo-20261129-0011.html",
-        "image": "https://www.rosario3.com/__export/1795963692059/sites/rosario3/img/2026/11/29/sofia_jujuy.jpg_1768679257.jpg",
-        "summary": "La modelo celebró la noticia con un tierno posteo en el que compartió su emoción.",
+        "title": "El clima en Rosario: domingo con más de 30 grados y el calor seguirá hasta el martes",
+        "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-un-domingo-de-34-grados-y-el-calor-seguira-hasta-el-martes-20261129-0001.html",
+        "image": "https://www.rosario3.com/__export/1795951796662/sites/rosario3/img/2026/11/29/calor_rosario.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico anticipaba para la jornada una máxima de 34 ºC, que este martes podría llegar a los 35 ºC. Para ese día se anticipan tormentas y viento sur, con un descenso de la temperatura desde el miércoles",
         "pubDate": "2026-11-29T11:46:00+00:00",
         "approxTime": true
       }
