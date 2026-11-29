@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-11-29T01:01:09.035869+00:00",
+  "generatedAt": "2026-11-29T01:31:00.953928+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Del río casi seco a la crecida: las imágenes que muestran el drástico cambio del Paraná en Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/del-rio-casi-seco-a-la-crecida-las-imagenes-que-muestran-el-drastico-cambio-del-parana-en-rosario-20261126-0074.html",
+        "image": "https://www.rosario3.com/__export/1795799061986/sites/rosario3/img/2026/11/27/okportadainicio.jpg_506286608.jpg",
+        "summary": "Una serie de fotos de Rosario3 permiten observar cómo cambió el paisaje costero en los últimos años. De las bajantes históricas de 2020, 2021 y 2022, con playas y bancos de arena expuestos, a un Paraná que en noviembre de 2026 llegó a rozar los cinco metros",
+        "pubDate": "2026-11-26T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Almaceneros de Rosario alertan por el cierre de comercios históricos: \"El día 15 uno nota que los bolsillos están exhaustos\"",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/almaceneros-de-rosario-alertan-por-el-cierre-de-comercios-historicos-el-dia-15-uno-nota-que-los-bolsillos-estan-exhaustos-20261128-0029.html",
         "image": "https://www.rosario3.com/__export/1795903622130/sites/rosario3/img/2024/08/04/ventas_almacen.jpg_1825222445.jpg",
         "summary": "La caída del consumo en la segunda quincena, el aumento de la morosidad, la disminución de stocks y las nuevas subas de precios en alimentos y bebidas golpean a los comercios de cercanía, mientras la actividad minorista local enfrenta costos fijos elevados y cautela de cara al…",
-        "pubDate": "2026-11-28T12:00:00+00:00",
+        "pubDate": "2026-11-28T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/se-fugo-y-luego-fue-aprehendido-el-adolescente-que-mato-a-su-madre-en-villa-gobernador-galvez-la-familia-expreso-su-temor-20261128-0025.html",
         "image": "https://www.rosario3.com/__export/1795891365792/sites/rosario3/img/2026/11/28/rosalia_la_roza_justicia.jpg_672794304.jpg",
         "summary": "El joven de 16 años había escapado el domingo de la tutela de su padre y fue aprehendido este viernes en Alvear. Los familiares de Rosalía La Roza denunciaron que no respeta las restricciones impuestas y manifestaron su preocupación. En junio había sido liberado tras permanecer…",
-        "pubDate": "2026-11-28T11:59:00+00:00",
+        "pubDate": "2026-11-28T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-tribunal-del-mar-rechazo-por-18-votos-contra-3-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas-20261128-0026.html",
         "image": "https://www.rosario3.com/__export/1795891665081/sites/rosario3/img/2026/11/28/proyecto_sealion.jpg_928314581.jpg",
         "summary": "El organismo consideró que la controversia requiere determinar previamente la soberanía territorial sobre las islas. El Reino Unido se comprometió a no iniciar las perforaciones antes del 21 de marzo de 2027",
-        "pubDate": "2026-11-28T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Hijos del femicidio: qué pasa con los chicos tras el asesinato de su madre y el drama agravado cuando el homicida es el padre",
-        "link": "https://www.rosario3.com/informaciongeneral/hijos-del-femicidio-que-pasa-con-los-chicos-tras-el-asesinato-de-su-madre-y-el-drama-agravado-cuando-el-homicida-es-el-padre-20261127-0055.html",
-        "image": "https://www.rosario3.com/__export/1795804253537/sites/rosario3/img/2026/11/27/dsc01869.jpg_2106848869.jpg",
-        "summary": "Las madres y hermanas de las mujeres asesinadas deben hacerse cargo de los hijos huérfanos mientras exigen justicia. Reclaman la existencia de una oficina específica que unifique la asistencia en salud, jurídica, económica y psicológica. Cómo nació, quiénes son y qué necesitan…",
-        "pubDate": "2026-11-27T11:57:00+00:00",
+        "pubDate": "2026-11-28T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -49,19 +49,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "El Gobierno cruzó al Reino Unido por su interpretación del fallo sobre Malvinas y celebró el reconocimiento de la disputa de soberanía",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-cruzo-al-reino-unido-por-su-interpretacion-del-fallo-sobre-malvinas-y-celebro-el-reconocimiento-de-la-disputa-de-soberania-20261128-0028.html",
-        "image": "https://www.rosario3.com/__export/1795897021958/sites/rosario3/img/2026/11/28/malvinas.jpg_2106848869.jpg",
-        "summary": "El canciller Pablo Quirno explicó que, si bien el fallo no fue el esperado, es importante que se haya reconocido a las Islas Malvinas como territorio en disputa",
+        "title": "Brasil y Chile votaron contra la Argentina en el reclamo ante el Tribunal Internacional del Mar",
+        "link": "https://www.rosario3.com/informaciongeneral/brasil-y-chile-votaron-contra-la-argentina-en-el-reclamo-ante-el-tribunal-internacional-del-mar-20261128-0035.html",
+        "image": "https://www.rosario3.com/__export/1795914516704/sites/rosario3/img/2026/11/28/tribunalmar.jpg_2106848869.jpg",
+        "summary": "Dieciocho de los 21 jueces del Tribunal Internacional del Derecho del Mar rechazaron el pedido argentino sobre Malvinas, incluidos los magistrados de ambos países vecinos",
         "pubDate": "2026-11-28T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La UNR cumple 58 años en plena transformación histórica",
-        "link": "https://www.rosario3.com/informaciongeneral/la-unr-cumple-58-anos-en-plena-transformacion-historica-20261128-0012.html",
-        "image": "https://www.rosario3.com/__export/1795875011863/sites/rosario3/img/2026/11/28/img-3425_copia_-1-.jpg_480268841.jpg",
-        "summary": "Esta nueva conmemoración encuentra a la UNR consolidando un nuevo modelo de Universidad, con una propuesta académica novedosa y moderna, más atenta a las demandas del mundo del trabajo y orientada a abrir sus puertas para que cada vez más estudiantes puedan acceder, permanecer y…",
+        "title": "El Gobierno cruzó al Reino Unido por su interpretación del fallo sobre Malvinas y celebró el reconocimiento de la disputa de soberanía",
+        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-cruzo-al-reino-unido-por-su-interpretacion-del-fallo-sobre-malvinas-y-celebro-el-reconocimiento-de-la-disputa-de-soberania-20261128-0028.html",
+        "image": "https://www.rosario3.com/__export/1795897021958/sites/rosario3/img/2026/11/28/malvinas.jpg_2106848869.jpg",
+        "summary": "El canciller Pablo Quirno explicó que, si bien el fallo no fue el esperado, es importante que se haya reconocido a las Islas Malvinas como territorio en disputa",
         "pubDate": "2026-11-28T11:54:00+00:00",
         "approxTime": true
       },
@@ -130,11 +130,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Colón jugará la semifinal por el ascenso a Primera frente a Tristán Suárez",
-        "link": "https://www.rosario3.com/deportes/colon-jugara-la-semifinal-por-el-ascenso-a-primera-frente-a-tristan-suarez-20261128-0011.html",
-        "image": "https://www.rosario3.com/__export/1795872765585/sites/rosario3/img/2026/11/28/colon.jpg_2106848869.jpg",
-        "summary": "A falta de tan solo un equipo, los cruces en busca de la final serían: Atlanta Vs. Deportivo Madryn o Gimnasia y Esgrima de Jujuy. Colón Vs. Tristán Suárez",
-        "pubDate": "2026-11-28T11:46:00+00:00",
+        "title": "Hijos del femicidio: qué pasa con los chicos tras el asesinato de su madre y el drama agravado cuando el homicida es el padre",
+        "link": "https://www.rosario3.com/informaciongeneral/hijos-del-femicidio-que-pasa-con-los-chicos-tras-el-asesinato-de-su-madre-y-el-drama-agravado-cuando-el-homicida-es-el-padre-20261127-0055.html",
+        "image": "https://www.rosario3.com/__export/1795804253537/sites/rosario3/img/2026/11/27/dsc01869.jpg_2106848869.jpg",
+        "summary": "Las madres y hermanas de las mujeres asesinadas deben hacerse cargo de los hijos huérfanos mientras exigen justicia. Reclaman la existencia de una oficina específica que unifique la asistencia en salud, jurídica, económica y psicológica. Cómo nació, quiénes son y qué necesitan…",
+        "pubDate": "2026-11-27T11:46:00+00:00",
         "approxTime": true
       }
     ],
