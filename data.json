@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:01:03.435380+00:00",
+  "generatedAt": "2026-11-29T14:30:57.769008+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La ruta A012 se prepara para recibir a la cosecha gruesa",
+        "link": "https://www.lacapital.com.ar/la-region/la-ruta-a012-se-prepara-recibir-la-cosecha-gruesa-n10294816.html",
+        "image": "https://media.lacapital.com.ar/p/d6180725f51cb425fd5c7bfd72ffca10/adjuntos/203/imagenes/103/560/0103560378/1200x675/smart/ruta-a012-2.jpeg",
+        "summary": "La provincia abrió un nuevo frente de trabajo entre Ricardone y San Lorenzo. Además se prepara para habilitar los tramos de hormigón en Roldán y en Ruta 34",
+        "pubDate": "2026-11-29T14:26:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Crónicas de campaña: la vanguardia triguera cosecha buenos rindes",
+        "link": "https://www.lacapital.com.ar/agro/cronicas-campana-la-vanguardia-triguera-cosecha-buenos-rindes-n10294455.html",
+        "image": "https://media.lacapital.com.ar/p/1dcc3f3e213bea9795e6f3c2ede6e5b8/adjuntos/203/imagenes/103/540/0103540341/1200x675/785x402:805x422/cosecha-trigo-rios.jpeg",
+        "summary": "En el centro sur santafesino ya cosechó más de la mitad del área. En el resto de la región núcleo, la trilla de trigo recién comienza a ponerse en marcha y el avance es del 10% del área. Pese al Niño fuerte, las lluvias son dispares.",
+        "pubDate": "2026-11-29T14:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Elecciones en España: se espera una alta participación en una jornada clave",
         "link": "https://www.lacapital.com.ar/informacion-general/elecciones-espana-se-espera-una-alta-participacion-una-jornada-clave-n10294805.html",
         "image": "https://media.lacapital.com.ar/p/e4f45046a7960ad72b815584fd9b7e6d/adjuntos/203/imagenes/103/560/0103560284/1200x675/smart/elecciones-espana.avif",
@@ -198,7 +216,7 @@
         "title": "Juliana Pochiero: \"No se puede despedir a un hijo, es un lazo eterno\"",
         "link": "https://www.lacapital.com.ar/la-capital/juliana-pochiero-no-se-puede-despedir-un-hijo-es-un-lazo-eterno-n10294419.html",
         "image": "https://media.lacapital.com.ar/p/0fc2ac0e2970aa6f460fc635fadb53a3/adjuntos/203/imagenes/103/560/0103560254/1200x675/smart/juliana-pochiero.jpg",
-        "summary": "En Más Cerca la médica habló con Florencia O´Keeffe sobre el trasplante de su bebé de 9 meses, y el dolor por su fallecimiento. Una historia de coraje y mucho amor",
+        "summary": "En Más Cerca, la médica habló con Florencia O´Keeffe sobre el trasplante de su bebé de 9 meses, y el dolor por su fallecimiento. Una historia de coraje y mucho amor",
         "pubDate": "2026-11-29T12:17:00+00:00",
         "approxTime": false
       },
@@ -253,24 +271,6 @@
         "link": "https://www.lacapital.com.ar/zoom/bichos-del-mar-llego-los-cines-nadia-cerino-revive-la-expedicion-del-conicet-que-cautivo-los-argentinos-n10294368.html",
         "image": "https://media.lacapital.com.ar/p/b7778c377334d6927e12fe20b27ca2aa/adjuntos/203/imagenes/103/555/0103555789/1200x675/smart/image-2026-11-26t180900215.jpg",
         "summary": "El documental reconstruye la histórica incursión científica al fondo del mar argentino. En diálogo con La Capital, la bióloga recordó cómo vivió aquella experiencia y el inesperado furor que despertó el streaming",
-        "pubDate": "2026-11-29T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Padre Robert: \"Estamos llenos de muchas cosas y vacíos de otras esenciales\"",
-        "link": "https://www.lacapital.com.ar/la-region/padre-robert-estamos-llenos-muchas-cosas-y-vacios-otras-esenciales-n10294432.html",
-        "image": "https://media.lacapital.com.ar/p/214fceda64d4a48aca2411690d394a70/adjuntos/203/imagenes/103/560/0103560205/arteaga-padre-robert-3.jpeg",
-        "summary": "El sacerdote, que convoca a miles de fieles con sus misas de sanación en Arteaga y Rosario, compartió su experiencia del encuentro con el papa León, su historia, la espiritualidad y un mensaje para quienes atraviesan momentos difíciles",
-        "pubDate": "2026-11-29T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Malvinas: la importancia estratégica del Ártico y el Antártico",
-        "link": "https://www.lacapital.com.ar/opinion/malvinas-la-importancia-estrategica-del-artico-y-el-antartico-n10294735.html",
-        "image": "https://media.lacapital.com.ar/p/9b3d2380c63509f85d0a6351c97a23e2/adjuntos/203/imagenes/103/559/0103559338/1200x675/smart/antartida-argentina.jpg",
-        "summary": "Una mirada sobre los derechos argentinos en Malvinas y su relación estratégica con ambos océanos",
         "pubDate": "2026-11-29T11:00:00+00:00",
         "approxTime": false
       }
