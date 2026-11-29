@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:44:00.220330+00:00",
+  "generatedAt": "2026-11-29T18:01:01.998103+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Tres producciones nuevas para no perderse en Netflix",
+        "link": "https://www.lacapital.com.ar/zoom/tres-producciones-nuevas-no-perderse-netflix-n10294606.html",
+        "image": "https://media.lacapital.com.ar/p/bcb77dad0fd961b4ac7cab11a98a2b2c/adjuntos/203/imagenes/103/557/0103557787/1200x675/smart/image-2.png",
+        "summary": "Historias de true crime, drama y terror desembarcaron con expectativa en la plataforma. Cuáles son las imperdibles",
+        "pubDate": "2026-11-29T17:56:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La compra de dólares para ahorro aumentó más de 15% en octubre",
         "link": "https://www.lacapital.com.ar/economia/la-compra-dolares-ahorro-aumento-mas-15-octubre-n10294749.html",
         "image": "https://media.lacapital.com.ar/p/494f13edafb7b7a67793b60ca9b5e5e5/adjuntos/203/imagenes/103/310/0103310427/1200x675/1489x650:1509x670/dolares.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/aa1684d081323040d6374f14fb717fc0/adjuntos/203/imagenes/026/010/0026010096/1200x675/smart/mecanicojpg.jpg",
         "summary": "Un informe de la APSV señaló que el 47,6 % de los vehículos presenta problemas en las inspecciones de la RTO en Santa Fe por la falta de mantenimiento",
         "pubDate": "2026-11-29T11:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "De las aulas al taller: un grupo de alumnos armó un Fórmula desde cero",
-        "link": "https://www.lacapital.com.ar/motores/de-las-aulas-al-taller-un-grupo-alumnos-armo-un-formula-cero-n10294541.html",
-        "image": "https://media.lacapital.com.ar/p/5ccf2791b6e40ff58964d0088d58dcb5/adjuntos/203/imagenes/103/557/0103557139/1200x675/smart/estudiantes-alcorta-auto-formula.jpg",
-        "summary": "Cuatro chicos de una escuela técnica de Alcorta, a 100 kilómetros de Rosario, llevaron adelante un ambicioso proyecto y sueñan con exhibirlo en su graduación",
-        "pubDate": "2026-11-29T11:56:00+00:00",
         "approxTime": false
       }
     ]
