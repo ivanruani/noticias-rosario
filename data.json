@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:01:06.091314+00:00",
+  "generatedAt": "2026-11-29T12:31:08.495336+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Rosario tendrá un domingo de 34 grados y el calor seguirá hasta el martes",
-        "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-un-domingo-de-34-grados-y-el-calor-seguira-hasta-el-martes-20261129-0001.html",
-        "image": "https://www.rosario3.com/__export/1795951796662/sites/rosario3/img/2026/11/29/calor_rosario.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico anticipa máximas de 34 grados para este domingo y 35 para el lunes. El martes llegarían las tormentas y el viento sur, con un descenso de la temperatura desde el miércoles",
-        "pubDate": "2026-11-29T11:59:00+00:00",
+        "title": "Unos 39 millones de españoles elegirán las nuevas Cortes y allí se conocerá quien será presidente",
+        "link": "https://www.rosario3.com/politica/unos-39-millones-de-espanoles-elegiran-las-nuevas-cortes-y-alli-se-conocera-quien-sera-presidente-faltan-fotos-20261128-0009.html",
+        "image": "https://www.rosario3.com/__export/1795954670360/sites/rosario3/img/2026/11/29/espaxa.jpg_1825222445.jpg",
+        "summary": "Los comicios son este domingo. El actual mandatario Pedro Sánchez (PSOE) va por la reelección. El Partido Popular _con Alberto Núnez Feijóo_ viene arriba en las encuestas y necesitará de los votos del ultraderechista Vox para formar gobierno. Este es el espacio cuyo candidato es…",
+        "pubDate": "2026-11-28T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Ludopatía, casinos online y una trama donde nadie fuma en paz",
+        "link": "https://www.rosario3.com/opinion/ludopatia-casinos-online-y-una-trama-donde-nadie-fuma-en-paz-20261129-0002.html",
+        "image": "https://www.rosario3.com/__export/1795954430246/sites/rosario3/img/2026/11/29/casino_online.jpg_1825222445.jpg",
+        "summary": "Esta semana los senadores acordaron limitar a las empresas de juego online. El infierno de muchas familias necesitaba del auxilio de una ley inspirada en la arenga del Papa León XIV",
+        "pubDate": "2026-11-29T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,34 +35,16 @@
         "link": "https://www.rosario3.com/politica/elecciones-en-espana-entre-el-cambio-de-ciclo-politico-y-el-temor-a-la-ultraderecha-20261127-0053.html",
         "image": "https://www.rosario3.com/__export/1795813425805/sites/rosario3/img/2026/11/27/periodista_espaxola.jpg_1321341558.jpg",
         "summary": "Así lo planteó la periodista María Rey de cara a los comicios presidenciales de este domingo. El PP va primero en las encuestas pero necesitará de Vox para formar gobierno. El presidente Sánchez (PSOE) busca recuperar intención de voto y agita el miedo de un giro demasiado a la…",
-        "pubDate": "2026-11-27T11:58:00+00:00",
+        "pubDate": "2026-11-27T11:57:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Con la ilusión a cuesta, Central recibe a Barracas en Arroyito con el objetivo de meterse en las semifinales del Clausura",
-        "link": "https://www.rosario3.com/deportes/con-la-ilusion-a-cuesta-central-recibe-a-barracas-en-arroyito-con-el-objetivo-de-meterse-en-las-semifinales-del-clausura-20261128-0032.html",
-        "image": "https://www.rosario3.com/__export/1795376394357/sites/rosario3/img/2026/11/22/campaz_central_gimnasia.jpg_506286608.jpg",
-        "summary": "El Canalla de Jorge Almirón enfrentará este domingo al Guapo por los cuartos de final del torneo, en un partido único en el Gigante de Arroyito. El encuentro comenzará a las 17, tendrá el arbitraje de Pablo Dóvalo y transmite Radio 2",
-        "pubDate": "2026-11-28T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Del río casi seco a la crecida: las imágenes que muestran el drástico cambio del Paraná en Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/del-rio-casi-seco-a-la-crecida-las-imagenes-que-muestran-el-drastico-cambio-del-parana-en-rosario-20261126-0074.html",
-        "image": "https://www.rosario3.com/__export/1795799061986/sites/rosario3/img/2026/11/27/okportadainicio.jpg_506286608.jpg",
-        "summary": "Una serie de fotos de Rosario3 permiten observar cómo cambió el paisaje costero en los últimos años. De las bajantes históricas de 2020, 2021 y 2022, con playas y bancos de arena expuestos, a un Paraná que en noviembre de 2026 llegó a rozar los cinco metros",
-        "pubDate": "2026-11-26T11:56:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Gobierno anunció nuevas sanciones por la explotación petrolera en Malvinas y ya son más de 65 las empresas alcanzadas",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-anuncio-nuevas-sanciones-por-la-explotacion-petrolera-en-malvinas-y-ya-son-mas-de-65-las-empresas-alcanzadas-20261128-0030.html",
-        "image": "https://www.rosario3.com/__export/1795904980658/sites/rosario3/img/2026/11/28/malvinassanciones.jpg_2106848869.jpg",
-        "summary": "El Ejecutivo inició nuevos procedimientos sancionatorios contra cinco sujetos por presunta participación accionaria en Navitas Petroleum LP, vinculada a actividades hidrocarburíferas no autorizadas en la Plataforma Continental Argentina",
-        "pubDate": "2026-11-28T11:55:00+00:00",
+        "title": "Rosario tendrá un domingo de 34 grados y el calor seguirá hasta el martes",
+        "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-un-domingo-de-34-grados-y-el-calor-seguira-hasta-el-martes-20261129-0001.html",
+        "image": "https://www.rosario3.com/__export/1795951796662/sites/rosario3/img/2026/11/29/calor_rosario.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico anticipa máximas de 34 grados para este domingo y 35 para el lunes. El martes llegarían las tormentas y el viento sur, con un descenso de la temperatura desde el miércoles",
+        "pubDate": "2026-11-29T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -62,16 +53,16 @@
         "link": "https://www.rosario3.com/deportes/todos-los-datos-en-la-previa-al-choque-entre-rosario-central-y-barracas-por-4-de-final-20261127-0025.html",
         "image": "https://www.rosario3.com/__export/1795786519141/sites/rosario3/img/2026/11/22/di_maria_central_gimnasia.jpg_506286608.jpg",
         "summary": "Los auriazules enfrentan a un rival que siempre los complicó pero al que le ganaron en los útlimos duelos; Pablo Dóvalo dirigirá por 4º vez este encuentro",
-        "pubDate": "2026-11-27T11:54:00+00:00",
+        "pubDate": "2026-11-27T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Televisión Litoral despidió el año: las mejores fotos de la fiesta",
-        "link": "https://www.rosario3.com/informaciongeneral/television-litoral-despidio-el-ano-las-mejores-fotos-de-la-fiesta-20261128-0017.html",
-        "image": "https://www.rosario3.com/__export/1795880167261/sites/rosario3/img/2026/11/28/tvlitoral-2026-adelanto_-20_de_23-_version1795880165979.jpg_889889047.jpg",
-        "summary": "Como todos los años, quienes forman parte del multimedio se reunieron en un reconocido salón de fiestas junto al río para compartir una noche de celebración, reconocimientos y música",
-        "pubDate": "2026-11-28T11:53:00+00:00",
+        "title": "Con la ilusión a cuesta, Central recibe a Barracas en Arroyito con el objetivo de meterse en las semifinales del Clausura",
+        "link": "https://www.rosario3.com/deportes/con-la-ilusion-a-cuesta-central-recibe-a-barracas-en-arroyito-con-el-objetivo-de-meterse-en-las-semifinales-del-clausura-20261128-0032.html",
+        "image": "https://www.rosario3.com/__export/1795376394357/sites/rosario3/img/2026/11/22/campaz_central_gimnasia.jpg_506286608.jpg",
+        "summary": "El Canalla de Jorge Almirón enfrentará este domingo al Guapo por los cuartos de final del torneo, en un partido único en el Gigante de Arroyito. El encuentro comenzará a las 17, tendrá el arbitraje de Pablo Dóvalo y transmite Radio 2",
+        "pubDate": "2026-11-28T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -80,7 +71,16 @@
         "link": "https://www.rosario3.com/deportes/velez-independiente-e-instituto-river-buscan-un-lugar-en-semis-del-clausura-a-que-hora-y-posibles-formaciones-20261128-0005.html",
         "image": "https://www.rosario3.com/__export/1795920132059/sites/rosario3/img/2026/11/28/independiente.jpg_2106848869.jpg",
         "summary": "El Rojo se impuso 3-1 en Liniers en la definición desde los doce pasos tras el empate en el tiempo regular. Espera por River o Instituto",
-        "pubDate": "2026-11-28T11:52:00+00:00",
+        "pubDate": "2026-11-28T11:53:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Del río casi seco a la crecida: las imágenes que muestran el drástico cambio del Paraná en Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/del-rio-casi-seco-a-la-crecida-las-imagenes-que-muestran-el-drastico-cambio-del-parana-en-rosario-20261126-0074.html",
+        "image": "https://www.rosario3.com/__export/1795799061986/sites/rosario3/img/2026/11/27/okportadainicio.jpg_506286608.jpg",
+        "summary": "Una serie de fotos de Rosario3 permiten observar cómo cambió el paisaje costero en los últimos años. De las bajantes históricas de 2020, 2021 y 2022, con playas y bancos de arena expuestos, a un Paraná que en noviembre de 2026 llegó a rozar los cinco metros",
+        "pubDate": "2026-11-26T11:52:00+00:00",
         "approxTime": true
       },
       {
@@ -112,10 +112,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Se entregó y fue imputado el hombre que golpeó a traición a un empleado de quiosco: acordaron su libertad",
-        "link": "https://www.rosario3.com/policiales/detuvieron-al-hombre-que-le-pego-al-empleado-de-un-quiosco-que-le-nego-el-ingreso-al-bano-se-entrego-con-su-abogada-20261128-0015.html",
-        "image": "https://www.rosario3.com/__export/1795877063126/sites/rosario3/img/2026/11/28/agresion_francia_1000_quiosco.jpg_672794304.jpg",
-        "summary": "El video de la brutal agresión en un quiosco de Francia al 1000 se viralizó y permitió identificar al atacante, que tendría entrenamiento en artes marciales. Tras un allanamiento a su casa y una orden de detención, el hombre se entregó en la sede de la PDI junto con su abogada…",
+        "title": "Televisión Litoral despidió el año: las mejores fotos de la fiesta",
+        "link": "https://www.rosario3.com/informaciongeneral/television-litoral-despidio-el-ano-las-mejores-fotos-de-la-fiesta-20261128-0017.html",
+        "image": "https://www.rosario3.com/__export/1795880167261/sites/rosario3/img/2026/11/28/tvlitoral-2026-adelanto_-20_de_23-_version1795880165979.jpg_889889047.jpg",
+        "summary": "Como todos los años, quienes forman parte del multimedio se reunieron en un reconocido salón de fiestas junto al río para compartir una noche de celebración, reconocimientos y música",
         "pubDate": "2026-11-28T11:48:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,42 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Juliana Pochiero: \"No se puede despedir a un hijo, es un lazo eterno\"",
+        "link": "https://www.lacapital.com.ar/la-capital/juliana-pochiero-no-se-puede-despedir-un-hijo-es-un-lazo-eterno-n10294419.html",
+        "image": "https://media.lacapital.com.ar/p/6725d042d323d62513d6c1d815abac9f/adjuntos/203/imagenes/103/555/0103555826/1200x675/smart/imagen-l.jpg",
+        "summary": "En Más Cerca habló Juliana Pochiero con Florencia O´Keeffe sobre el trasplante de su bebé de 9 meses, y el dolor por su fallecimiento. Una historia de coraje y luz",
+        "pubDate": "2026-11-29T12:17:02+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El rosarino de 25 años que busca llevar una histórica marca de deco y muebles a todo el país",
+        "link": "https://www.lacapital.com.ar/la-capital/el-rosarino-25-anos-que-busca-llevar-una-historica-marca-deco-y-muebles-todo-el-pais-n10292889.html",
+        "image": "https://media.lacapital.com.ar/p/5992befd2ffed0a647d716e10c4dbfd0/adjuntos/203/imagenes/103/541/0103541959/whatsapp-image-2026-11-19-at-155653.jpeg",
+        "summary": "Al frente de la planificación comercial de Interio, Valentín Glusman traza los planes de la marca que busca ser líder nacional en el mercado de deco y hogar",
+        "pubDate": "2026-11-29T12:05:11+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Casi la mitad de los autos presentan fallas en Santa Fe: cuánto cuesta repararlos",
+        "link": "https://www.lacapital.com.ar/motores/casi-la-mitad-los-autos-presentan-fallas-santa-fe-cuanto-cuesta-repararlos-n10294512.html",
+        "image": "https://media.lacapital.com.ar/p/aa1684d081323040d6374f14fb717fc0/adjuntos/203/imagenes/026/010/0026010096/1200x675/smart/mecanicojpg.jpg",
+        "summary": "Un informe de la APSV señaló que el 47,6 % de los vehículos presenta problemas en las inspecciones de la RTO en Santa Fe por la falta de mantenimiento",
+        "pubDate": "2026-11-29T11:57:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "De las aulas al taller: un grupo de alumnos armó un Fórmula desde cero",
+        "link": "https://www.lacapital.com.ar/motores/de-las-aulas-al-taller-un-grupo-alumnos-armo-un-formula-cero-n10294541.html",
+        "image": "https://media.lacapital.com.ar/p/5ccf2791b6e40ff58964d0088d58dcb5/adjuntos/203/imagenes/103/557/0103557139/1200x675/smart/estudiantes-alcorta-auto-formula.jpg",
+        "summary": "Cuatro chicos de una escuela técnica de Alcorta, a 100 kilómetros de Rosario, llevaron adelante un ambicioso proyecto y sueñan con exhibirlo en su graduación",
+        "pubDate": "2026-11-29T11:56:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El noroeste de Rosario se transforma: avanzan las obras de pavimento definitivo en Empalme Graneros y Ludueña",
@@ -170,7 +206,7 @@
         "source": "La Capital",
         "title": "Padre Robert: \"Estamos llenos de muchas cosas y vacíos de otras esenciales\"",
         "link": "https://www.lacapital.com.ar/la-region/padre-robert-estamos-llenos-muchas-cosas-y-vacios-otras-esenciales-n10294432.html",
-        "image": "https://media.lacapital.com.ar/p/b5ed8b28c37811724cefb6de33f6d1f1/adjuntos/203/imagenes/103/555/0103555904/1200x675/smart/arteaga-padre-robert-3.jpeg",
+        "image": "https://media.lacapital.com.ar/p/214fceda64d4a48aca2411690d394a70/adjuntos/203/imagenes/103/560/0103560205/arteaga-padre-robert-3.jpeg",
         "summary": "El sacerdote, que convoca a miles de fieles con sus misas de sanación en Arteaga y Rosario, compartió su experiencia del encuentro con el papa León, su historia, la espiritualidad y un mensaje para quienes atraviesan momentos difíciles",
         "pubDate": "2026-11-29T11:00:00+00:00",
         "approxTime": false
@@ -236,42 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/2b68a9ad6fe7ea0add6966017baedea2/adjuntos/203/imagenes/103/559/0103559429/1200x675/smart/desideri180de.jpg",
         "summary": "El coordinador del Foro de Reflexión y ex ministro de Producción de Santa Fe destacó la importancia de la planificación y propuso un mecanismo para volcar la renta de los nuevos enclaves exportadores a infraestructura y empleo",
         "pubDate": "2026-11-29T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Poder Judicial de Santa Fe encara, a partir de esta semana, una nueva era",
-        "link": "https://www.lacapital.com.ar/politica/el-poder-judicial-santa-fe-encara-partir-esta-semana-una-nueva-era-n10294708.html",
-        "image": "https://media.lacapital.com.ar/p/278af2c5b611e545eb99f2e1755353a8/adjuntos/203/imagenes/103/559/0103559091/1200x675/smart/pj2.jpg",
-        "summary": "Se despiden los ministros Gutiérrez y Falistocco y comienza el mandato de Erbetta como presidente de la Corte Suprema provincial",
-        "pubDate": "2026-11-29T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un veranito político y una economía que complica el operativo reelección",
-        "link": "https://www.lacapital.com.ar/suscriptores/un-veranito-politico-y-una-economia-que-complica-el-operativo-reeleccion-n10294757.html",
-        "image": "https://media.lacapital.com.ar/p/bcb08f4978c188241a417bff3585d172/adjuntos/203/imagenes/103/559/0103559525/1200x675/smart/milei-caputo-reforma-electoral-recesion-tecnica.jpg",
-        "summary": "Milei consiguió aire en el Congreso con la reforma electoral y el presupuesto, pero la recesión y los aliados marcan límites. Las advertencias de una Bullrich con menos margen. El juego de los gobernadores y los mensajes internos en Unidos",
-        "pubDate": "2026-11-29T09:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central da pelea, no quiere sacarse los guantes y sueña con el título",
-        "link": "https://www.lacapital.com.ar/ovacion/central-da-pelea-no-quiere-sacarse-los-guantes-y-suena-el-titulo-n10294680.html",
-        "image": "https://media.lacapital.com.ar/p/02e2038506435d56b5d893b1f3243948/adjuntos/203/imagenes/103/559/0103559132/cen2mb.jpg",
-        "summary": "En otro partido a todo o nada y de máxima tensión, el Canalla recibe a Barracas Central en busca del paso a las semifinales del torneo Clausura",
-        "pubDate": "2026-11-29T09:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Por la ruta de Central: Boca recibe a Gimnasia LP en busca de la semifinal",
-        "link": "https://www.lacapital.com.ar/ovacion/por-la-ruta-central-boca-recibe-gimnasia-lp-busca-la-semifinal-n10294763.html",
-        "image": "https://media.lacapital.com.ar/p/fa34380b07ce7847e6d7f58a155e22fa/adjuntos/203/imagenes/103/559/0103559605/leandro.jpeg",
-        "summary": "El Xeneize quiere extender su paso triunfal y buscará doblegar al Lobo en busca de la semifinal del Clausura",
-        "pubDate": "2026-11-29T00:35:00+00:00",
         "approxTime": false
       }
     ]
