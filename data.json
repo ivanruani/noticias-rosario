@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T20:01:07.990296+00:00",
+  "generatedAt": "2026-11-29T20:30:57.907442+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Central se mide con Barracas en el Gigante de Arroyito, en busca del boleto a semifinales",
+        "title": "Barracas pegó primero y vence a Central en el Gigante de Arroyito: buscan el boleto a semifinales",
         "link": "https://www.rosario3.com/deportes/con-la-ilusion-a-cuesta-central-recibe-a-barracas-en-arroyito-con-el-objetivo-de-meterse-en-las-semifinales-del-clausura-20261128-0032.html",
         "image": "https://www.rosario3.com/__export/1792180716679/sites/rosario3/img/2026/10/16/di_maria_central.jpg_506286608.jpg",
         "summary": "Con cuatro cambios, entre ellos la vuelta de Di María, el Canalla de Jorge Almirón enfrenta este domingo al Guapo por los cuartos de final del torneo. El encuentro cuenta con el arbitraje de Pablo Dóvalo y transmisión de Radio 2. En caso de empate, habrá alargue y luego penales",
@@ -40,10 +40,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Elecciones en España con participación récord: la mayor convocatoria en los últimos 40 años",
+        "title": "Elecciones en España: cerraron los comicios con participación récord y los primeros sondeos ubican al PP a la cabeza",
         "link": "https://www.rosario3.com/informaciongeneral/elecciones-en-espana-con-participacion-record-largas-filas-y-una-convocatoria-masiva-a-las-urnas-20261129-0016.html",
         "image": "https://www.rosario3.com/__export/1795968738018/sites/rosario3/img/2026/11/29/espaxa_1_version1795968737612.jpg_1753201588.jpg",
-        "summary": "Para las 18 (hora local) de este domingo, ya había emitido su voto casi el 70 por ciento del electorado, por encima del 63,45 por ciento de los comicios celebrados en 1996, según datos del Ministerio del Interior",
+        "summary": "Con una afluencia histórica del 68,15% dos horas antes del cierre, concluyeron las votaciones en todo el territorio español. Según la encuesta de Sigma Dos para RTVE, el bloque de derecha (el PP junto a Vox, en caso de una alianza) alcanzaría entre 175 y 182 bancas en el Congreso",
         "pubDate": "2026-11-29T11:56:00+00:00",
         "approxTime": true
       },
@@ -141,11 +141,20 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "En vivo: Central busca el gran paso a la semifinal ante el chivo Barracas",
-        "link": "https://www.lacapital.com.ar/ovacion/en-vivo-central-busca-el-gran-paso-la-semifinal-el-chivo-barracas-n10294759.html",
+        "title": "Los Pumas cerraron de buena manera un primer Nations Championship que le sirvió de aprendizaje",
+        "link": "https://www.lacapital.com.ar/ovacion/los-pumas-cerraron-buena-manera-un-primer-nations-championship-que-le-sirvio-aprendizaje-n10294854.html",
+        "image": "https://media.lacapital.com.ar/p/e3398a58e619a60012981eef68700018/adjuntos/203/imagenes/103/560/0103560883/1200x675/smart/image-10.jpg",
+        "summary": "La selección argentina venció a Escocia y quedó séptimo en la primera edición del Nations Champions de rugby",
+        "pubDate": "2026-11-29T20:24:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "En vivo: Barracas sorprende a Central y lo derrota en el inicio del partido en el Gigante",
+        "link": "https://www.lacapital.com.ar/ovacion/en-vivo-barracas-sorprende-central-y-lo-derrota-el-inicio-del-partido-el-gigante-n10294759.html",
         "image": "https://media.lacapital.com.ar/p/84b93018f0e0f05c664ac68293f79757/adjuntos/203/imagenes/103/559/0103559581/canallas.jpg",
         "summary": "Central se juega a todo o nada ante Barracas Central en busca de meterse en las semifinales del Clausura. Seguilo en vivo por La Capital.",
-        "pubDate": "2026-11-29T19:53:09+00:00",
+        "pubDate": "2026-11-29T19:53:00+00:00",
         "approxTime": false
       },
       {
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/afb212c0f93d07dda3c9615e14b89846/adjuntos/203/imagenes/103/557/0103557518/1200x675/smart/corolla-deck-toyota.jpg",
         "summary": "La empresa japonesa fabricará un nuevo modelo con motores híbridos y nafteros, pensado especialmente para el mercado de la región, que llegará a Sakura en 2027",
         "pubDate": "2026-11-29T12:53:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Villancicos, una tradición que renueva el espíritu de la Navidad en la región",
-        "link": "https://www.lacapital.com.ar/la-region/villancicos-una-tradicion-que-renueva-el-espiritu-la-navidad-la-region-n10294376.html",
-        "image": "https://media.lacapital.com.ar/p/79def2b5a59258c0e4568520aae2be0d/adjuntos/203/imagenes/103/560/0103560481/jbmolina-2.jpeg",
-        "summary": "Con más de cinco siglos de historia, estas canciones mantienen viva la esencia de las fiestas. J. B. Molina será escenario de un encuentro coral",
-        "pubDate": "2026-11-29T12:45:00+00:00",
         "approxTime": false
       }
     ]
