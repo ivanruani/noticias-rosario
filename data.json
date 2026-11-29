@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:31:43.774806+00:00",
+  "generatedAt": "2026-11-29T01:01:09.035869+00:00",
   "sites": {
     "rosario3": [
       {
@@ -67,20 +67,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Charlas de Mercado: el peso busca su lugar como moneda cripto, pero genera dudas",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/charlas-de-mercado-el-peso-busca-su-lugar-como-moneda-cripto-pero-genera-dudas-20261128-0020.html",
-        "image": "https://www.rosario3.com/__export/1795880389289/sites/rosario3/img/2026/11/28/cripto.jpg_1825222412.jpg",
-        "summary": "Esta semana importantes referentes del sector financiero se reunieron para analizar la factibilidad de un desarrollo masivo de criptopesos. Al Banco Central le interesa, pero pasa el tema para después de las elecciones.",
+        "title": "Cómo quedó la carrera por la clasificación al Mundial de Clubes 2029 tras la final de la Libertadores",
+        "link": "https://www.rosario3.com/deportes/como-quedo-la-carrera-por-la-clasificacion-al-mundial-de-clubes-2029-tras-la-final-de-la-libertadores-20261128-0034.html",
+        "image": "https://www.rosario3.com/__export/1795912340263/sites/rosario3/img/2026/11/28/mundialdeclubes.jpg_2106848869.jpg",
+        "summary": "Con Palmeiras y Flamengo ya clasificados, Conmebol todavía reparte dos boletos directos por título y dos mediante el ranking acumulado, donde Estudiantes (62 puntos) y Liga de Quito (61) encabezan los puestos clasificatorios por tabla. Rosario Central (23 puntos) disputará el…",
         "pubDate": "2026-11-28T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La Previa del Run Run: ya está el nuevo nombre que tendrá Banco Santa Fe y una inesperada ronda de negocios",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-previa-del-run-run-ya-esta-el-nuevo-nombre-que-tendra-banco-santa-fe-y-una-inesperada-ronda-de-negocios-20261127-0073.html",
-        "image": "https://www.rosario3.com/__export/1789167090572/sites/rosario3/img/2026/09/11/marianoportada_jpg.jpeg_506286608.jpeg",
-        "summary": "El podcast con el anticipo de las novedades económicas y corporativas que se publicarán en la tradicional columna de los domingos en Rosario3",
-        "pubDate": "2026-11-27T11:52:00+00:00",
+        "title": "Con la victoria de Palmeiras ante Estudiantes, Brasil superó a la Argentina en Copas Libertadores tras 58 años",
+        "link": "https://www.rosario3.com/deportes/con-la-victoria-de-palmeiras-ante-estudiantes-brasil-supero-a-la-argentina-en-copas-libertadores-tras-58-anos-20261128-0033.html",
+        "image": "https://www.rosario3.com/__export/1795910821567/sites/rosario3/img/2026/11/28/libertadores.jpg_2106848869.jpg",
+        "summary": "El Verdao se impuso por 1-0 de ante el conjunto de La Plata en Montevideo y, de esta manera, Brasil alcanzó los 26 títulos y superó por primera vez en casi 60 años a la Argentina en el historial de la Copa Libertadores, consolidando una racha de ocho consagraciones brasileñas…",
+        "pubDate": "2026-11-28T11:52:00+00:00",
         "approxTime": true
       },
       {
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Por la ruta de Central: Boca recibe a Gimnasia LP en busca de la semifinal",
+        "link": "https://www.lacapital.com.ar/ovacion/por-la-ruta-central-boca-recibe-gimnasia-lp-busca-la-semifinal-n10294763.html",
+        "image": "https://media.lacapital.com.ar/p/fa34380b07ce7847e6d7f58a155e22fa/adjuntos/203/imagenes/103/559/0103559605/leandro.jpeg",
+        "summary": "El Xeneize quiere extender su paso triunfal y buscará doblegar al Lobo en busca de la semifinal del Clausura",
+        "pubDate": "2026-11-29T00:35:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "En Central están concentrados, con el regreso de un futbolista después de un largo tiempo",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f7d2cee48192b37da2830f84dc88686a/adjuntos/203/imagenes/103/557/0103557763/1200x675/smart/image-1.png",
         "summary": "Relatos dramáticos, románticos e inquietantes para disfrutar en las distintas plataformas de streaming",
         "pubDate": "2026-11-28T19:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Londres exigió a la Argentina respetar la \"autodeterminación\" en Malvinas",
-        "link": "https://www.lacapital.com.ar/politica/londres-exigio-la-argentina-respetar-la-autodeterminacion-malvinas-n10294718.html",
-        "image": "https://media.lacapital.com.ar/p/aa6a2669c46d81c9ff4ee835c63c6bc3/adjuntos/203/imagenes/103/559/0103559174/1200x675/smart/image.png",
-        "summary": "El Reino Unido celebró que el Tribunal del Mar rechazara dictar medidas provisionales contra el proyecto petrolero Sea Lion en el archipiélago austral",
-        "pubDate": "2026-11-28T19:30:00+00:00",
         "approxTime": false
       }
     ]
