@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:31:10.486322+00:00",
+  "generatedAt": "2026-11-30T10:01:17.005233+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,20 +141,29 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Los Rolling Stones: 60 años describiendo el mundo",
+        "link": "https://www.lacapital.com.ar/zoom/los-rolling-stones-60-anos-describiendo-el-mundo-n10294734.html",
+        "image": "https://media.lacapital.com.ar/p/5b0c6a2ff4f388b2f3742c2f565e3a16/adjuntos/203/imagenes/103/559/0103559314/1200x675/smart/image-2026-11-28t183642242.jpg",
+        "summary": "La banda británica publicó la edición deluxe de su último álbum, con cinco temas inéditos impactan por su descripción precisa del mundo contemporáneo",
+        "pubDate": "2026-11-30T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Analizan construir viviendas detrás de una casona histórica de avenida Belgrano",
+        "link": "https://www.lacapital.com.ar/la-ciudad/analizan-construir-viviendas-detras-una-casona-historica-avenida-belgrano-n10294847.html",
+        "image": "https://media.lacapital.com.ar/p/3fe93dd6f37d1a8b330b989c71feab48/adjuntos/203/imagenes/103/560/0103560811/1200x675/smart/foto_casa.png",
+        "summary": "La iniciativa que se discute en la comisión de Planeamiento del Concejo propone restaurar un inmueble protegido de Belgrano al 900, conservar la fachada e incorporar un edificio residencial en la parte posterior",
+        "pubDate": "2026-11-30T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La Bolsa de Rosario proyectó que el agro liquidará divisas por  u$s 39.928 millones el año próximo",
         "link": "https://www.lacapital.com.ar/agro/la-bolsa-rosario-proyecto-que-el-agro-liquidara-divisas-us-39928-millones-el-ano-proximo-n10294642.html",
         "image": "https://media.lacapital.com.ar/p/61c584b07c5a75b576e415acf488353b/adjuntos/203/imagenes/101/585/0101585549/1200x675/smart/agroexportacionjpg.jpg",
         "summary": "Pese a la caída de precios internacionales, los volúmenes de exportación permitirían alcanzar el segundo mayor ingreso de divisas en la historia. Para el cierre de 2026 se espera un ingreso de u$s 36.989 millones.",
         "pubDate": "2026-11-30T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Industria, comercio y construcción, los sectores más golpeados en octubre",
-        "link": "https://www.lacapital.com.ar/economia/industria-comercio-y-construccion-los-sectores-mas-golpeados-octubre-n10294878.html",
-        "image": "https://media.lacapital.com.ar/p/b04bbc51f15a71c45ae1305b0b3c19ba/adjuntos/203/imagenes/103/487/0103487707/1200x675/536x350:556x370/industria.jpeg",
-        "summary": "La actividad económica cayó en octubre y la economía acumula diez meses sin crecer",
-        "pubDate": "2026-11-30T09:10:00+00:00",
         "approxTime": false
       },
       {
@@ -181,6 +190,15 @@
         "link": "https://www.lacapital.com.ar/politica/el-cottolengo-don-orione-reclama-una-deuda-millonaria-al-gobierno-n10294857.html",
         "image": "https://media.lacapital.com.ar/p/7c0eb2ff04698e71db759c53268fe8fc/adjuntos/203/imagenes/103/519/0103519928/1200x675/smart/papa-cottolengo.png",
         "summary": "La institución evalúa recurrir nuevamente a la Justicia por falta de pago de medicamentos e insumos médicos para sus pacientes",
+        "pubDate": "2026-11-30T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El gobierno de Kicillof cuestionó la suspensión de las Paso",
+        "link": "https://www.lacapital.com.ar/politica/el-gobierno-kicillof-cuestiono-la-suspension-las-paso-n10294858.html",
+        "image": "https://media.lacapital.com.ar/p/ae47ff030010b20ab0b7ce89251203de/adjuntos/203/imagenes/101/854/0101854734/1200x675/smart/carlos-biancojpg.jpg",
+        "summary": "Suspendida las primarias presidenciales el ministro de gobierno bonaerense, Carlos Bianco marcó que debería celebrarse una interna o un acuerdo dentro del PJ",
         "pubDate": "2026-11-30T09:10:00+00:00",
         "approxTime": false
       },
@@ -213,10 +231,10 @@
       },
       {
         "source": "La Capital",
-        "title": "El gobierno de Kicillof cuestionó la suspensión de las Paso",
-        "link": "https://www.lacapital.com.ar/politica/el-gobierno-kicillof-cuestiono-la-suspension-las-paso-n10294858.html",
-        "image": "https://media.lacapital.com.ar/p/ae47ff030010b20ab0b7ce89251203de/adjuntos/203/imagenes/101/854/0101854734/1200x675/smart/carlos-biancojpg.jpg",
-        "summary": "Suspendida las primarias presidenciales el ministro de gobierno bonaerense, Carlos Bianco marcó que debería celebrarse una interna o un acuerdo dentro del PJ",
+        "title": "Industria, comercio y construcción, los sectores más golpeados en octubre",
+        "link": "https://www.lacapital.com.ar/economia/industria-comercio-y-construccion-los-sectores-mas-golpeados-octubre-n10294878.html",
+        "image": "https://media.lacapital.com.ar/p/b04bbc51f15a71c45ae1305b0b3c19ba/adjuntos/203/imagenes/103/487/0103487707/1200x675/536x350:556x370/industria.jpeg",
+        "summary": "La actividad económica cayó en octubre y la economía acumula diez meses sin crecer",
         "pubDate": "2026-11-30T09:10:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/6da403079dc7bcca34105ef95a148ea8/adjuntos/203/imagenes/103/561/0103561413/2026-11-29-yerba-mate.jpg",
         "summary": "La industria yerbatera viene de registrar cifras récord de ventas al exterior mientras los pequeños productores alertan sobre la falta de rentabilidad. Los nuevos hábitos de consumo de los argentinos",
         "pubDate": "2026-11-30T02:11:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central ya tiene rival en la semifinal: jugará ante Boca en el Gigante de Arroyito",
-        "link": "https://www.lacapital.com.ar/ovacion/central-ya-tiene-rival-la-semifinal-jugara-boca-el-gigante-arroyito-n10294895.html",
-        "image": "https://media.lacapital.com.ar/p/d3490f7c46f66935493d6d77b2fd05ec/adjuntos/203/imagenes/103/561/0103561235/bocarrr.jpeg",
-        "summary": "Boca venció en tiempo suplementario a Gimnasia La Plata con gol de Enner Valencia",
-        "pubDate": "2026-11-30T02:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El mejor museo del mundo es el de Antropología de México, según una lista alemana",
-        "link": "https://www.lacapital.com.ar/informacion-general/el-mejor-museo-del-mundo-es-el-antropologia-mexico-segun-una-lista-alemana-n10294898.html",
-        "image": "https://media.lacapital.com.ar/p/9fc535deab55b3eb5bcc280e65fe64de/adjuntos/203/imagenes/103/561/0103561389/2026-11-29-museo-antropologia-mexico.jpg",
-        "summary": "La lista de los cien mejores museos del planeta incluye cinco sudamericanos, de los cuales dos son argentinos",
-        "pubDate": "2026-11-30T01:55:00+00:00",
         "approxTime": false
       }
     ]
