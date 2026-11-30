@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-11-30T17:01:19.246394+00:00",
+  "generatedAt": "2026-11-30T17:30:55.564678+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Asistencia Perfecta: Santa Fe incorporará pagos por maternidad, enfermedades graves y duelo familiar",
+        "link": "https://www.rosario3.com/informaciongeneral/asistencia-perfecta-santa-fe-incorporara-pagos-por-maternidad-enfermedades-graves-y-duelo-familiar-20261130-0038.html",
+        "image": "https://www.rosario3.com/__export/1796054317176/sites/rosario3/img/2026/11/30/whatsapp_image_2026-11-30_at_12_44_35_version1796054316647.jpeg_884113636.jpeg",
+        "summary": "El Gobierno provincial anunció modificaciones en el programa que reconoce la asistencia de los docentes. Las nuevas asignaciones comenzarán a regir en diciembre y alcanzarán a quienes atraviesen licencias por maternidad, tratamientos médicos prolongados o el fallecimiento de un…",
+        "pubDate": "2026-11-30T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Extraordinarias: las prioridades de Milei y una oportunidad que tienen las provincias para hacer valer sus votos",
         "link": "https://www.rosario3.com/politica/extraordinarias-las-prioridades-de-milei-y-una-oportunidad-que-tienen-las-provincias-para-hacer-valer-sus-votos-20261130-0016.html",
         "image": "https://www.rosario3.com/__export/1792002605195/sites/rosario3/img/2026/10/14/gobierno.jpg_1768679257.jpg",
         "summary": "El Gobierno buscará completar la aprobación del Presupuesto y de la reforma electoral y avanzar con otras iniciativas, entre ellas la polémica ley de soberanía nacional. La necesidad del oficialismo de construir mayorías parlamentarias abre una puerta para los gobernadores. La…",
-        "pubDate": "2026-11-30T12:00:00+00:00",
+        "pubDate": "2026-11-30T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/basta-de-combatiendo-al-capital-milei-anuncio-una-inversion-de-us50.750-millones-para-exportar-gas-de-vaca-muerta-20261130-0029.html",
         "image": "https://www.rosario3.com/__export/1794953256522/sites/rosario3/img/2026/11/17/720_-_2026-11-17t190521_270.jpg_1221029506.jpg",
         "summary": "YPF, la italiana ENI y la emiratí XRG firmaron el acuerdo definitivo para avanzar con el proyecto Argentina LNG, presentado como la mayor inversión privada de la historia del país. El presidente defendió la rentabilidad de las grandes empresas, cuestionó las políticas de…",
-        "pubDate": "2026-11-30T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Tras la derrota electoral, Sánchez dimite como secretario general del Psoe: “Ha sido un honor”",
-        "link": "https://www.rosario3.com/politica/tras-la-derrota-electoral-sanchez-dimite-como-secretario-general-del-psoe-ha-sido-un-honor-20261130-0033.html",
-        "image": "https://www.rosario3.com/__export/1796051890681/sites/rosario3/img/2026/11/30/pedro_sanchez_espaxa.jpg_1476674132.jpg",
-        "summary": "Luego del revés de este domingo, el presidente del gobierno español anunció que renuncia al frente del Partido Socialista y que no recogerá su acta de diputado. 'Creo honestamente que entregamos una España mejor que la que encontramos. Desde hoy soy un militante más que…",
         "pubDate": "2026-11-30T11:58:00+00:00",
         "approxTime": true
       },
@@ -42,7 +42,7 @@
         "source": "Rosario3",
         "title": "Caso Dolly: tras el repunte de la búsqueda de identidad biológica, el Gobierno convoca a mujeres separadas de sus hijos al nacer",
         "link": "https://www.rosario3.com/informaciongeneral/caso-dolly-provincia-convoca-a-madres-que-fueron-separadas-de-sus-hijos-al-nacer-20261130-0012.html",
-        "image": "https://www.rosario3.com/__export/1796054245472/sites/rosario3/img/2026/11/30/verdadbiologica.jpg_928314581.jpg",
+        "image": "https://www.rosario3.com/__export/1796058644281/sites/rosario3/img/2026/11/30/whatsapp_image_2026-11-30_at_13_40_15_version1796058643718.jpeg_884113636.jpeg",
         "summary": "El gobierno provincial, junto a la Justicia federal, presentó una convocatoria dirigida a madres que hayan sido distanciadas de sus recién nacidos entre 1968 y 1980 en hospitales públicos. El objetivo apunta a recolectar testimonios clave para dar respuesta a cientos de…",
         "pubDate": "2026-11-30T11:56:00+00:00",
         "approxTime": true
@@ -94,11 +94,38 @@
       },
       {
         "source": "Rosario3",
-        "title": "Acusarán al exfiscal Ríos Artacho por la entrega irregular de un auto secuestrado en un allanamiento",
-        "link": "https://www.rosario3.com/policiales/acusaran-al-exfiscal-rios-artacho-por-la-entrega-irregular-de-un-auto-secuestrado-en-un-allanamiento-20261130-0020.html",
-        "image": "https://www.rosario3.com/__export/1792522083597/sites/rosario3/img/2026/10/20/riosartacho.jpg_930824724.jpg",
-        "summary": "El fiscal Adrián Spelta, que investiga el millonario desvío de fondos de cuentas bancarias judiciales entre 2017 y 2024 –estimado en mil millones de pesos–, adelantó que el próximo miércoles habrá una nueva audiencia, donde solicitará que siga detenido su excolega",
+        "title": "Argentina se tomó revancha, goleó a México y avanzó a los octavos de final del Mundial sub 17",
+        "link": "https://www.rosario3.com/deportes/argentina-se-tomo-revancha-goleo-a-mexico-y-avanzo-a-los-octavos-de-final-del-mundial-sub-17-20261130-0043.html",
+        "image": "https://www.rosario3.com/__export/1796058803543/sites/rosario3/img/2026/11/30/argentina_mexico_sub_17.jpg_506286608.jpg",
+        "summary": "El equipo de Diego Placente se impuso 4-1 con goles de Baroni, Alcaraz, Escobar y Goytía. En octavos de final se medirá el próximo jueves con Croacia, que eliminó a Uruguay por penales",
         "pubDate": "2026-11-30T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Alerta en México: un terremoto de 6,8 se sintió en varias regiones y activaron protocolos de emergencia",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-en-mexico-un-terremoto-de-68-se-sintio-en-varias-regiones-y-activaron-protocolos-de-emergencia-20261130-0037.html",
+        "image": "https://www.rosario3.com/__export/1796055818439/sites/rosario3/img/2026/11/30/terremoto.png_786111822.png",
+        "summary": "Un terremoto de magnitud 6,8 sacudió el estado mexicano de Chiapas y se sintió en distintos puntos del país, incluida la Ciudad de México, donde se activaron las alertas sísmicas y se realizaron evacuaciones preventivas. Las autoridades desplegaron operativos para evaluar…",
+        "pubDate": "2026-11-30T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Una encuesta reveló cuáles son los senadores nacionales con mejor y peor imagen entre la población",
+        "link": "https://www.rosario3.com/politica/una-encuesta-revelo-cuales-son-los-senadores-nacionales-con-mejor-y-peor-imagen-entre-la-poblacion-20261130-0040.html",
+        "image": "https://www.rosario3.com/__export/1796058456874/sites/rosario3/img/2026/11/30/gerardo_zamora.jpg_982625323.jpg",
+        "summary": "Gerardo Zamora, de Santiago del Estero, María Florencia López, de La Rioja, y Guillermo Andrada, de Catamarca, son los tres legisladores con mejor diferencial de imagen. Los resultados completos del estudio",
+        "pubDate": "2026-11-30T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Tras la derrota electoral, Sánchez dimite como secretario general del Psoe: “Ha sido un honor”",
+        "link": "https://www.rosario3.com/politica/tras-la-derrota-electoral-sanchez-dimite-como-secretario-general-del-psoe-ha-sido-un-honor-20261130-0033.html",
+        "image": "https://www.rosario3.com/__export/1796051890681/sites/rosario3/img/2026/11/30/pedro_sanchez_espaxa.jpg_1476674132.jpg",
+        "summary": "Luego del revés de este domingo, el presidente del gobierno español anunció que renuncia al frente del Partido Socialista y que no recogerá su acta de diputado. 'Creo honestamente que entregamos una España mejor que la que encontramos. Desde hoy soy un militante más que…",
+        "pubDate": "2026-11-30T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -107,33 +134,6 @@
         "link": "https://www.rosario3.com/deportes/central-pone-a-la-venta-las-entradas-para-la-semifinal-ante-boca-precios-y-como-comprar-20261130-0032.html",
         "image": "https://www.rosario3.com/__export/1796051042901/sites/rosario3/img/2026/11/30/central_entradas_boca.jpg_506286608.jpg",
         "summary": "El expendio comenzará este martes a través de Deportick, con prioridad para los abonados. Desde el miércoles podrán comprar los socios en general. Los precios van de $25.000 a $45.000, según la ubicación",
-        "pubDate": "2026-11-30T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Rafael Gutiérrez, en su último día en la Corte Suprema: \"Defendí la independencia judicial\"",
-        "link": "https://www.rosario3.com/informaciongeneral/rafael-gutierrez-en-su-ultimo-dia-en-la-corte-suprema-defendi-la-independencia-judicial-20261130-0017.html",
-        "image": "https://www.rosario3.com/__export/1796044104042/sites/rosario3/img/2026/11/30/rafaelgutierrez.jpg_928314581.jpg",
-        "summary": "Desde la capital provincial, el magistrado repasó sus más de dos décadas y media de trayectoria en el máximo tribunal santafesino este lunes durante su jornada de despedida, fecha en la que también concluye las funciones Roberto Falistocco. El funcionario saliente valoró el…",
-        "pubDate": "2026-11-30T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Conmoción en San Lorenzo por la muerte de Rabito: vecinos denuncian que el perro comunitario fue asesinado y realizarán una marcha",
-        "link": "https://www.rosario3.com/informaciongeneral/conmocion-en-san-lorenzo-por-la-muerte-de-rabito-vecinos-denuncian-que-el-perro-comunitario-fue-asesinado-y-realizaran-una-marcha-20261130-0006.html",
-        "image": "https://www.rosario3.com/__export/1796037478134/sites/rosario3/img/2026/11/30/befunky-collage_-21-.jpg_928314581.jpg",
-        "summary": "El can fue encontrado sin vida en una bajada al río con graves heridas. Aunque un informe veterinario oficial descartó signos de violencia, la comunidad asegura que tenía cortes, quemaduras y un disparo en la cabeza. Convocan a una marcha para este martes",
-        "pubDate": "2026-11-30T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Choque fatal entre dos vehículos en la autopista a Buenos Aires a la altura de Arroyo Seco",
-        "link": "https://www.rosario3.com/informaciongeneral/choque-fatal-entre-dos-vehiculos-en-la-autopista-a-buenos-aires-a-la-altura-de-arroyo-seco-20261130-0007.html",
-        "image": "https://www.rosario3.com/__export/1796046882038/sites/rosario3/img/2026/11/30/accidente_fatal_-1-.jpg_506286608.jpg",
-        "summary": "El siniestro ocurrió esta mañana en la mano que conduce a Rosario, a la altura del kilómetro 266, en donde se desarrollaba un operativo de emergencia y de ordenamiento vehicular. Murieron dos personas en el lugar y otras dos resultaron heridas",
         "pubDate": "2026-11-30T11:46:00+00:00",
         "approxTime": true
       }
@@ -141,8 +141,53 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Cuándo es preferible no tener decisión antes que una mala decisión",
+        "link": "https://www.lacapital.com.ar/fnga/cuando-es-preferible-no-tener-decision-antes-que-una-mala-decision-n10295002.html",
+        "image": "https://media.lacapital.com.ar/p/47fac8bccaf0677af6c085acf5a6e2f5/adjuntos/203/imagenes/103/562/0103562402/1200x675/smart/pagina-10-imagen-portada-opcion-1-1.jpg",
+        "summary": "La COP31 terminó en Antalya sin una decisión política general, lo que llevó a pensar en otro fracaso del multilateralismo.",
+        "pubDate": "2026-11-30T17:24:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Elecciones en España: quién es Alberto Núñez Feijóo, líder del PP que quedó a un paso de gobernar",
+        "link": "https://www.lacapital.com.ar/el-mundo/elecciones-espana-quien-es-alberto-nunez-feijoo-lider-del-pp-que-quedo-un-paso-gobernar-n10294975.html",
+        "image": "https://media.lacapital.com.ar/p/2e5ebb8adfbaae2dcb3a155ce3e2323f/adjuntos/203/imagenes/103/562/0103562187/1200x675/smart/alberto-nunez-feijoo.webp",
+        "summary": "El dirigente encabezó la victoria del Partido Popular y podría formar una mayoría con Vox. Su trayectoria política comenzó en Galicia, donde gobernó durante 13 años",
+        "pubDate": "2026-11-30T17:19:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Anses: cómo tramitar el Cuil y para qué sirve",
+        "link": "https://www.lacapital.com.ar/informacion-general/anses-como-tramitar-el-cuil-y-que-sirve-n10295008.html",
+        "image": "https://media.lacapital.com.ar/p/21cd1550178854582f892b5ccb2514d2/adjuntos/203/imagenes/102/105/0102105910/1200x675/smart/anses-3012jpg.jpg",
+        "summary": "El documento es clave a la hora de realizar trámites y se puede generar de forma gratuita. Los pasos en esta nota",
+        "pubDate": "2026-11-30T17:11:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Julián Fernández reveló el consejo que le dio Di María tras la victoria de Central",
+        "link": "https://www.lacapital.com.ar/ovacion/julian-fernandez-revelo-el-consejo-que-le-dio-di-maria-la-victoria-central-n10295001.html",
+        "image": "https://media.lacapital.com.ar/p/16159d962ba46851c64272bdac8bd32a/adjuntos/203/imagenes/103/562/0103562377/1200x675/smart/festejo-central-vs-barracas.jpeg",
+        "summary": "El extremo canalla confesó que tuvo un particular intercambio con Fideo en el campo de juego luego de fallar su remate en la tanda de penales ante Barracas",
+        "pubDate": "2026-11-30T17:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El gobierno de Santa Fe convoca a madres que fueron separadas de sus hijos al nacer",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-gobierno-santa-fe-convoca-madres-que-fueron-separadas-sus-hijos-al-nacer-n10295010.html",
+        "image": "https://media.lacapital.com.ar/p/a218b07b3ba0367e8a99e497faae909b/adjuntos/203/imagenes/103/329/0103329960/1200x675/smart/bebe.png",
+        "summary": "Piden que se acerquen a la Secretaría de Derechos Humanos y aporten información que pueda ayudar a quienes buscan conocer su identidad biológica o de origen",
+        "pubDate": "2026-11-30T17:04:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El costo ambiental de la IA: un desafío que la Argentina no debería postergar",
-        "link": "https://www.lacapital.com.ar/fnga/el-costo-ambiental-la-ia-un-desafio-que-la-argentina-no-deberia-postergar-n10295003",
+        "link": "https://www.lacapital.com.ar/fnga/el-costo-ambiental-la-ia-un-desafio-que-la-argentina-no-deberia-postergar-n10295003.html",
         "image": "https://media.lacapital.com.ar/p/6ee109eb85dbfcd8afb02a1bfe52bbd1/adjuntos/203/imagenes/103/562/0103562403/1200x675/smart/pagina-5-imagen-portada-1-1.jpg",
         "summary": "Nuestro país busca ser un polo de atracción de inversiones en infraestructura de inteligencia artificial",
         "pubDate": "2026-11-30T16:43:00+00:00",
@@ -151,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Con aplausos, trabajadores judiciales de Santa Fe despidieron a Roberto Falistocco",
-        "link": "https://www.lacapital.com.ar/politica/con-aplausos-trabajadores-judiciales-santa-fe-despidieron-roberto-falistocco-n10294996",
+        "link": "https://www.lacapital.com.ar/politica/con-aplausos-trabajadores-judiciales-santa-fe-despidieron-roberto-falistocco-n10294996.html",
         "image": "https://media.lacapital.com.ar/p/34f97afb09c223182a391293163362be/adjuntos/203/imagenes/103/562/0103562396/1200x675/smart/falistocco.jpg",
         "summary": "Previo a su inminente retiro de la Corte Suprema, el magistrado recibió muestras de afecto de los empleados de la Justicia. Ocupó el máximo tribunal durante 35 años",
         "pubDate": "2026-11-30T16:26:00+00:00",
@@ -160,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Santa Fe modifica el programa Asistencia Perfecta: amplía el beneficio y da bonos extraordinarios",
-        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-modifica-el-programa-asistencia-perfecta-amplia-el-beneficio-y-da-bonos-extraordinarios-n10294998",
+        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-modifica-el-programa-asistencia-perfecta-amplia-el-beneficio-y-da-bonos-extraordinarios-n10294998.html",
         "image": "https://media.lacapital.com.ar/p/3c8cb479398660fff419b49be898c716/adjuntos/203/imagenes/102/670/0102670112/maestra-vilela-03.jpg",
         "summary": "Más de 30 mil docentes cobrarán pagos especiales y retroactivos. Habrá nuevas asignaciones por maternidad, enfermedades graves y duelo por familiar directo",
         "pubDate": "2026-11-30T16:22:00+00:00",
@@ -169,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "\"Los pozos de San Lorenzo\": una historia de amor, memoria y verdades enterradas",
-        "link": "https://www.lacapital.com.ar/zoom/los-pozos-san-lorenzo-una-historia-amor-memoria-y-verdades-enterradas-n10294997",
+        "link": "https://www.lacapital.com.ar/zoom/los-pozos-san-lorenzo-una-historia-amor-memoria-y-verdades-enterradas-n10294997.html",
         "image": "https://media.lacapital.com.ar/p/517f5c3800e7be5d8b02ac092a66308a/adjuntos/203/imagenes/103/562/0103562374/1200x675/smart/libros-horizontal.jpg",
         "summary": "El periodista y escritor Damián Schwarzstein publica con Homo Sapiens un libro cuyo trama entrelaza el combate de San Lorenzo con la dictadura militar. Una búsqueda que comienza con Juan Bautista Cabral y termina enfrentando a su protagonista con sus propias ausencias",
         "pubDate": "2026-11-30T16:11:00+00:00",
@@ -178,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Inversión de impacto y clima: un mercado medible con margen para crecer",
-        "link": "https://www.lacapital.com.ar/fnga/inversion-impacto-y-clima-un-mercado-medible-margen-crecer-n10294991",
+        "link": "https://www.lacapital.com.ar/fnga/inversion-impacto-y-clima-un-mercado-medible-margen-crecer-n10294991.html",
         "image": "https://media.lacapital.com.ar/p/5e7ec7a497cb8157fb5d2d86167dc936/adjuntos/203/imagenes/103/562/0103562347/1200x675/smart/pagina-9-imagen-portada-1.png",
         "summary": "El Mapeo 2025 relevó USD 2.171 millones en financiamiento sostenible e inversión de impacto: el mercado es medible, pero el capital ambiental aún es minoritario.",
         "pubDate": "2026-11-30T16:10:00+00:00",
@@ -187,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Cuando el agua pierde su refugio",
-        "link": "https://www.lacapital.com.ar/fnga/cuando-el-agua-pierde-su-refugio-n10294993",
+        "link": "https://www.lacapital.com.ar/fnga/cuando-el-agua-pierde-su-refugio-n10294993.html",
         "image": "https://media.lacapital.com.ar/p/a48e936b407b9d4d9f7bd19e3ab6be29/adjuntos/203/imagenes/103/562/0103562350/1200x675/smart/pagina-4-imagen-portada.png",
         "summary": "Las crecidas del río Paraná ya provocaron la evacuación de miles de personas y el desplazamiento de ganado en el Litoral, una situación que se agrava por la alteración de los humedales que deberían actuar como amortiguadores naturales.",
         "pubDate": "2026-11-30T16:03:00+00:00",
@@ -196,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Agricultura Regenerativa y Agua: derribando mitos sobre los Cultivos de Servicio",
-        "link": "https://www.lacapital.com.ar/fnga/agricultura-regenerativa-y-agua-derribando-mitos-los-cultivos-servicio-n10294990",
+        "link": "https://www.lacapital.com.ar/fnga/agricultura-regenerativa-y-agua-derribando-mitos-los-cultivos-servicio-n10294990.html",
         "image": "https://media.lacapital.com.ar/p/bfc87d761e8e563f8751688c0c7164cb/adjuntos/203/imagenes/103/562/0103562346/1200x675/smart/pagina-3-imagen-portada-1.jpg",
         "summary": "En el marco de una serie de notas dedicadas a abordar la producción regenerativa desde distintas aristas, esta primera entrega pone el foco en el recurso agua.",
         "pubDate": "2026-11-30T15:43:00+00:00",
@@ -205,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Central anunció la venta de entradas para las semifinales ante Boca por el torneo Clausura",
-        "link": "https://www.lacapital.com.ar/central/central-anuncio-la-venta-entradas-las-semifinales-boca-el-torneo-clausura-n10294978",
+        "link": "https://www.lacapital.com.ar/central-anuncio-la-venta-entradas-las-semifinales-boca-el-torneo-clausura-n10294978.html",
         "image": "https://media.lacapital.com.ar/p/974067ce9ddc5e371bfc1f1c95213b13/adjuntos/203/imagenes/103/562/0103562295/1200x675/smart/central.png",
         "summary": "El Canalla recibirá al Xeneize en el Gigante de Arroyito, aun sin fecha definida. Habrá diferentes precios, según la ubicación y categoría de socio",
         "pubDate": "2026-11-30T15:41:00+00:00",
@@ -214,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Tecnología y capital emprendedor frente al cambio climático.",
-        "link": "https://www.lacapital.com.ar/fnga/tecnologia-y-capital-emprendedor-frente-al-cambio-climatico-n10294989",
+        "link": "https://www.lacapital.com.ar/fnga/tecnologia-y-capital-emprendedor-frente-al-cambio-climatico-n10294989.html",
         "image": "https://media.lacapital.com.ar/p/ecf0fd55da1e5bad9f8ff7cd6e75cefb/adjuntos/203/imagenes/103/562/0103562318/1200x675/smart/pagina-8-imagen-portada-1-1.jpg",
         "summary": "La cuarta Conferencia Climatech Argentina abordó la evolución del capital emprendedor y los desafíos de las tecnologías aplicadas al cambio climático.",
         "pubDate": "2026-11-30T15:39:00+00:00",
@@ -223,55 +268,10 @@
       {
         "source": "La Capital",
         "title": "COP31 de Antalya: una cumbre de compromisos postergados",
-        "link": "https://www.lacapital.com.ar/fnga/cop31-antalya-una-cumbre-compromisos-postergados-n10294987",
+        "link": "https://www.lacapital.com.ar/fnga/cop31-antalya-una-cumbre-compromisos-postergados-n10294987.html",
         "image": "https://media.lacapital.com.ar/p/ea3808ded34155c833b7966c7c6b629f/adjuntos/203/imagenes/103/562/0103562299/1200x675/smart/pagina-2-imagen-portada-1.jpg",
         "summary": "La conferencia climática de Naciones Unidas cierra con un saldo magro en casi todos sus frentes de negociación.",
         "pubDate": "2026-11-30T15:38:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "EcoSuiza 2026: de los compromisos ambientales a la transformación productiva",
-        "link": "https://www.lacapital.com.ar/fnga/ecosuiza-2026-los-compromisos-ambientales-la-transformacion-productiva-n10294985",
-        "image": "https://media.lacapital.com.ar/p/77b16824d96b689dc671c75e56873d7a/adjuntos/203/imagenes/103/562/0103562298/1200x675/smart/pagina-7-imagen-portada-3-1-1.jpg",
-        "summary": "La Cámara de Comercio Suizo Argentina reunió a empresas e instituciones para abordar la sostenibilidad como factor estratégico de competitividad.",
-        "pubDate": "2026-11-30T15:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Identificaron a las víctimas fatales del choque en la autopista a Buenos Aires",
-        "link": "https://www.lacapital.com.ar/la-region/identificaron-las-victimas-fatales-del-choque-la-autopista-buenos-aires-n10294979",
-        "image": "https://media.lacapital.com.ar/p/0d1a35b3b7ee78beb9a51f684eda0f14/adjuntos/203/imagenes/103/561/0103561961/choque-fatal-autopista-buenos-aires01.jpg",
-        "summary": "El saldo del siniestro vial ocurrido este lunes, a la altura de Arroyo Seco, fue de dos muertos y dos heridos",
-        "pubDate": "2026-11-30T15:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Boca, sin descanso: antes de enfrentar a Central, el Xeneize buscará su tercer título en un mes",
-        "link": "https://www.lacapital.com.ar/ovacion/boca-descanso-antes-enfrentar-central-el-xeneize-buscara-su-tercer-titulo-un-mes-n10294977",
-        "image": "https://media.lacapital.com.ar/p/e3986b2c8fdb48d0a14aeb4d225d9fde/adjuntos/203/imagenes/103/562/0103562283/enner-valencia-boca.jpg",
-        "summary": "El equipo del Vasco Arruabarrena eliminó a Gimnasia y disputará la final de la Copa Argentina antes de viajar a Rosario para visitar el Gigante de Arroyito",
-        "pubDate": "2026-11-30T15:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "FNGA ocupará la vicepresidencia del sector de la Sociedad Civil en el CEyS",
-        "link": "https://www.lacapital.com.ar/fnga/fnga-ocupara-la-vicepresidencia-del-sector-la-sociedad-civil-el-ceys-n10294982",
-        "image": "https://media.lacapital.com.ar/p/7fff8329462ca5f425a97dd2b96bc0d4/adjuntos/203/imagenes/103/562/0103562296/1200x675/smart/pagina-6-imagen-portada-1.jpg",
-        "summary": "Diego Sueiras fue elegido vicepresidente del sector de las Organizaciones de la Sociedad Civil del Consejo Económico y Social de Santa Fe para el período 2026-2028.",
-        "pubDate": "2026-11-30T15:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Dirigentes políticos de Santa Fe celebraron la victoria en España del PP y Vox",
-        "link": "https://www.lacapital.com.ar/politica/dirigentes-politicos-santa-fe-celebraron-la-victoria-espana-del-pp-y-vox-n10294976",
-        "image": "https://media.lacapital.com.ar/p/0a43a8eef74a854241b98e0cf62f48c7/adjuntos/203/imagenes/103/562/0103562269/1200x675/smart/feijoo.jpg",
-        "summary": "En redes sociales y desde el país ibérico, legisladores santafesinos dieron apoyo a la victoria de la nueva alianza entre la derecha y extrema derecha española",
-        "pubDate": "2026-11-30T15:16:00+00:00",
         "approxTime": false
       }
     ]
