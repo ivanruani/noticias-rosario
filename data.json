@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:31:01.060713+00:00",
+  "generatedAt": "2026-11-30T17:01:19.246394+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El costo ambiental de la IA: un desafío que la Argentina no debería postergar",
+        "link": "https://www.lacapital.com.ar/fnga/el-costo-ambiental-la-ia-un-desafio-que-la-argentina-no-deberia-postergar-n10295003",
+        "image": "https://media.lacapital.com.ar/p/6ee109eb85dbfcd8afb02a1bfe52bbd1/adjuntos/203/imagenes/103/562/0103562403/1200x675/smart/pagina-5-imagen-portada-1-1.jpg",
+        "summary": "Nuestro país busca ser un polo de atracción de inversiones en infraestructura de inteligencia artificial",
+        "pubDate": "2026-11-30T16:43:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Con aplausos, trabajadores judiciales de Santa Fe despidieron a Roberto Falistocco",
         "link": "https://www.lacapital.com.ar/politica/con-aplausos-trabajadores-judiciales-santa-fe-despidieron-roberto-falistocco-n10294996",
         "image": "https://media.lacapital.com.ar/p/34f97afb09c223182a391293163362be/adjuntos/203/imagenes/103/562/0103562396/1200x675/smart/falistocco.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0a43a8eef74a854241b98e0cf62f48c7/adjuntos/203/imagenes/103/562/0103562269/1200x675/smart/feijoo.jpg",
         "summary": "En redes sociales y desde el país ibérico, legisladores santafesinos dieron apoyo a la victoria de la nueva alianza entre la derecha y extrema derecha española",
         "pubDate": "2026-11-30T15:16:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Prevalecer: un rotundo fracaso, una buena noticia y una lucha que vale la pena",
-        "link": "https://www.lacapital.com.ar/fnga/prevalecer-un-rotundo-fracaso-una-buena-noticia-y-una-lucha-que-vale-la-pena-n10294983",
-        "image": "https://media.lacapital.com.ar/p/1189dee5df3a777ef1f344af3cfea05a/adjuntos/203/imagenes/103/562/0103562297/1200x675/smart/pagina-1-imagen-portada-3.jpg",
-        "summary": "Tras el fracaso de la COP31 y un escenario de cambio en EE.UU. tras las elecciones, Argentina tiene la oportunidad de liderar la transición energética.",
-        "pubDate": "2026-11-30T15:14:00+00:00",
         "approxTime": false
       }
     ]
