@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-11-30T21:18:09.077932+00:00",
+  "generatedAt": "2026-11-30T21:30:58.632074+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Operario sufrió quemaduras tras romperse un cable de media tensión en Alem y Garibaldi",
+        "link": "https://www.rosario3.com/informaciongeneral/operario-sufrio-quemaduras-tras-romperse-un-cable-de-media-tension-en-alem-y-garibaldi-20261130-0061.html",
+        "image": "https://www.rosario3.com/__export/1796074064095/sites/rosario3/img/2026/11/30/operario.jpg_982625323.jpg",
+        "summary": "El episodio se produjo este lunes por la tarde, mientras tres operarios excavaban en el marco de obras vinculadas a la renovación de cloacas en ese sector del sur rosarino. El trabajador herido fue trasladado a un sanatorio céntrico, en donde quedó internado fuera de peligro",
+        "pubDate": "2026-11-30T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Alerta por tormentas y ráfagas: llega la lluvia a Rosario y aseguran que descenderá mucho la temperatura",
         "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-y-rafagas-llega-la-lluvia-a-rosario-y-aseguran-que-descendera-mucho-la-temperatura-20261130-0053.html",
         "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
         "summary": "El Servicio Meteorológico Nacional difundió una advertencia nivel amarilla para este martes 1° de diciembre. En Rosario, se esperan lluvias y tormentas aisladas durante la madrugada y la mañana, algunas localmente fuertes, con ráfagas que podrían superar los 60 kilómetros por…",
-        "pubDate": "2026-11-30T12:00:00+00:00",
+        "pubDate": "2026-11-30T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-justicia-rechazo-un-pedido-de-cristina-kirchner-para-quitarse-la-tobillera-y-flexibilizar-las-visitas-20261130-0052.html",
         "image": "https://www.rosario3.com/__export/1796067506373/sites/rosario3/img/2026/11/30/cristin.jpg_928314580.jpg",
         "summary": "La expresidenta había solicitado que se le permitiera recibir personas en su departamento sin autorización judicial previa y dejar de utilizar el dispositivo electrónico. El juez Rodrigo Giménez Uriburu consideró que no hay motivos suficientes para modificar las condiciones de…",
-        "pubDate": "2026-11-30T11:59:00+00:00",
+        "pubDate": "2026-11-30T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/un-motociclista-de-74-anos-murio-tras-chocar-contra-un-camion-cerca-de-fighiera-20261130-0050.html",
         "image": "https://www.rosario3.com/__export/1796065108914/sites/rosario3/img/2026/11/30/4f49e666-f0cc-4952-b24e-065fdde66077.jpeg_928314580.jpeg",
         "summary": "El siniestro vial ocurrió este lunes al mediodía, a la altura del kilómetro 29, entre Fighiera y Pavón. La víctima fue identificada como Juan Hugo Lencina. El conductor del camión, de 52 años, fue aprehendido",
-        "pubDate": "2026-11-30T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "EPE y Litoral Gas: qué alivio llega en diciembre y por qué el subsidio no cubre toda la factura | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/epe-y-litoral-gas-que-alivio-llega-en-diciembre-y-por-que-el-subsidio-no-cubre-toda-la-factura-20261130-0009.html",
-        "image": "https://www.rosario3.com/__export/1796066591877/sites/rosario3/img/2026/11/30/gas_aumento_crop1796062049114.jpg_150836518.jpg",
-        "summary": "Los hogares con subsidios de EPE y Litoral Gas tendrán bonificaciones en diciembre: el adicional eléctrico sigue en 25% y el gas combina descuentos del 75% sobre el componente alcanzado. Quiénes acceden y por qué esos porcentajes no se trasladan a toda la boleta",
         "pubDate": "2026-11-30T11:57:00+00:00",
         "approxTime": true
       },
