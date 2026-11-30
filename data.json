@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:30:56.707080+00:00",
+  "generatedAt": "2026-11-30T02:01:05.147170+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El mejor museo del mundo es el de Antropología de México, según una lista alemana",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-mejor-museo-del-mundo-es-el-antropologia-mexico-segun-una-lista-alemana-n10294898.html",
+        "image": "https://media.lacapital.com.ar/p/9fc535deab55b3eb5bcc280e65fe64de/adjuntos/203/imagenes/103/561/0103561389/2026-11-29-museo-antropologia-mexico.jpg",
+        "summary": "La lista de los cien mejores museos del planeta incluye cinco sudamericanos, de los cuales dos son argentinos",
+        "pubDate": "2026-11-30T01:55:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Almirón está feliz: \"El pase de Central fue merecido y el equipo tiene personalidad\"",
         "link": "https://www.lacapital.com.ar/ovacion/almiron-esta-feliz-el-pase-central-fue-merecido-y-el-equipo-tiene-personalidad-n10294892.html",
         "image": "https://media.lacapital.com.ar/p/6671e8dd96e3b5906c22e998fa08e802/adjuntos/203/imagenes/103/561/0103561191/j5.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ed000895f6a3caafaeb51d962f812070/adjuntos/203/imagenes/103/560/0103560982/rcccc.jpg",
         "summary": "El Guapo abrió el marcador en el Gigante de Arroyito en una jugada que Di María reclamó falta previa. Luego llegó la igualdad tras una carambola de Sandez.",
         "pubDate": "2026-11-29T21:09:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los Pumas cerraron de buena manera un primer Nations Championship que le sirvió de aprendizaje",
-        "link": "https://www.lacapital.com.ar/ovacion/los-pumas-cerraron-buena-manera-un-primer-nations-championship-que-le-sirvio-aprendizaje-n10294854.html",
-        "image": "https://media.lacapital.com.ar/p/16b6ea7e871fb5bcc1fa928752ff3646/adjuntos/203/imagenes/103/561/0103561005/image-10.jpg",
-        "summary": "La selección argentina venció a Escocia y quedó séptimo en la primera edición del Nations Champions de rugby",
-        "pubDate": "2026-11-29T20:24:00+00:00",
         "approxTime": false
       }
     ]
