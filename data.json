@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:30:56.577681+00:00",
+  "generatedAt": "2026-11-30T23:01:17.526199+00:00",
   "sites": {
     "rosario3": [
       {
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Caso Dolly: tras el repunte de la búsqueda de identidad biológica, el Gobierno convoca a mujeres separadas de sus hijos al nacer",
-        "link": "https://www.rosario3.com/informaciongeneral/caso-dolly-provincia-convoca-a-madres-que-fueron-separadas-de-sus-hijos-al-nacer-20261130-0012.html",
-        "image": "https://www.rosario3.com/__export/1796058644281/sites/rosario3/img/2026/11/30/whatsapp_image_2026-11-30_at_13_40_15_version1796058643718.jpeg_884113636.jpeg",
-        "summary": "El gobierno provincial, junto a la Justicia federal, presentó una convocatoria dirigida a madres que hayan sido distanciadas de sus recién nacidos entre 1968 y 1980 en hospitales públicos. El objetivo apunta a recolectar testimonios clave para dar respuesta a cientos de…",
+        "title": "La Municipalidad realizará testeos por el Día Mundial de Respuesta Integral al VIH-Sida",
+        "link": "https://www.rosario3.com/informaciongeneral/la-municipalidad-realizara-testeos-por-el-dia-mundial-de-respuesta-integral-al-vih-sida-20261130-0064.html",
+        "image": "https://www.rosario3.com/__export/1796078940135/sites/rosario3/img/2026/11/30/testeos.jpg_1825222467.jpg",
+        "summary": "La jornada especial será este martes 1° de diciembre desde las 17 en plaza San Martín. 'Acabar con el sida empieza por el acceso” es el lema de este año",
         "pubDate": "2026-11-30T11:51:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El dólar mayorista cerró noviembre en $1.610 y anotó su mayor suba mensual desde junio",
+        "link": "https://www.lacapital.com.ar/economia/el-dolar-mayorista-cerro-noviembre-1610-y-anoto-su-mayor-suba-mensual-junio-n10295085.html",
+        "image": "https://media.lacapital.com.ar/p/62c3326b07b5aadbf263d619ed4b6023/adjuntos/203/imagenes/102/136/0102136251/1200x675/1590x703:1610x723/dolarpng.png",
+        "summary": "El tipo de cambio oficial avanzó 5 % en el mes. Los dólares financieros bajaron en medio de señales de una posible intervención oficial",
+        "pubDate": "2026-11-30T22:51:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El trigo argentino multiplica sus compromisos de exportación: ya declaró 3,8 millones de toneladas para noviembre",
@@ -215,7 +224,7 @@
         "source": "La Capital",
         "title": "Dos años sin Giovani Mvogo Eteme: enérgico pedido de justicia por la muerte del joven",
         "link": "https://www.lacapital.com.ar/la-ciudad/dos-anos-giovani-mvogo-eteme-energico-pedido-justicia-la-muerte-del-joven-n10295031.html",
-        "image": "https://media.lacapital.com.ar/p/c50949ece5611a15e358be13697d1551/adjuntos/203/imagenes/103/562/0103562714/1200x675/smart/giovani2.jpg",
+        "image": "https://media.lacapital.com.ar/p/66c1b055c1cb874d69b27f65f76f7a8f/adjuntos/203/imagenes/103/562/0103562858/1200x675/smart/gioo.jpg",
         "summary": "Su familia reclama avances en la causa, que no tiene imputados, detenidos ni un móvil claro que permita esclarecer un caso atiborrado de interrogantes",
         "pubDate": "2026-11-30T21:28:00+00:00",
         "approxTime": false
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/51388cbef85368a226ebfbd999e101cf/adjuntos/203/imagenes/103/562/0103562579/1200x675/smart/cristiano-ronaldo-junto-su-hijo.png",
         "summary": "El hijo de CR7, de 16 años, participó de una práctica junto a su padre. El juvenil integra la categoría Sub-17 y el sueño familiar de verlos juntos en cancha está más cerca",
         "pubDate": "2026-11-30T19:19:52+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La CGT prepara una protesta nacional con cuatro horas de paro",
-        "link": "https://www.lacapital.com.ar/economia/la-cgt-prepara-una-protesta-nacional-cuatro-horas-paro-n10295039.html",
-        "image": "https://media.lacapital.com.ar/p/c81742873d37ac42029dc42d5d5062c0/adjuntos/203/imagenes/101/522/0101522159/1200x675/smart/uomjpg.jpg",
-        "summary": "La jornada incluirá asambleas en cada actividad. La UOM se reunirá esta semana para definir la fecha. Cristian Jerónimo dejó abierta la posibilidad de ampliar la medida",
-        "pubDate": "2026-11-30T19:02:49+00:00",
         "approxTime": false
       }
     ]
