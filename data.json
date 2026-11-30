@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:01:06.018734+00:00",
+  "generatedAt": "2026-11-30T16:31:01.060713+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,8 +141,53 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Con aplausos, trabajadores judiciales de Santa Fe despidieron a Roberto Falistocco",
+        "link": "https://www.lacapital.com.ar/politica/con-aplausos-trabajadores-judiciales-santa-fe-despidieron-roberto-falistocco-n10294996",
+        "image": "https://media.lacapital.com.ar/p/34f97afb09c223182a391293163362be/adjuntos/203/imagenes/103/562/0103562396/1200x675/smart/falistocco.jpg",
+        "summary": "Previo a su inminente retiro de la Corte Suprema, el magistrado recibió muestras de afecto de los empleados de la Justicia. Ocupó el máximo tribunal durante 35 años",
+        "pubDate": "2026-11-30T16:26:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Santa Fe modifica el programa Asistencia Perfecta: amplía el beneficio y da bonos extraordinarios",
+        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-modifica-el-programa-asistencia-perfecta-amplia-el-beneficio-y-da-bonos-extraordinarios-n10294998",
+        "image": "https://media.lacapital.com.ar/p/3c8cb479398660fff419b49be898c716/adjuntos/203/imagenes/102/670/0102670112/maestra-vilela-03.jpg",
+        "summary": "Más de 30 mil docentes cobrarán pagos especiales y retroactivos. Habrá nuevas asignaciones por maternidad, enfermedades graves y duelo por familiar directo",
+        "pubDate": "2026-11-30T16:22:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "\"Los pozos de San Lorenzo\": una historia de amor, memoria y verdades enterradas",
+        "link": "https://www.lacapital.com.ar/zoom/los-pozos-san-lorenzo-una-historia-amor-memoria-y-verdades-enterradas-n10294997",
+        "image": "https://media.lacapital.com.ar/p/517f5c3800e7be5d8b02ac092a66308a/adjuntos/203/imagenes/103/562/0103562374/1200x675/smart/libros-horizontal.jpg",
+        "summary": "El periodista y escritor Damián Schwarzstein publica con Homo Sapiens un libro cuyo trama entrelaza el combate de San Lorenzo con la dictadura militar. Una búsqueda que comienza con Juan Bautista Cabral y termina enfrentando a su protagonista con sus propias ausencias",
+        "pubDate": "2026-11-30T16:11:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Inversión de impacto y clima: un mercado medible con margen para crecer",
+        "link": "https://www.lacapital.com.ar/fnga/inversion-impacto-y-clima-un-mercado-medible-margen-crecer-n10294991",
+        "image": "https://media.lacapital.com.ar/p/5e7ec7a497cb8157fb5d2d86167dc936/adjuntos/203/imagenes/103/562/0103562347/1200x675/smart/pagina-9-imagen-portada-1.png",
+        "summary": "El Mapeo 2025 relevó USD 2.171 millones en financiamiento sostenible e inversión de impacto: el mercado es medible, pero el capital ambiental aún es minoritario.",
+        "pubDate": "2026-11-30T16:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cuando el agua pierde su refugio",
+        "link": "https://www.lacapital.com.ar/fnga/cuando-el-agua-pierde-su-refugio-n10294993",
+        "image": "https://media.lacapital.com.ar/p/a48e936b407b9d4d9f7bd19e3ab6be29/adjuntos/203/imagenes/103/562/0103562350/1200x675/smart/pagina-4-imagen-portada.png",
+        "summary": "Las crecidas del río Paraná ya provocaron la evacuación de miles de personas y el desplazamiento de ganado en el Litoral, una situación que se agrava por la alteración de los humedales que deberían actuar como amortiguadores naturales.",
+        "pubDate": "2026-11-30T16:03:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Agricultura Regenerativa y Agua: derribando mitos sobre los Cultivos de Servicio",
-        "link": "https://www.lacapital.com.ar/fnga/agricultura-regenerativa-y-agua-derribando-mitos-los-cultivos-servicio-n10294990.html",
+        "link": "https://www.lacapital.com.ar/fnga/agricultura-regenerativa-y-agua-derribando-mitos-los-cultivos-servicio-n10294990",
         "image": "https://media.lacapital.com.ar/p/bfc87d761e8e563f8751688c0c7164cb/adjuntos/203/imagenes/103/562/0103562346/1200x675/smart/pagina-3-imagen-portada-1.jpg",
         "summary": "En el marco de una serie de notas dedicadas a abordar la producción regenerativa desde distintas aristas, esta primera entrega pone el foco en el recurso agua.",
         "pubDate": "2026-11-30T15:43:00+00:00",
@@ -151,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Central anunció la venta de entradas para las semifinales ante Boca por el torneo Clausura",
-        "link": "https://www.lacapital.com.ar/central-anuncio-la-venta-entradas-las-semifinales-boca-el-torneo-clausura-n10294978.html",
+        "link": "https://www.lacapital.com.ar/central/central-anuncio-la-venta-entradas-las-semifinales-boca-el-torneo-clausura-n10294978",
         "image": "https://media.lacapital.com.ar/p/974067ce9ddc5e371bfc1f1c95213b13/adjuntos/203/imagenes/103/562/0103562295/1200x675/smart/central.png",
         "summary": "El Canalla recibirá al Xeneize en el Gigante de Arroyito, aun sin fecha definida. Habrá diferentes precios, según la ubicación y categoría de socio",
         "pubDate": "2026-11-30T15:41:00+00:00",
@@ -160,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Tecnología y capital emprendedor frente al cambio climático.",
-        "link": "https://www.lacapital.com.ar/fnga/tecnologia-y-capital-emprendedor-frente-al-cambio-climatico-n10294989.html",
+        "link": "https://www.lacapital.com.ar/fnga/tecnologia-y-capital-emprendedor-frente-al-cambio-climatico-n10294989",
         "image": "https://media.lacapital.com.ar/p/ecf0fd55da1e5bad9f8ff7cd6e75cefb/adjuntos/203/imagenes/103/562/0103562318/1200x675/smart/pagina-8-imagen-portada-1-1.jpg",
         "summary": "La cuarta Conferencia Climatech Argentina abordó la evolución del capital emprendedor y los desafíos de las tecnologías aplicadas al cambio climático.",
         "pubDate": "2026-11-30T15:39:00+00:00",
@@ -169,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "COP31 de Antalya: una cumbre de compromisos postergados",
-        "link": "https://www.lacapital.com.ar/fnga/cop31-antalya-una-cumbre-compromisos-postergados-n10294987.html",
+        "link": "https://www.lacapital.com.ar/fnga/cop31-antalya-una-cumbre-compromisos-postergados-n10294987",
         "image": "https://media.lacapital.com.ar/p/ea3808ded34155c833b7966c7c6b629f/adjuntos/203/imagenes/103/562/0103562299/1200x675/smart/pagina-2-imagen-portada-1.jpg",
         "summary": "La conferencia climática de Naciones Unidas cierra con un saldo magro en casi todos sus frentes de negociación.",
         "pubDate": "2026-11-30T15:38:00+00:00",
@@ -178,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "EcoSuiza 2026: de los compromisos ambientales a la transformación productiva",
-        "link": "https://www.lacapital.com.ar/fnga/ecosuiza-2026-los-compromisos-ambientales-la-transformacion-productiva-n10294985.html",
+        "link": "https://www.lacapital.com.ar/fnga/ecosuiza-2026-los-compromisos-ambientales-la-transformacion-productiva-n10294985",
         "image": "https://media.lacapital.com.ar/p/77b16824d96b689dc671c75e56873d7a/adjuntos/203/imagenes/103/562/0103562298/1200x675/smart/pagina-7-imagen-portada-3-1-1.jpg",
         "summary": "La Cámara de Comercio Suizo Argentina reunió a empresas e instituciones para abordar la sostenibilidad como factor estratégico de competitividad.",
         "pubDate": "2026-11-30T15:31:00+00:00",
@@ -187,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Identificaron a las víctimas fatales del choque en la autopista a Buenos Aires",
-        "link": "https://www.lacapital.com.ar/la-region/identificaron-las-victimas-fatales-del-choque-la-autopista-buenos-aires-n10294979.html",
+        "link": "https://www.lacapital.com.ar/la-region/identificaron-las-victimas-fatales-del-choque-la-autopista-buenos-aires-n10294979",
         "image": "https://media.lacapital.com.ar/p/0d1a35b3b7ee78beb9a51f684eda0f14/adjuntos/203/imagenes/103/561/0103561961/choque-fatal-autopista-buenos-aires01.jpg",
         "summary": "El saldo del siniestro vial ocurrido este lunes, a la altura de Arroyo Seco, fue de dos muertos y dos heridos",
         "pubDate": "2026-11-30T15:21:00+00:00",
@@ -196,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Boca, sin descanso: antes de enfrentar a Central, el Xeneize buscará su tercer título en un mes",
-        "link": "https://www.lacapital.com.ar/ovacion/boca-descanso-antes-enfrentar-central-el-xeneize-buscara-su-tercer-titulo-un-mes-n10294977.html",
+        "link": "https://www.lacapital.com.ar/ovacion/boca-descanso-antes-enfrentar-central-el-xeneize-buscara-su-tercer-titulo-un-mes-n10294977",
         "image": "https://media.lacapital.com.ar/p/e3986b2c8fdb48d0a14aeb4d225d9fde/adjuntos/203/imagenes/103/562/0103562283/enner-valencia-boca.jpg",
         "summary": "El equipo del Vasco Arruabarrena eliminó a Gimnasia y disputará la final de la Copa Argentina antes de viajar a Rosario para visitar el Gigante de Arroyito",
         "pubDate": "2026-11-30T15:17:00+00:00",
@@ -205,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "FNGA ocupará la vicepresidencia del sector de la Sociedad Civil en el CEyS",
-        "link": "https://www.lacapital.com.ar/fnga/fnga-ocupara-la-vicepresidencia-del-sector-la-sociedad-civil-el-ceys-n10294982.html",
+        "link": "https://www.lacapital.com.ar/fnga/fnga-ocupara-la-vicepresidencia-del-sector-la-sociedad-civil-el-ceys-n10294982",
         "image": "https://media.lacapital.com.ar/p/7fff8329462ca5f425a97dd2b96bc0d4/adjuntos/203/imagenes/103/562/0103562296/1200x675/smart/pagina-6-imagen-portada-1.jpg",
         "summary": "Diego Sueiras fue elegido vicepresidente del sector de las Organizaciones de la Sociedad Civil del Consejo Económico y Social de Santa Fe para el período 2026-2028.",
         "pubDate": "2026-11-30T15:17:00+00:00",
@@ -214,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Dirigentes políticos de Santa Fe celebraron la victoria en España del PP y Vox",
-        "link": "https://www.lacapital.com.ar/politica/dirigentes-politicos-santa-fe-celebraron-la-victoria-espana-del-pp-y-vox-n10294976.html",
+        "link": "https://www.lacapital.com.ar/politica/dirigentes-politicos-santa-fe-celebraron-la-victoria-espana-del-pp-y-vox-n10294976",
         "image": "https://media.lacapital.com.ar/p/0a43a8eef74a854241b98e0cf62f48c7/adjuntos/203/imagenes/103/562/0103562269/1200x675/smart/feijoo.jpg",
         "summary": "En redes sociales y desde el país ibérico, legisladores santafesinos dieron apoyo a la victoria de la nueva alianza entre la derecha y extrema derecha española",
         "pubDate": "2026-11-30T15:16:00+00:00",
@@ -223,55 +268,10 @@
       {
         "source": "La Capital",
         "title": "Prevalecer: un rotundo fracaso, una buena noticia y una lucha que vale la pena",
-        "link": "https://www.lacapital.com.ar/fnga/prevalecer-un-rotundo-fracaso-una-buena-noticia-y-una-lucha-que-vale-la-pena-n10294983.html",
+        "link": "https://www.lacapital.com.ar/fnga/prevalecer-un-rotundo-fracaso-una-buena-noticia-y-una-lucha-que-vale-la-pena-n10294983",
         "image": "https://media.lacapital.com.ar/p/1189dee5df3a777ef1f344af3cfea05a/adjuntos/203/imagenes/103/562/0103562297/1200x675/smart/pagina-1-imagen-portada-3.jpg",
         "summary": "Tras el fracaso de la COP31 y un escenario de cambio en EE.UU. tras las elecciones, Argentina tiene la oportunidad de liderar la transición energética.",
         "pubDate": "2026-11-30T15:14:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Sarampión: Santa Fe reforzó la vigilancia epidemiológica y los pediatras insisten con la vacunación",
-        "link": "https://www.lacapital.com.ar/la-ciudad/sarampion-santa-fe-reforzo-la-vigilancia-epidemiologica-y-los-pediatras-insisten-la-vacunacion-n10294966.html",
-        "image": "https://media.lacapital.com.ar/p/766b7ff1425c1655bb307ad06280e22f/adjuntos/203/imagenes/103/562/0103562300/1200x675/smart/sarampion.jpg",
-        "summary": "Ante la confirmación de un caso importado en Neuquén, el Ministerio de Salud santafesino reforzó la vigilancia. Piden completar esquemas de inmunizaciones",
-        "pubDate": "2026-11-30T15:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Screen, blackout o duo: qué estores enrollables convienen para pasar el verano en Rosario con menos calor en casa",
-        "link": "https://www.lacapital.com.ar/novedades/screen-blackout-o-duo-que-estores-enrollables-convienen-pasar-el-verano-rosario-menos-calor-casa-n10294969.html",
-        "image": "https://media.lacapital.com.ar/p/52694bd1ba0f99137c5b1985b101c7a3/adjuntos/203/imagenes/103/562/0103562162/1200x675/smart/b1a799ff-c065-47eb-8ce2-6f934a8e6ae4.jpg",
-        "summary": "Cortinas roller de screen, blackout o duo: la solución ideal para regular la temperatura interior de las viviendas rosarinas ante las altas temperaturas.",
-        "pubDate": "2026-11-30T14:22:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Con un divertido video, Agapornis anunció el regreso de Melina Brizuela",
-        "link": "https://www.lacapital.com.ar/zoom/con-un-divertido-video-agapornis-anuncio-el-regreso-melina-brizuela-n10294960.html",
-        "image": "https://media.lacapital.com.ar/p/885be61ae2a8e730d77041a25b28fd82/adjuntos/203/imagenes/103/562/0103562133/1200x675/smart/image-2026-11-30t105329758.png",
-        "summary": "La cantante, que formó parte de la banda durante diez años, volverá a ser la vocalista tras la salida de Dana Cabrera",
-        "pubDate": "2026-11-30T14:12:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La emotiva despedida de Rafael Gutiérrez tras medio siglo en el Poder Judicial",
-        "link": "https://www.lacapital.com.ar/politica/la-emotiva-despedida-rafael-gutierrez-medio-siglo-el-poder-judicial-n10294949.html",
-        "image": "https://media.lacapital.com.ar/p/5ecbd9801e54e77f8a79b644d065fdb7/adjuntos/203/imagenes/103/562/0103562139/1200x675/smart/rafael-gutierrez-despedida.jpeg",
-        "summary": "El ministro de la Corte Suprema pone punto final a una extensa carrera en el plano judicial. La recepción en la Casa de Justicia de los empleados judiciales",
-        "pubDate": "2026-11-30T14:11:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Colapinto cerrará el 2026 con el GP de Abu Dhabi: días y horarios de la Fórmula 1",
-        "link": "https://www.lacapital.com.ar/ovacion/colapinto-cerrara-el-2026-el-gp-abu-dhabi-dias-y-horarios-la-formula-1-n10294964.html",
-        "image": "https://media.lacapital.com.ar/p/09f512b14a236a305d92eec48bd263c2/adjuntos/203/imagenes/103/055/0103055835/1200x675/710x222:730x242/image-27.jpg",
-        "summary": "El piloto argentino finalizará su primera temporada completa como piloto titular de Alpine y peleará por escalar una posición en el campeonato",
-        "pubDate": "2026-11-30T14:05:00+00:00",
         "approxTime": false
       }
     ]
