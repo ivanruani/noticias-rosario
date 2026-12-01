@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:01:14.477635+00:00",
+  "generatedAt": "2026-12-01T15:31:00.957788+00:00",
   "sites": {
     "rosario3": [
       {
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Tras la clasificación al Mundial, Pablo Prigioni reveló los puntos más importantes durante el proceso de la selección argentina",
+        "link": "https://www.rosario3.com/deportes/tras-la-clasificacion-al-mundial-pablo-prigioni-revelo-los-puntos-mas-importantes-durante-el-proceso-de-la-seleccion-argentina-20261201-0028.html",
+        "image": "https://www.rosario3.com/__export/1796136258958/sites/rosario3/img/2026/12/01/prigioni.jpg_928314580.jpg",
+        "summary": "El entrenador del combinado nacional destacó las decisiones y esfuerzos que tomaron para reconstruir el equipo y conseguir el pasaje a Qatar con una ventana FIBA por delante",
+        "pubDate": "2026-12-01T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "La nadadora Agostina Hein rompió un nuevo récord sudamericano en los 400 metros libres del Mundial de pileta corta",
         "link": "https://www.rosario3.com/deportes/la-nadadora-agostina-hein-rompio-un-nuevo-record-sudamericano-en-los-400-metros-libres-del-mundial-de-pileta-corta-20261201-0023.html",
         "image": "https://www.rosario3.com/__export/1796132674549/sites/rosario3/img/2026/12/01/hein.jpg_928314580.jpg",
         "summary": "La joven de 18 años finalizó en el cuarto lugar con un tiempo de 3.56.47 y mejoró la marca que ella misma había roto para lograr la clasificación",
-        "pubDate": "2026-12-01T11:49:00+00:00",
+        "pubDate": "2026-12-01T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/mas-de-20-detenidos-en-espana-por-la-explotacion-sexual-de-mujeres-sudamericanas-20261201-0017.html",
         "image": "https://www.rosario3.com/__export/1796131113515/sites/rosario3/img/2026/12/01/policia_nacional_espaxa.jpg_928314581.jpg",
         "summary": "La Policía española arrestó a 23 personas acusadas de formar una organización criminal que explotaba sexualmente a mujeres en locales de Madrid, Barcelona y Tenerife. Les ofrecían trabajo de mozas, pero cuando llegaban a España eran obligadas a ejercer la prostitución para…",
-        "pubDate": "2026-12-01T11:48:00+00:00",
+        "pubDate": "2026-12-01T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,20 @@
         "link": "https://www.rosario3.com/policiales/detuvieron-en-san-lorenzo-a-un-hombre-acusado-de-rociar-con-combustible-y-prender-fuego-a-su-pareja-20261201-0011.html",
         "image": "https://www.rosario3.com/__export/1796125493493/sites/rosario3/img/2026/12/01/hospital_centenario_fachada_nueva.jpg_205997675.jpg",
         "summary": "A sólo días del 25N, un hombre de 52 años fue detenido en la vecina ciudad acusado de intentar matar a su pareja, quien ingresó al hospital Centenario de Rosario con quemaduras de primer grado acompañada de su hija",
-        "pubDate": "2026-12-01T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Claves del día: Makro apuesta a Rosario, cruje el grupo Metalfor y los despidos abren un negocio millonario | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-makro-apuesta-a-rosario-cruje-el-grupo-metalfor-y-los-despidos-abren-un-negocio-millonario-20261201-0001.html",
-        "image": "https://www.rosario3.com/__export/1796118491233/sites/rosario3/img/2026/12/01/jubilaciones_crop1796118490849.jpg_150836519.jpg",
-        "summary": "Makro prepara Giga en Rosario mientras las deudas golpean al grupo Metalfor y los tractores importados ganan terreno. Debuta el FAL con una disputa millonaria, Brasil acelera el dinero digital y Santa Fe prepara su agenda fiscal",
         "pubDate": "2026-12-01T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Santa Fe implementa el nuevo sistema para tramitar licencias médicas de empleados públicos",
+        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-implementa-el-nuevo-sistema-tramitar-licencias-medicas-empleados-publicos-n10295171",
+        "image": "https://media.lacapital.com.ar/p/0d1a76cee5c1528bd27c58af49f2317d/adjuntos/203/imagenes/017/103/0017103533/1200x675/smart/educacion.jpeg",
+        "summary": "El SIPSAL comenzará con 29.000 agentes y será obligatorio desde el 10 de diciembre. Los trámites se harán por WhatsApp y telemedicina",
+        "pubDate": "2026-12-01T15:08:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "En la presentación de su libro, Milei habló de la reelección: \"No podemos desviar el rumbo\"",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c39147dee0f1915037d825d2c2cc09a4/adjuntos/203/imagenes/101/933/0101933455/1200x675/smart/pamijpg.jpg",
         "summary": "Pami impulsa a sus afiliados a revisar su información esencial y actualizarla en caso de que corresponda. El objetivo es reforzar la información, mejorar la comunicación y garantizar el correcto funcionamiento de los beneficios",
         "pubDate": "2026-12-01T11:06:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Violencia de género en San Lorenzo: lo detuvieron porque prendió fuego a su pareja",
-        "link": "https://www.lacapital.com.ar/policiales/violencia-genero-san-lorenzo-lo-detuvieron-porque-prendio-fuego-su-pareja-n10295114",
-        "image": "https://media.lacapital.com.ar/p/cd307a8408496960b7d8f6297a32bc64/adjuntos/203/imagenes/102/280/0102280091/1200x675/smart/hospital-centenariojpg.jpg",
-        "summary": "La víctima, una mujer de 40 años, fue derivada a Rosario luego de la denuncia de la agresión. El hombre quedó bajo arresto por orden judicial",
-        "pubDate": "2026-12-01T11:05:00+00:00",
         "approxTime": false
       }
     ]
