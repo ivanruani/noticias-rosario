@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:31:08.544203+00:00",
+  "generatedAt": "2026-12-01T02:01:09.371564+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Pochettino empezó mal en Manchester United y los hinchas pierden la paciencia",
+        "link": "https://www.lacapital.com.ar/ovacion/pochettino-empezo-mal-manchester-united-y-los-hinchas-pierden-la-paciencia-n10295102.html",
+        "image": "https://media.lacapital.com.ar/p/d3ebddbdba24e5e0e099fd34ab324c6e/adjuntos/203/imagenes/103/563/0103563075/2026-11-30-pochettino-82900653.jpg",
+        "summary": "Desde que asumió logró un empate y dos derrotas por 4 a 0. Y ahora le llueven críticas por la \"vuelta de la vergüenza\"",
+        "pubDate": "2026-12-01T01:40:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Argentino perdió en la Copa Libertadores de fútbol playa pero aún puede clasificar",
         "link": "https://www.lacapital.com.ar/ovacion/argentino-perdio-la-copa-libertadores-futbol-playa-pero-aun-puede-clasificar-n10295093.html",
         "image": "https://media.lacapital.com.ar/p/b0f3f972929799cf25e47faad29504da/adjuntos/203/imagenes/103/562/0103562993/1200x675/smart/image-2026-11-30t205234561.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9eeda1faf4e5844bd3f0b8bab3865da1/adjuntos/203/imagenes/103/562/0103562605/1200x675/smart/falsa-agente-3011.jpg",
         "summary": "El juez Gustavo Urdiales firmó el juicio abreviado por el cual una mujer de 44 años reconoció estafar a 37 familias entre 2025 y comienzos de 2026",
         "pubDate": "2026-11-30T21:55:26+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cuándo llega Spotify Wrapped 2026, el resumen musical del año",
-        "link": "https://www.lacapital.com.ar/zoom/cuando-llega-spotify-wrapped-2026-el-resumen-musical-del-ano-n10295020.html",
-        "image": "https://media.lacapital.com.ar/p/5d7de1fdd86d9ca4dff55fcaa556abe9/adjuntos/203/imagenes/102/469/0102469231/2025-06-12-spotifyjpg.jpg",
-        "summary": "La plataforma hace un resumen de canciones, artistas y podcasts más escuchados del año. En esta nota, el detalle de cuándo se lanza y cómo acceder",
-        "pubDate": "2026-11-30T21:47:00+00:00",
         "approxTime": false
       }
     ]
