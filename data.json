@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:30:56.022905+00:00",
+  "generatedAt": "2026-12-01T17:01:11.728143+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Convocatoria electoral: la autonomía municipal prende muy de a poco en Santa Fe",
-        "link": "https://www.rosario3.com/politica/convocatoria-electoral-la-autonomia-municipal-prende-muy-de-a-poco-en-santa-fe-20261201-0016.html",
-        "image": "https://www.rosario3.com/__export/1796129464742/sites/rosario3/img/2025/12/03/javkin_autonomia_escritorio_historico.jpg_982625323.jpg",
-        "summary": "Solo tres ciudades –Rosario, San Lorenzo y Pérez– votarán estatuyentes para que el año que vienen redacten las miniconstituciones locales. Pullaro firma el decreto de convocatoria a esos comicios junto con los de gobernador, legisladores, intendentes y concejales. Las Paso serán…",
+        "title": "Ahora sí, Central y Boca tienen semifinal confirmada en Arroyito, en medio de un tironeo por la fecha y el descanso",
+        "link": "https://www.rosario3.com/deportes/ahora-si-central-y-boca-tienen-semifinal-confirmada-en-arroyito-en-medio-de-un-tironeo-por-el-dia-y-el-descanso-20261201-0001.html",
+        "image": "https://www.rosario3.com/__export/1796117649176/sites/rosario3/img/2026/12/01/image_-_2026-12-01t063338_299.jpg_928314580.jpg",
+        "summary": "El partido finalmente se jugará el domingo a partir de las 22. El Canalla será local en el Gigante por mejor clasificación. También fue oficializado el árbitro. Ese mismo día, pero a las 19, chocarán River e Independiente en el Monumental para definir al primer finalista",
         "pubDate": "2026-12-01T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Santa Fe oficializó el calendario electoral 2027: cuándo se vota",
+        "link": "https://www.rosario3.com/informaciongeneral/santa-fe-oficializo-el-calendario-electoral-2027-cuando-se-vota-20261201-0044.html",
+        "image": "https://www.rosario3.com/__export/1796142169415/sites/rosario3/img/2026/12/01/elecciones_santa_fe_version1796142168980.jpeg_2091917823.jpeg",
+        "summary": "El gobernador Maximiliano Pullaro firmó el decreto que convoca a las primarias del 18 de abril y a las elecciones generales del 13 de junio. Rosario, Pérez y San Lorenzo elegirán convencionales municipales para redactar sus cartas orgánicas. El decreto también detalla las…",
+        "pubDate": "2026-12-01T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,16 @@
         "link": "https://www.rosario3.com/policiales/acusaron-a-exjefe-policial-de-alto-rango-de-recibir-quincenalmente-200-mil-tras-desvio-de-fondos-para-el-combustible-de-moviles-20261201-0021.html",
         "image": "https://www.rosario3.com/__export/1796131737278/sites/rosario3/img/2026/12/01/nicolas_dangelo.jpg_1010838702.jpg",
         "summary": "Nicolás “Martillo” D’Angelo fue imputado este lunes por ser parte de la organización que, entre 2023 y 2025, realizó sobrefacturación o facturación fantasma de patrulleros de la Unidad Regional II, lo que causó perjuicio en las arcas del Estado provincial",
-        "pubDate": "2026-12-01T11:58:00+00:00",
+        "pubDate": "2026-12-01T11:57:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Suben asignaciones para policías en Santa Fe y crean un plus para investigaciones",
-        "link": "https://www.rosario3.com/informaciongeneral/suben-asignaciones-para-policias-en-santa-fe-y-crean-un-plus-para-investigaciones-20261201-0018.html",
-        "image": "https://www.rosario3.com/__export/1796130758633/sites/rosario3/img/2026/12/01/policia.jpg_928314581.jpg",
-        "summary": "El ministro de Justicia y Seguridad provincial detalló este martes en Rosario la actualización de las compensaciones por tareas de calle, que en el caso de la ciudad asciende a 600 mil pesos. Además, confirmó una retribución fija de 300 mil pesos para el personal de la Policía…",
-        "pubDate": "2026-12-01T11:57:00+00:00",
+        "title": "Gonzalo Belloso asumió como presidente de Central por un nuevo período: \"Nuestro objetivo es entregar el club totalmente saneado\"",
+        "link": "https://www.rosario3.com/deportes/gonzalo-belloso-asumio-como-presidente-de-central-por-un-nuevo-periodo-nuestro-objetivo-es-entregar-el-club-totalmente-saneado-20261201-0040.html",
+        "image": "https://www.rosario3.com/__export/1796142217223/sites/rosario3/img/2026/12/01/belloso_nueva_comision.jpg_982625323.jpg",
+        "summary": "Seguirá al frente de la institución durante un nuevo período de cuatro años, sin necesidad de una votación entre distintas listas. 'Sentí que estaba abrumado con muchas cosas personales y que no podía continuar, pero con el correr de los días fui hablando para poder seguir estos…",
+        "pubDate": "2026-12-01T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -44,7 +53,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/anses-publico-el-calendario-de-pagos-de-2027-todas-las-fechas-de-cobro-para-jubilados-y-pensionados-20261201-0037.html",
         "image": "https://www.rosario3.com/__export/1796139891863/sites/rosario3/img/2026/04/03/calendario-anses-version1775218897541_1.png_1221028662.png",
         "summary": "La Administración Nacional de la Seguridad Social estableció el cronograma para todo el año. Los pagos se organizan según la terminación del DNI y el monto del haber. Junio y diciembre incluyen el aguinaldo",
-        "pubDate": "2026-12-01T11:56:00+00:00",
+        "pubDate": "2026-12-01T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,42 +62,33 @@
         "link": "https://www.rosario3.com/policiales/denuncian-que-un-chofer-abuso-de-una-nena-con-sindrome-de-down-en-perez-20261201-0027.html",
         "image": "https://www.rosario3.com/__export/1791412821899/sites/rosario3/img/2026/10/07/policia.jpg_1825222445.jpg",
         "summary": "La madre de la víctima pidió que la Justicia provincial avance en la denuncia que radicó junto con su hija hace dos semanas. “Está suelto. Anda como si nada”, agregó",
-        "pubDate": "2026-12-01T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Jueves de fiesta en Arroyito con una gran Noche en mi Barrio",
-        "link": "https://www.rosario3.com/informaciongeneral/jueves-de-fiesta-en-arroyito-con-una-gran-noche-en-mi-barrio-20261201-0033.html",
-        "image": "https://www.rosario3.com/__export/1796139816975/sites/rosario3/img/2026/12/01/nocheenmibarrio.jpg_928314581.jpg",
-        "summary": "Será de 19 a 23 y se peatonalizará Avellaneda en el tramo entre Génova y Enrique del Valle. Allí confluirá una interesantísima propuesta gastrónica, ferias, musica en vivo, juegos para los chicos y demás atracciones que mostrarán a este tradicional barrio con todo su brillo y…",
         "pubDate": "2026-12-01T11:54:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "VIH y sífilis en Rosario:  \"El preservativo ya casi no se conoce\"",
-        "link": "https://www.rosario3.com/informaciongeneral/vih-y-sifilis-en-rosario--el-preservativo-ya-casi-no-se-conoce-20261201-0008.html",
-        "image": "https://www.rosario3.com/__export/1796123577672/sites/rosario3/img/2026/12/01/sida.jpg_928314581.jpg",
-        "summary": "En el Día Mundial de la Lucha contra el Sida, el médico infectólogo Sergio Lupo, analizó el panorama sanitario actual y alertó sobre la pérdida de conductas preventivas. Señaló que en el territorio nacional se registran más de 6 mil contagios anuales de retrovirus y remarcó la…",
+        "title": "Convocatoria electoral: la autonomía municipal prende muy de a poco en Santa Fe",
+        "link": "https://www.rosario3.com/politica/convocatoria-electoral-la-autonomia-municipal-prende-muy-de-a-poco-en-santa-fe-20261201-0016.html",
+        "image": "https://www.rosario3.com/__export/1796129464742/sites/rosario3/img/2025/12/03/javkin_autonomia_escritorio_historico.jpg_982625323.jpg",
+        "summary": "Solo tres ciudades –Rosario, San Lorenzo y Pérez– votarán estatuyentes para que el año que vienen redacten las miniconstituciones locales. Pullaro firma el decreto de convocatoria a esos comicios junto con los de gobernador, legisladores, intendentes y concejales. Las Paso serán…",
         "pubDate": "2026-12-01T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La Municipalidad realizará testeos esta tarde en plaza San Martín por el Día Mundial de Lucha contra el Sida",
-        "link": "https://www.rosario3.com/informaciongeneral/la-municipalidad-realizara-testeos-por-el-dia-mundial-de-respuesta-integral-al-vih-sida-20261130-0064.html",
-        "image": "https://www.rosario3.com/__export/1796078940135/sites/rosario3/img/2026/11/30/testeos.jpg_1825222467.jpg",
-        "summary": "La jornada comenzará a las 17 en Santa Fe y Dorrego. 'Acabar con el sida empieza por el acceso” es el lema de este año",
-        "pubDate": "2026-11-30T11:52:00+00:00",
+        "title": "Suben asignaciones para policías en Santa Fe y crean un plus para investigaciones",
+        "link": "https://www.rosario3.com/informaciongeneral/suben-asignaciones-para-policias-en-santa-fe-y-crean-un-plus-para-investigaciones-20261201-0018.html",
+        "image": "https://www.rosario3.com/__export/1796130758633/sites/rosario3/img/2026/12/01/policia.jpg_928314581.jpg",
+        "summary": "El ministro de Justicia y Seguridad provincial detalló este martes en Rosario la actualización de las compensaciones por tareas de calle, que en el caso de la ciudad asciende a 600 mil pesos. Además, confirmó una retribución fija de 300 mil pesos para el personal de la Policía…",
+        "pubDate": "2026-12-01T11:52:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La Conmebol oficializó el cronograma de sus torneos con un cambio importante en el Preolímpico de cara a Los Ángeles 2028",
-        "link": "https://www.rosario3.com/deportes/la-conmebol-oficializo-el-cronograma-de-sus-torneos-con-un-cambio-importante-en-el-preolimpico-de-cara-a-los-angeles-2028-20261201-0034.html",
-        "image": "https://www.rosario3.com/__export/1796139060479/sites/rosario3/img/2026/12/01/preolxmpico.jpg_928314580.jpg",
-        "summary": "La casa madre del fútbol anunció todas las fechas de los certámenes que abarca selecciones formativas, fútbol playa, futsal y torneos femeninos",
+        "title": "La Justicia italiana condenó a Netflix por una broma sobre los genitales del David de Miguel Ángel",
+        "link": "https://www.rosario3.com/ocio/la-justicia-italiana-condeno-a-netflix-por-una-broma-sobre-los-genitales-del-david-de-miguel-angel-20261201-0042.html",
+        "image": "https://www.rosario3.com/__export/1796142605422/sites/rosario3/img/2026/12/01/netflix_multa.png_786111822.png",
+        "summary": "La plataforma deberá pagar una indemnización de 420.000 euros al Ministerio de Cultura italiano por el uso no autorizado de la imagen de la emblemática escultura y una escena de la película 6 Underground que se burla del tamaño de sus genitales. Además, tendrá que retirar el…",
         "pubDate": "2026-12-01T11:51:00+00:00",
         "approxTime": true
       },
@@ -141,8 +141,44 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Santa Fe oficializó el calendario electoral 2027: ¿Cuándo se vota?",
+        "link": "https://www.lacapital.com.ar/politica/santa-fe-oficializo-el-calendario-electoral-2027-cuando-se-vota-n10295203",
+        "image": "https://media.lacapital.com.ar/p/ee881effece3229cc4623ac6735715c5/adjuntos/203/imagenes/103/365/0103365328/paso-santa-fe-cabina-votacion-elecciones-boleta-unicajpg.jpg",
+        "summary": "Los comicios generales serán el 13 de junio próximo, lejos de los nacionales, y las Paso tendrán lugar el 18 de abril",
+        "pubDate": "2026-12-01T16:45:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Quién es Yamir Antiman, el rapero del videoclip que derivó en un operativo policial en Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/quien-es-yamir-antiman-el-rapero-del-videoclip-que-derivo-un-operativo-policial-rosario-n10295189",
+        "image": "https://media.lacapital.com.ar/p/89dc31496e91370ab24b3aee5fcd1f25/adjuntos/203/imagenes/103/564/0103564524/1200x675/smart/yamir-antiman.png",
+        "summary": "El músico grababa en la zona oeste cuando una denuncia por el robo de un celular movilizó a la Policía. El procedimiento terminó con 14 detenidos",
+        "pubDate": "2026-12-01T16:43:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "David Lebón y Pedro Aznar vuelven a Rosario con el repertorio de Serú Girán",
+        "link": "https://www.lacapital.com.ar/zoom/david-lebon-y-pedro-aznar-vuelven-rosario-el-repertorio-seru-giran-n10295205",
+        "image": "https://media.lacapital.com.ar/p/6b8ab95400d0798baeb27cf8fca18200/adjuntos/203/imagenes/103/257/0103257272/1200x675/smart/david-y-pedrojpg.png",
+        "summary": "La emblemática dupla regresará a la ciudad para dar un show en el Anfiteatro el próximo lunes 7 de diciembre",
+        "pubDate": "2026-12-01T16:42:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "De la bodega del avión a la empresa: el esquema de Santa Fe para bajar costos y demoras",
+        "link": "https://www.lacapital.com.ar/economia/de-la-bodega-del-avion-la-empresa-el-esquema-santa-fe-bajar-costos-y-demoras-n10295146",
+        "image": "https://media.lacapital.com.ar/p/9d37f61014f7bf1790e96f7a5cb260dc/adjuntos/203/imagenes/103/563/0103563853/1200x675/smart/aerolineas_argentinas.jpeg",
+        "summary": "La carga podrá completar los trámites aduaneros en territorio santafesino. En simples palabras: el camión funcionará como una extensión del avión",
+        "pubDate": "2026-12-01T16:41:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Lali y Miranda! traen BOM a Rosario: cuándo y dónde será el recital",
-        "link": "https://www.lacapital.com.ar/zoom/lali-y-miranda-traen-bom-rosario-cuando-y-donde-sera-el-recital-n10295188.html",
+        "link": "https://www.lacapital.com.ar/zoom/lali-y-miranda-traen-bom-rosario-cuando-y-donde-sera-el-recital-n10295188",
         "image": "https://media.lacapital.com.ar/p/894cd88b9683b0b039ecc15e350dca4a/adjuntos/203/imagenes/103/564/0103564570/1200x675/smart/image-2026-12-01t124445393.png",
         "summary": "Tras agotar tres shows en el Movistar Arena, el proyecto pop anunció su gira por Latinoamérica y su llegada a Rosario",
         "pubDate": "2026-12-01T16:23:32+00:00",
@@ -151,8 +187,8 @@
       {
         "source": "La Capital",
         "title": "Belloso: \"Nos comprometemos a seguir haciendo a Central todos los días un poco más grande\"",
-        "link": "https://www.lacapital.com.ar/ovacion/belloso-nos-comprometemos-seguir-haciendo-central-todos-los-dias-un-poco-mas-grande-n10295197.html",
-        "image": "https://media.lacapital.com.ar/p/899f814daaec067421470d569ade6c02/adjuntos/203/imagenes/103/552/0103552838/gonzalo.jpg",
+        "link": "https://www.lacapital.com.ar/ovacion/belloso-nos-comprometemos-seguir-haciendo-central-todos-los-dias-un-poco-mas-grande-n10295197",
+        "image": "https://media.lacapital.com.ar/p/2f432cd32c226c2ac0657a35b158a5e9/adjuntos/203/imagenes/103/564/0103564752/belloso-central-presidente.jpg",
         "summary": "El presidente canalla inició su segundo mandato junto a Carolina Cristinziano y remarcó: \"Hemos tenido tan buena gestión que no hemos tenido oposición\"",
         "pubDate": "2026-12-01T16:10:00+00:00",
         "approxTime": false
@@ -160,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Santa Fe implementa el nuevo sistema para tramitar licencias médicas de empleados públicos",
-        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-implementa-el-nuevo-sistema-tramitar-licencias-medicas-empleados-publicos-n10295171.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-implementa-el-nuevo-sistema-tramitar-licencias-medicas-empleados-publicos-n10295171",
         "image": "https://media.lacapital.com.ar/p/0d1a76cee5c1528bd27c58af49f2317d/adjuntos/203/imagenes/017/103/0017103533/1200x675/smart/educacion.jpeg",
         "summary": "El SIPSAL comenzará con 29.000 agentes y será obligatorio desde el 10 de diciembre. Los trámites se harán por WhatsApp y telemedicina",
         "pubDate": "2026-12-01T15:08:00+00:00",
@@ -169,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "En la presentación de su libro, Milei habló de la reelección: \"No podemos desviar el rumbo\"",
-        "link": "https://www.lacapital.com.ar/politica/en-la-presentacion-su-libro-milei-hablo-la-reeleccion-no-podemos-desviar-el-rumbo-n10295139.html",
+        "link": "https://www.lacapital.com.ar/politica/en-la-presentacion-su-libro-milei-hablo-la-reeleccion-no-podemos-desviar-el-rumbo-n10295139",
         "image": "https://media.lacapital.com.ar/p/b126d04839c9c5abba3f4c289cde69a5/adjuntos/203/imagenes/103/563/0103563360/1200x675/smart/javier-milei.png",
         "summary": "El presidente presentó su nueva obra \"La moral como política de Estado\" y anticipó que prepara cuatro tomos más si continúa en el poder hasta 2031",
         "pubDate": "2026-12-01T14:50:00+00:00",
@@ -178,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "Santa Fe actualizó suplementos salariales para agentes de policía y penitenciarios",
-        "link": "https://www.lacapital.com.ar/policiales/santa-fe-actualizo-suplementos-salariales-agentes-policia-y-penitenciarios-n10295163.html",
+        "link": "https://www.lacapital.com.ar/policiales/santa-fe-actualizo-suplementos-salariales-agentes-policia-y-penitenciarios-n10295163",
         "image": "https://media.lacapital.com.ar/p/44c6ea1f54fcd51ae1950aeeb354c9ea/adjuntos/203/imagenes/103/564/0103564012/1200x675/smart/cococcioni-y-olivares.png",
         "summary": "También anunció la creación de un plus por tareas operativas de investigación y un régimen único de servicios adicionales",
         "pubDate": "2026-12-01T14:21:00+00:00",
@@ -187,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Con Karina Milei como principal oradora, la Juventud de LLA cierra el año en Rosario",
-        "link": "https://www.lacapital.com.ar/politica/con-karina-milei-como-principal-oradora-la-juventud-lla-cierra-el-ano-rosario-n10295168.html",
+        "link": "https://www.lacapital.com.ar/politica/con-karina-milei-como-principal-oradora-la-juventud-lla-cierra-el-ano-rosario-n10295168",
         "image": "https://media.lacapital.com.ar/p/54dfea9d9bb104db50cf28c8f8906070/adjuntos/203/imagenes/101/611/0101611663/1200x675/smart/karina-milei-romina-diezjpg.jpg",
         "summary": "La secretaria General de la Presidencia encabezará este sábado un acto que marcará el fin de los encuentros provinciales de cara a 2027",
         "pubDate": "2026-12-01T14:16:00+00:00",
@@ -196,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "La Corte Suprema de Santa Fe tomará juramento a dos nuevos integrantes: quiénes son",
-        "link": "https://www.lacapital.com.ar/politica/la-corte-suprema-santa-fe-tomara-juramento-dos-nuevos-integrantes-quienes-son-n10295166.html",
+        "link": "https://www.lacapital.com.ar/politica/la-corte-suprema-santa-fe-tomara-juramento-dos-nuevos-integrantes-quienes-son-n10295166",
         "image": "https://media.lacapital.com.ar/p/53b15d35eae2cebbe80b1e662670c1a7/adjuntos/203/imagenes/103/459/0103459550/1200x675/smart/image.png",
         "summary": "El proceso de integración se completará este viernes, cuando Aldo Alurralde y Jorgelina Genghini reemplacen oficialmente a Rafael Gutiérrez y Roberto Falistocco",
         "pubDate": "2026-12-01T14:12:00+00:00",
@@ -205,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Fantín Desarrollos: la marca que lidera los loteos en el corredor norte con una financiación modelo",
-        "link": "https://www.lacapital.com.ar/negocios/fantin-desarrollos-la-marca-que-lidera-los-loteos-el-corredor-norte-una-financiacion-modelo-n10294305.html",
+        "link": "https://www.lacapital.com.ar/negocios/fantin-desarrollos-la-marca-que-lidera-los-loteos-el-corredor-norte-una-financiacion-modelo-n10294305",
         "image": "https://media.lacapital.com.ar/p/a1af06bb569afbe812afa138be6757c1/adjuntos/203/imagenes/103/555/0103555572/82885908.jpeg",
         "summary": "Están comercializando Fincas Ros y lo nuevo de Fincas del Rosedal con una entrega más cien cuotas. Todo en una zona estratégica: Ibarlucea.",
         "pubDate": "2026-12-01T14:06:00+00:00",
@@ -214,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Newell's decide el futuro de varios futbolistas mientras espera la definición de Kudelka",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-decide-el-futuro-varios-futbolistas-mientras-espera-la-definicion-kudelka-n10295162.html",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-decide-el-futuro-varios-futbolistas-mientras-espera-la-definicion-kudelka-n10295162",
         "image": "https://media.lacapital.com.ar/p/0a85a469692931e46a9ed43a3e7f1dec/adjuntos/203/imagenes/103/143/0103143770/1200x675/smart/image-11.png",
         "summary": "El plantel leproso está de licencia hasta fines de diciembre, pero la dirigencia empezó a proyectar el camino del equipo para el próximo campeonato",
         "pubDate": "2026-12-01T14:02:00+00:00",
@@ -223,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "El FAL ya entró en vigencia: cómo funciona el fondo para financiar indemnizaciones",
-        "link": "https://www.lacapital.com.ar/economia/el-fal-ya-entro-vigencia-como-funciona-el-fondo-financiar-indemnizaciones-n10295159.html",
+        "link": "https://www.lacapital.com.ar/economia/el-fal-ya-entro-vigencia-como-funciona-el-fondo-financiar-indemnizaciones-n10295159",
         "image": "https://media.lacapital.com.ar/p/12e34cca0f73e28427dd9571faae2790/adjuntos/203/imagenes/103/563/0103563943/1200x675/smart/fondo-asistencia-laboral.png",
         "summary": "El nuevo sistema exige aportes del 1% o el 2,5% de la nómina salarial. Las empresas tendrán una reducción equivalente en las contribuciones patronales",
         "pubDate": "2026-12-01T14:00:00+00:00",
@@ -232,46 +268,10 @@
       {
         "source": "La Capital",
         "title": "Julieta Prandi habló sobre los rumores de reconciliación entre Emanuel Ortega y Ana Paula Dutil",
-        "link": "https://www.lacapital.com.ar/zoom/julieta-prandi-hablo-los-rumores-reconciliacion-emanuel-ortega-y-ana-paula-dutil-n10295157.html",
+        "link": "https://www.lacapital.com.ar/zoom/julieta-prandi-hablo-los-rumores-reconciliacion-emanuel-ortega-y-ana-paula-dutil-n10295157",
         "image": "https://media.lacapital.com.ar/p/dac74e0bfd946142310d5aac101fad4b/adjuntos/203/imagenes/100/426/0100426486/1200x675/smart/prandijpg.jpg",
         "summary": "La conductora se refirió públicamente a las recientes interacciones en redes entre Ortega y su expareja",
         "pubDate": "2026-12-01T13:53:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Mirtha Legrand vuelve a la televisión con un especial de fin de año: cuándo será",
-        "link": "https://www.lacapital.com.ar/zoom/mirtha-legrand-vuelve-la-television-un-especial-fin-ano-cuando-sera-n10295144.html",
-        "image": "https://media.lacapital.com.ar/p/f1a4dc18cc69828cc324a1e5bac19ba1/adjuntos/203/imagenes/102/214/0102214196/1200x675/smart/mirtha-legrandjpg.jpg",
-        "summary": "A sus 99 años, la emblemática conductora se pondrá nuevamente al frente de su programa, en una emisión que podría ser su despedida",
-        "pubDate": "2026-12-01T13:52:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Reconocido rapero vino a Rosario para grabar un video y todo terminó con 14 detenidos",
-        "link": "https://www.lacapital.com.ar/policiales/reconocido-rapero-vino-rosario-grabar-un-video-y-todo-termino-14-detenidos-n10295151.html",
-        "image": "https://media.lacapital.com.ar/p/6d9c97c1bbc039d2abdf6fc273e88d05/adjuntos/203/imagenes/103/563/0103563954/yamir.jpg",
-        "summary": "Yamir Antiman grababa en la zona oeste y una denuncia por robo de celular derivó en la intervención de la policía",
-        "pubDate": "2026-12-01T13:26:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "A 13 años de la muerte del padre Tomás Santidrián, el cura que dejó una huella en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/a-13-anos-la-muerte-del-padre-tomas-santidrian-el-cura-que-dejo-una-huella-rosario-n10295149.html",
-        "image": "https://media.lacapital.com.ar/p/7bf82527f1945e548099553e7f6a10d2/adjuntos/203/imagenes/103/563/0103563942/1200x675/smart/tomas-santidrian.png",
-        "summary": "Fundó Hoprome y dedicó su vida a acompañar a chicos sin hogar y personas en situación de calle. Su obra continúa ligada a la ciudad",
-        "pubDate": "2026-12-01T13:25:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "VIH en Santa Fe: nuevos diagnósticos y preocupación por la falta de prevención",
-        "link": "https://www.lacapital.com.ar/la-ciudad/vih-santa-fe-nuevos-diagnosticos-y-preocupacion-la-falta-prevencion-n10295131.html",
-        "image": "https://media.lacapital.com.ar/p/ef8b9b1530c1e8c4907819695c6585e4/adjuntos/203/imagenes/103/563/0103563274/1200x675/smart/vih.png",
-        "summary": "Aunque la tasa provincial se ubica por debajo del promedio nacional, preocupa el diagnóstico tardío. Reclaman campañas de detección, mayor acceso a preservativos y una atención más descentralizada",
-        "pubDate": "2026-12-01T12:29:00+00:00",
         "approxTime": false
       }
     ]
