@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-01T02:01:09.371564+00:00",
+  "generatedAt": "2026-12-01T02:30:55.003241+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Alquileres de verano en Funes y Roldán: cuánto cuesta una casa y cómo vienen las reservas",
+        "link": "https://www.rosario3.com/informaciongeneral/alquileres-de-verano-en-funes-y-roldan-cuanto-cuesta-una-casa-y-como-vienen-las-reservas-20261130-0058.html",
+        "image": "https://www.rosario3.com/__export/1796072131527/sites/rosario3/img/2026/11/30/funes.jpg_1825222445.jpg",
+        "summary": "Con una ocupación promedio del 80%, enero prácticamente completo y una menor oferta de propiedades, el mercado inmobiliario registra aumentos interanuales del 22%. Los valores para la temporada 2026 2027",
+        "pubDate": "2026-11-30T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Maltrato extremo: agentes municipales intervinieron en un inmueble donde había 60 animales en pésimas condiciones de salud e higiene",
         "link": "https://www.rosario3.com/informaciongeneral/maltrato-extremo-agentes-municipales-intervinieron-en-un-inmueble-donde-habia-60-animales-en-pesimas-condiciones-de-salud-e-higiene-20261130-0068.html",
         "image": "https://www.rosario3.com/__export/1796082238604/sites/rosario3/img/2026/11/30/animalios.jpg_928314581.jpg",
         "summary": "La actuación se llevó a cabo tras la denuncia de vecinos, en la zona noroeste de la ciudad. Los animales fueron secuestrados y el titular del inmueble quedó detenido. Se encontró un ring de pelea de gallos y siete jaulas para el traslado de aves",
-        "pubDate": "2026-11-30T12:00:00+00:00",
+        "pubDate": "2026-11-30T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/a-dos-anos-de-la-muerte-de-giovani-mvogo-una-nueva-marcha-reclamo-avances-en-la-investigacion-20261130-0066.html",
         "image": "https://www.rosario3.com/__export/1796082005468/sites/rosario3/img/2026/11/30/marcha_urbana_por_justicia_y_memoria.jpg_374587788.jpg",
         "summary": "Familiares, amigos y organizaciones sociales se movilizaron por el centro rosarino para exigir respuestas sobre lo ocurrido y cuestionar las irregularidades de las primeras actuaciones judiciales",
-        "pubDate": "2026-11-30T11:59:00+00:00",
+        "pubDate": "2026-11-30T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/mato-a-un-ciclista-huyo-y-dio-positivo-de-cocaina-quedo-en-prision-preventiva-20261130-0062.html",
         "image": "https://www.rosario3.com/__export/1796076638530/sites/rosario3/img/2026/11/30/focus.jpeg_1825222445.jpeg",
         "summary": "El conductor que chocó y le dio muerte a Gabriel Aquino en Avellaneda al 3100 la semana pasada fue imputado por homicidio culposo con agravantes. La jueza lo dejó preso y la fiscalía investiga si, al momento del hecho, trabajaba para una aplicación de viajes",
-        "pubDate": "2026-11-30T11:58:00+00:00",
+        "pubDate": "2026-11-30T11:57:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Alerta por tormentas y ráfagas: llega la lluvia a Rosario y aseguran que descenderá mucho la temperatura",
-        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-y-rafagas-llega-la-lluvia-a-rosario-y-aseguran-que-descendera-mucho-la-temperatura-20261130-0053.html",
-        "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico Nacional difundió una advertencia nivel amarilla para este martes 1° de diciembre. En Rosario, se esperan lluvias y tormentas aisladas durante la madrugada y la mañana, algunas localmente fuertes, con ráfagas que podrían superar los 60 kilómetros por…",
-        "pubDate": "2026-11-30T11:57:00+00:00",
+        "title": "Rosario modifica desde este martes el estacionamiento en distintos sectores de la ciudad",
+        "link": "https://www.rosario3.com/informaciongeneral/comienza-a-regir-nueva-disposicion-de-estacionamiento-en-distintas-zonas-de-la-ciudad-20261129-0019.html",
+        "image": "https://www.rosario3.com/__export/1795970861913/sites/rosario3/img/2026/11/29/estacionamiento.jpg_1825222445.jpg",
+        "summary": "Desde el 1° de diciembre, en distintos sectores del centro y sur, los autos que se estacionaban a 45° pasarán a ser acomodados de forma paralela al cordón",
+        "pubDate": "2026-11-29T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -44,24 +53,15 @@
         "link": "https://www.rosario3.com/informaciongeneral/operario-sufrio-quemaduras-tras-romperse-un-cable-de-media-tension-en-alem-y-garibaldi-20261130-0061.html",
         "image": "https://www.rosario3.com/__export/1796074064095/sites/rosario3/img/2026/11/30/operario.jpg_982625323.jpg",
         "summary": "El episodio se produjo este lunes por la tarde, mientras tres operarios excavaban en el marco de obras vinculadas a la renovación de cloacas en ese sector del sur rosarino. El trabajador herido fue trasladado a un sanatorio céntrico, en donde quedó internado fuera de peligro",
-        "pubDate": "2026-11-30T11:56:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Gobierno denunció un vuelo sin autorización entre Punta Arenas y las Islas Malvinas",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-denuncio-un-vuelo-sin-autorizacion-entre-punta-arenas-y-las-islas-malvinas-20261130-0060.html",
-        "image": "https://www.rosario3.com/__export/1796074079427/sites/rosario3/img/2026/11/30/punta_arenas.jpg_1825222445.jpg",
-        "summary": "La aeronave habría completado el trayecto sin comunicación con las autoridades de tránsito aéreo, que perdieron el contacto radar y no pudieron determinar su recorrido ni sus intenciones",
         "pubDate": "2026-11-30T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Un motociclista de 74 años murió tras chocar contra un camión cerca de Fighiera",
-        "link": "https://www.rosario3.com/informaciongeneral/un-motociclista-de-74-anos-murio-tras-chocar-contra-un-camion-cerca-de-fighiera-20261130-0050.html",
-        "image": "https://www.rosario3.com/__export/1796065108914/sites/rosario3/img/2026/11/30/4f49e666-f0cc-4952-b24e-065fdde66077.jpeg_928314580.jpeg",
-        "summary": "El siniestro vial ocurrió este lunes al mediodía, a la altura del kilómetro 29, entre Fighiera y Pavón. La víctima fue identificada como Juan Hugo Lencina. El conductor del camión, de 52 años, fue aprehendido",
+        "title": "Alerta por tormentas y ráfagas: llega la lluvia a Rosario y aseguran que descenderá mucho la temperatura",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-y-rafagas-llega-la-lluvia-a-rosario-y-aseguran-que-descendera-mucho-la-temperatura-20261130-0053.html",
+        "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico Nacional difundió una advertencia nivel amarilla para este martes 1° de diciembre. En Rosario, se esperan lluvias y tormentas aisladas durante la madrugada y la mañana, algunas localmente fuertes, con ráfagas que podrían superar los 60 kilómetros por…",
         "pubDate": "2026-11-30T11:54:00+00:00",
         "approxTime": true
       },
@@ -112,10 +112,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Mirtha Legrand volvería a la televisión el 19 de diciembre con un programa especial: qué se sabe hasta ahora",
-        "link": "https://www.rosario3.com/ocio/mirtha-legrand-volveria-a-la-television-el-19-de-diciembre-con-un-programa-especial-que-se-sabe-hasta-ahora-20261130-0057.html",
-        "image": "https://www.rosario3.com/__export/1796069550593/sites/rosario3/img/2026/11/30/mirtha_legrand.png_786111822.png",
-        "summary": "La conductora regresaría a la pantalla chica después de tres meses alejada por una bronquitis. Aunque todavía no se conocen los invitados, se trataría de una emisión especial para despedir el año",
+        "title": "El Gobierno denunció un vuelo sin autorización entre Punta Arenas y las Islas Malvinas",
+        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-denuncio-un-vuelo-sin-autorizacion-entre-punta-arenas-y-las-islas-malvinas-20261130-0060.html",
+        "image": "https://www.rosario3.com/__export/1796074079427/sites/rosario3/img/2026/11/30/punta_arenas.jpg_1825222445.jpg",
+        "summary": "La aeronave habría completado el trayecto sin comunicación con las autoridades de tránsito aéreo, que perdieron el contacto radar y no pudieron determinar su recorrido ni sus intenciones",
         "pubDate": "2026-11-30T11:48:00+00:00",
         "approxTime": true
       },
@@ -130,15 +130,24 @@
       },
       {
         "source": "Rosario3",
-        "title": "Asistencia Perfecta: Santa Fe incorporará pagos por maternidad, enfermedades graves y duelo familiar",
-        "link": "https://www.rosario3.com/informaciongeneral/asistencia-perfecta-santa-fe-incorporara-pagos-por-maternidad-enfermedades-graves-y-duelo-familiar-20261130-0038.html",
-        "image": "https://www.rosario3.com/__export/1796054317176/sites/rosario3/img/2026/11/30/whatsapp_image_2026-11-30_at_12_44_35_version1796054316647.jpeg_884113636.jpeg",
-        "summary": "El Gobierno provincial anunció modificaciones en el programa que reconoce la asistencia de los docentes. Las nuevas asignaciones comenzarán a regir en diciembre y alcanzarán a quienes atraviesen licencias por maternidad, tratamientos médicos prolongados o el fallecimiento de un…",
+        "title": "Un motociclista de 74 años murió tras chocar contra un camión cerca de Fighiera",
+        "link": "https://www.rosario3.com/informaciongeneral/un-motociclista-de-74-anos-murio-tras-chocar-contra-un-camion-cerca-de-fighiera-20261130-0050.html",
+        "image": "https://www.rosario3.com/__export/1796065108914/sites/rosario3/img/2026/11/30/4f49e666-f0cc-4952-b24e-065fdde66077.jpeg_928314580.jpeg",
+        "summary": "El siniestro vial ocurrió este lunes al mediodía, a la altura del kilómetro 29, entre Fighiera y Pavón. La víctima fue identificada como Juan Hugo Lencina. El conductor del camión, de 52 años, fue aprehendido",
         "pubDate": "2026-11-30T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Chile detuvo a 14 turistas franceses por profanación de un sitio arqueológico",
+        "link": "https://www.lacapital.com.ar/informacion-general/chile-detuvo-14-turistas-franceses-profanacion-un-sitio-arqueologico-n10295104.html",
+        "image": "https://media.lacapital.com.ar/p/5b073e50f6f3b6b3486e0bcdc6b6405a/adjuntos/203/imagenes/103/563/0103563097/2026-11-30-franceses-atacama.jpg",
+        "summary": "Ingresaron ilegalmente al Cerro Unita, donde está el Gigante de Tarapacá, en el desierto de Atacama, para grabar una publicidad para una marca de ropa deportiva",
+        "pubDate": "2026-12-01T02:00:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Pochettino empezó mal en Manchester United y los hinchas pierden la paciencia",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/e6076015e0ebc2421705cbb40fb9a8fc/adjuntos/203/imagenes/103/562/0103562808/1200x675/smart/reconocidos-milei-3011.jpg",
         "summary": "Juan Cruz Petazzi (UTN) y Gonzalo Vicente (Austral) participaron de un encuentro en Casa Rosada en el marco de un reconocimiento a jóvenes emprendedores",
         "pubDate": "2026-11-30T22:03:49+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Falsa agente de viajes condenada a prisión por estafa: deberá devolver 30 millones de pesos",
-        "link": "https://www.lacapital.com.ar/policiales/falsa-agente-viajes-condenada-prision-estafa-debera-devolver-30-millones-pesos-n10295037.html",
-        "image": "https://media.lacapital.com.ar/p/9eeda1faf4e5844bd3f0b8bab3865da1/adjuntos/203/imagenes/103/562/0103562605/1200x675/smart/falsa-agente-3011.jpg",
-        "summary": "El juez Gustavo Urdiales firmó el juicio abreviado por el cual una mujer de 44 años reconoció estafar a 37 familias entre 2025 y comienzos de 2026",
-        "pubDate": "2026-11-30T21:55:26+00:00",
         "approxTime": false
       }
     ]
