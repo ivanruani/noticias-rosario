@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:30:56.430853+00:00",
+  "generatedAt": "2026-12-01T01:01:08.617211+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "España: Pedro Sánchez se hizo cargo de la derrota y da un paso al costado",
+        "link": "https://www.lacapital.com.ar/el-mundo/espana-pedro-sanchez-se-hizo-cargo-la-derrota-y-da-un-paso-al-costado-n10295096.html",
+        "image": "https://media.lacapital.com.ar/p/0f11340c2125da63b9821fba86d68681/adjuntos/203/imagenes/103/563/0103563042/2026-11-30-pedro-sanchez-82914368.jpg",
+        "summary": "El presidente del gobierno renunció como líder del PSOE, dijo que no continuará como parlamentario y prometió alejarse de la primera línea de la política",
+        "pubDate": "2026-12-01T00:55:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El automovilista que atropelló y mató a un ciclista había consumido cocaína",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-automovilista-que-atropello-y-mato-un-ciclista-habia-consumido-cocaina-n10295092.html",
         "image": "https://media.lacapital.com.ar/p/e8cefddf6bbcb0b6d93de889bb82ae75/adjuntos/203/imagenes/103/562/0103562982/2026-11-30-choque-ciclista.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/35a331ffecd490c2a6591242ba0b0764/adjuntos/203/imagenes/103/562/0103562683/1200x675/smart/whatsapp-image-2026-11-30-at-170647.jpeg",
         "summary": "En la mañana de este sábado el presidente comuna, Antonio Fiorenza hizo la entrega formal de las unidades habitacionales del Plan Hábitat Timbúes",
         "pubDate": "2026-11-30T20:25:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Fighiera: un motociclista falleció en un siniestro vial al chocar con un camión",
-        "link": "https://www.lacapital.com.ar/la-region/fighiera-un-motociclista-fallecio-un-siniestro-vial-al-chocar-un-camion-n10295046.html",
-        "image": "https://media.lacapital.com.ar/p/9933ce40ecd0098c313546a04f0805c7/adjuntos/203/imagenes/103/562/0103562608/1200x675/smart/siniestro-fighiera-3011-2.jpg",
-        "summary": "La víctima era vecino del pueblo y tenía 74 años. El conductor del camión fue detenido. El fiscal Alejandro Ferlazzo investiga las causas del choque fatal",
-        "pubDate": "2026-11-30T19:53:00+00:00",
         "approxTime": false
       }
     ]
