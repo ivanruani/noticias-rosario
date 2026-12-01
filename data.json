@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:01:05.453262+00:00",
+  "generatedAt": "2026-12-01T16:30:56.022905+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Lali y Miranda! traen BOM a Rosario: cuándo y dónde será el recital",
+        "link": "https://www.lacapital.com.ar/zoom/lali-y-miranda-traen-bom-rosario-cuando-y-donde-sera-el-recital-n10295188.html",
+        "image": "https://media.lacapital.com.ar/p/894cd88b9683b0b039ecc15e350dca4a/adjuntos/203/imagenes/103/564/0103564570/1200x675/smart/image-2026-12-01t124445393.png",
+        "summary": "Tras agotar tres shows en el Movistar Arena, el proyecto pop anunció su gira por Latinoamérica y su llegada a Rosario",
+        "pubDate": "2026-12-01T16:23:32+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Belloso: \"Nos comprometemos a seguir haciendo a Central todos los días un poco más grande\"",
+        "link": "https://www.lacapital.com.ar/ovacion/belloso-nos-comprometemos-seguir-haciendo-central-todos-los-dias-un-poco-mas-grande-n10295197.html",
+        "image": "https://media.lacapital.com.ar/p/899f814daaec067421470d569ade6c02/adjuntos/203/imagenes/103/552/0103552838/gonzalo.jpg",
+        "summary": "El presidente canalla inició su segundo mandato junto a Carolina Cristinziano y remarcó: \"Hemos tenido tan buena gestión que no hemos tenido oposición\"",
+        "pubDate": "2026-12-01T16:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Santa Fe implementa el nuevo sistema para tramitar licencias médicas de empleados públicos",
         "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-implementa-el-nuevo-sistema-tramitar-licencias-medicas-empleados-publicos-n10295171.html",
         "image": "https://media.lacapital.com.ar/p/0d1a76cee5c1528bd27c58af49f2317d/adjuntos/203/imagenes/017/103/0017103533/1200x675/smart/educacion.jpeg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ef8b9b1530c1e8c4907819695c6585e4/adjuntos/203/imagenes/103/563/0103563274/1200x675/smart/vih.png",
         "summary": "Aunque la tasa provincial se ubica por debajo del promedio nacional, preocupa el diagnóstico tardío. Reclaman campañas de detección, mayor acceso a preservativos y una atención más descentralizada",
         "pubDate": "2026-12-01T12:29:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La tormenta recalcula en Rosario: modificaron el alerta meteorológico de este martes",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-tormenta-recalcula-rosario-modificaron-el-alerta-meteorologico-este-martes-n10295118.html",
-        "image": "https://media.lacapital.com.ar/p/15f0f26da948b971d35fa66cd7bf5298/adjuntos/203/imagenes/102/091/0102091280/1200x675/smart/lluvia-5jpg.jpg",
-        "summary": "El pronóstico se actualizó en el arranque de una mañana sofocante, ya que la temperatura no bajó a pesar de la lluvia",
-        "pubDate": "2026-12-01T11:35:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cuáles son los datos clave de Pami que se deben actualizar para no perder beneficios",
-        "link": "https://www.lacapital.com.ar/informacion-general/cuales-son-los-datos-clave-pami-que-se-deben-actualizar-no-perder-beneficios-n10295048.html",
-        "image": "https://media.lacapital.com.ar/p/c39147dee0f1915037d825d2c2cc09a4/adjuntos/203/imagenes/101/933/0101933455/1200x675/smart/pamijpg.jpg",
-        "summary": "Pami impulsa a sus afiliados a revisar su información esencial y actualizarla en caso de que corresponda. El objetivo es reforzar la información, mejorar la comunicación y garantizar el correcto funcionamiento de los beneficios",
-        "pubDate": "2026-12-01T11:06:00+00:00",
         "approxTime": false
       }
     ]
