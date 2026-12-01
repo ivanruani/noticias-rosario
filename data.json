@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-01T14:01:11.044085+00:00",
+  "generatedAt": "2026-12-01T14:30:55.240722+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Acopiadores advierten que sufren \"discriminación impositiva\" en Santa Fe frente a las cooperativas del agro",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/acopiadores-advierten-que-sufren-discriminacion-impositiva-en-santa-fe-frente-a-las-cooperativas-del-agro-20261201-0024.html",
+        "image": "https://www.rosario3.com/__export/1770314110974/sites/rosario3/img/2026/02/05/img_4704-e1508336378393.jpg_1825220678.jpg",
+        "summary": "Luego de que sus propuestas no fueran incluidas en la agenda del Ministerio de Economía provincial, la Sociedad Gremial de Acopiadores de Rosario y el Centro de Acopiadores de Santa Fe enviaron cartas a las principales autoridades del gobierno provincial y la Legislatura con sus…",
+        "pubDate": "2026-12-01T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Convocatoria electoral: la autonomía municipal prende muy de a poco en Santa Fe",
         "link": "https://www.rosario3.com/politica/convocatoria-electoral-la-autonomia-municipal-prende-muy-de-a-poco-en-santa-fe-20261201-0016.html",
         "image": "https://www.rosario3.com/__export/1796129464742/sites/rosario3/img/2025/12/03/javkin_autonomia_escritorio_historico.jpg_982625323.jpg",
         "summary": "Solo tres ciudades –Rosario, San Lorenzo y Pérez– votarán estatuyentes para que el año que vienen redacten las miniconstituciones locales. Pullaro firma el decreto de convocatoria a esos comicios junto con los de gobernador, legisladores, intendentes y concejales. Las Paso serán…",
-        "pubDate": "2026-12-01T12:00:00+00:00",
+        "pubDate": "2026-12-01T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/acusaron-a-exjefe-policial-de-alto-rango-de-recibir-quincenalmente-200-mil-tras-desvio-de-fondos-para-el-combustible-de-moviles-20261201-0021.html",
         "image": "https://www.rosario3.com/__export/1796131737278/sites/rosario3/img/2026/12/01/nicolas_dangelo.jpg_1010838702.jpg",
         "summary": "Nicolás “Martillo” D’Angelo fue imputado este lunes por ser parte de la organización que, entre 2023 y 2025, realizó sobrefacturación o facturación fantasma de patrulleros de la Unidad Regional II, lo que causó perjuicio en las arcas del Estado provincial",
-        "pubDate": "2026-12-01T11:59:00+00:00",
+        "pubDate": "2026-12-01T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/suben-asignaciones-para-policias-en-santa-fe-y-crean-un-plus-para-investigaciones-20261201-0018.html",
         "image": "https://www.rosario3.com/__export/1796130758633/sites/rosario3/img/2026/12/01/policia.jpg_928314581.jpg",
         "summary": "El ministro de Justicia y Seguridad provincial detalló este martes en Rosario la actualización de las compensaciones por tareas de calle, que en el caso de la ciudad asciende a 600 mil pesos. Además, confirmó una retribución fija de 300 mil pesos para el personal de la Policía…",
-        "pubDate": "2026-12-01T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Detuvieron en San Lorenzo a un hombre acusado de rociar con combustible y prender fuego a su pareja",
-        "link": "https://www.rosario3.com/policiales/detuvieron-en-san-lorenzo-a-un-hombre-acusado-de-rociar-con-combustible-y-prender-fuego-a-su-pareja-20261201-0011.html",
-        "image": "https://www.rosario3.com/__export/1796125493493/sites/rosario3/img/2026/12/01/hospital_centenario_fachada_nueva.jpg_205997675.jpg",
-        "summary": "A sólo días del 25N, un hombre de 52 años fue detenido en la vecina ciudad acusado de intentar matar a su pareja, quien ingresó al hospital Centenario de Rosario con quemaduras de primer grado acompañada de su hija",
         "pubDate": "2026-12-01T11:57:00+00:00",
         "approxTime": true
       },
@@ -121,10 +121,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Pablo Aimar habló sobre reemplazar a Scaloni y de las similitudes de Messi con Maradona y Francescoli",
-        "link": "https://www.rosario3.com/deportes/pablo-aimar-hablo-sobre-reemplazar-a-scaloni-y-de-las-similitudes-de-messi-con-maradona-y-francescoli-20261201-0007.html",
-        "image": "https://www.rosario3.com/__export/1796123145417/sites/rosario3/img/2026/12/01/image_-_2026-12-01t080511_909.jpg_928314580.jpg",
-        "summary": "En una charla en Río Cuarto, el ayudante de campo de la selección argentina descartó la posibilidad de asumir como DT si el santafesino da un paso al costado. También habló del liderazgo del excapitán rosarino, la amistad en el fútbol, la formación de los juveniles y el legado…",
+        "title": "Detuvieron en San Lorenzo a un hombre acusado de rociar con combustible y prender fuego a su pareja",
+        "link": "https://www.rosario3.com/policiales/detuvieron-en-san-lorenzo-a-un-hombre-acusado-de-rociar-con-combustible-y-prender-fuego-a-su-pareja-20261201-0011.html",
+        "image": "https://www.rosario3.com/__export/1796125493493/sites/rosario3/img/2026/12/01/hospital_centenario_fachada_nueva.jpg_205997675.jpg",
+        "summary": "A sólo días del 25N, un hombre de 52 años fue detenido en la vecina ciudad acusado de intentar matar a su pareja, quien ingresó al hospital Centenario de Rosario con quemaduras de primer grado acompañada de su hija",
         "pubDate": "2026-12-01T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,60 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Santa Fe actualizó suplementos salariales para agentes de policía y penitenciarios",
+        "link": "https://www.lacapital.com.ar/policiales/santa-fe-actualizo-suplementos-salariales-agentes-policia-y-penitenciarios-n10295163",
+        "image": "https://media.lacapital.com.ar/p/44c6ea1f54fcd51ae1950aeeb354c9ea/adjuntos/203/imagenes/103/564/0103564012/1200x675/smart/cococcioni-y-olivares.png",
+        "summary": "También anunció la creación de un plus por tareas operativas de investigación y un régimen único de servicios adicionales",
+        "pubDate": "2026-12-01T14:21:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Con Karina Milei como principal oradora, la Juventud de LLA cierra el año en Rosario",
+        "link": "https://www.lacapital.com.ar/politica/con-karina-milei-como-principal-oradora-la-juventud-lla-cierra-el-ano-rosario-n10295168",
+        "image": "https://media.lacapital.com.ar/p/54dfea9d9bb104db50cf28c8f8906070/adjuntos/203/imagenes/101/611/0101611663/1200x675/smart/karina-milei-romina-diezjpg.jpg",
+        "summary": "La secretaria General de la Presidencia encabezará este sábado un acto que marcará el fin de los encuentros provinciales de cara a 2027",
+        "pubDate": "2026-12-01T14:16:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Corte Suprema de Santa Fe tomará juramento a dos nuevos integrantes: quiénes son",
+        "link": "https://www.lacapital.com.ar/politica/la-corte-suprema-santa-fe-tomara-juramento-dos-nuevos-integrantes-quienes-son-n10295166",
+        "image": "https://media.lacapital.com.ar/p/53b15d35eae2cebbe80b1e662670c1a7/adjuntos/203/imagenes/103/459/0103459550/1200x675/smart/image.png",
+        "summary": "El proceso de integración se completará este viernes, cuando Aldo Alurralde y Jorgelina Genghini reemplacen oficialmente a Rafael Gutiérrez y Roberto Falistocco",
+        "pubDate": "2026-12-01T14:12:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Fantín Desarrollos: la marca que lidera los loteos en el corredor norte con una financiación modelo",
+        "link": "https://www.lacapital.com.ar/negocios/fantin-desarrollos-la-marca-que-lidera-los-loteos-el-corredor-norte-una-financiacion-modelo-n10294305",
+        "image": "https://media.lacapital.com.ar/p/a1af06bb569afbe812afa138be6757c1/adjuntos/203/imagenes/103/555/0103555572/82885908.jpeg",
+        "summary": "Están comercializando Fincas Ros y lo nuevo de Fincas del Rosedal con una entrega más cien cuotas. Todo en una zona estratégica: Ibarlucea.",
+        "pubDate": "2026-12-01T14:06:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Newell's decide el futuro de varios futbolistas mientras espera la definición de Kudelka",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-decide-el-futuro-varios-futbolistas-mientras-espera-la-definicion-kudelka-n10295162",
+        "image": "https://media.lacapital.com.ar/p/0a85a469692931e46a9ed43a3e7f1dec/adjuntos/203/imagenes/103/143/0103143770/1200x675/smart/image-11.png",
+        "summary": "El plantel leproso está de licencia hasta fines de diciembre, pero la dirigencia empezó a proyectar el camino del equipo para el próximo campeonato",
+        "pubDate": "2026-12-01T14:02:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El FAL ya entró en vigencia: cómo funciona el fondo para financiar indemnizaciones",
+        "link": "https://www.lacapital.com.ar/economia/el-fal-ya-entro-vigencia-como-funciona-el-fondo-financiar-indemnizaciones-n10295159",
+        "image": "https://media.lacapital.com.ar/p/12e34cca0f73e28427dd9571faae2790/adjuntos/203/imagenes/103/563/0103563943/1200x675/smart/fondo-asistencia-laboral.png",
+        "summary": "El nuevo sistema exige aportes del 1% o el 2,5% de la nómina salarial. Las empresas tendrán una reducción equivalente en las contribuciones patronales",
+        "pubDate": "2026-12-01T14:00:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Julieta Prandi habló sobre los rumores de reconciliación entre Emanuel Ortega y Ana Paula Dutil",
@@ -218,60 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1602c1e06c75e2658ac1f6973d3e06aa/adjuntos/203/imagenes/102/349/0102349354/1200x675/smart/estacionamiento-5jpg.jpg",
         "summary": "Como parte del plan de ordenamiento del tránsito, calles del centro y sur de la ciudad dejarán de tener estacionamiento a 45° para pasar a paralelo al cordón",
         "pubDate": "2026-12-01T11:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Clima y agro: diciembre arranca con calor de hasta 36 ºC y nuevos desafíos para el sector",
-        "link": "https://www.lacapital.com.ar/agro/clima-y-agro-diciembre-arranca-calor-36-c-y-nuevos-desafios-el-sector-n10295129",
-        "image": "https://media.lacapital.com.ar/p/dbadb8fd91f25e08ee5d315cc122e97c/adjuntos/203/imagenes/103/563/0103563406/1200x675/smart/lotes-pergamino-soja-emergiendo.jpeg",
-        "summary": "El aumento de las temperaturas, la demanda hídrica de los cultivos estivales, la crecida del Paraná y la influencia de El Niño durante el próximo trimestre condicionan el panorama agroclimático de la región central",
-        "pubDate": "2026-12-01T10:45:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Hallaron en una casa 60 animales en condiciones extremas de maltrato",
-        "link": "https://www.lacapital.com.ar/la-ciudad/hallaron-una-casa-60-animales-condiciones-extremas-maltrato-n10295111",
-        "image": "https://media.lacapital.com.ar/p/5f6abb1e73b719d63dba371d8b8b3505/adjuntos/203/imagenes/103/563/0103563160/1200x675/smart/animales-mal-estado.png",
-        "summary": "La actuación se llevó a cabo tras la denuncia de vecinos, en la zona noroeste. Había gallos, cerdos, pollitos, gallinas y hasta un ring para riñas de gallos",
-        "pubDate": "2026-12-01T10:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los estrenos que llegan en diciembre a Netflix, Amazon, HBO Max, Apple TV y Disney+",
-        "link": "https://www.lacapital.com.ar/zoom/los-estrenos-que-llegan-diciembre-netflix-amazon-hbo-max-apple-tv-y-disney-n10295005",
-        "image": "https://media.lacapital.com.ar/p/d82df4694dd9fc098a7cb1d479454062/adjuntos/203/imagenes/103/562/0103562523/1200x675/smart/image-2026-11-30t150236416.png",
-        "summary": "Este mes habrá de todo en el universo del streaming. Se destacan nuevas temporadas, series internacionales y producciones nacionales",
-        "pubDate": "2026-12-01T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Villa Hortensia entra en obras para ser restaurada integralmente",
-        "link": "https://www.lacapital.com.ar/la-ciudad/villa-hortensia-entra-obras-ser-restaurada-integralmente-n10295000",
-        "image": "https://media.lacapital.com.ar/p/7f4852cf47953c00a8ca13f031528c2f/adjuntos/203/imagenes/100/004/0100004127/1200x675/smart/1641748jpg.jpg",
-        "summary": "La sede del Centro Municipal de Distrito Norte se mudará al Shopping Portal mientras se interviene la histórica casona que se construyó para los Puccio, fundadores de Pueblo Alberdi. Qué trabajos se harán",
-        "pubDate": "2026-12-01T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El sistema de alquiler de bicicletas públicas ya tiene unos 200 mil usuarios registrados",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-sistema-alquiler-bicicletas-publicas-ya-tiene-unos-200-mil-usuarios-registrados-n10295004",
-        "image": "https://media.lacapital.com.ar/p/ac0d1d77ac485473b85827258ba6385f/adjuntos/203/imagenes/102/533/0102533317/1200x675/smart/mi-bici-tu-bici-127-1jpg.jpg",
-        "summary": "Mi bici tu bici celebra este martes con un recorrido nocturno desde el Museo Castagnino hasta el El Aura (Estévez Boero 750). Habrá sorteos y música en vivo",
-        "pubDate": "2026-12-01T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Boom ganadero: la cadena de la carne busca el equilibrio",
-        "link": "https://www.lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649",
-        "image": "https://media.lacapital.com.ar/p/5e3bf4fe16a0dd4e0b6f949eb86d900e/adjuntos/203/imagenes/103/558/0103558163/1200x675/smart/camya-carne.jpg",
-        "summary": "La Cámara Argentina de Matarifes y Abastecedores (Camya) organizó en Rosario la primera edición de “Camya Impulsa”, un encuentro que reunió a autoridades de Santa Fe, referentes de la industria frigorífica, gremiales del campo y analistas ganaderos.",
-        "pubDate": "2026-12-01T09:15:00+00:00",
         "approxTime": false
       }
     ]
