@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:01:10.906393+00:00",
+  "generatedAt": "2026-12-01T22:30:57.608618+00:00",
   "sites": {
     "rosario3": [
       {
@@ -40,11 +40,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "El SMN anticipa un verano más lluvioso y con temperaturas moderadas en el centro del país por el avance de El Niño",
+        "link": "https://www.rosario3.com/informaciongeneral/el-smn-anticipa-un-verano-mas-lluvioso-y-con-temperaturas-moderadas-en-el-centro-del-pais-por-el-avance-de-el-nino-20261201-0065.html",
+        "image": "https://www.rosario3.com/__export/1796158926536/sites/rosario3/img/2025/09/20/ilove_lluvia.jpg_928314580.jpg",
+        "summary": "El Servicio Meteorológico Nacional proyecta para el trimestre diciembre-febrero lluvias por encima de lo normal en todo el Litoral, mientras que en el plano térmico anticipa valores medios inferiores a los habituales en el centro-sur santafesino",
+        "pubDate": "2026-12-01T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Ahora sí, Central y Boca tienen semifinal confirmada en Arroyito, en medio de un tironeo por la fecha y el descanso",
         "link": "https://www.rosario3.com/deportes/ahora-si-central-y-boca-tienen-semifinal-confirmada-en-arroyito-en-medio-de-un-tironeo-por-el-dia-y-el-descanso-20261201-0001.html",
         "image": "https://www.rosario3.com/__export/1796117649176/sites/rosario3/img/2026/12/01/image_-_2026-12-01t063338_299.jpg_928314580.jpg",
         "summary": "El partido finalmente se jugará el domingo a partir de las 22. El Canalla será local en el Gigante por mejor clasificación. También fue oficializado el árbitro. Ese mismo día, pero a las 19, chocarán River e Independiente en el Monumental para definir al primer finalista",
-        "pubDate": "2026-12-01T11:56:00+00:00",
+        "pubDate": "2026-12-01T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/deportes/gonzalo-belloso-asumio-como-presidente-de-central-por-un-nuevo-periodo-nuestro-objetivo-es-entregar-el-club-totalmente-saneado-20261201-0040.html",
         "image": "https://www.rosario3.com/__export/1796142217223/sites/rosario3/img/2026/12/01/belloso_nueva_comision.jpg_982625323.jpg",
         "summary": "Seguirá al frente de la institución durante un nuevo período de cuatro años, sin necesidad de una votación entre distintas listas. 'Sentí que estaba abrumado con muchas cosas personales y que no podía continuar, pero con el correr de los días fui hablando para poder seguir estos…",
-        "pubDate": "2026-12-01T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El futsal de Newell’s será dado de baja en los torneos de AFA y de ahora en más competirá solo en Rosario",
-        "link": "https://www.rosario3.com/deportes/el-futsal-de-newells-sera-dado-de-baja-en-los-torneos-de-afa-y-de-ahora-en-mas-competira-solo-en-rosario-20261201-0050.html",
-        "image": "https://www.rosario3.com/__export/1796147160692/sites/rosario3/img/2026/12/01/utsal-nob.jpg_928314580.jpg",
-        "summary": "El equipo rojinegro no jugará en las competencias nacionales para disputar únicamente el certamen de la Asociación Rosarina de Fútbol. La medida, tomada tras la reciente conquista de la Copa de Plata y en la previa de la Supercopa, provocó la salida inmediata del presidente de…",
         "pubDate": "2026-12-01T11:54:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,33 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El Salvador enjuicia a 563 cabecillas de pandillas por 14.497 delitos",
+        "link": "https://www.lacapital.com.ar/el-mundo/el-salvador-enjuicia-563-cabecillas-pandillas-14497-delitos-n10295278.html",
+        "image": "https://media.lacapital.com.ar/p/1619d585b21cf6c77e9ab32485776ff5/adjuntos/203/imagenes/103/565/0103565333/2026-12-01-juicio-el-salvador.jpg",
+        "summary": "Desde marzo de 2022 apresaron más de 90 mil acusados de pertenecer a pandillas. El presidente Bukele dijo que 8.000 inocentes fueron liberados",
+        "pubDate": "2026-12-01T22:20:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La actividad industrial volvió a caer en octubre y quedó 2,6 % abajo en lo que va del año",
+        "link": "https://www.lacapital.com.ar/economia/la-actividad-industrial-volvio-caer-octubre-y-quedo-26-abajo-lo-que-va-del-ano-n10295209.html",
+        "image": "https://media.lacapital.com.ar/p/b04bbc51f15a71c45ae1305b0b3c19ba/adjuntos/203/imagenes/103/487/0103487707/1200x675/536x350:556x370/industria.jpeg",
+        "summary": "La UIA estimó una baja interanual de 1,9 %. Los indicadores adelantados mostraron retrocesos en bebidas, cemento y acero. Repuntó la refinación de petróleo",
+        "pubDate": "2026-12-01T22:14:50+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Triunfo agónico de Argentino de Rosario para seguir con vida en la Libertadores de fútbol playa",
+        "link": "https://www.lacapital.com.ar/ovacion/triunfo-agonico-argentino-rosario-seguir-vida-la-libertadores-futbol-playa-n10295266.html",
+        "image": "https://media.lacapital.com.ar/p/2b0b273669f7b4fa5807b53bbc83d111/adjuntos/203/imagenes/103/565/0103565306/sala.jpg",
+        "summary": "El salaíto terminó la fase de grupos con una victoria y dos derrotas y pudo clasificar a los cuartos de final de la Copa Libertadores",
+        "pubDate": "2026-12-01T22:06:27+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Pagos de Ansés en diciembre: de cuánto será el aumento",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f81fe26356b9b64948af1981667a700a/adjuntos/203/imagenes/103/563/0103563930/delta-queen.jpg",
         "summary": "Los traslados se suspendieron dos veces desde que arrancó la temporada de traslados en lancha y los paseos hasta el puente Rosario-Victoria",
         "pubDate": "2026-12-01T21:05:14+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Esperan al presidente Milei para el cierre de año de la Juventud de LLA en Rosario",
-        "link": "https://www.lacapital.com.ar/politica/esperan-al-presidente-milei-el-cierre-ano-la-juventud-lla-rosario-n10295168.html",
-        "image": "https://media.lacapital.com.ar/p/6c0ac3d609bb3a4c895495af0c4176cd/adjuntos/203/imagenes/103/475/0103475510/1200x675/smart/image.png",
-        "summary": "Su hermana Karina ya confirmó que estará el sábado en un acto que marcará el fin de los encuentros provinciales, de cara a un 2027 políticamente decisivo",
-        "pubDate": "2026-12-01T21:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Comenzaron los primeros trabajos de mantenimiento de las rutas nacionales 8 y 33 en General López",
-        "link": "https://www.lacapital.com.ar/la-region/comenzaron-los-primeros-trabajos-mantenimiento-las-rutas-nacionales-8-y-33-general-lopez-n10295225.html",
-        "image": "https://media.lacapital.com.ar/p/8ea32db7693b43bcd8c37cfcc12c867b/adjuntos/203/imagenes/103/565/0103565031/1200x675/smart/rutas-nacionales-8-y-33-2.jpeg",
-        "summary": "En un encuentro entre las empresas adjudicatarias, la senadora Di Gregorio y personal de Vialidad se abordaron temas relativos a la situación actual de los corredores",
-        "pubDate": "2026-12-01T17:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Son 350 los nuevos egresados de los cursos de capacitación laboral de Puerto San Martín",
-        "link": "https://www.lacapital.com.ar/la-region/son-350-los-nuevos-egresados-los-cursos-capacitacion-laboral-puerto-san-martin-n10295220.html",
-        "image": "https://media.lacapital.com.ar/p/6591ff83a65cb03fd9ed723419050f35/adjuntos/203/imagenes/103/565/0103565025/1200x675/smart/puerto-capacitaciones-1.jpeg",
-        "summary": "El municipio organizó la velada de promoción de las distintas formaciones laborales que se impulsan desde el Cecla N°137 y del Área de Promoción, Formación y Desarrollo Local",
-        "pubDate": "2026-12-01T17:34:00+00:00",
         "approxTime": false
       }
     ]
