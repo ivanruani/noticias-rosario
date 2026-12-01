@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:01:07.859109+00:00",
+  "generatedAt": "2026-12-01T09:31:06.001599+00:00",
   "sites": {
     "rosario3": [
       {
@@ -40,11 +40,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "El clima en Rosario: sigue el alerta por tormentas y ráfagas pero aseguran que descenderá mucho la temperatura",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-y-rafagas-llega-la-lluvia-a-rosario-y-aseguran-que-descendera-mucho-la-temperatura-20261130-0053.html",
+        "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico Nacional mantiene vigente la advertencia de nivel amarillo en la región. El frente frío empieza a mover el tablero y anticipa un giro térmico en los próximos días",
+        "pubDate": "2026-11-30T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Rosario modifica desde este martes el estacionamiento en distintos sectores de la ciudad",
         "link": "https://www.rosario3.com/informaciongeneral/comienza-a-regir-nueva-disposicion-de-estacionamiento-en-distintas-zonas-de-la-ciudad-20261129-0019.html",
         "image": "https://www.rosario3.com/__export/1795970861913/sites/rosario3/img/2026/11/29/estacionamiento.jpg_1825222445.jpg",
         "summary": "Desde el 1° de diciembre, en distintos sectores del centro y sur, los autos que se estacionaban a 45° pasarán a ser acomodados de forma paralela al cordón",
-        "pubDate": "2026-11-29T11:56:00+00:00",
+        "pubDate": "2026-11-29T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/operario-sufrio-quemaduras-tras-romperse-un-cable-de-media-tension-en-alem-y-garibaldi-20261130-0061.html",
         "image": "https://www.rosario3.com/__export/1796074064095/sites/rosario3/img/2026/11/30/operario.jpg_982625323.jpg",
         "summary": "El episodio se produjo este lunes por la tarde, mientras tres operarios excavaban en el marco de obras vinculadas a la renovación de cloacas en ese sector del sur rosarino. El trabajador herido fue trasladado a un sanatorio céntrico, en donde quedó internado fuera de peligro",
-        "pubDate": "2026-11-30T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Alerta por tormentas y ráfagas: llega la lluvia a Rosario y aseguran que descenderá mucho la temperatura",
-        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-y-rafagas-llega-la-lluvia-a-rosario-y-aseguran-que-descendera-mucho-la-temperatura-20261130-0053.html",
-        "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico Nacional difundió una advertencia nivel amarilla para este martes 1° de diciembre. En Rosario, se esperan lluvias y tormentas aisladas durante la madrugada y la mañana, algunas localmente fuertes, con ráfagas que podrían superar los 60 kilómetros por…",
         "pubDate": "2026-11-30T11:54:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,78 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Boom ganadero: la cadena de la carne busca el equilibrio",
+        "link": "https://www.lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html",
+        "image": "https://media.lacapital.com.ar/p/5e3bf4fe16a0dd4e0b6f949eb86d900e/adjuntos/203/imagenes/103/558/0103558163/1200x675/smart/camya-carne.jpg",
+        "summary": "La Cámara Argentina de Matarifes y Abastecedores (Camya) organizó en Rosario la primera edición de “Camya Impulsa”, un encuentro que reunió a autoridades de Santa Fe, referentes de la industria frigorífica, gremiales del campo y analistas ganaderos.",
+        "pubDate": "2026-12-01T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Central, la ilusión que sigue, el ojo sobre los que están tocados y el duro rival condicionado",
+        "link": "https://www.lacapital.com.ar/ovacion/central-la-ilusion-que-sigue-el-ojo-los-que-estan-tocados-y-el-duro-rival-condicionado-n10294893.html",
+        "image": "https://media.lacapital.com.ar/p/a1578aaea9e0da402ec45f46c484ea9b/adjuntos/203/imagenes/103/562/0103562881/1200x675/smart/image.jpg",
+        "summary": "Las semis del Clausura invitan a no levantarse del asiento y en Central estarán pendiente de recuperar lesionados y de cómo sacar provecho de un Boca exhausto",
+        "pubDate": "2026-12-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El PRO se reunió con miras a 2027",
+        "link": "https://www.lacapital.com.ar/politica/el-pro-se-reunio-miras-2027-n10295047.html",
+        "image": "https://media.lacapital.com.ar/p/2adc33a721015e0b990fb6e43fc49830/adjuntos/203/imagenes/103/537/0103537291/1200x675/smart/mauricio-macri-pro-paso.jpg",
+        "summary": "Se planteó en la agrupación que responde a Mauricio Macri la necesidad de acuerdos y construcción de una estrategia nacional",
+        "pubDate": "2026-12-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Causa AFA: Rafecas pidió tasar la nueva quinta en Pilar atribuida a Toviggino",
+        "link": "https://www.lacapital.com.ar/politica/causa-afa-rafecas-pidio-tasar-la-nueva-quinta-pilar-atribuida-toviggino-n10295044.html",
+        "image": "https://media.lacapital.com.ar/p/0bc4fd925680fb8c804bf20b70a5572f/adjuntos/203/imagenes/102/822/0102822232/1200x675/smart/image-27.jpg",
+        "summary": "La medida fue encomendada a peritos de la Corte Suprema de Justicia de la Nación",
+        "pubDate": "2026-12-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "En Santa Fe se registran más de un concurso y siete quiebras por día",
+        "link": "https://www.lacapital.com.ar/economia/en-santa-fe-se-registran-mas-un-concurso-y-siete-quiebras-dia-n10295059.html",
+        "image": "https://media.lacapital.com.ar/p/35b636ce5a6c8f66901444f96560e3d9/adjuntos/203/imagenes/101/567/0101567707/1200x675/304x159:324x179/pymesjpg.jpg",
+        "summary": "En solo diez meses, ambas cifras superan las de todo el año 2025. Si se compara con 2023 los concursos casi se triplicaron y las causas de quiebras pasaron de 817 a 2.199",
+        "pubDate": "2026-12-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Lanzan acampe por tiempo indeterminado frente al Congreso",
+        "link": "https://www.lacapital.com.ar/politica/lanzan-acampe-tiempo-indeterminado-frente-al-congreso-n10295070.html",
+        "image": "https://media.lacapital.com.ar/p/5c3e012b6d444c33a3b9a13d2d34bf07/adjuntos/203/imagenes/029/807/0029807148/1200x675/smart/luis-delia-g20201217-1102451jpg.jpg",
+        "summary": "Organizaciones sociales encabezadas iniciaron una protesta frente al Congreso de la Nación con la intención de instalar un acampe por tiempo indeterminado sobre la vereda.",
+        "pubDate": "2026-12-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Los refuerzos de Kudelka que le rindieron a Newell's y el podio rojinegro del Clausura",
+        "link": "https://www.lacapital.com.ar/ovacion/los-refuerzos-kudelka-que-le-rindieron-newells-y-el-podio-rojinegro-del-clausura-n10295077.html",
+        "image": "https://media.lacapital.com.ar/p/57e4b772f394b2bc2473d133d9cd14d6/adjuntos/203/imagenes/103/562/0103562810/1200x675/smart/image-69.png",
+        "summary": "Walter Mazzantti, quien llegó por pedido del DT y a quien se intentará retener, fue el jugador de mayor incidencia del Clausura según los puntajes de Ovación",
+        "pubDate": "2026-12-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La actividad económica santafesina hilvanó tres meses en rojo",
+        "link": "https://www.lacapital.com.ar/economia/la-actividad-economica-santafesina-hilvano-tres-meses-rojo-n10295029.html",
+        "image": "https://media.lacapital.com.ar/p/eabd2f6238008848ed70133a96c16cee/adjuntos/203/imagenes/100/780/0100780297/1200x675/smart/pymes-bus-colectivo-industriajpg.jpg",
+        "summary": "La actividad cayó 3,1% en septiembre frente al mismo mes de 2025 y acumuló una baja del 1,4% en nueve meses. La industria manufacturera explicó la mayor parte del retroceso",
+        "pubDate": "2026-12-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La Corte Suprema advirtió sobre las amenazas contra jueces y fiscales: \"No abandonar contra el crimen organizado\"",
         "link": "https://www.lacapital.com.ar/politica/la-corte-suprema-advirtio-las-amenazas-contra-jueces-y-fiscales-no-abandonar-contra-el-crimen-organizado-n10295050.html",
         "image": "https://media.lacapital.com.ar/p/3dc9bd5e27206c04adc49eb44446f8da/adjuntos/203/imagenes/100/645/0100645099/1200x675/smart/corte-suprema-2jpg.jpg",
@@ -200,78 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/e7774aafe5ad4a220623a1d703c6bea2/adjuntos/203/imagenes/103/562/0103562994/1200x675/smart/image-2026-11-30t211131560.png",
         "summary": "Las rosarinas cayeron en penales ante la liga Santafesina. El plantel dirigido por Mauro Palacios realizó un gran certamen. Silvina Giammaría destacó el nivel del fútbol femenino",
         "pubDate": "2026-12-01T01:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Asociación Rosarina de Fútbol: el jueves se disputarán los cuartos del torneo Ivancich",
-        "link": "https://www.lacapital.com.ar/ovacion/asociacion-rosarina-futbol-el-jueves-se-disputaran-los-cuartos-del-torneo-ivancich-n10295097.html",
-        "image": "https://media.lacapital.com.ar/p/492427a311720b400c82a58c0140f162/adjuntos/203/imagenes/103/562/0103562996/1200x675/smart/image-2026-11-30t212849084.png",
-        "summary": "Los cuatro encuentros comenzarán a las 19.30, en caso de empate se define con tiros penales. Las semifinales se jugarán el martes feriado, a las 10, en canchas neutrales",
-        "pubDate": "2026-12-01T01:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Lo invitaron a un asado en Ybarlucea y lo acribillaron: piden perpetua para tres acusados",
-        "link": "https://www.lacapital.com.ar/lo-invitaron-un-asado-ybarlucea-y-lo-acribillaron-piden-perpetua-tres-acusados-n10295094.html",
-        "image": "https://media.lacapital.com.ar/p/893369fe3ed6c0eace923cc5de3dedca/adjuntos/203/imagenes/101/482/0101482799/1200x675/smart/imagejpg.jpg",
-        "summary": "Emanuel \"Camote\" Velázquez fue asesinado en una emboscada mafiosa tras el asesinato de su abuela en barrio Ludueña a fines de 2023. Los acusados irán a juicio como coautores de un crimen planificado y alevoso",
-        "pubDate": "2026-12-01T00:58:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "España: Pedro Sánchez se hizo cargo de la derrota y da un paso al costado",
-        "link": "https://www.lacapital.com.ar/el-mundo/espana-pedro-sanchez-se-hizo-cargo-la-derrota-y-da-un-paso-al-costado-n10295096.html",
-        "image": "https://media.lacapital.com.ar/p/0f11340c2125da63b9821fba86d68681/adjuntos/203/imagenes/103/563/0103563042/2026-11-30-pedro-sanchez-82914368.jpg",
-        "summary": "El presidente del gobierno renunció como líder del PSOE, dijo que no continuará como parlamentario y prometió alejarse de la primera línea de la política",
-        "pubDate": "2026-12-01T00:55:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El automovilista que atropelló y mató a un ciclista había consumido cocaína",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-automovilista-que-atropello-y-mato-un-ciclista-habia-consumido-cocaina-n10295092.html",
-        "image": "https://media.lacapital.com.ar/p/e8cefddf6bbcb0b6d93de889bb82ae75/adjuntos/203/imagenes/103/562/0103562982/2026-11-30-choque-ciclista.jpg",
-        "summary": "Fue imputado por homicidio culposo agravado por darse a la fuga sin socorrer a la víctima y conducir bajo los efectos de estupefacientes",
-        "pubDate": "2026-11-30T23:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Netflix dejará de funcionar en distintos televisores desde diciembre: qué dispositivos se verán afectados",
-        "link": "https://www.lacapital.com.ar/zoom/netflix-dejara-funcionar-distintos-televisores-diciembre-que-dispositivos-se-veran-afectados-n10295040.html",
-        "image": "https://media.lacapital.com.ar/p/6c989f2f272dc2c63d6246daf28d7387/adjuntos/203/imagenes/103/061/0103061581/1200x675/smart/image-2026-03-30t102828169.png",
-        "summary": "La plataforma exigirá nuevos requisitos técnicos y varios dispositivos antiguos perderán acceso al servicio. Existe una alternativa para seguir reproduciendo el contenido de Netflix en los televisores antiguos",
-        "pubDate": "2026-11-30T23:09:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El insólito registro de los cuartos de final del Clausura, con Central como protagonista",
-        "link": "https://www.lacapital.com.ar/ovacion/el-insolito-registro-los-cuartos-final-del-clausura-central-como-protagonista-n10295015.html",
-        "image": "https://media.lacapital.com.ar/p/68ef889fcf0ddb39baddfe681cd5b013/adjuntos/203/imagenes/103/561/0103561499/image-19.jpg",
-        "summary": "Dos de los cuatro cruces de esta instancia llevaron la definición a los penales, donde los arqueros y los remates desviados se impusieron desde los doce pasos",
-        "pubDate": "2026-11-30T23:02:24+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El dólar mayorista cerró noviembre en $1.610 y anotó su mayor suba mensual desde junio",
-        "link": "https://www.lacapital.com.ar/economia/el-dolar-mayorista-cerro-noviembre-1610-y-anoto-su-mayor-suba-mensual-junio-n10295085.html",
-        "image": "https://media.lacapital.com.ar/p/62c3326b07b5aadbf263d619ed4b6023/adjuntos/203/imagenes/102/136/0102136251/1200x675/1590x703:1610x723/dolarpng.png",
-        "summary": "El tipo de cambio oficial avanzó 5 % en el mes. Los dólares financieros bajaron en medio de señales de una posible intervención oficial",
-        "pubDate": "2026-11-30T22:51:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El trigo argentino multiplica sus compromisos de exportación: ya declaró 3,8 millones de toneladas para noviembre",
-        "link": "https://www.lacapital.com.ar/agro/el-trigo-argentino-multiplica-sus-compromisos-exportacion-ya-declaro-38-millones-toneladas-noviembre-n10295088.html",
-        "image": "https://media.lacapital.com.ar/p/477bb73c4b4845cbea3d03b8ed244b6f/adjuntos/203/imagenes/007/309/0007309165/1200x675/smart/revancha-la-ultima-cosecha-trigo-fue-muy-baja-ahora-se-recuperaria.jpg",
-        "summary": "Las declaraciones de ventas al exterior casi cuadruplican las del mismo mes del año pasado, cuando no llegaban al millón de toneladas. La cosecha avanzó al 24,9% del área y Brasil proyecta importar hasta 10 millones de toneladas",
-        "pubDate": "2026-11-30T22:25:00+00:00",
         "approxTime": false
       }
     ]
