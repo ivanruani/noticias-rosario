@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:01:13.825203+00:00",
+  "generatedAt": "2026-12-01T13:30:53.286762+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,20 +13,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "VIH y sífilis en Rosario:  \"El preservativo ya casi no se conoce\"",
-        "link": "https://www.rosario3.com/informaciongeneral/vih-y-sifilis-en-rosario--el-preservativo-ya-casi-no-se-conoce-20261201-0008.html",
-        "image": "https://www.rosario3.com/__export/1796123577672/sites/rosario3/img/2026/12/01/sida.jpg_928314581.jpg",
-        "summary": "En el Día Mundial de la Lucha contra el Sida, el médico infectólogo Sergio Lupo, analizó el panorama sanitario actual y alertó sobre la pérdida de conductas preventivas. Señaló que en el territorio nacional se registran más de 6 mil contagios anuales de retrovirus y remarcó la…",
+        "title": "Suben asignaciones para policías en Santa Fe y crean un plus para investigaciones",
+        "link": "https://www.rosario3.com/informaciongeneral/suben-asignaciones-para-policias-en-santa-fe-y-crean-un-plus-para-investigaciones-20261201-0018.html",
+        "image": "https://www.rosario3.com/__export/1796130758633/sites/rosario3/img/2026/12/01/policia.jpg_928314581.jpg",
+        "summary": "El ministro de Justicia y Seguridad provincial detalló este martes en Rosario la actualización de las compensaciones por tareas de calle, que en el caso de la ciudad asciende a 600 mil pesos. Además, confirmó una retribución fija de 300 mil pesos para el personal de la Policía…",
         "pubDate": "2026-12-01T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "En vigencia desde este martes, el impacto del FAL en los despidos laborales",
-        "link": "https://www.rosario3.com/informaciongeneral/en-vigencia-desde-este-martes-el-impacto-del-fal-en-los-despidos-laborales-20261201-0014.html",
-        "image": "https://www.rosario3.com/__export/1796126706219/sites/rosario3/img/2026/12/01/fal.jpg_928314581.jpg",
-        "summary": "Tras los 6 meses de postergación, el Fondo de Asistencia Laboral instrumentado en la Reforma Laboral libertaria permitirá a las empresas acumular reservas para pagar indemnizaciones",
-        "pubDate": "2026-12-01T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -35,6 +26,15 @@
         "link": "https://www.rosario3.com/policiales/detuvieron-en-san-lorenzo-a-un-hombre-acusado-de-rociar-con-combustible-y-prender-fuego-a-su-pareja-20261201-0011.html",
         "image": "https://www.rosario3.com/__export/1796125493493/sites/rosario3/img/2026/12/01/hospital_centenario_fachada_nueva.jpg_205997675.jpg",
         "summary": "A sólo días del 25N, un hombre de 52 años fue detenido en la vecina ciudad acusado de intentar matar a su pareja, quien ingresó al hospital Centenario de Rosario con quemaduras de primer grado acompañada de su hija",
+        "pubDate": "2026-12-01T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "VIH y sífilis en Rosario:  \"El preservativo ya casi no se conoce\"",
+        "link": "https://www.rosario3.com/informaciongeneral/vih-y-sifilis-en-rosario--el-preservativo-ya-casi-no-se-conoce-20261201-0008.html",
+        "image": "https://www.rosario3.com/__export/1796123577672/sites/rosario3/img/2026/12/01/sida.jpg_928314581.jpg",
+        "summary": "En el Día Mundial de la Lucha contra el Sida, el médico infectólogo Sergio Lupo, analizó el panorama sanitario actual y alertó sobre la pérdida de conductas preventivas. Señaló que en el territorio nacional se registran más de 6 mil contagios anuales de retrovirus y remarcó la…",
         "pubDate": "2026-12-01T11:57:00+00:00",
         "approxTime": true
       },
@@ -58,11 +58,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "La Municipalidad realizará testeos esta tarde en plaza San Martín por el Día Mundial de Lucha contra el Sida",
-        "link": "https://www.rosario3.com/informaciongeneral/la-municipalidad-realizara-testeos-por-el-dia-mundial-de-respuesta-integral-al-vih-sida-20261130-0064.html",
-        "image": "https://www.rosario3.com/__export/1796078940135/sites/rosario3/img/2026/11/30/testeos.jpg_1825222467.jpg",
-        "summary": "La jornada comenzará a las 17 en Santa Fe y Dorrego. 'Acabar con el sida empieza por el acceso” es el lema de este año",
-        "pubDate": "2026-11-30T11:54:00+00:00",
+        "title": "En vigencia desde este martes, el impacto del FAL en los despidos laborales",
+        "link": "https://www.rosario3.com/informaciongeneral/en-vigencia-desde-este-martes-el-impacto-del-fal-en-los-despidos-laborales-20261201-0014.html",
+        "image": "https://www.rosario3.com/__export/1796126706219/sites/rosario3/img/2026/12/01/fal.jpg_928314581.jpg",
+        "summary": "Tras los 6 meses de postergación, el Fondo de Asistencia Laboral instrumentado en la Reforma Laboral libertaria permitirá a las empresas acumular reservas para pagar indemnizaciones",
+        "pubDate": "2026-12-01T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -76,11 +76,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Desde este martes, cambia el estacionamiento en distintos sectores Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/comienza-a-regir-nueva-disposicion-de-estacionamiento-en-distintas-zonas-de-la-ciudad-20261129-0019.html",
-        "image": "https://www.rosario3.com/__export/1795970861913/sites/rosario3/img/2026/11/29/estacionamiento.jpg_1825222445.jpg",
-        "summary": "Desde el 1° de diciembre, en distintos sectores del centro y sur, los autos que se estacionaban a 45° pasarán a ser acomodados de forma paralela al cordón",
-        "pubDate": "2026-11-29T11:52:00+00:00",
+        "title": "Tres adolescentes bajo investigación por el robo e incendio de una escuela en Calchaquí",
+        "link": "https://www.rosario3.com/informaciongeneral/tres-adolescentes-bajo-investigacion-por-el-robo-e-incendio-de-una-escuela-en-calchaqui-20261201-0019.html",
+        "image": "https://www.rosario3.com/__export/1796131223337/sites/rosario3/img/2026/12/01/incendio_escuela_calchaqui.png_928314580.png",
+        "summary": "El fuego se desató durante la madrugada del sábado, después de un robo. Un joven de 15 años fue detenido y otro de 13 será alcanzado por una atribución delictiva, aunque es no punible. Dos aulas sufrieron destrucción total y otros salones quedaron afectados",
+        "pubDate": "2026-12-01T11:52:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Más de 20 detenidos en España por la explotación sexual de mujeres sudamericanas",
+        "link": "https://www.rosario3.com/informaciongeneral/mas-de-20-detenidos-en-espana-por-la-explotacion-sexual-de-mujeres-sudamericanas-20261201-0017.html",
+        "image": "https://www.rosario3.com/__export/1796131113515/sites/rosario3/img/2026/12/01/policia_nacional_espaxa.jpg_928314581.jpg",
+        "summary": "La Policía española arrestó a 23 personas acusadas de formar una organización criminal que explotaba sexualmente a mujeres en locales de Madrid, Barcelona y Tenerife. Les ofrecían trabajo de mozas, pero cuando llegaban a España eran obligadas a ejercer la prostitución para…",
+        "pubDate": "2026-12-01T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -89,25 +98,16 @@
         "link": "https://www.rosario3.com/deportes/pablo-aimar-hablo-sobre-reemplazar-a-scaloni-y-de-las-similitudes-de-messi-con-maradona-y-francescoli-20261201-0007.html",
         "image": "https://www.rosario3.com/__export/1796123145417/sites/rosario3/img/2026/12/01/image_-_2026-12-01t080511_909.jpg_928314580.jpg",
         "summary": "En una charla en Río Cuarto, el ayudante de campo de la selección argentina descartó la posibilidad de asumir como DT si el santafesino da un paso al costado. También habló del liderazgo del excapitán rosarino, la amistad en el fútbol, la formación de los juveniles y el legado…",
-        "pubDate": "2026-12-01T11:51:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Polémica en Chile: detuvieron a 14 atletas franceses por entrar al Gigante de Tarapacá, un área protegida del desierto de Atacama",
-        "link": "https://www.rosario3.com/informaciongeneral/polemica-en-chile-detuvieron-a-14-atletas-franceses-por-entrar-al-gigante-de-tarapaca-un-area-protegida-del-desierto-de-atacama-20261201-0003.html",
-        "image": "https://www.rosario3.com/__export/1796119360419/sites/rosario3/img/2026/12/01/image_-_2026-12-01t070214_421.jpg_928314581.jpg",
-        "summary": "Los deportistas fueron acusados de ingresar ilegalmente al sitio arqueológico del desierto chileno, donde se encuentra uno de los monumentos arqueológicos prehispánicos más grandes del mundo",
         "pubDate": "2026-12-01T11:50:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Luis Miguel volverá a la Argentina: qué se sabe del Tour 2027",
-        "link": "https://www.rosario3.com/ocio/luis-miguel-volvera-a-la-argentina-que-se-sabe-del-tour-2027-20261201-0006.html",
-        "image": "https://www.rosario3.com/__export/1790087069990/sites/rosario3/img/2026/09/22/luis-miguel-jpg-2130333298_-1-.jpg_1221028662.jpg",
-        "summary": "El Sol de México renovó su vínculo con la productora que lo trajo al país en el último tiempo, confirmando así las nuevas presentaciones en América Latina, Estados Unidos y Europa. Los detalles",
-        "pubDate": "2026-12-01T11:49:00+00:00",
+        "title": "La Municipalidad realizará testeos esta tarde en plaza San Martín por el Día Mundial de Lucha contra el Sida",
+        "link": "https://www.rosario3.com/informaciongeneral/la-municipalidad-realizara-testeos-por-el-dia-mundial-de-respuesta-integral-al-vih-sida-20261130-0064.html",
+        "image": "https://www.rosario3.com/__export/1796078940135/sites/rosario3/img/2026/11/30/testeos.jpg_1825222467.jpg",
+        "summary": "La jornada comenzará a las 17 en Santa Fe y Dorrego. 'Acabar con el sida empieza por el acceso” es el lema de este año",
+        "pubDate": "2026-11-30T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -121,19 +121,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Súper Rugby Américas 2027: Capibaras XV abrirá el torneo en Rosario ante Peñarol, se baja Cobras y habrá nuevo formato con cuartos de final",
-        "link": "https://www.rosario3.com/deportes/super-rugby-americas-2027-capibaras-xv-abrira-el-torneo-en-rosario-ante-penarol-se-baja-cobras-y-habra-nuevo-formato-con-cuartos-de-final-20261130-0070.html",
-        "image": "https://www.rosario3.com/__export/1796085899335/sites/rosario3/img/2026/11/30/capi.jpg_1010838702.jpg",
-        "summary": "Lunes de grandes anuncios para el rugby continental y la Región Litoral. La franquicia con base en Rosario inaugurará la temporada el viernes 19 de febrero en el Hipódromo ante el tricampeón uruguayo. Además, Brasil Rugby pidió no participar en 2027, el certamen se jugará con…",
-        "pubDate": "2026-11-30T11:47:00+00:00",
+        "title": "Desde este martes, cambia el estacionamiento en distintos sectores Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/comienza-a-regir-nueva-disposicion-de-estacionamiento-en-distintas-zonas-de-la-ciudad-20261129-0019.html",
+        "image": "https://www.rosario3.com/__export/1795970861913/sites/rosario3/img/2026/11/29/estacionamiento.jpg_1825222445.jpg",
+        "summary": "Desde el 1° de diciembre, en distintos sectores del centro y sur, los autos que se estacionaban a 45° pasarán a ser acomodados de forma paralela al cordón",
+        "pubDate": "2026-11-29T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Charla y ballroom en conmemoración del Día Internacional de la Respuesta al VIH/SIDA",
-        "link": "https://www.rosario3.com/ocio/charla-y-ballroom-en-conmemoracion-del-dia-internacional-de-la-respuesta-al-vihsida-20261201-0015.html",
-        "image": "https://www.rosario3.com/__export/1796126521488/sites/rosario3/img/2026/12/01/petite_conversa.jpg_54252853.jpg",
-        "summary": "El encuentro es este martes, 1º de diciembre, a las 19, en el marco del ciclo Petite conversa de Plataforma Lavardén (Mendoza y Sarmiento). Gratis, con retiro previo de entradas en la boletería",
+        "title": "Spotify Wrapped 2026: cuándo sale el resumen anual de música y cómo verlo en la aplicación",
+        "link": "https://www.rosario3.com/tecnologia/spotify-wrapped-2026-cuando-sale-el-resumen-anual-de-musica-y-como-verlo-en-la-aplicacion-20261201-0020.html",
+        "image": "https://www.rosario3.com/__export/1766441454899/sites/rosario3/img/2025/12/22/spotify.jpg_982625323.jpg",
+        "summary": "Aunque la plataforma todavía no confirmó el día exacto de estreno, el historial de los últimos cinco años apunta a este miércoles 2 de diciembre como la fecha más probable. La compañía ya publicó un adelanto oficial en sus redes sociales para anticipar la llegada de las…",
         "pubDate": "2026-12-01T11:46:00+00:00",
         "approxTime": true
       }
@@ -141,8 +141,26 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Reconocido rapero vino a Rosario para grabar un video y todo terminó con 14 detenidos",
+        "link": "https://www.lacapital.com.ar/policiales/reconocido-rapero-vino-rosario-grabar-un-video-y-todo-termino-14-detenidos-n10295151.html",
+        "image": "https://media.lacapital.com.ar/p/6d9c97c1bbc039d2abdf6fc273e88d05/adjuntos/203/imagenes/103/563/0103563954/yamir.jpg",
+        "summary": "Yamir Antiman grababa en la zona oeste y una denuncia por robo de celular derivó en la intervención de la policía",
+        "pubDate": "2026-12-01T13:26:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "A 13 años de la muerte del padre Tomás Santidrián, el cura que dejó una huella en Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/a-13-anos-la-muerte-del-padre-tomas-santidrian-el-cura-que-dejo-una-huella-rosario-n10295149.html",
+        "image": "https://media.lacapital.com.ar/p/7bf82527f1945e548099553e7f6a10d2/adjuntos/203/imagenes/103/563/0103563942/1200x675/smart/tomas-santidrian.png",
+        "summary": "Fundó Hoprome y dedicó su vida a acompañar a chicos sin hogar y personas en situación de calle. Su obra continúa ligada a la ciudad",
+        "pubDate": "2026-12-01T13:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "VIH en Santa Fe: nuevos diagnósticos y preocupación por la falta de prevención",
-        "link": "https://www.lacapital.com.ar/la-ciudad/vih-santa-fe-nuevos-diagnosticos-y-preocupacion-la-falta-prevencion-n10295131",
+        "link": "https://www.lacapital.com.ar/la-ciudad/vih-santa-fe-nuevos-diagnosticos-y-preocupacion-la-falta-prevencion-n10295131.html",
         "image": "https://media.lacapital.com.ar/p/ef8b9b1530c1e8c4907819695c6585e4/adjuntos/203/imagenes/103/563/0103563274/1200x675/smart/vih.png",
         "summary": "Aunque la tasa provincial se ubica por debajo del promedio nacional, preocupa el diagnóstico tardío. Reclaman campañas de detección, mayor acceso a preservativos y una atención más descentralizada",
         "pubDate": "2026-12-01T12:29:00+00:00",
@@ -151,7 +169,7 @@
       {
         "source": "La Capital",
         "title": "La tormenta recalcula en Rosario: modificaron el alerta meteorológico de este martes",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-tormenta-recalcula-rosario-modificaron-el-alerta-meteorologico-este-martes-n10295118",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-tormenta-recalcula-rosario-modificaron-el-alerta-meteorologico-este-martes-n10295118.html",
         "image": "https://media.lacapital.com.ar/p/15f0f26da948b971d35fa66cd7bf5298/adjuntos/203/imagenes/102/091/0102091280/1200x675/smart/lluvia-5jpg.jpg",
         "summary": "El pronóstico se actualizó en el arranque de una mañana sofocante, ya que la temperatura no bajó a pesar de la lluvia",
         "pubDate": "2026-12-01T11:35:00+00:00",
@@ -160,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "Cuáles son los datos clave de Pami que se deben actualizar para no perder beneficios",
-        "link": "https://www.lacapital.com.ar/informacion-general/cuales-son-los-datos-clave-pami-que-se-deben-actualizar-no-perder-beneficios-n10295048",
+        "link": "https://www.lacapital.com.ar/informacion-general/cuales-son-los-datos-clave-pami-que-se-deben-actualizar-no-perder-beneficios-n10295048.html",
         "image": "https://media.lacapital.com.ar/p/c39147dee0f1915037d825d2c2cc09a4/adjuntos/203/imagenes/101/933/0101933455/1200x675/smart/pamijpg.jpg",
         "summary": "Pami impulsa a sus afiliados a revisar su información esencial y actualizarla en caso de que corresponda. El objetivo es reforzar la información, mejorar la comunicación y garantizar el correcto funcionamiento de los beneficios",
         "pubDate": "2026-12-01T11:06:00+00:00",
@@ -169,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "Violencia de género en San Lorenzo: lo detuvieron porque prendió fuego a su pareja",
-        "link": "https://www.lacapital.com.ar/policiales/violencia-genero-san-lorenzo-lo-detuvieron-porque-prendio-fuego-su-pareja-n10295114",
+        "link": "https://www.lacapital.com.ar/policiales/violencia-genero-san-lorenzo-lo-detuvieron-porque-prendio-fuego-su-pareja-n10295114.html",
         "image": "https://media.lacapital.com.ar/p/cd307a8408496960b7d8f6297a32bc64/adjuntos/203/imagenes/102/280/0102280091/1200x675/smart/hospital-centenariojpg.jpg",
         "summary": "La víctima, una mujer de 40 años, fue derivada a Rosario luego de la denuncia de la agresión. El hombre quedó bajo arresto por orden judicial",
         "pubDate": "2026-12-01T11:05:00+00:00",
@@ -178,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Desde hoy cambian las reglas de estacionamiento en 12 calles de Rosario: cuáles son",
-        "link": "https://www.lacapital.com.ar/la-ciudad/desde-hoy-cambian-las-reglas-estacionamiento-12-calles-rosario-cuales-son-n10295119",
+        "link": "https://www.lacapital.com.ar/la-ciudad/desde-hoy-cambian-las-reglas-estacionamiento-12-calles-rosario-cuales-son-n10295119.html",
         "image": "https://media.lacapital.com.ar/p/1602c1e06c75e2658ac1f6973d3e06aa/adjuntos/203/imagenes/102/349/0102349354/1200x675/smart/estacionamiento-5jpg.jpg",
         "summary": "Como parte del plan de ordenamiento del tránsito, calles del centro y sur de la ciudad dejarán de tener estacionamiento a 45° para pasar a paralelo al cordón",
         "pubDate": "2026-12-01T11:03:00+00:00",
@@ -187,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Clima y agro: diciembre arranca con calor de hasta 36 ºC y nuevos desafíos para el sector",
-        "link": "https://www.lacapital.com.ar/agro/clima-y-agro-diciembre-arranca-calor-36-c-y-nuevos-desafios-el-sector-n10295129",
+        "link": "https://www.lacapital.com.ar/agro/clima-y-agro-diciembre-arranca-calor-36-c-y-nuevos-desafios-el-sector-n10295129.html",
         "image": "https://media.lacapital.com.ar/p/dbadb8fd91f25e08ee5d315cc122e97c/adjuntos/203/imagenes/103/563/0103563406/1200x675/smart/lotes-pergamino-soja-emergiendo.jpeg",
         "summary": "El aumento de las temperaturas, la demanda hídrica de los cultivos estivales, la crecida del Paraná y la influencia de El Niño durante el próximo trimestre condicionan el panorama agroclimático de la región central",
         "pubDate": "2026-12-01T10:45:00+00:00",
@@ -196,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "Hallaron en una casa 60 animales en condiciones extremas de maltrato",
-        "link": "https://www.lacapital.com.ar/la-ciudad/hallaron-una-casa-60-animales-condiciones-extremas-maltrato-n10295111",
+        "link": "https://www.lacapital.com.ar/la-ciudad/hallaron-una-casa-60-animales-condiciones-extremas-maltrato-n10295111.html",
         "image": "https://media.lacapital.com.ar/p/5f6abb1e73b719d63dba371d8b8b3505/adjuntos/203/imagenes/103/563/0103563160/1200x675/smart/animales-mal-estado.png",
         "summary": "La actuación se llevó a cabo tras la denuncia de vecinos, en la zona noroeste. Había gallos, cerdos, pollitos, gallinas y hasta un ring para riñas de gallos",
         "pubDate": "2026-12-01T10:03:00+00:00",
@@ -205,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Los estrenos que llegan en diciembre a Netflix, Amazon, HBO Max, Apple TV y Disney+",
-        "link": "https://www.lacapital.com.ar/zoom/los-estrenos-que-llegan-diciembre-netflix-amazon-hbo-max-apple-tv-y-disney-n10295005",
+        "link": "https://www.lacapital.com.ar/zoom/los-estrenos-que-llegan-diciembre-netflix-amazon-hbo-max-apple-tv-y-disney-n10295005.html",
         "image": "https://media.lacapital.com.ar/p/d82df4694dd9fc098a7cb1d479454062/adjuntos/203/imagenes/103/562/0103562523/1200x675/smart/image-2026-11-30t150236416.png",
         "summary": "Este mes habrá de todo en el universo del streaming. Se destacan nuevas temporadas, series internacionales y producciones nacionales",
         "pubDate": "2026-12-01T10:00:00+00:00",
@@ -214,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Villa Hortensia entra en obras para ser restaurada integralmente",
-        "link": "https://www.lacapital.com.ar/la-ciudad/villa-hortensia-entra-obras-ser-restaurada-integralmente-n10295000",
+        "link": "https://www.lacapital.com.ar/la-ciudad/villa-hortensia-entra-obras-ser-restaurada-integralmente-n10295000.html",
         "image": "https://media.lacapital.com.ar/p/7f4852cf47953c00a8ca13f031528c2f/adjuntos/203/imagenes/100/004/0100004127/1200x675/smart/1641748jpg.jpg",
         "summary": "La sede del Centro Municipal de Distrito Norte se mudará al Shopping Portal mientras se interviene la histórica casona que se construyó para los Puccio, fundadores de Pueblo Alberdi. Qué trabajos se harán",
         "pubDate": "2026-12-01T09:30:00+00:00",
@@ -223,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "El sistema de alquiler de bicicletas públicas ya tiene unos 200 mil usuarios registrados",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-sistema-alquiler-bicicletas-publicas-ya-tiene-unos-200-mil-usuarios-registrados-n10295004",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-sistema-alquiler-bicicletas-publicas-ya-tiene-unos-200-mil-usuarios-registrados-n10295004.html",
         "image": "https://media.lacapital.com.ar/p/ac0d1d77ac485473b85827258ba6385f/adjuntos/203/imagenes/102/533/0102533317/1200x675/smart/mi-bici-tu-bici-127-1jpg.jpg",
         "summary": "Mi bici tu bici celebra este martes con un recorrido nocturno desde el Museo Castagnino hasta el El Aura (Estévez Boero 750). Habrá sorteos y música en vivo",
         "pubDate": "2026-12-01T09:30:00+00:00",
@@ -232,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Boom ganadero: la cadena de la carne busca el equilibrio",
-        "link": "https://www.lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649",
+        "link": "https://www.lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html",
         "image": "https://media.lacapital.com.ar/p/5e3bf4fe16a0dd4e0b6f949eb86d900e/adjuntos/203/imagenes/103/558/0103558163/1200x675/smart/camya-carne.jpg",
         "summary": "La Cámara Argentina de Matarifes y Abastecedores (Camya) organizó en Rosario la primera edición de “Camya Impulsa”, un encuentro que reunió a autoridades de Santa Fe, referentes de la industria frigorífica, gremiales del campo y analistas ganaderos.",
         "pubDate": "2026-12-01T09:15:00+00:00",
@@ -240,37 +258,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Central, la ilusión que sigue, el ojo sobre los que están tocados y el duro rival condicionado",
-        "link": "https://www.lacapital.com.ar/ovacion/central-la-ilusion-que-sigue-el-ojo-los-que-estan-tocados-y-el-duro-rival-condicionado-n10294893",
-        "image": "https://media.lacapital.com.ar/p/a1578aaea9e0da402ec45f46c484ea9b/adjuntos/203/imagenes/103/562/0103562881/1200x675/smart/image.jpg",
-        "summary": "Las semis del Clausura invitan a no levantarse del asiento y en Central estarán pendiente de recuperar lesionados y de cómo sacar provecho de un Boca exhausto",
+        "title": "Lanzan acampe por tiempo indeterminado frente al Congreso",
+        "link": "https://www.lacapital.com.ar/politica/lanzan-acampe-tiempo-indeterminado-frente-al-congreso-n10295070.html",
+        "image": "https://media.lacapital.com.ar/p/5c3e012b6d444c33a3b9a13d2d34bf07/adjuntos/203/imagenes/029/807/0029807148/1200x675/smart/luis-delia-g20201217-1102451jpg.jpg",
+        "summary": "Organizaciones sociales encabezadas iniciaron una protesta frente al Congreso de la Nación con la intención de instalar un acampe por tiempo indeterminado sobre la vereda.",
         "pubDate": "2026-12-01T09:10:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
         "title": "La actividad económica santafesina hilvanó tres meses en rojo",
-        "link": "https://www.lacapital.com.ar/economia/la-actividad-economica-santafesina-hilvano-tres-meses-rojo-n10295029",
+        "link": "https://www.lacapital.com.ar/economia/la-actividad-economica-santafesina-hilvano-tres-meses-rojo-n10295029.html",
         "image": "https://media.lacapital.com.ar/p/eabd2f6238008848ed70133a96c16cee/adjuntos/203/imagenes/100/780/0100780297/1200x675/smart/pymes-bus-colectivo-industriajpg.jpg",
         "summary": "La actividad cayó 3,1% en septiembre frente al mismo mes de 2025 y acumuló una baja del 1,4% en nueve meses. La industria manufacturera explicó la mayor parte del retroceso",
-        "pubDate": "2026-12-01T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Causa AFA: Rafecas pidió tasar la nueva quinta en Pilar atribuida a Toviggino",
-        "link": "https://www.lacapital.com.ar/politica/causa-afa-rafecas-pidio-tasar-la-nueva-quinta-pilar-atribuida-toviggino-n10295044",
-        "image": "https://media.lacapital.com.ar/p/0bc4fd925680fb8c804bf20b70a5572f/adjuntos/203/imagenes/102/822/0102822232/1200x675/smart/image-27.jpg",
-        "summary": "La medida fue encomendada a peritos de la Corte Suprema de Justicia de la Nación",
-        "pubDate": "2026-12-01T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El PRO se reunió con miras a 2027",
-        "link": "https://www.lacapital.com.ar/politica/el-pro-se-reunio-miras-2027-n10295047",
-        "image": "https://media.lacapital.com.ar/p/2adc33a721015e0b990fb6e43fc49830/adjuntos/203/imagenes/103/537/0103537291/1200x675/smart/mauricio-macri-pro-paso.jpg",
-        "summary": "Se planteó en la agrupación que responde a Mauricio Macri la necesidad de acuerdos y construcción de una estrategia nacional",
         "pubDate": "2026-12-01T09:10:00+00:00",
         "approxTime": false
       }
