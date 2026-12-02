@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-02T17:31:01.038875+00:00",
+  "generatedAt": "2026-12-02T18:01:07.185155+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "La Corte Suprema revisará la segunda causa penal de abogado de Venado Tuerto condenado por estafas",
+        "link": "https://www.rosario3.com/policiales/la-corte-suprema-revisara-la-segunda-causa-penal-de-un-abogado-de-venado-tuerto-condenado-por-estafas-20261202-0039.html",
+        "image": "https://www.rosario3.com/__export/1772655468234/sites/rosario3/img/2026/03/04/santa-fe-tribunales_jpg_1756841869.jpg_928314581.jpg",
+        "summary": "Se trata de Antonio Di Benedetto, que purga una sentencia a 11 años de cárcel como jefe de una estructura que se quedó con casas y terrenos mediante maniobras irregulares en el sur de la provincia. Ahora, el máximo tribunal de Justicia santafesino anuló un fallo de segunda…",
+        "pubDate": "2026-12-02T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Operativo “Casa blanca”: doce detenidos por microtráfico en Tío Rolo y La Lagunita",
         "link": "https://www.rosario3.com/policiales/operativo-casa-blanca-doce-detenidos-por-microtrafico-en-tio-rolo-y-la-lagunita-20261202-0028.html",
         "image": "https://www.rosario3.com/__export/1796220775412/sites/rosario3/img/2026/12/02/pdi_allanamiento_casablanca_1.jpg_1010838667.jpg",
         "summary": "Los procedimientos los realizó la División de Microtráfico de la Policía de Investigaciones por pedido de los fiscales Brenda Debiasi, Alejandra Raigal y Diego Giro. Se secuestraron dos motos, un auto, 27 celulares, dinero, cocaína, marihuana y documentación",
-        "pubDate": "2026-12-02T12:00:00+00:00",
+        "pubDate": "2026-12-02T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/provincia-realiza-hoy-un-simulacro-de-traslado-de-organos-horario-origen-y-destino-20261202-0014.html",
         "image": "https://www.rosario3.com/__export/1796225502346/sites/rosario3/img/2026/12/02/operativo.jpg_928314581.jpg",
         "summary": "Un operativo sanitario coordinado unió de forma terrestre el centro de salud de Pellegrini al 3200 con la terminal aérea de Fisherton para evaluar las vías rápidas de circulación y la articulación de emergencias. El procedimiento contó con la presencia de autoridades del Cudaio…",
-        "pubDate": "2026-12-02T11:59:00+00:00",
+        "pubDate": "2026-12-02T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/politica/milei-abrio-otra-ronda-de-negocios-rigi-no-subestimen-a-los-argentinos-nadie-va-a-votar-para-atras-20261202-0029.html",
         "image": "https://www.rosario3.com/__export/1792936370589/sites/rosario3/img/2026/10/25/milei.jpg_1825222445.jpg",
         "summary": "Lanzado de lleno a la campaña por la reelección, el presidente habló ante empresarios y gobernadores, entre ellos el santafesino Maximiliano Pullaro",
-        "pubDate": "2026-12-02T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Por una falla de origen, llaman a revisión a unos 25 mil autos de cinco modelos de Volkswagen",
-        "link": "https://www.rosario3.com/informaciongeneral/por-una-falla-de-origen-llaman-a-revision-a-unos-25-mil-autos-de-cinco-modelos-de-volkswagen-20261202-0023.html",
-        "image": "https://www.rosario3.com/__export/1796219212811/sites/rosario3/img/2026/12/02/nuevo-t-cross-julio2024-2.jpg_982625323.jpg",
-        "summary": "La automotriz comunicó que la inspección y los eventuales cambios se realizarán sin costo. Los modelos involucrados",
         "pubDate": "2026-12-02T11:57:00+00:00",
         "approxTime": true
       },
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "De Susana Giménez a Charly García: cómo fue la gala de los Personajes del Año 2026 de la revista Gente",
-        "link": "https://www.rosario3.com/ocio/de-susana-gimenez-a-charly-garcia-como-fue-la-gala-de-los-personajes-del-ano-2026-de-la-revista-gente-20261202-0007.html",
-        "image": "https://www.rosario3.com/__export/1796217321033/sites/rosario3/img/2026/12/02/revista_gente.jpg_54252853.jpg",
-        "summary": "En una noche a puro glamour en el Faena Art Center de Puerto Madero, 76 referentes del espectáculo, el deporte, el streaming y la política se reunieron para protagonizar la tradicional foto de tapa que celebra seis décadas de historia del medios. Entre los invitados, estuvo el…",
+        "title": "Por una falla de origen, llaman a revisión a unos 25 mil autos de cinco modelos de Volkswagen",
+        "link": "https://www.rosario3.com/informaciongeneral/por-una-falla-de-origen-llaman-a-revision-a-unos-25-mil-autos-de-cinco-modelos-de-volkswagen-20261202-0023.html",
+        "image": "https://www.rosario3.com/__export/1796219212811/sites/rosario3/img/2026/12/02/nuevo-t-cross-julio2024-2.jpg_982625323.jpg",
+        "summary": "La automotriz comunicó que la inspección y los eventuales cambios se realizarán sin costo. Los modelos involucrados",
         "pubDate": "2026-12-02T11:51:00+00:00",
         "approxTime": true
       },
@@ -141,17 +141,17 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "La apuesta de Pullaro para contener sectores claves del Estado",
-        "link": "https://www.lacapital.com.ar/politica/la-apuesta-pullaro-contener-sectores-claves-del-estado-n10295361",
+        "title": "La apuesta de Pullaro para contener sectores clave del Estado",
+        "link": "https://www.lacapital.com.ar/politica/la-apuesta-pullaro-contener-sectores-clave-del-estado-n10295361.html",
         "image": "https://media.lacapital.com.ar/p/a22a76a37bb0f4ae6a458f4202516775/adjuntos/203/imagenes/102/980/0102980986/1200x675/smart/pullaro-protesta-policial-web.jpg",
-        "summary": "El gobierno de Santa Fe busca ampliar su política económica para empleados públicos. El objetivo de apaciguar algún eventual reclamo y encaminar relaciones",
+        "summary": "El Gobierno de Santa Fe busca ampliar su política económica para empleados públicos. El objetivo de apaciguar algún eventual reclamo y encaminar relaciones",
         "pubDate": "2026-12-02T14:14:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
         "title": "Recompensas: ofrecen $25 millones para esclarecer el crimen de una joven en barrio Tablada",
-        "link": "https://www.lacapital.com.ar/policiales/recompensas-ofrecen-25-millones-esclarecer-el-crimen-una-joven-barrio-tablada-n10295357",
+        "link": "https://www.lacapital.com.ar/policiales/recompensas-ofrecen-25-millones-esclarecer-el-crimen-una-joven-barrio-tablada-n10295357.html",
         "image": "https://media.lacapital.com.ar/p/7f3e47a9e15e88438cd85335fbff4ee2/adjuntos/203/imagenes/103/566/0103566298/1200x675/smart/whatsapp-image-2026-12-01-at-121115.jpeg",
         "summary": "Rocío Romano tenía 21 años y fue asesinada en septiembre de 2021 cuando, desde una moto, dos hombres balearon a chicos que salían de una fiesta",
         "pubDate": "2026-12-02T13:55:00+00:00",
@@ -160,7 +160,7 @@
       {
         "source": "La Capital",
         "title": "Dos jóvenes fueron baleados en un intento de robo en San Francisquito",
-        "link": "https://www.lacapital.com.ar/policiales/dos-jovenes-fueron-baleados-un-intento-robo-san-francisquito-n10295355",
+        "link": "https://www.lacapital.com.ar/policiales/dos-jovenes-fueron-baleados-un-intento-robo-san-francisquito-n10295355.html",
         "image": "https://media.lacapital.com.ar/p/20f9c65d235c950a3f84eafc32a1aa70/adjuntos/203/imagenes/103/566/0103566297/1200x675/smart/castellanos-y-virasoro.jpg",
         "summary": "Las víctimas iban en bicicleta cuando fueron abordadas por dos delincuentes en moto. Les habrían disparado porque se resistieron a entregar sus pertenencias.",
         "pubDate": "2026-12-02T13:52:00+00:00",
@@ -169,7 +169,7 @@
       {
         "source": "La Capital",
         "title": "Spotify Wrapped 2026 ya está disponible: cómo ver el resumen musical del año",
-        "link": "https://www.lacapital.com.ar/zoom/spotify-wrapped-2026-ya-esta-disponible-como-ver-el-resumen-musical-del-ano-n10295353",
+        "link": "https://www.lacapital.com.ar/zoom/spotify-wrapped-2026-ya-esta-disponible-como-ver-el-resumen-musical-del-ano-n10295353.html",
         "image": "https://media.lacapital.com.ar/p/26a9a2ea11acc4681d24699a9e9a32a5/adjuntos/203/imagenes/103/566/0103566252/1200x675/smart/image-2026-12-02t112759989.jpg",
         "summary": "La plataforma lanzó este miércoles su tradicional balance que muestra lo más escuchado por cada usuario",
         "pubDate": "2026-12-02T13:51:00+00:00",
@@ -178,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "Cuidacoches: la Municipalidad rechazó un pedido de excepción de un grupo de abogados",
-        "link": "https://www.lacapital.com.ar/la-ciudad/cuidacoches-la-municipalidad-rechazo-un-pedido-excepcion-un-grupo-abogados-n10295320",
+        "link": "https://www.lacapital.com.ar/la-ciudad/cuidacoches-la-municipalidad-rechazo-un-pedido-excepcion-un-grupo-abogados-n10295320.html",
         "image": "https://media.lacapital.com.ar/p/e95f7065f2e6d9797c5d78378c72ac82/adjuntos/203/imagenes/103/196/0103196807/2026-06-04-cuidacoches-by_hrio-81410465.jpg",
         "summary": "El secretario de Gobierno de Rosario, Sebastián Chale, dijo que la prohibición no creará un \"vacío\" para quienes necesitan ayuda social e inclusión laboral",
         "pubDate": "2026-12-02T13:40:49+00:00",
@@ -187,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "COP31 de Antalya: una cumbre de compromisos postergados",
-        "link": "https://www.lacapital.com.ar/fnga/cop31-antalya-una-cumbre-compromisos-postergados-n10294987",
+        "link": "https://www.lacapital.com.ar/fnga/cop31-antalya-una-cumbre-compromisos-postergados-n10294987.html",
         "image": "https://media.lacapital.com.ar/p/ea3808ded34155c833b7966c7c6b629f/adjuntos/203/imagenes/103/562/0103562299/1200x675/smart/pagina-2-imagen-portada-1.jpg",
         "summary": "La conferencia climática de Naciones Unidas cierra con un saldo magro en casi todos sus frentes de negociación.",
         "pubDate": "2026-12-02T13:34:00+00:00",
@@ -196,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Mercado Pago, con licencia del Banco Central para operar como banco: qué servicios ofrecerá",
-        "link": "https://www.lacapital.com.ar/economia/mercado-pago-licencia-del-banco-central-operar-como-banco-que-servicios-ofrecera-n10295332",
+        "link": "https://www.lacapital.com.ar/economia/mercado-pago-licencia-del-banco-central-operar-como-banco-que-servicios-ofrecera-n10295332.html",
         "image": "https://media.lacapital.com.ar/p/8bc66de153230476557796cc89ac80a6/adjuntos/203/imagenes/102/428/0102428493/1200x675/smart/mercado-pagojpg.jpg",
         "summary": "La autorización permitirá pagar salarios y jubilaciones, captar depósitos a plazo fijo y ampliar su oferta de créditos. La transición se completará en 12 meses",
         "pubDate": "2026-12-02T13:28:00+00:00",
@@ -205,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Seguirá preso el adolescente imputado por el incendio en una escuela de Calchaquí",
-        "link": "https://www.lacapital.com.ar/la-region/seguira-preso-el-adolescente-imputado-el-incendio-una-escuela-calchaqui-n10295347",
+        "link": "https://www.lacapital.com.ar/la-region/seguira-preso-el-adolescente-imputado-el-incendio-una-escuela-calchaqui-n10295347.html",
         "image": "https://media.lacapital.com.ar/p/576988a161124eff7d7613ba94d98516/adjuntos/203/imagenes/103/559/0103559849/incendio-calchaqui-2811-1.jpg",
         "summary": "Un juez dispuso que quede alojado en un instituto con régimen semiabierto de la Dirección Provincial de Justicia Penal Juvenil",
         "pubDate": "2026-12-02T13:20:00+00:00",
@@ -214,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "Boca vs. Platense en la final de la Copa Argentina: hora, canal y posibles formaciones",
-        "link": "https://www.lacapital.com.ar/ovacion/boca-vs-platense-la-final-la-copa-argentina-hora-canal-y-posibles-formaciones-n10295340",
+        "link": "https://www.lacapital.com.ar/ovacion/boca-vs-platense-la-final-la-copa-argentina-hora-canal-y-posibles-formaciones-n10295340.html",
         "image": "https://media.lacapital.com.ar/p/05d254f1604f7edd15ba03980dc70f5e/adjuntos/203/imagenes/103/566/0103566182/1200x675/smart/boca-platense-1.jpg",
         "summary": "El Xeneize y el Calamar chocarán este miércoles en el estadio Madre de Ciudades de Santiago del Estero. Detalles y estadísticas del partido",
         "pubDate": "2026-12-02T13:18:00+00:00",
@@ -223,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Murió Raúl Perrone, emblemático director del cine argentino independiente",
-        "link": "https://www.lacapital.com.ar/zoom/murio-raul-perrone-emblematico-director-del-cine-argentino-independiente-n10295344",
+        "link": "https://www.lacapital.com.ar/zoom/murio-raul-perrone-emblematico-director-del-cine-argentino-independiente-n10295344.html",
         "image": "https://media.lacapital.com.ar/p/9f8b60ed70e0fc8039224a0e139b955f/adjuntos/203/imagenes/103/566/0103566183/1200x675/smart/image-2026-12-02t105914763.jpg",
         "summary": "Falleció el primero de diciembre a los 74 años, tras sufrir una neumonía bilateral. Dejó un legado de más de sesenta títulos",
         "pubDate": "2026-12-02T13:16:00+00:00",
@@ -232,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Buscan extender el Paseo del Siglo hasta Ovidio Lagos y sumar un nuevo corredor patrimonial",
-        "link": "https://www.lacapital.com.ar/la-ciudad/buscan-extender-el-paseo-del-siglo-ovidio-lagos-y-sumar-un-nuevo-corredor-patrimonial-n10295331",
+        "link": "https://www.lacapital.com.ar/la-ciudad/buscan-extender-el-paseo-del-siglo-ovidio-lagos-y-sumar-un-nuevo-corredor-patrimonial-n10295331.html",
         "image": "https://media.lacapital.com.ar/p/7563c05de220b799b7b71402010ade7b/adjuntos/203/imagenes/103/566/0103566046/1200x675/smart/paseo-del-siglo.png",
         "summary": "El proyecto propone prolongar el recorrido por calle Córdoba desde bulevar Oroño. El tramo reúne más de 14 inmuebles y conjuntos urbanos protegidos, entre ellos La Comercial de Rosario",
         "pubDate": "2026-12-02T13:13:00+00:00",
@@ -241,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Un pitbull causó serias heridas a una mujer de 71 años en Granadero Baigorria",
-        "link": "https://www.lacapital.com.ar/la-region/un-pitbull-causo-serias-heridas-una-mujer-71-anos-granadero-baigorria-n10295335",
+        "link": "https://www.lacapital.com.ar/la-region/un-pitbull-causo-serias-heridas-una-mujer-71-anos-granadero-baigorria-n10295335.html",
         "image": "https://media.lacapital.com.ar/p/00a1157326ca64c672e4d2ab9536e022/adjuntos/203/imagenes/100/890/0100890511/1200x675/smart/pitbullpng.png",
         "summary": "El perro estaba atado a un árbol, pero en un momento se soltó y atacó a la mujer. Fue el segundo ataque cruento en menos de dos semanas",
         "pubDate": "2026-12-02T12:31:00+00:00",
@@ -250,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Adiós al troquel: desde enero, las farmacias usarán token digital en la venta de medicamentos",
-        "link": "https://www.lacapital.com.ar/informacion-general/adios-al-troquel-enero-las-farmacias-usaran-token-digital-la-venta-medicamentos-n10295333",
+        "link": "https://www.lacapital.com.ar/informacion-general/adios-al-troquel-enero-las-farmacias-usaran-token-digital-la-venta-medicamentos-n10295333.html",
         "image": "https://media.lacapital.com.ar/p/e13ebdbf5b9d21fa07c95715d91d0826/adjuntos/203/imagenes/005/113/0005113029/1200x675/smart/los-delincuentes-se-llevaron-varias-cajas-medicamentos-foto-archivo.jpg",
         "summary": "El Ministerio de Salud impulsa la eliminación del registro físico de remedios para implementar un sistema de validación digital en todo el país",
         "pubDate": "2026-12-02T12:27:00+00:00",
@@ -259,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Chile negó que el vuelo de Punta Arenas a Malvinas haya pasado por espacio aéreo argentino",
-        "link": "https://www.lacapital.com.ar/informacion-general/chile-nego-que-el-vuelo-punta-arenas-malvinas-haya-pasado-espacio-aereo-argentino-n10295328",
+        "link": "https://www.lacapital.com.ar/informacion-general/chile-nego-que-el-vuelo-punta-arenas-malvinas-haya-pasado-espacio-aereo-argentino-n10295328.html",
         "image": "https://media.lacapital.com.ar/p/191960472a266bc479447c2cf7b9fd63/adjuntos/203/imagenes/103/565/0103565999/1200x675/smart/fernando-barros.png",
         "summary": "El ministro de Defensa chileno, Fernando Barros, aseguró que la aeronave modificó su ruta y pasó por el Cabo de Hornos ante la negativa del gobierno argentino",
         "pubDate": "2026-12-02T12:05:00+00:00",
@@ -268,7 +268,7 @@
       {
         "source": "La Capital",
         "title": "Los Menores y camisetas de Central: el rapero Yamir Antiman mostró cómo filmó en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/los-menores-y-camisetas-central-el-rapero-yamir-antiman-mostro-como-filmo-rosario-n10295312",
+        "link": "https://www.lacapital.com.ar/la-ciudad/los-menores-y-camisetas-central-el-rapero-yamir-antiman-mostro-como-filmo-rosario-n10295312.html",
         "image": "https://media.lacapital.com.ar/p/522a5b3f0812fb6dc0dc3b8678be40b1/adjuntos/203/imagenes/103/565/0103565837/yamir-antiman-1.jpg",
         "summary": "Después del rodaje del videoclip se realizó un operativo policial con 14 detenidos. \"No busco polémicas\", dijo el artista sobre la grabación",
         "pubDate": "2026-12-02T11:27:00+00:00",
