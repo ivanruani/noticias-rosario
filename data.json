@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-02T12:30:59.903712+00:00",
+  "generatedAt": "2026-12-02T13:01:06.701811+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Los destinos preferidos por los rosarinos para las vacaciones: Brasil y el Caribe pican en punta",
+        "link": "https://www.rosario3.com/informaciongeneral/los-destinos-preferidos-por-los-rosarinos-para-las-vacaciones-brasil-y-el-caribe-pican-en-punta-20261202-0013.html",
+        "image": "https://www.rosario3.com/__export/1767126586990/sites/rosario3/img/2025/12/30/brasil.jpg_982625323.jpg",
+        "summary": "Los lugares con vuelos directos son los más elegidos. A nivel nacional, se fortalece la opción Salta",
+        "pubDate": "2026-12-02T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Revés en Madrid sacude la causa por presunto lavado en el puerto de Rosario y reabre el debate sobre la acusación a Shanahan",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/duro-reves-para-la-investigacion-por-lavado-en-el-puerto-absuelven-en-madrid-a-jordi-pujol-h-por-delitos-de-corrupcion-20261202-0006.html",
         "image": "https://www.rosario3.com/__export/1796210664001/sites/rosario3/img/2026/12/02/jordi.jpg_2019226578.jpg",
         "summary": "La Audiencia Nacional condenó a Jordi Pujol Ferrusola por fraude fiscal, pero lo absolvió de corrupción y asociación ilícita. El fallo cuestiona el delito precedente que sostenía la investigación de la fiscalía federal en Argentina",
-        "pubDate": "2026-12-02T12:00:00+00:00",
+        "pubDate": "2026-12-02T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Pullaro, entre los Personajes del Año 2026 de la revista Gente",
+        "link": "https://www.rosario3.com/informaciongeneral/pullaro-entre-los-personajes-del-ano-2026-de-la-revista-gente-20261202-0011.html",
+        "image": "https://www.rosario3.com/__export/1796214869617/sites/rosario3/img/2026/12/02/pullaro.jpg_54252853.jpg",
+        "summary": "El gobernador de Santa Fe fue uno de los invitados a la gala que se desarrolló el último martes en Puerto Madero. El medio, que celebró 60 años de su icónica tapa, destacó al mandatario por la gestión en seguridad en Rosario y en “el desarrollo industrial y productivo”…",
+        "pubDate": "2026-12-02T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,34 +35,7 @@
         "link": "https://www.rosario3.com/policiales/aguante-los-menores-el-trapero-antiman-y-su-polemico-paso-por-rosario-20261202-0008.html",
         "image": "https://www.rosario3.com/__export/1796214089549/sites/rosario3/img/2026/12/02/antiman.jpg_928314581.jpg",
         "summary": "El rodaje de un material audiovisual del cantante e influencer bonaerense Yamir Antiman en la zona oeste de Rosario derivó en un operativo policial con detenidos y droga secuestrada. También trascendió un video del músico con la gorra de Los Guerreros en el que un encapuchado…",
-        "pubDate": "2026-12-02T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Kicillof llega a Santa Fe en plan de campaña: no habrá foto con Maximiliano Pullaro",
-        "link": "https://www.rosario3.com/politica/kicillof-llega-a-santa-fe-en-plan-de-campana-no-habra-foto-con-maximiliano-pullaro-20261202-0004.html",
-        "image": "https://www.rosario3.com/__export/1789852887969/sites/rosario3/img/2026/09/19/axel.jpg_2106848869.jpg",
-        "summary": "El gobernador bonaerense visitará la ciudad de Reconquista y la capital provincial. En la Casa Gris lo recibirá Felipe MIchlig",
-        "pubDate": "2026-12-02T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La juventud libertaria cierra su gira nacional en Rosario y espera a Javier Milei",
-        "link": "https://www.rosario3.com/politica/la-juventud-libertaria-cierra-su-gira-nacional-en-rosario-y-espera-a-javier-milei-20261202-0002.html",
-        "image": "https://www.rosario3.com/__export/1796207795083/sites/rosario3/img/2026/12/02/milei.jpg_1825222445.jpg",
-        "summary": "El congreso de La Libertad Avanza será este sábado 5 de diciembre y tendrá a Karina Milei como oradora. Fuentes partidarias dieron por hecho el viaje del presidente, que todavía no fue anunciado oficialmente",
         "pubDate": "2026-12-02T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Los pozos de San Lorenzo, de Damián Schwarzstein: una novela sobre la historia, el amor, el exilio y la memoria",
-        "link": "https://www.rosario3.com/ocio/los-pozos-de-san-lorenzo-de-damian-schwarzstein-una-novela-sobre-la-historia-el-amor-el-exilio-y-la-memoria-20261201-0022.html",
-        "image": "https://www.rosario3.com/__export/1796134442095/sites/rosario3/img/2026/12/01/pozos.jpg_54252853.jpg",
-        "summary": "En la ficción publicada por Homo Sapiens Ediciones, el escritor y periodista de Rosario3 y Radio2 parte de la pregunta sobre quién fue el “soldado heroico” Juan Bautista Cabral hasta indagar en las víctimas de la represión ilegal durante la dictadura militar. Entre ausencias y…",
-        "pubDate": "2026-12-01T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -53,7 +44,7 @@
         "link": "https://www.rosario3.com/deportes/central-se-hace-fuerte-en-arroyito-pero-boca-manda-en-los-mano-a-mano-los-ultimos-10-cruces-de-un-historial-caliente-20261201-0055.html",
         "image": "https://www.rosario3.com/__export/1796153971131/sites/rosario3/img/2026/12/01/marco_ruben_central_boca.jpg_506286608.jpg",
         "summary": "El Canalla recibirá al Xeneize este domingo en el Gigante, con el objetivo de dar otro paso hacia el título del Clausura 2026. En los últimos diez enfrentamientos como local, el conjunto auriazul ganó seis, empató tres y perdió uno. Sin embargo, el historial de eliminaciones…",
-        "pubDate": "2026-12-01T11:55:00+00:00",
+        "pubDate": "2026-12-01T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -62,16 +53,43 @@
         "link": "https://www.rosario3.com/informaciongeneral/anmat-suspendio-a-una-distribuidora-de-santa-fe-por-humedad-en-el-deposito-y-falta-de-trazabilidad-de-una-protesis-de-rodilla-20261202-0009.html",
         "image": "https://www.rosario3.com/__export/1796214320497/sites/rosario3/img/2026/12/02/distribuidora_vikingo.jpg_928314580.jpg",
         "summary": "La medida recayó sobre la firma Vikingo, ubicada en calle Rivadavia al 3100 de la capital provincial, por fallas edilicias, falta de controles ambientales y ausencia de trazabilidad en insumos. Además, se inició un sumario sanitario contra el titular y el director técnico",
+        "pubDate": "2026-12-02T11:55:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "De Susana Giménez a Charly García: cómo fue la gala de los Personajes del Año 2026 de la revista Gente",
+        "link": "https://www.rosario3.com/ocio/de-susana-gimenez-a-charly-garcia-como-fue-la-gala-de-los-personajes-del-ano-2026-de-la-revista-gente-20261202-0007.html",
+        "image": "https://www.rosario3.com/__export/1796213212909/sites/rosario3/img/2026/12/02/tapa_revista_gente.jpg_54252853.jpg",
+        "summary": "En una noche a puro glamour en el Faena Art Center de Puerto Madero, 76 referentes del espectáculo, el deporte, el streaming y la política se reunieron para protagonizar la tradicional foto de tapa que celebra seis décadas de historia del medios. Entre los invitados, estuvo el…",
         "pubDate": "2026-12-02T11:54:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Nicki Nicole reveló en FM Vida su sueño de cantar en el Coloso: “Quiero hacer un show en la cancha de Newell’s”",
-        "link": "https://www.rosario3.com/ocio/nicki-nicole-revelo-en-fm-vida-su-sueno-de-cantar-en-el-coloso-quiero-hacer-un-show-en-la-cancha-de-newells-20261201-0061.html",
-        "image": "https://www.rosario3.com/__export/1796156809221/sites/rosario3/img/2026/12/01/nicki_leprosa.jpg_928314580.jpg",
-        "summary": "La artista rosarina habló en una entrevista con Mica y Agus sobre su fanatismo por la Lepra y contó que tiene pendiente ofrecer un recital propio en el estadio Marcelo Bielsa. También recordó sus raíces en Rosario y su vínculo con la radio: 'Yo siempre escucho FM Vida desde que…",
-        "pubDate": "2026-12-01T11:53:00+00:00",
+        "title": "Kicillof llega a Santa Fe en plan de campaña: no habrá foto con Maximiliano Pullaro",
+        "link": "https://www.rosario3.com/politica/kicillof-llega-a-santa-fe-en-plan-de-campana-no-habra-foto-con-maximiliano-pullaro-20261202-0004.html",
+        "image": "https://www.rosario3.com/__export/1789852887969/sites/rosario3/img/2026/09/19/axel.jpg_2106848869.jpg",
+        "summary": "El gobernador bonaerense visitará la ciudad de Reconquista y la capital provincial. En la Casa Gris lo recibirá Felipe MIchlig",
+        "pubDate": "2026-12-02T11:53:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La juventud libertaria cierra su gira nacional en Rosario y espera a Javier Milei",
+        "link": "https://www.rosario3.com/politica/la-juventud-libertaria-cierra-su-gira-nacional-en-rosario-y-espera-a-javier-milei-20261202-0002.html",
+        "image": "https://www.rosario3.com/__export/1796207795083/sites/rosario3/img/2026/12/02/milei.jpg_1825222445.jpg",
+        "summary": "El congreso de La Libertad Avanza será este sábado 5 de diciembre y tendrá a Karina Milei como oradora. Fuentes partidarias dieron por hecho el viaje del presidente, que todavía no fue anunciado oficialmente",
+        "pubDate": "2026-12-02T11:52:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Los pozos de San Lorenzo, de Damián Schwarzstein: una novela sobre la historia, el amor, el exilio y la memoria",
+        "link": "https://www.rosario3.com/ocio/los-pozos-de-san-lorenzo-de-damian-schwarzstein-una-novela-sobre-la-historia-el-amor-el-exilio-y-la-memoria-20261201-0022.html",
+        "image": "https://www.rosario3.com/__export/1796134442095/sites/rosario3/img/2026/12/01/pozos.jpg_54252853.jpg",
+        "summary": "En la ficción publicada por Homo Sapiens Ediciones, el escritor y periodista de Rosario3 y Radio2 parte de la pregunta sobre quién fue el “soldado heroico” Juan Bautista Cabral hasta indagar en las víctimas de la represión ilegal durante la dictadura militar. Entre ausencias y…",
+        "pubDate": "2026-12-01T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -80,7 +98,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/emiten-alerta-por-vientos-fuertes-en-rosario-anuncian-rafagas-del-sur-y-descenso-de-temperatura-20261201-0072.html",
         "image": "https://www.rosario3.com/__export/1796164465914/sites/rosario3/img/2026/12/01/agentes_limpieza.jpg_1825222445.jpg",
         "summary": "El aviso del Servicio Meteorológico Nacional rige para la mañana de este miércoles por ráfagas de hasta 70 kilómetros por hora. Se prevé un termómetro de 23 grados como máximo. El municipio mantiene los trabajos preventivos y tareas de limpieza",
-        "pubDate": "2026-12-01T11:52:00+00:00",
+        "pubDate": "2026-12-01T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -89,7 +107,7 @@
         "link": "https://www.rosario3.com/deportes/antes-de-la-semifinal-con-central-boca-y-platense-definen-la-copa-argentina-en-santiago-del-estero-20261201-0064.html",
         "image": "https://www.rosario3.com/__export/1796158320668/sites/rosario3/img/2026/12/01/boca_platense.jpg_506286608.jpg",
         "summary": "El Xeneize buscará este miércoles una nueva consagración cuando enfrente al Calamar desde las 20 en el estadio Madre de Ciudades. Será su último compromiso antes del cruce con el Canalla, el próximo domingo en el Gigante de Arroyito, por un lugar en la final del torneo Clausura",
-        "pubDate": "2026-12-01T11:51:00+00:00",
+        "pubDate": "2026-12-01T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -98,47 +116,38 @@
         "link": "https://www.rosario3.com/informaciongeneral/bullying-en-rosario-alumnos-de-quinto-ano-hostigaron-a-una-companera-le-tiraron-petardos-en-su-casa-y-la-insultaron-en-un-acto-escolar-20261201-0075.html",
         "image": "https://www.rosario3.com/__export/1796169434317/sites/rosario3/img/2026/12/01/los_angeles.png_928314580.png",
         "summary": "La adolescente cursa cuarto año en una escuela ubicada en Tucumán al 1600. Un grupo de estudiantes la atacó durante los festejos del último primer día y también la increpó durante una ceremonia en la que recibió la bandera papal. Su mamá decidió hacer público el caso y la joven…",
-        "pubDate": "2026-12-01T11:50:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Karina Milei elogió a Mauricio Macri y confirmó que mantienen el diálogo: “Tenemos que tratar de que la Argentina salga adelante”",
-        "link": "https://www.rosario3.com/politica/karina-milei-elogio-a-mauricio-macri-y-confirmo-que-mantienen-el-dialogo-tenemos-que-tratar-de-que-la-argentina-salga-adelante-20261201-0078.html",
-        "image": "https://www.rosario3.com/__export/1796172822847/sites/rosario3/img/2026/12/01/karina_y_mauri.jpg_928314580.jpg",
-        "summary": "La secretaria general de la Presidencia destacó las palabras del expresidente durante la presentación de un documental sobre su gestión en La Rural. Ambos compartieron la primera fila del evento, en medio de las conversaciones entre La Libertad Avanza y el PRO para un posible…",
-        "pubDate": "2026-12-01T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Navidad en Rosario: pocas ventas, escasa oferta de productos y expectativa por el aguinaldo",
-        "link": "https://www.rosario3.com/informaciongeneral/navidad-en-rosario-pocas-ventas-escasa-oferta-de-productos-y-expectativa-por-el-aguinaldo-20261201-0068.html",
-        "image": "https://www.rosario3.com/__export/1796161518067/sites/rosario3/img/2026/12/01/navidad.jpg_1825222445.jpg",
-        "summary": "A poco más de tres semanas de las fiestas, los comercios de cercanía todavía no registran un repunte de la demanda y advierten por la falta de promociones y mercadería de las principales marcas. Los almaceneros esperan que el cobro de sueldos impulse el consumo",
         "pubDate": "2026-12-01T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Argentino logró su primera victoria en la Copa Libertadores de fútbol playa y avanzó a los cuartos de final",
-        "link": "https://www.rosario3.com/deportes/argentino-logro-su-primera-victoria-en-la-copa-libertadores-de-futbol-playa-y-avanzo-a-los-cuartos-de-final-20261202-0010.html",
-        "image": "https://www.rosario3.com/__export/1796214231322/sites/rosario3/img/2026/12/02/argentino-futbol-playa.jpg_928314580.jpg",
-        "summary": "El Salaito había caído en sus primeros dos encuentros pero se recuperó con un triunfo 4 a 3 ante Utrahilca de Colombia y gracias a una serie de resultados, logró el boleto a la siguiente fase",
+        "title": "Agostina Hein sigue brillando en China: rompió otro récord sudamericano en el Mundial de pileta corta",
+        "link": "https://www.rosario3.com/deportes/agostina-hein-sigue-brillando-en-china-rompio-otro-record-sudamericano-en-el-mundial-de-pileta-corta-20261202-0015.html",
+        "image": "https://www.rosario3.com/__export/1796215803546/sites/rosario3/img/2026/12/02/hein-2.jpg_928314580.jpg",
+        "summary": "La oriunda de Campana registró un tiempo de 8.06.49 y batió la marca continental que se mantenía desde el 2009",
         "pubDate": "2026-12-02T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Murió el cineasta e historietista argentino Raúl Perrone",
-        "link": "https://www.rosario3.com/ocio/murio-el-cineasta-e-historietista-argentino-raul-perrone-20261202-0005.html",
-        "image": "https://www.rosario3.com/__export/1796210410806/sites/rosario3/img/2026/12/02/unnamed_-28-_version1796210410333.jpg_1119854326.jpg",
-        "summary": "El también pintor y dibujante argentino falleció el último martes, a los 74 años, como consecuencia de una larga enfermedad pulmonar. El cine nacional “pierde a uno de sus creadores más incansables, constantes y genuinamente independientes” consignó la Asociación General de…",
+        "title": "Claves del día: Mercado Pago va por los sueldos, Rosario disputa negocios a Ezeiza y la industria retrocede | Ecos365",
+        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-mercado-pago-va-por-los-sueldos-rosario-disputa-negocios-a-ezeiza-y-la-industria-retrocede-20261202-0001.html",
+        "image": "https://www.rosario3.com/__export/1790774611528/sites/rosario3/img/2026/09/30/multimedia-normal-bb07928c0da07486-bm9ybwfslndlyna-.jpg_993572154.jpg",
+        "summary": "Mercado Pago apunta a salarios y jubilaciones; Rosario busca negocios aduaneros. BID, crédito pyme y energía movilizan financiamiento, mientras agro, industria y consumo muestran ritmos opuestos. Wall Street despide a Buffett y repasa sus apuestas millonarias",
         "pubDate": "2026-12-02T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Un pitbull causó serias heridas a una mujer de 71 años en Granadero Baigorria",
+        "link": "https://www.lacapital.com.ar/la-region/un-pitbull-causo-serias-heridas-una-mujer-71-anos-granadero-baigorria-n10295335.html",
+        "image": "https://media.lacapital.com.ar/p/00a1157326ca64c672e4d2ab9536e022/adjuntos/203/imagenes/100/890/0100890511/1200x675/smart/pitbullpng.png",
+        "summary": "El perro estaba atado a un árbol, pero en un momento se soltó y atacó a la mujer. Fue el segundo ataque cruento en menos de dos semanas",
+        "pubDate": "2026-12-02T12:31:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Adiós al troquel: desde enero, las farmacias usarán token digital en la venta de medicamentos",
@@ -195,19 +204,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Atento Central: los once de Boca en la final de la Copa Argentina , antes de la semi en Arroyito",
-        "link": "https://www.lacapital.com.ar/ovacion/atento-central-los-once-boca-la-final-la-copa-argentina-antes-la-semi-arroyito-n10295288.html",
-        "image": "https://media.lacapital.com.ar/p/3726a4c9a46359e07e381ad6d9c9b3d7/adjuntos/203/imagenes/103/565/0103565563/ooo.jpg",
-        "summary": "El Xeneize quiere dar otra vuelta olímpica este miércoles ante el Calamar, en la antesala de la semi del Clausura con Central en Arroyito",
+        "title": "Desde este miércoles, los inspectores podrán multar a cuidacoches",
+        "link": "https://www.lacapital.com.ar/la-ciudad/desde-este-miercoles-los-inspectores-podran-multar-cuidacoches-n10295282.html",
+        "image": "https://media.lacapital.com.ar/p/cad7ecccd0797a3160bb8afaf4e52d15/adjuntos/203/imagenes/103/525/0103525174/1200x675/smart/cuid.jpg",
+        "summary": "Promulgada la norma en el Boletín Oficial del municipio los agentes quedan facultados para sancionar la contravención. Resta la firma del convenio para definir el accionar policial",
         "pubDate": "2026-12-02T09:10:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Desde este miércoles, los inspectores podrán multar a cuidacoches",
-        "link": "https://www.lacapital.com.ar/la-ciudad/desde-este-miercoles-los-inspectores-podran-multar-cuidacoches-n10295282.html",
-        "image": "https://media.lacapital.com.ar/p/cad7ecccd0797a3160bb8afaf4e52d15/adjuntos/203/imagenes/103/525/0103525174/1200x675/smart/cuid.jpg",
-        "summary": "Promulgada la norma en el Boletín Oficial del municipio los agentes quedan facultados para sancionar la contravención. Resta la firma del convenio para definir el accionar policial",
+        "title": "Atento Central: los once de Boca en la final de la Copa Argentina , antes de la semi en Arroyito",
+        "link": "https://www.lacapital.com.ar/ovacion/atento-central-los-once-boca-la-final-la-copa-argentina-antes-la-semi-arroyito-n10295288.html",
+        "image": "https://media.lacapital.com.ar/p/3726a4c9a46359e07e381ad6d9c9b3d7/adjuntos/203/imagenes/103/565/0103565563/ooo.jpg",
+        "summary": "El Xeneize quiere dar otra vuelta olímpica este miércoles ante el Calamar, en la antesala de la semi del Clausura con Central en Arroyito",
         "pubDate": "2026-12-02T09:10:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/790353838420c2834759be0f6da7cd0e/adjuntos/203/imagenes/101/933/0101933341/1200x675/smart/alquilerjpg.jpg",
         "summary": "El incremento interanual de salarios a noviembre registra un 26 %, mientras que la inflación en ese mismo período supera el 30 %",
         "pubDate": "2026-12-02T00:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Diputados tratará a mediados de diciembre los proyectos de reforma electoral",
-        "link": "https://www.lacapital.com.ar/politica/diputados-tratara-mediados-diciembre-los-proyectos-reforma-electoral-n10295294.html",
-        "image": "https://media.lacapital.com.ar/p/a4809a61bc2dcc2cc2ad1c5d134b1cd7/adjuntos/203/imagenes/103/565/0103565585/2026-12-01-martin-menem.jpg",
-        "summary": "La agenda parlamentaria se definió durante una reunión entre Martín Menem y representantes del PRO, la UCR, Provincias Unidas y otros espacios provinciales",
-        "pubDate": "2026-12-02T00:24:00+00:00",
         "approxTime": false
       }
     ]
