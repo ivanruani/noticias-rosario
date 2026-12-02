@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:01:08.057373+00:00",
+  "generatedAt": "2026-12-02T02:31:05.655113+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: miércoles con alerta amarillo por vientos fuertes",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-alerta-amarillo-vientos-fuertes-n10295306.html",
+        "image": "https://media.lacapital.com.ar/p/f8c52187b361a01019541d8fab7bcc61/adjuntos/203/imagenes/103/565/0103565765/2026-12-01-clima-by-cmutti-79405233.jpg",
+        "summary": "La temperatura máxima no superaría los 24º y se mantendría en ese nivel el jueves, mientras que el viernes treparía a 30º",
+        "pubDate": "2026-12-02T02:06:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La recaudación nacional cayó en noviembre por el impacto de la recesión",
         "link": "https://www.lacapital.com.ar/economia/la-recaudacion-nacional-cayo-noviembre-el-impacto-la-recesion-n10295298.html",
         "image": "https://media.lacapital.com.ar/p/f523ac3e62e8a8a6e12fb3b90d776aaf/adjuntos/203/imagenes/102/910/0102910166/1200x675/smart/image-2026-01-07t081548740.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1619d585b21cf6c77e9ab32485776ff5/adjuntos/203/imagenes/103/565/0103565333/2026-12-01-juicio-el-salvador.jpg",
         "summary": "Desde marzo de 2022 apresaron más de 90 mil acusados de pertenecer a pandillas. El presidente Bukele dijo que 8.000 inocentes fueron liberados",
         "pubDate": "2026-12-01T22:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La actividad industrial volvió a caer en octubre y quedó 2,6 % abajo en lo que va del año",
-        "link": "https://www.lacapital.com.ar/economia/la-actividad-industrial-volvio-caer-octubre-y-quedo-26-abajo-lo-que-va-del-ano-n10295209.html",
-        "image": "https://media.lacapital.com.ar/p/b04bbc51f15a71c45ae1305b0b3c19ba/adjuntos/203/imagenes/103/487/0103487707/1200x675/536x350:556x370/industria.jpeg",
-        "summary": "La UIA estimó una baja interanual de 1,9 %. Los indicadores adelantados mostraron retrocesos en bebidas, cemento y acero. Repuntó la refinación de petróleo",
-        "pubDate": "2026-12-01T22:14:50+00:00",
         "approxTime": false
       }
     ]
