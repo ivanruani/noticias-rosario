@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-02T20:30:58.820000+00:00",
+  "generatedAt": "2026-12-02T21:01:03.421645+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Kicillof pasó por Santa Fe, llamó a construir una alternativa política y firmó un acuerdo de cooperación",
+        "link": "https://www.rosario3.com/politica/kicillof-llega-a-santa-fe-en-plan-de-campana-no-habra-foto-con-maximiliano-pullaro-20261202-0004.html",
+        "image": "https://www.rosario3.com/__export/1796243611741/sites/rosario3/img/2026/12/02/kicillof_santa_fe.jpeg_1825222445.jpeg",
+        "summary": "En Reconquista, convocó a los sectores desencantados con el gobierno de Milei a sumarse a la construcción de una alternativa política para 2027. En la capital provincial, se reunió con autoridades santafesinas y firmó un convenio entre ambas provincias",
+        "pubDate": "2026-12-02T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "La Corte Suprema revisará la segunda causa penal de abogado de Venado Tuerto condenado por estafas",
         "link": "https://www.rosario3.com/policiales/la-corte-suprema-revisara-la-segunda-causa-penal-de-un-abogado-de-venado-tuerto-condenado-por-estafas-20261202-0039.html",
         "image": "https://www.rosario3.com/__export/1772655468234/sites/rosario3/img/2026/03/04/santa-fe-tribunales_jpg_1756841869.jpg_928314581.jpg",
         "summary": "Se trata de Antonio Di Benedetto, que purga una sentencia a 11 años de cárcel como jefe de una estructura que se quedó con casas y terrenos mediante maniobras irregulares en el sur de la provincia. Ahora, el máximo tribunal de Justicia santafesino anuló un fallo de segunda…",
-        "pubDate": "2026-12-02T12:00:00+00:00",
+        "pubDate": "2026-12-02T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Crisis en Megatone: cerró 11 sucursales en ocho provincias y ofrece indemnizaciones en cuotas",
+        "link": "https://www.rosario3.com/informaciongeneral/crisis-en-megatone-cerro-11-sucursales-en-ocho-provincias-y-ofrece-indemnizaciones-en-cuotas-20261202-0054.html",
+        "image": "https://www.rosario3.com/__export/1796242924333/sites/rosario3/img/2026/12/02/megatone.png_786111822.png",
+        "summary": "La firma atraviesa un delicado escenario económico, con $4.800 millones en cheques rechazados y más de la mitad de su cartera crediticia en mora. Los sindicatos negocian mejores condiciones para los empleados afectados y lograron elevar los montos de salida al 80% de lo…",
+        "pubDate": "2026-12-02T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,24 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/advierten-por-una-importante-crecida-del-rio-de-la-plata-cuando-se-esperan-los-niveles-maximos-20261202-0045.html",
         "image": "https://www.rosario3.com/__export/1796235151359/sites/rosario3/img/2026/12/02/rio_de_la_plata.png_786111822.png",
         "summary": "El Servicio de Hidrografía Naval advirtió que el nivel del agua podría alcanzar los 3,50 metros en algunos puntos entre la noche de este miércoles y la madrugada del jueves. San Fernando y la Ciudad de Buenos Aires activaron medidas preventivas ante posibles anegamientos",
-        "pubDate": "2026-12-02T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Operativo “Casa blanca”: doce detenidos por microtráfico en Tío Rolo y La Lagunita",
-        "link": "https://www.rosario3.com/policiales/operativo-casa-blanca-doce-detenidos-por-microtrafico-en-tio-rolo-y-la-lagunita-20261202-0028.html",
-        "image": "https://www.rosario3.com/__export/1796220775412/sites/rosario3/img/2026/12/02/pdi_allanamiento_casablanca_1.jpg_1010838667.jpg",
-        "summary": "Los procedimientos los realizó la División de Microtráfico de la Policía de Investigaciones por pedido de los fiscales Brenda Debiasi, Alejandra Raigal y Diego Giro. Se secuestraron dos motos, un auto, 27 celulares, dinero, cocaína, marihuana y documentación",
-        "pubDate": "2026-12-02T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Provincia realizó un simulacro de traslado de órganos entre el Heca y el Aeropuerto que tardó 14 minutos",
-        "link": "https://www.rosario3.com/informaciongeneral/provincia-realiza-hoy-un-simulacro-de-traslado-de-organos-horario-origen-y-destino-20261202-0014.html",
-        "image": "https://www.rosario3.com/__export/1796225502346/sites/rosario3/img/2026/12/02/operativo.jpg_928314581.jpg",
-        "summary": "Un operativo sanitario coordinado unió de forma terrestre el centro de salud de Pellegrini al 3200 con la terminal aérea de Fisherton para evaluar las vías rápidas de circulación y la articulación de emergencias. El procedimiento contó con la presencia de autoridades del Cudaio…",
         "pubDate": "2026-12-02T11:57:00+00:00",
         "approxTime": true
       },
@@ -58,19 +58,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Preocupación en Central: Ovando y Ávila, en duda para la semifinal ante Boca",
-        "link": "https://www.rosario3.com/deportes/preocupacion-en-central-ovando-y-avila-en-duda-para-la-semifinal-ante-boca-20261202-0036.html",
-        "image": "https://www.rosario3.com/__export/1796227491853/sites/rosario3/img/2026/12/02/gaston_avila_central.jpg_506286608.jpg",
-        "summary": "Los dos zagueros centrales titulares del equipo de Jorge Almirón terminaron con molestias físicas ante Barracas y serán evaluados durante la semana. Son piezas clave en la defensa canalla, que el domingo recibirá a Boca en el Gigante por un lugar en la final del Clausura",
+        "title": "Operativo “Casa blanca”: doce detenidos por microtráfico en Tío Rolo y La Lagunita",
+        "link": "https://www.rosario3.com/policiales/operativo-casa-blanca-doce-detenidos-por-microtrafico-en-tio-rolo-y-la-lagunita-20261202-0028.html",
+        "image": "https://www.rosario3.com/__export/1796220775412/sites/rosario3/img/2026/12/02/pdi_allanamiento_casablanca_1.jpg_1010838667.jpg",
+        "summary": "Los procedimientos los realizó la División de Microtráfico de la Policía de Investigaciones por pedido de los fiscales Brenda Debiasi, Alejandra Raigal y Diego Giro. Se secuestraron dos motos, un auto, 27 celulares, dinero, cocaína, marihuana y documentación",
         "pubDate": "2026-12-02T11:54:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Revés en Madrid sacude la causa por presunto lavado en el puerto de Rosario y reabre el debate sobre la acusación a Shanahan",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/duro-reves-para-la-investigacion-por-lavado-en-el-puerto-absuelven-en-madrid-a-jordi-pujol-h-por-delitos-de-corrupcion-20261202-0006.html",
-        "image": "https://www.rosario3.com/__export/1796210664001/sites/rosario3/img/2026/12/02/jordi.jpg_2019226578.jpg",
-        "summary": "La Audiencia Nacional condenó a Jordi Pujol Ferrusola por fraude fiscal, pero lo absolvió de corrupción y asociación ilícita. El fallo cuestiona el delito precedente que sostenía la investigación de la fiscalía federal en Argentina",
+        "title": "Martín Menem fue reelecto al frente de Diputados y envió un mensaje en medio de la interna por la Ley Malvinas",
+        "link": "https://www.rosario3.com/politica/martin-menem-fue-reelecto-al-frente-de-diputados-y-envio-un-mensaje-en-medio-de-la-interna-por-la-ley-malvinas-20261202-0048.html",
+        "image": "https://www.rosario3.com/__export/1796238560745/sites/rosario3/img/2026/12/02/martin_menem.png_786111822.png",
+        "summary": "El dirigente riojano obtuvo su cuarta reelección con el respaldo del PRO, la UCR, el MID, Argentina Federal, Provincias Unidas y sectores del peronismo dialoguista. En tanto, Unión por la Patria, la izquierda y la Coalición Cívica optaron por abstenerse",
         "pubDate": "2026-12-02T11:53:00+00:00",
         "approxTime": true
       },
@@ -94,10 +94,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Por una falla de origen, llaman a revisión a unos 25 mil autos de cinco modelos de Volkswagen",
-        "link": "https://www.rosario3.com/informaciongeneral/por-una-falla-de-origen-llaman-a-revision-a-unos-25-mil-autos-de-cinco-modelos-de-volkswagen-20261202-0023.html",
-        "image": "https://www.rosario3.com/__export/1796219212811/sites/rosario3/img/2026/12/02/nuevo-t-cross-julio2024-2.jpg_982625323.jpg",
-        "summary": "La automotriz comunicó que la inspección y los eventuales cambios se realizarán sin costo. Los modelos involucrados",
+        "title": "Revés en Madrid sacude la causa por presunto lavado en el puerto de Rosario y reabre el debate sobre la acusación a Shanahan",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/duro-reves-para-la-investigacion-por-lavado-en-el-puerto-absuelven-en-madrid-a-jordi-pujol-h-por-delitos-de-corrupcion-20261202-0006.html",
+        "image": "https://www.rosario3.com/__export/1796210664001/sites/rosario3/img/2026/12/02/jordi.jpg_2019226578.jpg",
+        "summary": "La Audiencia Nacional condenó a Jordi Pujol Ferrusola por fraude fiscal, pero lo absolvió de corrupción y asociación ilícita. El fallo cuestiona el delito precedente que sostenía la investigación de la fiscalía federal en Argentina",
         "pubDate": "2026-12-02T11:50:00+00:00",
         "approxTime": true
       },
@@ -121,10 +121,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Milei abrió otra ronda de negocios RIGI: \"No subestimen a los argentinos, nadie va a votar para atrás\"",
-        "link": "https://www.rosario3.com/politica/milei-abrio-otra-ronda-de-negocios-rigi-no-subestimen-a-los-argentinos-nadie-va-a-votar-para-atras-20261202-0029.html",
-        "image": "https://www.rosario3.com/__export/1792936370589/sites/rosario3/img/2026/10/25/milei.jpg_1825222445.jpg",
-        "summary": "Lanzado de lleno a la campaña por la reelección, el presidente habló ante empresarios y gobernadores, entre ellos el santafesino Maximiliano Pullaro",
+        "title": "Preocupación en Central: Ovando y Ávila, en duda para la semifinal ante Boca",
+        "link": "https://www.rosario3.com/deportes/preocupacion-en-central-ovando-y-avila-en-duda-para-la-semifinal-ante-boca-20261202-0036.html",
+        "image": "https://www.rosario3.com/__export/1796227491853/sites/rosario3/img/2026/12/02/gaston_avila_central.jpg_506286608.jpg",
+        "summary": "Los dos zagueros centrales titulares del equipo de Jorge Almirón terminaron con molestias físicas ante Barracas y serán evaluados durante la semana. Son piezas clave en la defensa canalla, que el domingo recibirá a Boca en el Gigante por un lugar en la final del Clausura",
         "pubDate": "2026-12-02T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,33 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "San Lorenzo: la magia de la Navidad se despliega con luces, música y actividades para toda la familia",
+        "link": "https://www.lacapital.com.ar/la-region/san-lorenzo-la-magia-la-navidad-se-despliega-luces-musica-y-actividades-toda-la-familia-n10295437.html",
+        "image": "https://media.lacapital.com.ar/p/88a64990afbd7b198eb408e8f13680a0/adjuntos/203/imagenes/103/567/0103567364/1200x675/smart/sl.jpg",
+        "summary": "La agenda ya comenzó con el Calendario de Adviento, que ofrece promociones diarias en navidadensanlorenzo.com",
+        "pubDate": "2026-12-02T20:52:20+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Le apuntó con una mira telescópica: condenado por balear a una perra con una carabina",
+        "link": "https://www.lacapital.com.ar/le-apunto-una-mira-telescopica-condenado-balear-una-perra-una-carabina-n10295362.html",
+        "image": "https://media.lacapital.com.ar/p/0af4aec4e8c0311d1673aba4c61a3198/adjuntos/203/imagenes/103/567/0103567340/1200x675/smart/rafaela.jpg",
+        "summary": "El acusado llegó al campo que arrendaba en zona rural de Las Palmeras y efectuó un disparo contra una perra que estaba en el patio de la casa de su empleado",
+        "pubDate": "2026-12-02T20:40:15+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Autopista Rosario-Buenos Aires: le imputaron la muerte de una pareja amiga en un choque",
+        "link": "https://www.lacapital.com.ar/la-region/autopista-rosario-buenos-aires-le-imputaron-la-muerte-una-pareja-amiga-un-choque-n10295349.html",
+        "image": "https://media.lacapital.com.ar/p/e43e7e7d0314ead3e2f942f4d868fe33/adjuntos/203/imagenes/103/561/0103561995/choque-fatal-autopista-buenos-aires02.jpg",
+        "summary": "El siniestro vial ocurrió este lunes a la altura de Arroyo Seco. Jorge Mira y Georgina Curvino fallecieron por la colisión con un camión",
+        "pubDate": "2026-12-02T20:39:15+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "La apuesta de Pullaro para contener sectores clave del Estado",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/00a1157326ca64c672e4d2ab9536e022/adjuntos/203/imagenes/100/890/0100890511/1200x675/smart/pitbullpng.png",
         "summary": "El perro estaba atado a un árbol, pero en un momento se soltó y atacó a la mujer. Fue el segundo ataque cruento en menos de dos semanas",
         "pubDate": "2026-12-02T12:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Adiós al troquel: desde enero, las farmacias usarán token digital en la venta de medicamentos",
-        "link": "https://www.lacapital.com.ar/informacion-general/adios-al-troquel-enero-las-farmacias-usaran-token-digital-la-venta-medicamentos-n10295333.html",
-        "image": "https://media.lacapital.com.ar/p/e13ebdbf5b9d21fa07c95715d91d0826/adjuntos/203/imagenes/005/113/0005113029/1200x675/smart/los-delincuentes-se-llevaron-varias-cajas-medicamentos-foto-archivo.jpg",
-        "summary": "El Ministerio de Salud impulsa la eliminación del registro físico de remedios para implementar un sistema de validación digital en todo el país",
-        "pubDate": "2026-12-02T12:27:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Chile negó que el vuelo de Punta Arenas a Malvinas haya pasado por espacio aéreo argentino",
-        "link": "https://www.lacapital.com.ar/informacion-general/chile-nego-que-el-vuelo-punta-arenas-malvinas-haya-pasado-espacio-aereo-argentino-n10295328.html",
-        "image": "https://media.lacapital.com.ar/p/191960472a266bc479447c2cf7b9fd63/adjuntos/203/imagenes/103/565/0103565999/1200x675/smart/fernando-barros.png",
-        "summary": "El ministro de Defensa chileno, Fernando Barros, aseguró que la aeronave modificó su ruta y pasó por el Cabo de Hornos ante la negativa del gobierno argentino",
-        "pubDate": "2026-12-02T12:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los Menores y camisetas de Central: el rapero Yamir Antiman mostró cómo filmó en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/los-menores-y-camisetas-central-el-rapero-yamir-antiman-mostro-como-filmo-rosario-n10295312.html",
-        "image": "https://media.lacapital.com.ar/p/522a5b3f0812fb6dc0dc3b8678be40b1/adjuntos/203/imagenes/103/565/0103565837/yamir-antiman-1.jpg",
-        "summary": "Después del rodaje del videoclip se realizó un operativo policial con 14 detenidos. \"No busco polémicas\", dijo el artista sobre la grabación",
-        "pubDate": "2026-12-02T11:27:00+00:00",
         "approxTime": false
       }
     ]
