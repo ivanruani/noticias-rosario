@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:53:42.044881+00:00",
+  "generatedAt": "2026-12-02T09:01:09.502858+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La rosarina que fue azafata 30 años, se enamoró de un vendedor de alfombras y ahora vive en Estambul",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-rosarina-que-fue-azafata-30-anos-se-enamoro-un-vendedor-alfombras-y-ahora-vive-estambul-n10235345.html",
+        "image": "https://media.lacapital.com.ar/adjuntos/203/imagenes/030/134/0030134894.svg",
+        "summary": "La Capital",
+        "pubDate": "2026-12-02T09:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: miércoles con alerta amarillo por vientos fuertes",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-alerta-amarillo-vientos-fuertes-n10295306.html",
         "image": "https://media.lacapital.com.ar/p/f8c52187b361a01019541d8fab7bcc61/adjuntos/203/imagenes/103/565/0103565765/2026-12-01-clima-by-cmutti-79405233.jpg",
@@ -222,19 +231,19 @@
       },
       {
         "source": "La Capital",
-        "title": "La Corte santafesina revisará la condena al exfiscal Serjal por asociación ilícita",
-        "link": "https://www.lacapital.com.ar/politica/la-corte-santafesina-revisara-la-condena-al-exfiscal-serjal-asociacion-ilicita-n10295281.html",
-        "image": "https://media.lacapital.com.ar/p/b03e43913b9b31ee5a16b188aa029231/adjuntos/203/imagenes/103/565/0103565367/1200x675/smart/patricio-serjal.jpg",
-        "summary": "El exfiscal regional de Rosario fue sentenciado a nueve años de prisión por corrupción. La defensa evalúa pedir su libertad mientras se revisa el fallo",
+        "title": "Jornadas de apasionantes definiciones en el básquet rosarino",
+        "link": "https://www.lacapital.com.ar/ovacion/jornadas-apasionantes-definiciones-el-basquet-rosarino-n10295286.html",
+        "image": "https://media.lacapital.com.ar/p/a1d52e5b0aec442a0382c1a502ff4da4/adjuntos/203/imagenes/103/565/0103565425/basq-123-49bf95.jpg",
+        "summary": "Desde el miércoles hasta el lunes se jugarán varias finales de básquet, entre ellas la de la Superliga, entre Termperley y Gimnasia. Todas las series se jugarán en El Invencible",
         "pubDate": "2026-12-01T23:13:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Jornadas de apasionantes definiciones en el básquet rosarino",
-        "link": "https://www.lacapital.com.ar/ovacion/jornadas-apasionantes-definiciones-el-basquet-rosarino-n10295286.html",
-        "image": "https://media.lacapital.com.ar/p/a1d52e5b0aec442a0382c1a502ff4da4/adjuntos/203/imagenes/103/565/0103565425/basq-123-49bf95.jpg",
-        "summary": "Desde el miércoles hasta el lunes se jugarán varias finales de básquet, entre ellas la de la Superliga, entre Termperley y Gimnasia. Todas las series se jugarán en El Invencible",
+        "title": "La Corte santafesina revisará la condena al exfiscal Serjal por asociación ilícita",
+        "link": "https://www.lacapital.com.ar/politica/la-corte-santafesina-revisara-la-condena-al-exfiscal-serjal-asociacion-ilicita-n10295281.html",
+        "image": "https://media.lacapital.com.ar/p/b03e43913b9b31ee5a16b188aa029231/adjuntos/203/imagenes/103/565/0103565367/1200x675/smart/patricio-serjal.jpg",
+        "summary": "El exfiscal regional de Rosario fue sentenciado a nueve años de prisión por corrupción. La defensa evalúa pedir su libertad mientras se revisa el fallo",
         "pubDate": "2026-12-01T23:13:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d6f367e04a566631f3dd52bfb6e0606f/adjuntos/203/imagenes/103/565/0103565114/1200x675/smart/image-5.png",
         "summary": "La app cambió el tradicional PIN de seis dígitos por una contraseña. También permitirá ingresar con el reconocimiento biométrico del rostro o la huella digital.",
         "pubDate": "2026-12-01T22:29:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Salvador enjuicia a 563 cabecillas de pandillas por 14.497 delitos",
-        "link": "https://www.lacapital.com.ar/el-mundo/el-salvador-enjuicia-563-cabecillas-pandillas-14497-delitos-n10295278.html",
-        "image": "https://media.lacapital.com.ar/p/1619d585b21cf6c77e9ab32485776ff5/adjuntos/203/imagenes/103/565/0103565333/2026-12-01-juicio-el-salvador.jpg",
-        "summary": "Desde marzo de 2022 apresaron más de 90 mil acusados de pertenecer a pandillas. El presidente Bukele dijo que 8.000 inocentes fueron liberados",
-        "pubDate": "2026-12-01T22:20:00+00:00",
         "approxTime": false
       }
     ]
