@@ -1,23 +1,14 @@
 {
-  "generatedAt": "2026-12-03T20:30:56.015807+00:00",
+  "generatedAt": "2026-12-03T21:01:14.074029+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "El Senado demora el presupuesto: el gobierno se reúne con legisladores y rectores para acordar fondos para universidades",
+        "title": "El Senado demora el presupuesto: el gobierno abre negociaciones por los fondos para universidades",
         "link": "https://www.rosario3.com/politica/el-senado-demora-el-presupuesto-para-buscar-un-acuerdo-por-los-fondos-para-las-universidades-20261203-0062.html",
         "image": "https://www.rosario3.com/__export/1795557715299/sites/rosario3/img/2026/11/24/universidad.jpg_1825222445.jpg",
-        "summary": "Según el secretario de Hacienda, Carlos Guberman, la partida de 11 billones de pesos que votó Diputados rompe el equilibrio fiscal. Negocian con los representantes de las casas de estudio y los legisladores aliados una cifra intermedia",
+        "summary": "Según el secretario de Hacienda, Carlos Guberman, la partida de 11 billones de pesos que votó Diputados rompe el equilibrio fiscal. Buscarán acordar con rectores y legisladores aliados una cifra intermedia",
         "pubDate": "2026-12-03T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Imputaron nuevos hechos al exfiscal Ríos Artacho por el caso Generación Zoe y pidieron que siga preso: “Hice un desastre con mi vida”",
-        "link": "https://www.rosario3.com/policiales/imputaron-nuevos-hechos-al-exfiscal-rios-artacho-por-el-caso-generacion-zoe-y-pidieron-que-siga-preso-hice-un-desastre-con-mi-vida-20261203-0035.html",
-        "image": "https://www.rosario3.com/__export/1792522083597/sites/rosario3/img/2026/10/20/riosartacho.jpg_930824724.jpg",
-        "summary": "El exfuncionario del Ministerio Público de la Acusación brindó una extensa alocución y respondió preguntas. Absorbió toda la responsabilidad de las operaciones, cuestionó la figura de la asociación ilícita y confesó que desvió dinero y un auto de la causa sobre la organización…",
-        "pubDate": "2026-12-03T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -26,7 +17,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/antes-de-llegar-a-rosario-javier-milei-viaja-a-uruguay-para-asumir-la-presidencia-del-mercosur-20261203-0078.html",
         "image": "https://www.rosario3.com/__export/1796329587539/sites/rosario3/img/2026/12/03/milei_presidente.jpg_1825222445.jpg",
         "summary": "En Montevideo participará de la cumbre de jefes de Estado del bloque y encabezará el traspaso de la conducción semestral a la Argentina. El sábado asistirá al Congreso de la Juventud libertaria en el Parque de España",
-        "pubDate": "2026-12-03T11:58:00+00:00",
+        "pubDate": "2026-12-03T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -35,6 +26,15 @@
         "link": "https://www.rosario3.com/policiales/delincuentes-descartan-en-granadero-baigorria-una-camioneta-robada-en-una-entradera-en-un-pueblo-bonaerense-20261203-0071.html",
         "image": "https://www.rosario3.com/__export/1796325714018/sites/rosario3/img/2026/12/03/ford_raptor_entradera_pxrez_millan.jpg_672794304.jpg",
         "summary": "La Ford Raptor fue robada este jueves durante un violento asalto a un matrimonio en Pérez Millán, partido de Ramallo. Los delincuentes también se llevaron dinero, alhajas y armas de fuego",
+        "pubDate": "2026-12-03T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "El Senado realizará una audiencia para cubrir dos cargos de la Justicia Federal en Santa Fe: los candidatos",
+        "link": "https://www.rosario3.com/informaciongeneral/el-senado-realizara-una-audiencia-para-cubrir-dos-cargos-de-la-justicia-federal-en-santa-fe-los-candidatos-20261203-0044.html",
+        "image": "https://www.rosario3.com/__export/1796313829763/sites/rosario3/img/2026/12/03/palacio_de_justicia.jpeg_928314580.jpeg",
+        "summary": "La Comisión de Acuerdos convocó a 25 postulantes para el viernes 18 de diciembre. Entre ellos hay candidatos para ocupar un juzgado federal en Reconquista y una defensoría pública con jurisdicción en Rosario y asiento en San Lorenzo. Los pliegos forman parte de una tanda de…",
         "pubDate": "2026-12-03T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,11 +49,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Imputaron nuevos hechos al exfiscal Ríos Artacho por el caso Generación Zoe y pidieron que siga preso: “Hice un desastre con mi vida”",
+        "link": "https://www.rosario3.com/policiales/imputaron-nuevos-hechos-al-exfiscal-rios-artacho-por-el-caso-generacion-zoe-y-pidieron-que-siga-preso-hice-un-desastre-con-mi-vida-20261203-0035.html",
+        "image": "https://www.rosario3.com/__export/1792522083597/sites/rosario3/img/2026/10/20/riosartacho.jpg_930824724.jpg",
+        "summary": "El exfuncionario del Ministerio Público de la Acusación brindó una extensa alocución y respondió preguntas. Absorbió toda la responsabilidad de las operaciones, cuestionó la figura de la asociación ilícita y confesó que desvió dinero y un auto de la causa sobre la organización…",
+        "pubDate": "2026-12-03T11:55:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Habló el piloto británico del vuelo no autorizado a Malvinas y negó haber violado el espacio aéreo argentino: “La ruta fue cuidadosamente planificada”",
         "link": "https://www.rosario3.com/informaciongeneral/hablo-el-piloto-britanico-del-vuelo-no-autorizado-a-malvinas-y-nego-haber-violado-el-espacio-aereo-argentino-la-ruta-fue-cuidadosamente-planificada-20261203-0040.html",
         "image": "https://www.rosario3.com/__export/1796312322731/sites/rosario3/img/2026/12/03/piloto_britanico_-1-.png_786111822.png",
         "summary": "El traslado privado de un avión desde Punta Arenas hasta Puerto Argentino quedó bajo cuestionamiento del gobierno nacional. El aviador sostuvo que dos sistemas de seguimiento satelital respaldan su versión y explicó por qué atravesar la FIR Comodoro Rivadavia no implica ingresar…",
-        "pubDate": "2026-12-03T11:55:00+00:00",
+        "pubDate": "2026-12-03T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -62,7 +71,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-mujer-que-fue-atacada-por-dos-perras-junto-a-su-hijo-pense-que-nos-mataban-20261203-0045.html",
         "image": "https://www.rosario3.com/__export/1796321582300/sites/rosario3/img/2026/12/03/victimasperros.jpg_154558856.jpg",
         "summary": "La mujer caminaba junto al nene rumbo a la escuela cuando los animales salieron de una propiedad en Fisherton y se abalanzaron sobre ellos. En medio de la desesperación, se interpuso para resguardar a su pequeño y ambos recibieron curaciones con sutura. Los vecinos advirtieron…",
-        "pubDate": "2026-12-03T11:54:00+00:00",
+        "pubDate": "2026-12-03T11:53:00+00:00",
         "approxTime": true
       },
       {
@@ -71,16 +80,25 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-dueno-de-las-perras-que-atacaron-a-un-nene-siempre-las-saco-con-bozal-esta-vez-se-me-escaparon-20261203-0041.html",
         "image": "https://www.rosario3.com/__export/1796312757998/sites/rosario3/img/2026/12/03/perra.jpg_928314581.jpg",
         "summary": "Un niño de 10 años y su madre sufrieron mordeduras al cruzar la esquina de San Lorenzo y Carranza cuando se dirigían a la escuela. Mientras los habitantes de la cuadra manifestaron su alarma ante posibles nuevos episodios y acusaron al titular de los canes por falta de recaudos…",
-        "pubDate": "2026-12-03T11:53:00+00:00",
+        "pubDate": "2026-12-03T11:52:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Tras la victoria ante Croacia, cuándo vuelve a jugar la selección sub 17 en el Mundial de Qatar",
-        "link": "https://www.rosario3.com/deportes/tras-la-victoria-ante-croacia-cuando-vuelve-a-jugar-la-seleccion-sub-17-en-el-mundial-de-qatar-20261203-0063.html",
-        "image": "https://www.rosario3.com/__export/1796322038363/sites/rosario3/img/2026/12/03/sub17_2jpg.jpg_928314580.jpg",
-        "summary": "El equipo dirigido por Diego Placente se enfrentará a España por los cuartos de final. El equipo europeo venció a Irlanda por 1 a 0 para avanzar de fase",
-        "pubDate": "2026-12-03T11:52:00+00:00",
+        "title": "A 25 años del día en que los argentinos no pudieron sacar su plata del banco: la historia del Corralito",
+        "link": "https://www.rosario3.com/informaciongeneral/a-25-anos-del-dia-en-que-los-argentinos-no-pudieron-sacar-su-plata-del-banco-la-historia-del-corralito-20261203-0077.html",
+        "image": "https://www.rosario3.com/__export/1796328603810/sites/rosario3/img/2026/12/03/corralito.png_786111822.png",
+        "summary": "A 25 años de su entrada en vigencia, la medida dispuesta por el gobierno de Fernando de la Rúa limitó las extracciones de efectivo a $250 semanales y marcó el inicio de semanas de tensión social, protestas y una profunda crisis económica. Cómo se implementó, qué ocurrió con los…",
+        "pubDate": "2026-12-03T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "The Players’ Council: 42 futbolistas, entre ellos Paulo Dybala, reclaman tener voz y voto en las decisiones de la FIFA",
+        "link": "https://www.rosario3.com/deportes/the-players-council-42-futbolistas-entre-ellos-paulo-dybala-reclaman-tener-voz-y-voto-en-las-decisiones-de-la-fifa-20261203-0080.html",
+        "image": "https://www.rosario3.com/__export/1796330717327/sites/rosario3/img/2026/12/03/consejo.jpg_928314580.jpg",
+        "summary": "La iniciativa es impulsada por el exfutbolista francés Mathieu Flamini y reúne a figuras del fútbol masculino y femenino, entre ellas Didier Drogba, Eden Hazard, Gary Lineker e İlkay Gündoğan. El proyecto propone crear un consejo independiente que represente a jugadores e…",
+        "pubDate": "2026-12-03T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -89,7 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/outfit-check-el-presidente-de-ypf-mostro-sus-zapatillas-converse-con-el-logo-de-la-petrolera-y-confirmo-que-saldran-a-la-venta-20261203-0065.html",
         "image": "https://www.rosario3.com/__export/1796322787797/sites/rosario3/img/2026/12/03/ceo_ypf_zapatillas.png_653581492.png",
         "summary": "Horacio Marín lució el calzado personalizado durante una entrevista en TN, contó cómo surgió la iniciativa y adelantó que la compañía prepara nuevas versiones que podrían comercializarse a través de Mercado Libre",
-        "pubDate": "2026-12-03T11:51:00+00:00",
+        "pubDate": "2026-12-03T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/arquitectura-en-la-unr-tendra-un-nuevo-plan-de-estudios-y-la-carrera-pasara-a-cinco-anos-20261203-0056.html",
         "image": "https://www.rosario3.com/__export/1796318345470/sites/rosario3/img/2026/12/03/fapyd_jpg_1.jpeg_928314580.jpeg",
         "summary": "La reforma fue aprobada por unanimidad en los consejos Directivo y Superior de la universidad. Incorpora contenidos sobre ambiente, cultura digital, salud y seguridad, y prácticas socioeducativas. Es la primera modificación desde el plan de 2008 2009",
-        "pubDate": "2026-12-03T11:50:00+00:00",
+        "pubDate": "2026-12-03T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -107,16 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/denunciaron-por-estafa-a-una-agencia-de-viajes-que-dejo-a-mas-de-400-corredores-sin-viaje-a-bariloche-20261203-0038.html",
         "image": "https://www.rosario3.com/__export/1796311551144/sites/rosario3/img/2026/12/03/foto-08.jpg_928314580.jpg",
         "summary": "Los damnificados habían contratado paquetes para participar de El Cruce, una competencia internacional de trail running que se realiza en la Patagonia. Aseguran que pagaron los pasajes y el alojamiento durante casi un año, pero nunca recibieron los vouchers ni los tickets…",
-        "pubDate": "2026-12-03T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Gobierno creó un “Agente de Cálculo” para medir el peso de los impuestos en los precios",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/el-gobierno-creo-un-agente-de-calculo-para-medir-el-peso-de-los-impuestos-en-los-precios-20261203-0036.html",
-        "image": "https://www.rosario3.com/__export/1796309624819/sites/rosario3/img/2026/12/03/contador_impuestos_version1796309623449.png_394886055.png",
-        "summary": "La Secretaría de Industria y Comercio conformó un consejo asesor que deberá estimar la incidencia de los tributos nacionales, provinciales y municipales en los bienes y servicios. La matriz será de carácter informativo y se actualizará anualmente",
-        "pubDate": "2026-12-03T11:48:00+00:00",
+        "pubDate": "2026-12-03T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,47 @@
         "link": "https://www.rosario3.com/politica/luis-novaresio-cuestiono-el-video-de-milei-golpeando-periodistas-y-apunto-al-silencio-de-dirigentes-politicos-20261203-0029.html",
         "image": "https://www.rosario3.com/__export/1796306317894/sites/rosario3/img/2026/12/03/gemini_generated_image_kib3d4kib3d4kib3.jpeg_930824724.jpeg",
         "summary": "En su columna de Radio 2, el periodista se refirió a la producción difundida por la Juventud de La Libertad Avanza para promocionar el encuentro que se realizará este sábado en Rosario. Sostuvo que al retuitearlo, el presidente avaló el mensaje",
-        "pubDate": "2026-12-03T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Mundial sub 17: la selección argentina derrotó a Croacia en un partidazo y avanzó a los cuartos de final",
-        "link": "https://www.rosario3.com/deportes/la-seleccion-argentina-sub-17-enfrenta-a-croacia-por-los-octavos-de-final-del-mundial-a-que-hora-y-donde-verlo-en-vivo-20261203-0012.html",
-        "image": "https://www.rosario3.com/__export/1796313767608/sites/rosario3/img/2026/12/03/arg-sub-17.jpg_928314580.jpg",
-        "summary": "El equipo dirigido por Diego Placente venció 4 a 2 a Croacia en la cancha 5 del Complejo Aspire Zone de Qatar. Los autores de los goles fueron Baroni y Salinas con un triplete",
         "pubDate": "2026-12-03T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Pullaro en Rosario: \"Si hay un sueño que tenemos es que todos tengan las mismas oportunidades\"",
+        "link": "https://www.lacapital.com.ar/politica/pullaro-rosario-si-hay-un-sueno-que-tenemos-es-que-todos-tengan-las-mismas-oportunidades-n10295678.html",
+        "image": "https://media.lacapital.com.ar/p/3441bebeeb571264ee3fb51e7119b69e/adjuntos/203/imagenes/103/570/0103570054/1200x675/smart/pullaro-1.jpg",
+        "summary": "En un conversatorio con jóvenes, el gobernador cerró el congreso sobre políticas públicas para prevención de la violencia \"Construyendo Comunidad\"",
+        "pubDate": "2026-12-03T20:57:52+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Los bancos cerrarán durante cuatro días por el fin de semana largo: qué operaciones estarán disponibles",
+        "link": "https://www.lacapital.com.ar/informacion-general/los-bancos-cerraran-cuatro-dias-el-fin-semana-largo-que-operaciones-estaran-disponibles-n10295603.html",
+        "image": "https://media.lacapital.com.ar/p/d5c975e6c9055ff343fecc1fd647b023/adjuntos/203/imagenes/028/362/0028362595/1200x675/smart/bancosantafejpg.jpg",
+        "summary": "Las sucursales no atenderán al público desde el sábado 5 hasta el martes 8 de diciembre, lo que condicionará a quienes tengan que hacer determinados trámites",
+        "pubDate": "2026-12-03T20:42:01+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Pagos de Ansés en diciembre: de cuánto será el aumento de AUH",
+        "link": "https://www.lacapital.com.ar/informacion-general/pagos-anses-diciembre-cuanto-sera-el-aumento-auh-n10295612.html",
+        "image": "https://media.lacapital.com.ar/p/57b543749de6663b2ddaf0a27f948b1a/adjuntos/203/imagenes/102/586/0102586745/2025-08-05-anses.jpg",
+        "summary": "El organismo confirmó los montos actualizados de la Asignación Universal por Hijo para el último mes del año. De cuánto es el incremento y las fechas de cobro",
+        "pubDate": "2026-12-03T20:40:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Un juez santafesino declaró inconstitucional la baja en la edad de imputabilidad",
+        "link": "https://www.lacapital.com.ar/policiales/un-juez-santafesino-declaro-inconstitucional-la-baja-la-edad-imputabilidad-n10295664.html",
+        "image": "https://media.lacapital.com.ar/p/1544f89d844d104dee98681760697246/adjuntos/203/imagenes/102/487/0102487830/1200x675/smart/menores-2jpg.jpg",
+        "summary": "Gabriel Fajardo, de Villa Constitución, consideró que extender el alcance penal a jóvenes de 14 y 15 años es un retroceso en materia de derechos de las infancias",
+        "pubDate": "2026-12-03T20:38:14+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "La fantástica historia de un ex-Newell's que dirigió tres partidos gratis y ascendió al equipo a la primera",
@@ -236,42 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/94fa0b2caba959d2ccae1968cf38ebb5/adjuntos/203/imagenes/103/568/0103568983/gimenez.jpg",
         "summary": "El técnico canalla Jorge Almirón ya trabaja pensando en la posibilidad de que Ovando y Ávila no lleguen en condiciones en la semi frente al Xeneize",
         "pubDate": "2026-12-03T17:23:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's lanzó la venta de abonos y desde ahora cobrará el acceso a las tribunas del palomar",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-lanzo-la-venta-abonos-y-ahora-cobrara-el-acceso-las-tribunas-del-palomar-n10295606.html",
-        "image": "https://media.lacapital.com.ar/p/19805c060f56f3cc3af96b6ebeefe68b/adjuntos/203/imagenes/103/569/0103569634/1200x675/smart/tribuna-lionel-messi-palomar-newells-coloso-1.jpeg",
-        "summary": "El anuncio trajo una novedad, ya que los socios de la Lepra deberán pagar un extra para ingresar a la tribuna Lionel Messi a partir del próximo semestre",
-        "pubDate": "2026-12-03T17:18:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Polémica en Brasil: el pacto de no agresión en Gremio vs. Mirassol y el descenso de Inter",
-        "link": "https://www.lacapital.com.ar/ovacion/polemica-brasil-el-pacto-no-agresion-gremio-vs-mirassol-y-el-descenso-inter-n10295591.html",
-        "image": "https://media.lacapital.com.ar/p/d61d0074e259852724931b9173cfaed4/adjuntos/203/imagenes/103/569/0103569448/1200x675/smart/gremio-mirassol-brasileirao.jpg",
-        "summary": "En la definición del Brasileirao, un partido finalizó con más de 20 minutos de posesión sin ataques para que ambos equipos mantuvieran la categoría",
-        "pubDate": "2026-12-03T17:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Gatillero ligado al narcomenudeo fue condenado a seis años de cárcel por un intento de homicidio",
-        "link": "https://www.lacapital.com.ar/policiales/gatillero-ligado-al-narcomenudeo-fue-condenado-seis-anos-carcel-un-intento-homicidio-n10295619.html",
-        "image": "https://media.lacapital.com.ar/p/7e172175f1fd672cbb37e139f4ef551a/adjuntos/203/imagenes/103/549/0103549545/centro-de-justicia-penal-rosario-2022-amenaza.jpg",
-        "summary": "Nicolás Romero, de 19 años, está preso desde enero, pocos días después de participar de una balacera que dejó a tres heridos detrás del Cementerio La Piedad",
-        "pubDate": "2026-12-03T17:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Básquet: Temperley y Gimnasia empiezan a definir al campeón de la Superliga rosarina",
-        "link": "https://www.lacapital.com.ar/ovacion/basquet-temperley-y-gimnasia-empiezan-definir-al-campeon-la-superliga-rosarina-n10295468.html",
-        "image": "https://media.lacapital.com.ar/p/10f7af27755e317584dc5a554aed0b11/adjuntos/203/imagenes/103/567/0103567521/1200x675/smart/image-16.jpg",
-        "summary": "Este jueves juegan el primer partido al mejor de tres, en el Invencible de Dante Alighieri y Lagos. El Negro de la calle Ayacucho busca el bicampeonato",
-        "pubDate": "2026-12-03T17:09:00+00:00",
         "approxTime": false
       }
     ]
