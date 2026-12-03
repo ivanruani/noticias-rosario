@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:31:14.514553+00:00",
+  "generatedAt": "2026-12-03T19:01:20.898143+00:00",
   "sites": {
     "rosario3": [
       {
@@ -7,7 +7,7 @@
         "title": "El Senado demora el presupuesto para buscar un acuerdo por los fondos para las universidades",
         "link": "https://www.rosario3.com/politica/el-senado-demora-el-presupuesto-para-buscar-un-acuerdo-por-los-fondos-para-las-universidades-20261203-0062.html",
         "image": "https://www.rosario3.com/__export/1795557715299/sites/rosario3/img/2026/11/24/universidad.jpg_1825222445.jpg",
-        "summary": "Según el secretario de Hacienda, Carlos Guberman, la partida de 11 billones de pesos que votó Diputados rompe el equilibrio fiscal. Negocian con los sectores una cifra intermedia",
+        "summary": "Según el secretario de Hacienda, Carlos Guberman, la partida de 11 billones de pesos que votó Diputados rompe el equilibrio fiscal. Negocian con los rectores y los legisladores aliados una cifra intermedia",
         "pubDate": "2026-12-03T12:00:00+00:00",
         "approxTime": true
       },
@@ -67,9 +67,9 @@
       },
       {
         "source": "Rosario3",
-        "title": "La mujer que fue atacada por dos perras junto a su hijo: “Pensé que nos mataban\"",
+        "title": "Habló la mujer que fue atacada por dos perras junto a su hijo: “Pensé que nos mataban\"",
         "link": "https://www.rosario3.com/informaciongeneral/la-mujer-que-fue-atacada-por-dos-perras-junto-a-su-hijo-pense-que-nos-mataban-20261203-0045.html",
-        "image": "https://www.rosario3.com/__export/1796321582300/sites/rosario3/img/2026/12/03/victimasperros.jpg_928314581.jpg",
+        "image": "https://www.rosario3.com/__export/1796321582300/sites/rosario3/img/2026/12/03/victimasperros.jpg_154558856.jpg",
         "summary": "La mujer caminaba junto al nene rumbo a la escuela cuando los animales salieron de una propiedad en Fisherton y se abalanzaron sobre ellos. En medio de la desesperación, se interpuso para resguardar a su pequeño y ambos recibieron curaciones con sutura. Los vecinos advirtieron…",
         "pubDate": "2026-12-03T11:53:00+00:00",
         "approxTime": true
@@ -141,17 +141,26 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La Reina entregará tres autos cero kilómetro a sus clientes en las fiestas",
+        "link": "https://www.lacapital.com.ar/creado-para/la-reina-entregara-tres-autos-cero-kilometro-sus-clientes-las-fiestas-n10295630.html",
+        "image": "https://media.lacapital.com.ar/p/b2b88b583f05ce9446ad7d5fa106c56e/adjuntos/203/imagenes/103/569/0103569756/1200x675/smart/la-reina-entregara-tres-autos-0-km-y-tarjetas-regalo-500000-sus-clientes-las-fiestas.png",
+        "summary": "La cadena rosarina de supermercados lanzó la promoción \"Poné tu suerte en marcha\". Para participar hay que comprar tres productos de las marcas auspiciantes en las sucursales o en La Reina Online",
+        "pubDate": "2026-12-03T18:30:40+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Un año a puro tenis: el balance de una temporada que superó todas las marcas",
-        "link": "https://www.lacapital.com.ar/ovacion/un-ano-puro-tenis-el-balance-una-temporada-que-supero-todas-las-marcas-n10295530.html",
+        "link": "https://www.lacapital.com.ar/ovacion/un-ano-puro-tenis-el-balance-una-temporada-que-supero-todas-las-marcas-n10295530",
         "image": "https://media.lacapital.com.ar/p/6ea44915795f4d83e38dbf1b2b81fe25/adjuntos/203/imagenes/103/568/0103568562/tenis.jpg",
         "summary": "La Asociación Rosarina despide un 2026 histórico en convocatoria y actividad deportiva en todas sus competencias",
-        "pubDate": "2026-12-03T18:27:15+00:00",
+        "pubDate": "2026-12-03T18:27:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
         "title": "La Unesco distinguirá a una funcionaria de la Secretaría de Cultura de la Nación",
-        "link": "https://www.lacapital.com.ar/zoom/la-unesco-distinguira-una-funcionaria-la-secretaria-cultura-la-nacion-n10295634.html",
+        "link": "https://www.lacapital.com.ar/zoom/la-unesco-distinguira-una-funcionaria-la-secretaria-cultura-la-nacion-n10295634",
         "image": "https://media.lacapital.com.ar/p/2d747f179985c4af984f2994eae1a2bb/adjuntos/203/imagenes/103/569/0103569760/1200x675/smart/mariela-bolatti.png",
         "summary": "Se trata de la directora de Elencos Estables, Mariela Bolatti, quien se desempeña en el cargo desde 2016 y ya fue galardonada en 2020",
         "pubDate": "2026-12-03T18:03:00+00:00",
@@ -160,7 +169,7 @@
       {
         "source": "La Capital",
         "title": "Discapacidad: transportistas reclaman fondos específicos en el Presupuesto 2027",
-        "link": "https://www.lacapital.com.ar/la-ciudad/discapacidad-transportistas-reclaman-fondos-especificos-el-presupuesto-2027-n10295622.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/discapacidad-transportistas-reclaman-fondos-especificos-el-presupuesto-2027-n10295622",
         "image": "https://media.lacapital.com.ar/p/e38629ed95c0972470f3a64ca76a4691/adjuntos/203/imagenes/103/569/0103569663/1200x675/smart/discapacidad.jpg",
         "summary": "El proyecto, que tiene media sanción de Diputados, incluye cifras globales y también contempla un recorte del 13 por ciento en el programa Incluir Salud",
         "pubDate": "2026-12-03T17:24:00+00:00",
@@ -169,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "Con la zaga central en duda, quiénes son los candidatos y con qué ritmo llegan al choque con Boca",
-        "link": "https://www.lacapital.com.ar/ovacion/con-la-zaga-central-duda-quienes-son-los-candidatos-y-que-ritmo-llegan-al-choque-boca-n10295547.html",
+        "link": "https://www.lacapital.com.ar/ovacion/con-la-zaga-central-duda-quienes-son-los-candidatos-y-que-ritmo-llegan-al-choque-boca-n10295547",
         "image": "https://media.lacapital.com.ar/p/94fa0b2caba959d2ccae1968cf38ebb5/adjuntos/203/imagenes/103/568/0103568983/gimenez.jpg",
         "summary": "El técnico canalla Jorge Almirón ya trabaja pensando en la posibilidad de que Ovando y Ávila no lleguen en condiciones en la semi frente al Xeneize",
         "pubDate": "2026-12-03T17:23:00+00:00",
@@ -178,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "Newell's lanzó la venta de abonos y desde ahora cobrará el acceso a las tribunas del palomar",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-lanzo-la-venta-abonos-y-ahora-cobrara-el-acceso-las-tribunas-del-palomar-n10295606.html",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-lanzo-la-venta-abonos-y-ahora-cobrara-el-acceso-las-tribunas-del-palomar-n10295606",
         "image": "https://media.lacapital.com.ar/p/19805c060f56f3cc3af96b6ebeefe68b/adjuntos/203/imagenes/103/569/0103569634/1200x675/smart/tribuna-lionel-messi-palomar-newells-coloso-1.jpeg",
         "summary": "El anuncio trajo una novedad, ya que los socios de la Lepra deberán pagar un extra para ingresar a la tribuna Lionel Messi a partir del próximo semestre",
         "pubDate": "2026-12-03T17:18:00+00:00",
@@ -186,17 +195,8 @@
       },
       {
         "source": "La Capital",
-        "title": "Gatillero ligado al narcomenudeo fue condenado a seis años de cárcel por un intento de homicidio",
-        "link": "https://www.lacapital.com.ar/policiales/gatillero-ligado-al-narcomenudeo-fue-condenado-seis-anos-carcel-un-intento-homicidio-n10295619.html",
-        "image": "https://media.lacapital.com.ar/p/7e172175f1fd672cbb37e139f4ef551a/adjuntos/203/imagenes/103/549/0103549545/centro-de-justicia-penal-rosario-2022-amenaza.jpg",
-        "summary": "Nicolás Romero, de 19 años, está preso desde enero, pocos días después de participar de una balacera que dejó a tres heridos detrás del Cementerio La Piedad",
-        "pubDate": "2026-12-03T17:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "Polémica en Brasil: el pacto de no agresión en Gremio vs. Mirassol y el descenso de Inter",
-        "link": "https://www.lacapital.com.ar/ovacion/polemica-brasil-el-pacto-no-agresion-gremio-vs-mirassol-y-el-descenso-inter-n10295591.html",
+        "link": "https://www.lacapital.com.ar/ovacion/polemica-brasil-el-pacto-no-agresion-gremio-vs-mirassol-y-el-descenso-inter-n10295591",
         "image": "https://media.lacapital.com.ar/p/d61d0074e259852724931b9173cfaed4/adjuntos/203/imagenes/103/569/0103569448/1200x675/smart/gremio-mirassol-brasileirao.jpg",
         "summary": "En la definición del Brasileirao, un partido finalizó con más de 20 minutos de posesión sin ataques para que ambos equipos mantuvieran la categoría",
         "pubDate": "2026-12-03T17:13:00+00:00",
@@ -204,8 +204,17 @@
       },
       {
         "source": "La Capital",
+        "title": "Gatillero ligado al narcomenudeo fue condenado a seis años de cárcel por un intento de homicidio",
+        "link": "https://www.lacapital.com.ar/policiales/gatillero-ligado-al-narcomenudeo-fue-condenado-seis-anos-carcel-un-intento-homicidio-n10295619",
+        "image": "https://media.lacapital.com.ar/p/7e172175f1fd672cbb37e139f4ef551a/adjuntos/203/imagenes/103/549/0103549545/centro-de-justicia-penal-rosario-2022-amenaza.jpg",
+        "summary": "Nicolás Romero, de 19 años, está preso desde enero, pocos días después de participar de una balacera que dejó a tres heridos detrás del Cementerio La Piedad",
+        "pubDate": "2026-12-03T17:13:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Básquet: Temperley y Gimnasia empiezan a definir al campeón de la Superliga rosarina",
-        "link": "https://www.lacapital.com.ar/ovacion/basquet-temperley-y-gimnasia-empiezan-definir-al-campeon-la-superliga-rosarina-n10295468.html",
+        "link": "https://www.lacapital.com.ar/ovacion/basquet-temperley-y-gimnasia-empiezan-definir-al-campeon-la-superliga-rosarina-n10295468",
         "image": "https://media.lacapital.com.ar/p/10f7af27755e317584dc5a554aed0b11/adjuntos/203/imagenes/103/567/0103567521/1200x675/smart/image-16.jpg",
         "summary": "Este jueves juegan el primer partido al mejor de tres, en el Invencible de Dante Alighieri y Lagos. El Negro de la calle Ayacucho busca el bicampeonato",
         "pubDate": "2026-12-03T17:09:00+00:00",
@@ -213,17 +222,8 @@
       },
       {
         "source": "La Capital",
-        "title": "El Loco Bielsa está en la mira de un club para volver a dirigir en el fútbol argentino",
-        "link": "https://www.lacapital.com.ar/ovacion/el-loco-bielsa-esta-la-mira-un-club-volver-dirigir-el-futbol-argentino-n10295518.html",
-        "image": "https://media.lacapital.com.ar/p/e011c8effc1a73ab15e8af255a24f673/adjuntos/203/imagenes/103/568/0103568392/1200x675/smart/bielsa.jpg",
-        "summary": "El exentrenador de Newell's, libre tras su paso por la selección de Uruguay, figura como candidato a conducir a Vélez",
-        "pubDate": "2026-12-03T17:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "Se juegan los cuartos de final del torneo Ivancich de la Asociación Rosarina de Fútbol",
-        "link": "https://www.lacapital.com.ar/ovacion/se-juegan-los-cuartos-final-del-torneo-ivancich-la-asociacion-rosarina-futbol-n10295482.html",
+        "link": "https://www.lacapital.com.ar/ovacion/se-juegan-los-cuartos-final-del-torneo-ivancich-la-asociacion-rosarina-futbol-n10295482",
         "image": "https://media.lacapital.com.ar/p/7b8253328c14a525f65ce4e99b525554/adjuntos/203/imagenes/103/567/0103567739/1200x675/smart/rosario-central-2026-primera-local.jpg",
         "summary": "Este jueves, a partir de las 19.30, se disputarán los cuatro encuentros. En caso de igualdad en los 90 minutos se definirá con tiros penales. Las semis irán el martes a las 10",
         "pubDate": "2026-12-03T17:07:00+00:00",
@@ -231,8 +231,17 @@
       },
       {
         "source": "La Capital",
+        "title": "El Loco Bielsa está en la mira de un club para volver a dirigir en el fútbol argentino",
+        "link": "https://www.lacapital.com.ar/ovacion/el-loco-bielsa-esta-la-mira-un-club-volver-dirigir-el-futbol-argentino-n10295518",
+        "image": "https://media.lacapital.com.ar/p/e011c8effc1a73ab15e8af255a24f673/adjuntos/203/imagenes/103/568/0103568392/1200x675/smart/bielsa.jpg",
+        "summary": "El exentrenador de Newell's, libre tras su paso por la selección de Uruguay, figura como candidato a conducir a Vélez",
+        "pubDate": "2026-12-03T17:07:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Argentina venció a Croacia y se metió en los cuartos de final del Mundial sub-17",
-        "link": "https://www.lacapital.com.ar/ovacion/argentina-vencio-croacia-y-se-metio-los-cuartos-final-del-mundial-sub-17-n10295618.html",
+        "link": "https://www.lacapital.com.ar/ovacion/argentina-vencio-croacia-y-se-metio-los-cuartos-final-del-mundial-sub-17-n10295618",
         "image": "https://media.lacapital.com.ar/p/cda28425d52f24c0bafd3f8c5afce18a/adjuntos/203/imagenes/103/569/0103569664/1200x675/smart/argentina-croacia-mundial-sub-17.jpg",
         "summary": "El equipo dirigido por Diego Placente se impuso por 4 a 2 ante los europeos en los octavos de final y espera por el ganador de España vs. Irlanda",
         "pubDate": "2026-12-03T17:04:49+00:00",
@@ -241,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Amaia Montero fue internada de urgencia y La Oreja de Van Gogh suspendió sus shows",
-        "link": "https://www.lacapital.com.ar/zoom/amaia-montero-fue-internada-urgencia-y-la-oreja-van-gogh-suspendio-sus-shows-n10295584.html",
+        "link": "https://www.lacapital.com.ar/zoom/amaia-montero-fue-internada-urgencia-y-la-oreja-van-gogh-suspendio-sus-shows-n10295584",
         "image": "https://media.lacapital.com.ar/p/2b02d4653e4f4c9eb07e050874bdb549/adjuntos/203/imagenes/103/569/0103569425/1200x675/smart/image-2026-12-03t125137326.jpg",
         "summary": "La vocalista de la banda española debió ser ingresada por un cuadro respiratorio y generó preocupación entre los seguidores",
         "pubDate": "2026-12-03T15:59:00+00:00",
@@ -250,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Christian Asinelli presentó su libro junto a la FNGA: cómo integrar a América latina",
-        "link": "https://www.lacapital.com.ar/economia/christian-asinelli-presento-su-libro-junto-la-fnga-como-integrar-america-latina-n10295599.html",
+        "link": "https://www.lacapital.com.ar/economia/christian-asinelli-presento-su-libro-junto-la-fnga-como-integrar-america-latina-n10295599",
         "image": "https://media.lacapital.com.ar/p/06c61c002e12cac22314887a5ca14d53/adjuntos/203/imagenes/103/569/0103569473/1200x675/smart/libro-sueiras-asinelli.jpg",
         "summary": "El vicepresidente corporativo de Programación Estratégica de CAF compartió un diálogo con Diego Sueiras, presidente de la Fundación Nueva Generación Argentina. La actividad, organizada junto a Diario La Capital, puso en debate la integración regional",
         "pubDate": "2026-12-03T15:56:00+00:00",
@@ -259,19 +268,10 @@
       {
         "source": "La Capital",
         "title": "Roldán dará inicio a la temporada navideña con el encendido del arbolito en el Paseo de la Estación",
-        "link": "https://www.lacapital.com.ar/la-region/roldan-dara-inicio-la-temporada-navidena-el-encendido-del-arbolito-el-paseo-la-estacion-n10295602.html",
+        "link": "https://www.lacapital.com.ar/la-region/roldan-dara-inicio-la-temporada-navidena-el-encendido-del-arbolito-el-paseo-la-estacion-n10295602",
         "image": "https://media.lacapital.com.ar/p/32d98d624d64596ea972d1e098e02736/adjuntos/203/imagenes/103/569/0103569523/1200x675/smart/encendido-arbolito-01.jpg",
         "summary": "El martes 8 de diciembre habrá show musical a cargo de la Banda Policial, un duende de Papá Noel que recibirá las cartitas de los chicos y feria de artesanos y emprendedores",
         "pubDate": "2026-12-03T15:48:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Entregaron una nueva ambulancia que prestará servicios en dos localidades del departamento San Martín",
-        "link": "https://www.lacapital.com.ar/la-region/entregaron-una-nueva-ambulancia-que-prestara-servicios-dos-localidades-del-departamento-san-martin-n10295597.html",
-        "image": "https://media.lacapital.com.ar/p/7e64a3d94dee843e9ea8d2f63cbc78bd/adjuntos/203/imagenes/103/569/0103569472/1200x675/smart/ambulancia.jpeg",
-        "summary": "La unidad cero kilómetro fue destinadas para los efectores de salud de Cañada Rosquín y Colonia Belgrano. Otras dos unidades serán entregadas en los próximos días en la región",
-        "pubDate": "2026-12-03T15:31:00+00:00",
         "approxTime": false
       }
     ]
