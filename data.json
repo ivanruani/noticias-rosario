@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:01:07.184429+00:00",
+  "generatedAt": "2026-12-03T09:31:03.559434+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Crónicas de campaña desde el lote: la falta de lluvias comienza a preocupar",
+        "link": "https://www.lacapital.com.ar/agro/cronicas-campana-el-lote-la-falta-lluvias-comienza-preocupar-n10295433.html",
+        "image": "https://media.lacapital.com.ar/p/673307946e13f9cea4c27a6717439991/adjuntos/203/imagenes/103/567/0103567341/1200x675/smart/maiz-pre-floracion-rios.jpg",
+        "summary": "La falta de precipitaciones empieza a encender alertas entre los productores, con el maíz entrando en período crítico en el norte de Entre Ríos y la siembra frenada en Pergamino. Productores cuentan la foto de campaña de esta semana en sus zonas",
+        "pubDate": "2026-12-03T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Arrancó la siembra de soja tardía en el centro-norte de Santa Fe y proyectan 600.000 hectáreas",
+        "link": "https://www.lacapital.com.ar/agro/arranco-la-siembra-soja-tardia-el-centro-norte-santa-fe-y-proyectan-600000-hectareas-n10295453.html",
+        "image": "https://media.lacapital.com.ar/p/3a1eb1197758773b37d8c672452f41a2/adjuntos/203/imagenes/103/483/0103483693/1200x675/462x286:482x306/soja-siembra.jpg",
+        "summary": "La intención de siembra se mantiene en línea con la campaña pasada. Seis días de tiempo estable permitieron avanzar con la cosecha de trigo, que dejó rindes puntuales de hasta 62 quintales por hectárea antes del regreso de las lluvias",
+        "pubDate": "2026-12-03T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El 3 de diciembre se conmemora el Día del Médico en Argentina",
         "link": "https://www.lacapital.com.ar/novedades/el-3-diciembre-se-conmemora-el-dia-del-medico-argentina-n10295449.html",
         "image": "https://media.lacapital.com.ar/p/ef4465e9d96e3ab86305bb001f407f97/adjuntos/203/imagenes/103/567/0103567387/1200x675/smart/medico-estetoscopio-rojo-clinica.png",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4800a6822c8fdf84263ae2ae5207303a/adjuntos/203/imagenes/030/487/0030487101/1200x675/smart/pobrezajpg.jpg",
         "summary": "Más de una de cada cuatro personas en la Argentina combina ingresos por debajo de la línea de pobreza y carencias en tres o más dimensiones de derechos sociales. El deterioro también llegó a los sectores medios",
         "pubDate": "2026-12-02T23:02:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Santa Fe: el Tribunal Electoral confirmó el calendario de comicios para 2027",
-        "link": "https://www.lacapital.com.ar/politica/santa-fe-el-tribunal-electoral-confirmo-el-calendario-comicios-2027-n10295452.html",
-        "image": "https://media.lacapital.com.ar/p/ee881effece3229cc4623ac6735715c5/adjuntos/203/imagenes/103/365/0103365328/paso-santa-fe-cabina-votacion-elecciones-boleta-unicajpg.jpg",
-        "summary": "El 18 de abril serán las Paso y el 13 de junio las generales. El cuerpo colegiado, que en 2028 tendrá otra conformación, será presidido por el titular de la Corte, Daniel Erbetta",
-        "pubDate": "2026-12-02T23:01:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central: Ovando y Ávila están bajo análisis permanente, con chances de quedarse afuera",
-        "link": "https://www.lacapital.com.ar/ovacion/central-ovando-y-avila-estan-analisis-permanente-chances-quedarse-afuera-n10295465.html",
-        "image": "https://media.lacapital.com.ar/p/668268fe8fde83f7cacf1d2e8faf6d52/adjuntos/203/imagenes/103/567/0103567494/1200x675/smart/zaga.jpg",
-        "summary": "Los integrantes de la zaga central titular canalla son las grandes dudas que tiene Almirón de cara al partido ante Boca por la semi del torneo Clausura",
-        "pubDate": "2026-12-02T22:51:00+00:00",
         "approxTime": false
       }
     ]
