@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-03T18:01:05.322759+00:00",
+  "generatedAt": "2026-12-03T18:31:14.514553+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "El Senado demora el presupuesto para buscar un acuerdo por los fondos para las universidades",
+        "link": "https://www.rosario3.com/politica/el-senado-demora-el-presupuesto-para-buscar-un-acuerdo-por-los-fondos-para-las-universidades-20261203-0062.html",
+        "image": "https://www.rosario3.com/__export/1795557715299/sites/rosario3/img/2026/11/24/universidad.jpg_1825222445.jpg",
+        "summary": "Según el secretario de Hacienda, Carlos Guberman, la partida de 11 billones de pesos que votó Diputados rompe el equilibrio fiscal. Negocian con los sectores una cifra intermedia",
+        "pubDate": "2026-12-03T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Imputaron nuevos hechos al exfiscal Ríos Artacho por el caso Generación Zoe y pidieron que siga preso: “Hice un desastre con mi vida”",
         "link": "https://www.rosario3.com/policiales/imputaron-nuevos-hechos-al-exfiscal-rios-artacho-por-el-caso-generacion-zoe-y-pidieron-que-siga-preso-hice-un-desastre-con-mi-vida-20261203-0035.html",
         "image": "https://www.rosario3.com/__export/1792522083597/sites/rosario3/img/2026/10/20/riosartacho.jpg_930824724.jpg",
         "summary": "El exfuncionario del Ministerio Público de la Acusación brindó una extensa alocución y respondió preguntas. Absorbió toda la responsabilidad de las operaciones, cuestionó la figura de la asociación ilícita y confesó que desvió dinero y un auto de la causa sobre la organización…",
-        "pubDate": "2026-12-03T12:00:00+00:00",
+        "pubDate": "2026-12-03T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-senado-realizara-una-audiencia-para-cubrir-dos-cargos-de-la-justicia-federal-en-santa-fe-los-candidatos-20261203-0044.html",
         "image": "https://www.rosario3.com/__export/1796313829763/sites/rosario3/img/2026/12/03/palacio_de_justicia.jpeg_928314580.jpeg",
         "summary": "La Comisión de Acuerdos convocó a 25 postulantes para el viernes 18 de diciembre. Entre ellos hay candidatos para ocupar un juzgado federal en Reconquista y una defensoría pública con jurisdicción en Rosario y asiento en San Lorenzo. Los pliegos forman parte de una tanda de…",
-        "pubDate": "2026-12-03T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El dueño de las perras que atacaron a un nene: “Siempre las saco con bozal, esta vez se me escaparon”",
-        "link": "https://www.rosario3.com/informaciongeneral/el-dueno-de-las-perras-que-atacaron-a-un-nene-siempre-las-saco-con-bozal-esta-vez-se-me-escaparon-20261203-0041.html",
-        "image": "https://www.rosario3.com/__export/1796312757998/sites/rosario3/img/2026/12/03/perra.jpg_928314581.jpg",
-        "summary": "Un niño de 10 años y su madre sufrieron mordeduras al cruzar la esquina de San Lorenzo y Carranza cuando se dirigían a la escuela. Mientras los habitantes de la cuadra manifestaron su alarma ante posibles nuevos episodios y acusaron al titular de los canes por falta de recaudos…",
         "pubDate": "2026-12-03T11:58:00+00:00",
         "approxTime": true
       },
@@ -40,10 +40,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "El Senado avanzará con el Presupuesto 2027 sin cambios, pese al rechazo del Gobierno al aumento para las universidades",
-        "link": "https://www.rosario3.com/informaciongeneral/el-senado-avanzara-con-el-presupuesto-2027-sin-cambios-pese-al-rechazo-del-gobierno-al-aumento-para-las-universidades-20261203-0021.html",
-        "image": "https://www.rosario3.com/__export/1796302880681/sites/rosario3/img/2026/12/03/16005_version1796302879810.jpg_826209281.jpg",
-        "summary": "La Libertad Avanza buscará firmar dictamen este jueves en la comisión de Presupuesto y Hacienda. Patricia Bullrich le comunicó al Ejecutivo que no hay votos para modificar el proyecto aprobado en Diputados, que elevó las partidas universitarias de 7,35 a 11 billones de pesos",
+        "title": "El sector pesquero argentino alcanzó una marca histórica de exportaciones: cuáles fueron los productos más vendidos",
+        "link": "https://www.rosario3.com/informaciongeneral/el-sector-pesquero-argentino-alcanzo-una-marca-historica-de-exportaciones-cuales-fueron-los-productos-mas-vendidos-20261203-0049.html",
+        "image": "https://www.rosario3.com/__export/1796315773261/sites/rosario3/img/2026/12/03/exportaciones_pesqueras.png_786111822.png",
+        "summary": "Entre enero y octubre, las ventas al exterior sumaron US$2.002 millones por un total de 510.774 toneladas, con un crecimiento interanual del 16,6% en divisas. España se ubicó como el principal destino de los productos argentinos, por encima de China",
         "pubDate": "2026-12-03T11:56:00+00:00",
         "approxTime": true
       },
@@ -67,20 +67,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Futsal de Newell’s: suspendieron la marcha de este jueves ante la posibilidad de revertir la salida de AFA",
-        "link": "https://www.rosario3.com/deportes/futsal-de-newells-suspendieron-la-marcha-de-este-jueves-ante-la-posibilidad-de-revertir-la-salida-de-afa-20261203-0024.html",
-        "image": "https://www.rosario3.com/__export/1796303190151/sites/rosario3/img/2026/12/03/image_-_2026-12-03t100610_105.jpg_928314580.jpg",
-        "summary": "La movilización prevista para las 18.30 en la puerta 6 del club quedó sin efecto luego de que se abriera una instancia de negociación para revisar la desafiliación de los torneos nacionales",
+        "title": "La mujer que fue atacada por dos perras junto a su hijo: “Pensé que nos mataban\"",
+        "link": "https://www.rosario3.com/informaciongeneral/la-mujer-que-fue-atacada-por-dos-perras-junto-a-su-hijo-pense-que-nos-mataban-20261203-0045.html",
+        "image": "https://www.rosario3.com/__export/1796321582300/sites/rosario3/img/2026/12/03/victimasperros.jpg_928314581.jpg",
+        "summary": "La mujer caminaba junto al nene rumbo a la escuela cuando los animales salieron de una propiedad en Fisherton y se abalanzaron sobre ellos. En medio de la desesperación, se interpuso para resguardar a su pequeño y ambos recibieron curaciones con sutura. Los vecinos advirtieron…",
         "pubDate": "2026-12-03T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "¿Cómo le fue a Central cada vez que jugó partidos de eliminación directa ante Boca?",
-        "link": "https://www.rosario3.com/deportes/como-le-fue-a-central-cada-vez-que-jugo-partidos-de-eliminacion-directa-ante-boca-20261202-0018.html",
-        "image": "https://www.rosario3.com/__export/1796216832274/sites/rosario3/img/2026/12/02/campi-2026.jpg_784194878.jpg",
-        "summary": "Será el decimotercer mano a mano entre ambos. Los auriazules tienen un registro muy negativo frente al Xeneize, pero las pocas victorias fueron en los últimos años. Todos los antecedentes",
-        "pubDate": "2026-12-02T11:52:00+00:00",
+        "title": "El dueño de las perras que atacaron a un nene: “Siempre las saco con bozal, esta vez se me escaparon”",
+        "link": "https://www.rosario3.com/informaciongeneral/el-dueno-de-las-perras-que-atacaron-a-un-nene-siempre-las-saco-con-bozal-esta-vez-se-me-escaparon-20261203-0041.html",
+        "image": "https://www.rosario3.com/__export/1796312757998/sites/rosario3/img/2026/12/03/perra.jpg_928314581.jpg",
+        "summary": "Un niño de 10 años y su madre sufrieron mordeduras al cruzar la esquina de San Lorenzo y Carranza cuando se dirigían a la escuela. Mientras los habitantes de la cuadra manifestaron su alarma ante posibles nuevos episodios y acusaron al titular de los canes por falta de recaudos…",
+        "pubDate": "2026-12-03T11:52:00+00:00",
         "approxTime": true
       },
       {
@@ -94,10 +94,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Explosión e incendio en una planta petroquímica de Comodoro Rivadavia",
-        "link": "https://www.rosario3.com/informaciongeneral/explosion-e-incendio-en-una-planta-petroquimica-de-comodoro-rivadavia-20261203-0019.html",
-        "image": "https://www.rosario3.com/__export/1796301093846/sites/rosario3/img/2026/12/03/image_-_2026-12-03t093117_038.jpg_928314580.jpg",
-        "summary": "El hecho ocurrió este miércoles por la noche en la localidad chubutense. Por ahora no hay saldo de víctimas fatales. Los bomberos tuvieron que trabajar durante siete horas seguidas para controlar las llamas. Las imágenes",
+        "title": "Arquitectura en la UNR tendrá un nuevo plan de estudios y la carrera pasará a cinco años",
+        "link": "https://www.rosario3.com/informaciongeneral/arquitectura-en-la-unr-tendra-un-nuevo-plan-de-estudios-y-la-carrera-pasara-a-cinco-anos-20261203-0056.html",
+        "image": "https://www.rosario3.com/__export/1796318345470/sites/rosario3/img/2026/12/03/fapyd_jpg_1.jpeg_928314580.jpeg",
+        "summary": "La reforma fue aprobada por unanimidad en los consejos Directivo y Superior de la universidad. Incorpora contenidos sobre ambiente, cultura digital, salud y seguridad, y prácticas socioeducativas. Es la primera modificación desde el plan de 2008 2009",
         "pubDate": "2026-12-03T11:50:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Un año a puro tenis: el balance de una temporada que superó todas las marcas",
+        "link": "https://www.lacapital.com.ar/ovacion/un-ano-puro-tenis-el-balance-una-temporada-que-supero-todas-las-marcas-n10295530.html",
+        "image": "https://media.lacapital.com.ar/p/6ea44915795f4d83e38dbf1b2b81fe25/adjuntos/203/imagenes/103/568/0103568562/tenis.jpg",
+        "summary": "La Asociación Rosarina despide un 2026 histórico en convocatoria y actividad deportiva en todas sus competencias",
+        "pubDate": "2026-12-03T18:27:15+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Unesco distinguirá a una funcionaria de la Secretaría de Cultura de la Nación",
+        "link": "https://www.lacapital.com.ar/zoom/la-unesco-distinguira-una-funcionaria-la-secretaria-cultura-la-nacion-n10295634.html",
+        "image": "https://media.lacapital.com.ar/p/2d747f179985c4af984f2994eae1a2bb/adjuntos/203/imagenes/103/569/0103569760/1200x675/smart/mariela-bolatti.png",
+        "summary": "Se trata de la directora de Elencos Estables, Mariela Bolatti, quien se desempeña en el cargo desde 2016 y ya fue galardonada en 2020",
+        "pubDate": "2026-12-03T18:03:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Discapacidad: transportistas reclaman fondos específicos en el Presupuesto 2027",
         "link": "https://www.lacapital.com.ar/la-ciudad/discapacidad-transportistas-reclaman-fondos-especificos-el-presupuesto-2027-n10295622.html",
         "image": "https://media.lacapital.com.ar/p/e38629ed95c0972470f3a64ca76a4691/adjuntos/203/imagenes/103/569/0103569663/1200x675/smart/discapacidad.jpg",
@@ -168,19 +186,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Polémica en Brasil: el pacto de no agresión en Gremio vs. Mirassol y el descenso de Inter",
-        "link": "https://www.lacapital.com.ar/ovacion/polemica-brasil-el-pacto-no-agresion-gremio-vs-mirassol-y-el-descenso-inter-n10295591.html",
-        "image": "https://media.lacapital.com.ar/p/d61d0074e259852724931b9173cfaed4/adjuntos/203/imagenes/103/569/0103569448/1200x675/smart/gremio-mirassol-brasileirao.jpg",
-        "summary": "En la definición del Brasileirao, un partido finalizó con más de 20 minutos de posesión sin ataques para que ambos equipos mantuvieran la categoría",
+        "title": "Gatillero ligado al narcomenudeo fue condenado a seis años de cárcel por un intento de homicidio",
+        "link": "https://www.lacapital.com.ar/policiales/gatillero-ligado-al-narcomenudeo-fue-condenado-seis-anos-carcel-un-intento-homicidio-n10295619.html",
+        "image": "https://media.lacapital.com.ar/p/7e172175f1fd672cbb37e139f4ef551a/adjuntos/203/imagenes/103/549/0103549545/centro-de-justicia-penal-rosario-2022-amenaza.jpg",
+        "summary": "Nicolás Romero, de 19 años, está preso desde enero, pocos días después de participar de una balacera que dejó a tres heridos detrás del Cementerio La Piedad",
         "pubDate": "2026-12-03T17:13:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Gatillero ligado al narcomenudeo fue condenado a seis años de cárcel por un intento de homicidio",
-        "link": "https://www.lacapital.com.ar/policiales/gatillero-ligado-al-narcomenudeo-fue-condenado-seis-anos-carcel-un-intento-homicidio-n10295619.html",
-        "image": "https://media.lacapital.com.ar/p/7e172175f1fd672cbb37e139f4ef551a/adjuntos/203/imagenes/103/549/0103549545/centro-de-justicia-penal-rosario-2022-amenaza.jpg",
-        "summary": "Nicolás Romero, de 19 años, está preso desde enero, pocos días después de participar de una balacera que dejó a tres heridos detrás del Cementerio La Piedad",
+        "title": "Polémica en Brasil: el pacto de no agresión en Gremio vs. Mirassol y el descenso de Inter",
+        "link": "https://www.lacapital.com.ar/ovacion/polemica-brasil-el-pacto-no-agresion-gremio-vs-mirassol-y-el-descenso-inter-n10295591.html",
+        "image": "https://media.lacapital.com.ar/p/d61d0074e259852724931b9173cfaed4/adjuntos/203/imagenes/103/569/0103569448/1200x675/smart/gremio-mirassol-brasileirao.jpg",
+        "summary": "En la definición del Brasileirao, un partido finalizó con más de 20 minutos de posesión sin ataques para que ambos equipos mantuvieran la categoría",
         "pubDate": "2026-12-03T17:13:00+00:00",
         "approxTime": false
       },
@@ -195,19 +213,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Se juegan los cuartos de final del torneo Ivancich de la Asociación Rosarina de Fútbol",
-        "link": "https://www.lacapital.com.ar/ovacion/se-juegan-los-cuartos-final-del-torneo-ivancich-la-asociacion-rosarina-futbol-n10295482.html",
-        "image": "https://media.lacapital.com.ar/p/7b8253328c14a525f65ce4e99b525554/adjuntos/203/imagenes/103/567/0103567739/1200x675/smart/rosario-central-2026-primera-local.jpg",
-        "summary": "Este jueves, a partir de las 19.30, se disputarán los cuatro encuentros. En caso de igualdad en los 90 minutos se definirá con tiros penales. Las semis irán el martes a las 10",
+        "title": "El Loco Bielsa está en la mira de un club para volver a dirigir en el fútbol argentino",
+        "link": "https://www.lacapital.com.ar/ovacion/el-loco-bielsa-esta-la-mira-un-club-volver-dirigir-el-futbol-argentino-n10295518.html",
+        "image": "https://media.lacapital.com.ar/p/e011c8effc1a73ab15e8af255a24f673/adjuntos/203/imagenes/103/568/0103568392/1200x675/smart/bielsa.jpg",
+        "summary": "El exentrenador de Newell's, libre tras su paso por la selección de Uruguay, figura como candidato a conducir a Vélez",
         "pubDate": "2026-12-03T17:07:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "El Loco Bielsa está en la mira de un club para volver a dirigir en el fútbol argentino",
-        "link": "https://www.lacapital.com.ar/ovacion/el-loco-bielsa-esta-la-mira-un-club-volver-dirigir-el-futbol-argentino-n10295518.html",
-        "image": "https://media.lacapital.com.ar/p/e011c8effc1a73ab15e8af255a24f673/adjuntos/203/imagenes/103/568/0103568392/1200x675/smart/bielsa.jpg",
-        "summary": "El exentrenador de Newell's, libre tras su paso por la selección de Uruguay, figura como candidato a conducir a Vélez",
+        "title": "Se juegan los cuartos de final del torneo Ivancich de la Asociación Rosarina de Fútbol",
+        "link": "https://www.lacapital.com.ar/ovacion/se-juegan-los-cuartos-final-del-torneo-ivancich-la-asociacion-rosarina-futbol-n10295482.html",
+        "image": "https://media.lacapital.com.ar/p/7b8253328c14a525f65ce4e99b525554/adjuntos/203/imagenes/103/567/0103567739/1200x675/smart/rosario-central-2026-primera-local.jpg",
+        "summary": "Este jueves, a partir de las 19.30, se disputarán los cuatro encuentros. En caso de igualdad en los 90 minutos se definirá con tiros penales. Las semis irán el martes a las 10",
         "pubDate": "2026-12-03T17:07:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/7e64a3d94dee843e9ea8d2f63cbc78bd/adjuntos/203/imagenes/103/569/0103569472/1200x675/smart/ambulancia.jpeg",
         "summary": "La unidad cero kilómetro fue destinadas para los efectores de salud de Cañada Rosquín y Colonia Belgrano. Otras dos unidades serán entregadas en los próximos días en la región",
         "pubDate": "2026-12-03T15:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La construcción de la estación reguladora de gas de Hughes registra un avance del 30 por ciento",
-        "link": "https://www.lacapital.com.ar/la-region/la-construccion-la-estacion-reguladora-gas-hughes-registra-un-avance-del-30-ciento-n10295594.html",
-        "image": "https://media.lacapital.com.ar/p/6dad0bbe89e2d2102d30c58d3f69a84d/adjuntos/203/imagenes/103/569/0103569453/1200x675/smart/hughes-gas-1.jpeg",
-        "summary": "La obra que forma parte del programa “Gasoductos para el Desarrollo” para ampliar la infraestructura energética en el territorio santafesino",
-        "pubDate": "2026-12-03T15:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tini Stoessel se casa: todos los detalles de su despedida de soltera",
-        "link": "https://www.lacapital.com.ar/zoom/tini-stoessel-se-casa-todos-los-detalles-su-despedida-soltera-n10295592.html",
-        "image": "https://media.lacapital.com.ar/p/d9e67d4b6239888871bd99261aadfe1c/adjuntos/203/imagenes/103/569/0103569446/1200x675/smart/image-2026-12-03t121921807.png",
-        "summary": "A pocos días de su casamiento con Rodrigo De Paul, la cantante viajó a Costa Rica junto a sus amigas para celebrar sus últimos días de soltera",
-        "pubDate": "2026-12-03T15:19:00+00:00",
         "approxTime": false
       }
     ]
