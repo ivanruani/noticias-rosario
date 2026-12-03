@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:01:07.220433+00:00",
+  "generatedAt": "2026-12-03T01:30:53.473906+00:00",
   "sites": {
     "rosario3": [
       {
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Boca supera a Platense en Santiago del Estero y está a un paso de obtener el título de la Copa Argentina",
+        "title": "Antes de enfrentar a Central, Boca le ganó a Platense en Santiago del Estero y es el campeón de la Copa Argentina",
         "link": "https://www.rosario3.com/deportes/antes-de-la-semifinal-con-central-boca-y-platense-definen-la-copa-argentina-en-santiago-del-estero-20261201-0064.html",
         "image": "https://www.rosario3.com/__export/1796256919491/sites/rosario3/img/2026/12/02/boca.jpg_928314586.jpg",
-        "summary": "El Xeneize quiere una nueva consagración ante el Calamar en el estadio Madre de Ciudades. Será su último compromiso antes del cruce con el Canalla, el próximo domingo en el Gigante de Arroyito, por un lugar en la final del torneo Clausura",
+        "summary": "El equipo de Rodolfo Arruabarrena se impuso 3 a 0 ante el de Martín Palermo gracias a los goles de Sebastián Villa, Alan Velasco y Adam Bareiro. Así consiguió su segundo título en menos de dos semanas, tras la coronación en la Copa Sudamericana. Mientras celebra, el Xeneize…",
         "pubDate": "2026-12-01T11:51:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,51 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Se juegan los cuartos de final del torneo Hermenegildo Ivancich de la Asociación Rosarina de Fútbol",
+        "link": "https://www.lacapital.com.ar/ovacion/se-juegan-los-cuartos-final-del-torneo-hermenegildo-ivancich-la-asociacion-rosarina-futbol-n10295482.html",
+        "image": "https://media.lacapital.com.ar/p/7b8253328c14a525f65ce4e99b525554/adjuntos/203/imagenes/103/567/0103567739/1200x675/smart/rosario-central-2026-primera-local.jpg",
+        "summary": "Este jueves, a partir de las 19.30, se disputarán los cuatro encuentros. En caso de igualdad en los 90 minutos se definirá con tiros penales. Las semis irán el martes a las 10",
+        "pubDate": "2026-12-03T01:24:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Arranca la Semana del Fútbol Rosarino 2026 con la presencia de grandes profesionales",
+        "link": "https://www.lacapital.com.ar/ovacion/arranca-la-semana-del-futbol-rosarino-2026-la-presencia-grandes-profesionales-n10295483.html",
+        "image": "https://media.lacapital.com.ar/p/e3ce693d152f8a32514f9fc1e2223d30/adjuntos/203/imagenes/103/567/0103567784/1200x675/smart/image-2026-12-02t213132771.png",
+        "summary": "El evento de fútbol se realiza desde este jueves al martes feriado en las instalaciones de Newell’s, Rosario Central y Club del Gran Rosario",
+        "pubDate": "2026-12-03T01:20:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Nuevo mapa de la Vía Láctea: 2.000 millones de estrellas y 23 agujeros negros",
+        "link": "https://www.lacapital.com.ar/informacion-general/nuevo-mapa-la-via-lactea-2000-millones-estrellas-y-23-agujeros-negros-n10295481.html",
+        "image": "https://media.lacapital.com.ar/p/ab9103ec11cff2cf50227cb8fb08fba9/adjuntos/203/imagenes/103/567/0103567864/2026-12-02-via-lactea.jpg",
+        "summary": "La sonda Gaia dejó de funcionar en marzo de 2025 pero todavía queda mucha información de su misión por procesar",
+        "pubDate": "2026-12-03T01:18:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Boca indomable: alzó la Copa Argentina y ahora enfrentará a Central por la semifinal del Clausura",
+        "link": "https://www.lacapital.com.ar/ovacion/boca-indomable-alzo-la-copa-argentina-y-ahora-enfrentara-central-la-semifinal-del-clausura-n10295485.html",
+        "image": "https://media.lacapital.com.ar/p/66418a45dde882f95d4480678a0b83c7/adjuntos/203/imagenes/103/567/0103567796/bbcc.jpeg",
+        "summary": "El Xeneize goleó 3 a 0 a Platense en la final jugada en Santiago del Estero y el domingo visitará a Central en un partidazo que promete muchísimo",
+        "pubDate": "2026-12-03T01:16:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Milei confirmó que el sábado estará en Rosario con la juventud de LLA",
+        "link": "https://www.lacapital.com.ar/politica/milei-confirmo-que-el-sabado-estara-rosario-la-juventud-lla-n10295487.html",
+        "image": "https://media.lacapital.com.ar/p/d243fe8eb69250bfb2a01a68b42348e6/adjuntos/203/imagenes/103/567/0103567844/2026-12-02-milei.jpg",
+        "summary": "Convocó a la militancia a través de un video que publicó en redes sociales La Libertad Avanza",
+        "pubDate": "2026-12-03T01:00:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El Quini 6 quedó vacante y un santafesino ganó $41 millones en el Siempre Sale",
@@ -227,51 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/b6ffa3d0d7d9887cd77331c8b9b5f63e/adjuntos/203/imagenes/103/567/0103567480/2026-12-02-martin-menem.jpg",
         "summary": "En su discurso al ser reelecto como titular de Diputados también reconoció a Javier Milei \"por su confianza, por la convicción y la determinación con las que ha llevado adelante este proceso de transformación de la Argentina\"",
         "pubDate": "2026-12-02T22:11:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cómo vaciar chats innecesarios en WhatsApp para liberar espacio de almacenamiento",
-        "link": "https://www.lacapital.com.ar/informacion-general/como-vaciar-chats-innecesarios-whatsapp-liberar-espacio-almacenamiento-n10295411.html",
-        "image": "https://media.lacapital.com.ar/p/09f532d5bfb655505c6fe86b89b57000/adjuntos/203/imagenes/102/727/0102727822/1200x675/smart/whatsapp-celular.png",
-        "summary": "A partir de diferentes estrategias es posible gestionar el almacenamiento del teléfono y liberar espacio sin comprometer información de WhatsApp",
-        "pubDate": "2026-12-02T22:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Neymar contó cómo fue la reacción de Mbappé tras la llegada de Messi al PSG",
-        "link": "https://www.lacapital.com.ar/ovacion/neymar-conto-como-fue-la-reaccion-mbappe-la-llegada-messi-al-psg-n10295364.html",
-        "image": "https://media.lacapital.com.ar/p/3ad3e20ed0614b270686e447338ca23b/adjuntos/203/imagenes/103/566/0103566320/1200x675/smart/neymar-jr.png",
-        "summary": "El brasileño recordóconfesó que su relación con el francés se deterioró por diferencias personales y discusiones luego de la llegada del rosarino",
-        "pubDate": "2026-12-02T21:59:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Medicamentos gratis de Pami: quiénes pueden acceder en diciembre",
-        "link": "https://www.lacapital.com.ar/informacion-general/medicamentos-gratis-pami-quienes-pueden-acceder-diciembre-n10295378.html",
-        "image": "https://media.lacapital.com.ar/p/b5e279e27a56deac21e1a7a5152dbc02/adjuntos/203/imagenes/103/299/0103299475/1200x675/smart/medicamentos-gente.jpg",
-        "summary": "Las condiciones para el acceso a medicamentos gratuitos de Pami se han modificado durante el último tiempo. La lista de los que siguen siendo gratuitos",
-        "pubDate": "2026-12-02T21:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Pullaro afirmó que Santa Fe es \"socio estratégico\" para los nuevos motores productivos del país",
-        "link": "https://www.lacapital.com.ar/politica/pullaro-afirmo-que-santa-fe-es-socio-estrategico-los-nuevos-motores-productivos-del-pais-n10295447.html",
-        "image": "https://media.lacapital.com.ar/p/cd2e3480bb20f948d94583cf031403f4/adjuntos/203/imagenes/103/567/0103567414/1200x675/smart/image.png",
-        "summary": "El gobernador participó de la Segunda Ronda de Negocios Rigi, encabezada por el presidente Milei en San Isidro. Destacó el rol de la provincia en energía, minería, infraestructura y logística",
-        "pubDate": "2026-12-02T21:43:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Netflix: nueve estrenos destacados que llegan en diciembre",
-        "link": "https://www.lacapital.com.ar/zoom/netflix-nueve-estrenos-destacados-que-llegan-diciembre-n10295407.html",
-        "image": "https://media.lacapital.com.ar/p/5bc054cc84678ceb0f80fbac22df55d7/adjuntos/203/imagenes/103/567/0103567080/1200x675/smart/image.png",
-        "summary": "La plataforma renueva su catálogo como todos los meses y genera expectativa por los títulos que desembarcan. Una lista de los favoritos de diciembre",
-        "pubDate": "2026-12-02T21:35:00+00:00",
         "approxTime": false
       }
     ]
