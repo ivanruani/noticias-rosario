@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:30:53.891330+00:00",
+  "generatedAt": "2026-12-03T03:01:09.940309+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: jueves con algunas nubes y una máxima de 24º",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-jueves-algunas-nubes-y-una-maxima-24-n10295495.html",
+        "image": "https://media.lacapital.com.ar/p/6afc563a1f7534b2ba6181b196820086/adjuntos/203/imagenes/103/568/0103568003/2026-12-02-clima-by_vbenedetto-81916065.jpg",
+        "summary": "Para el viernes se anuncia una máxima creciendo hasta los 30º pero con la mínima bajando a 13º",
+        "pubDate": "2026-12-03T02:31:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El dólar se tomó un respiro pero el riesgo país rebotó hasta la zona de mil puntos",
         "link": "https://www.lacapital.com.ar/economia/el-dolar-se-tomo-un-respiro-pero-el-riesgo-pais-reboto-la-zona-mil-puntos-n10295477.html",
         "image": "https://media.lacapital.com.ar/p/494f13edafb7b7a67793b60ca9b5e5e5/adjuntos/203/imagenes/103/310/0103310427/1200x675/1489x650:1509x670/dolares.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/092a954efa2ea645ea762f069479cdb1/adjuntos/203/imagenes/103/567/0103567556/2026-12-02-indio-solari-redonditos.jpg",
         "summary": "Entre muchos exponentes del reguetón y el urbano latino, en el resumen anual de Spotify Wrapped aparecieron los Redonditos de Ricota y Airbag",
         "pubDate": "2026-12-02T22:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Básquet rosarino: Temperley y Gimnasia empiezan a definir al campeón de la Superliga",
-        "link": "https://www.lacapital.com.ar/ovacion/basquet-rosarino-temperley-y-gimnasia-empiezan-definir-al-campeon-la-superliga-n10295468.html",
-        "image": "https://media.lacapital.com.ar/p/10f7af27755e317584dc5a554aed0b11/adjuntos/203/imagenes/103/567/0103567521/1200x675/smart/image-16.jpg",
-        "summary": "Este jueves juegan el primer partido al mejor de tres, en el Invencible de Dante Alighieri y Lagos. El Negro de la calle Ayacucho busca el bicampeonato",
-        "pubDate": "2026-12-02T22:36:00+00:00",
         "approxTime": false
       }
     ]
