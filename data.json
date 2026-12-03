@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:31:04.679317+00:00",
+  "generatedAt": "2026-12-03T01:01:07.220433+00:00",
   "sites": {
     "rosario3": [
       {
@@ -85,7 +85,7 @@
       },
       {
         "source": "Rosario3",
-        "title": "Boca supera a Platense en Santiago del estero y busca el título de la Copa Argentina",
+        "title": "Boca supera a Platense en Santiago del Estero y está a un paso de obtener el título de la Copa Argentina",
         "link": "https://www.rosario3.com/deportes/antes-de-la-semifinal-con-central-boca-y-platense-definen-la-copa-argentina-en-santiago-del-estero-20261201-0064.html",
         "image": "https://www.rosario3.com/__export/1796256919491/sites/rosario3/img/2026/12/02/boca.jpg_928314586.jpg",
         "summary": "El Xeneize quiere una nueva consagración ante el Calamar en el estadio Madre de Ciudades. Será su último compromiso antes del cruce con el Canalla, el próximo domingo en el Gigante de Arroyito, por un lugar en la final del torneo Clausura",
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El Quini 6 quedó vacante y un santafesino ganó $41 millones en el Siempre Sale",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-quini-6-quedo-vacante-y-un-santafesino-gano-41-millones-el-siempre-sale-n10295484.html",
+        "image": "https://media.lacapital.com.ar/p/d51fd3faee77460e82cdebe8e3dfbc1b/adjuntos/203/imagenes/103/567/0103567752/2026-12-02-quini-6.jpg",
+        "summary": "Fue uno de los nueve ganadores con cinco aciertos en un sorteo quedó vacante en el Tradicional, La Segunda y la Revancha. El próximo sorteo pondrá en juego $10.200.000.000",
+        "pubDate": "2026-12-03T00:34:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Imputaron a un exjefe de la Policía de Rosario por el robo de combustible",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/5bc054cc84678ceb0f80fbac22df55d7/adjuntos/203/imagenes/103/567/0103567080/1200x675/smart/image.png",
         "summary": "La plataforma renueva su catálogo como todos los meses y genera expectativa por los títulos que desembarcan. Una lista de los favoritos de diciembre",
         "pubDate": "2026-12-02T21:35:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Kicillof en Santa Fe: acuerdos de gestión, críticas a Milei y armado para 2027",
-        "link": "https://www.lacapital.com.ar/politica/kicillof-santa-fe-acuerdos-gestion-criticas-milei-y-armado-2027-n10295443.html",
-        "image": "https://media.lacapital.com.ar/p/3c309595ad27a46cade55296f73d92bb/adjuntos/203/imagenes/103/567/0103567415/1200x675/smart/kicillof-santa-fe-web.jpg",
-        "summary": "El gobernador bonaerense visitó Reconquista y la capital provincial. Firmó convenios de cooperación y dejó señales políticas para el año electoral",
-        "pubDate": "2026-12-02T21:34:00+00:00",
         "approxTime": false
       }
     ]
