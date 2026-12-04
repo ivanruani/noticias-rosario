@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:31:02.789966+00:00",
+  "generatedAt": "2026-12-04T20:01:04.664458+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "San Lorenzo: el Club de Leones donó un autorrefactómetro al Hospital Granaderos a Caballo",
+        "link": "https://www.lacapital.com.ar/la-region/san-lorenzo-el-club-leones-dono-un-autorrefactometro-al-hospital-granaderos-caballo-n10295821.html",
+        "image": "https://media.lacapital.com.ar/p/39a91494c989e835ef436c907af59697/adjuntos/203/imagenes/103/571/0103571942/1200x675/smart/hospital-granaderos-caballo-2.jpeg",
+        "summary": "La institución benéfica de San Lorenzo entregó el autorrefactómetro con queratómetro para estudios oftalmológicos al Hospital Granaderos a Caballo",
+        "pubDate": "2026-12-04T19:41:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Ley Tributaria 2027 en Santa Fe: menos impuestos para el campo, la logística y el comercio exterior",
+        "link": "https://www.lacapital.com.ar/economia/ley-tributaria-2027-santa-fe-menos-impuestos-el-campo-la-logistica-y-el-comercio-exterior-n10295890.html",
+        "image": "https://media.lacapital.com.ar/p/2a44f35b614cb81fd451ece022303759/adjuntos/203/imagenes/101/267/0101267305/1200x675/smart/apijpg.jpg",
+        "summary": "Entre los beneficios, el sector agropecuario continuará exento del pago de Ingresos Brutos, y lo que pague de Impuesto Inmobiliario irá exclusivamente al arreglo de caminos rurales.",
+        "pubDate": "2026-12-04T19:40:33+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Fútbol playa: Argentino perdió en Brasil y jugará por el séptimo lugar en la Copa Libertadores",
         "link": "https://www.lacapital.com.ar/ovacion/futbol-playa-argentino-perdio-brasil-y-jugara-el-septimo-lugar-la-copa-libertadores-n10295880.html",
         "image": "https://media.lacapital.com.ar/p/73fea6e559d0bf72f1ebb2c5293c3134/adjuntos/203/imagenes/103/572/0103572514/1200x675/smart/image-2026-12-04t154138426.png",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4fce4ef808b634ddca107bf854528baa/adjuntos/203/imagenes/103/572/0103572083/1200x675/smart/angelini-velazquez-412-cml.jpg",
         "summary": "De viernes a martes, la ciudad tendrá una agenda cargada de eventos masivos. Advierten que la eliminación de cuidacoches será \"un proceso\"",
         "pubDate": "2026-12-04T17:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central y una nueva semifinal, otra vez frente a un grande, aunque ahora en Arroyito",
-        "link": "https://www.lacapital.com.ar/ovacion/central-y-una-nueva-semifinal-otra-vez-frente-un-grande-aunque-ahora-arroyito-n10295434.html",
-        "image": "https://media.lacapital.com.ar/p/fbf9804e086f69d550e5369ddad723d3/adjuntos/203/imagenes/103/567/0103567643/centra.jpeg",
-        "summary": "Las otras dos que disputó bajo este formato de torneo fueron contra River, una en cancha neutral y la otra en Núñez. Todo un aprendizaje",
-        "pubDate": "2026-12-04T16:58:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "De aquel gol que ilusionó en Newell's a un posible adiós, aunque no está todo dicho",
-        "link": "https://www.lacapital.com.ar/ovacion/de-aquel-gol-que-ilusiono-newells-un-posible-adios-aunque-no-esta-todo-dicho-n10295679.html",
-        "image": "https://media.lacapital.com.ar/p/9b6d138701e89e7222e430d427170611/adjuntos/203/imagenes/103/570/0103570056/1200x675/smart/image-72.png",
-        "summary": "Walter Núñez arrancó el año con un tanto, pero perdió terreno y además hay una deuda en el medio. Es díficil que siga, lo mismo que Nicolás Goitea",
-        "pubDate": "2026-12-04T16:58:00+00:00",
         "approxTime": false
       }
     ]
