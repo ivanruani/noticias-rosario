@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:30:59.880660+00:00",
+  "generatedAt": "2026-12-04T04:01:07.444261+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Básquet rosarino: Temperley arrasó a Gimnasia y quedó a un partido del bicampeonato",
+        "link": "https://www.lacapital.com.ar/ovacion/basquet-rosarino-temperley-arraso-gimnasia-y-quedo-un-partido-del-bicampeonato-n10295733.html",
+        "image": "https://media.lacapital.com.ar/p/4f12ca3f6667afcb5794e8d9af9b0ddc/adjuntos/203/imagenes/103/570/0103570681/1200x675/smart/13affbb5-336a-4607-80f7-32e34f41d6f0.jpg",
+        "summary": "El equipo de la calle Ayacucho venció 79-53 en el Invencible y se puso 1-0 en la serie de la final al mejor de tres partidos",
+        "pubDate": "2026-12-04T03:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: viernes parcialmente nublado con la máxima subiendo a 30º",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-viernes-parcialmente-nublado-la-maxima-subiendo-30-n10295730.html",
         "image": "https://media.lacapital.com.ar/p/2b61e3fd9941f084e94ec133b4f2a4e0/adjuntos/203/imagenes/103/570/0103570644/2026-12-03-clima-by-vbenedetto-eb591bde-7566-4413-8437-62ab9663f9c5.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ef73cd3e996e4c726b798214952708f0/adjuntos/203/imagenes/103/570/0103570224/1200x675/smart/image-2026-12-03t182628464.png",
         "summary": "Cayó ante Vasco Da Gama 4-2 y ahora buscará quedar entre los mejores cinco. Este viernes a las 12 enfrentará a América de Brasil",
         "pubDate": "2026-12-03T21:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cris Morena recordó a Romina Yan y a su nieta Mila con una canción de \"Casi Ángeles\"",
-        "link": "https://www.lacapital.com.ar/zoom/cris-morena-recordo-romina-yan-y-su-nieta-mila-una-cancion-casi-angeles-n10295604.html",
-        "image": "https://media.lacapital.com.ar/p/42e46fafcd20fbf20395c6f5e4bae222/adjuntos/203/imagenes/102/570/0102570342/1200x675/smart/image-52.png",
-        "summary": "La productora compartió un video con una de las canciones de la ficción y le dedicó unas palabras a su hija y a su nieta, fallecidas en 2010 y 2025",
-        "pubDate": "2026-12-03T21:34:15+00:00",
         "approxTime": false
       }
     ]
