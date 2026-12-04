@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:30:56.453420+00:00",
+  "generatedAt": "2026-12-04T23:01:06.500076+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,11 +22,29 @@
       },
       {
         "source": "Rosario3",
+        "title": "El Mercosur respaldó el reclamo argentino contra la explotación petrolera en Malvinas, tras el revés ante el Tribunal del Mar",
+        "link": "https://www.rosario3.com/informaciongeneral/el-mercosur-respaldo-el-reclamo-argentino-contra-la-explotacion-petrolera-en-malvinas-tras-el-reves-ante-el-tribunal-del-mar-20261204-0060.html",
+        "image": "https://www.rosario3.com/__export/1794416965917/sites/rosario3/img/2026/11/11/petroleo_malvinas.jpg_506286608.jpg",
+        "summary": "Los mandatarios de Brasil, Uruguay, Bolivia y Paraguay respaldaron los derechos soberanos argentinos sobre el archipiélago y cuestionaron las actividades de exploración y explotación de recursos naturales en la zona en disputa con el Reino Unido",
+        "pubDate": "2026-12-04T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Identificaron los restos de otros once desaparecidos en el ex centro clandestino La Perla",
         "link": "https://www.rosario3.com/informaciongeneral/identificaron-los-restos-de-otros-once-desaparecidos-en-el-ex-centro-clandestino-la-perla-20261204-0049.html",
         "image": "https://www.rosario3.com/__export/1796414286755/sites/rosario3/img/2026/12/04/identificados_la_perla.jpeg_884113636.jpeg",
         "summary": "El Equipo Argentino de Antropología Forense confirmó las identidades tras analizar restos óseos hallados en el predio del centro clandestino de detención de Córdoba. Entre los reconocidos está René Salamanca, histórico dirigente de SMATA secuestrado durante la madrugada del…",
-        "pubDate": "2026-12-04T11:58:00+00:00",
+        "pubDate": "2026-12-04T11:57:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La producción automotriz cayó 17,8% interanual en noviembre y las exportaciones se desplomaron 31,2%",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-produccion-automotriz-cayo-178-interanual-en-noviembre-y-las-exportaciones-se-desplomaron-312-20261204-0057.html",
+        "image": "https://www.rosario3.com/__export/1796419945731/sites/rosario3/img/2026/12/04/industria.jpg_982625323.jpg",
+        "summary": "El retroceso de la actividad en las terminales en el anteúltimo mes de 2026 profundizó la contracción anual del sector al 15,7%, mientras la comercialización local muestra señales mixtas y el debate por la apertura económica expone posturas contrapuestas",
+        "pubDate": "2026-12-04T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -35,24 +53,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-corte-suprema-de-santa-fe-completa-su-recambio-con-la-jura-de-aldo-alurralde-y-jorgelina-genghini-20261204-0029.html",
         "image": "https://www.rosario3.com/__export/1796415375825/sites/rosario3/img/2026/12/04/corte_suprema_santa_fe.jpg_506286608.jpg",
         "summary": "Con el juramento de Aldo Alurralde y Jorgelina Genghini, el máximo tribunal santafesino culminó la reconfiguración promovida desde el inicio de gestión provincial. En los tribunales de la capital santafesina, el ministro de Gobierno, Fabián Bastía, destacó que la flamante…",
-        "pubDate": "2026-12-04T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Aguinaldo de diciembre 2026: cómo calcular cuánto se cobra y hasta cuándo pueden pagarlo",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/aguinaldo-de-diciembre-2026-como-calcular-cuanto-se-cobra-y-hasta-cuando-pueden-pagarlo-20261204-0041.html",
-        "image": "https://www.rosario3.com/__export/1796406425110/sites/rosario3/img/2026/05/13/aguinaldo.jpg_1768679257.jpg",
-        "summary": "El Sueldo Anual Complementario debe abonarse antes de Navidad. Se calcula sobre la mitad de la mejor remuneración bruta del semestre y contempla descuentos. Quiénes lo cobran, cómo hacer la cuenta si no se trabajó los seis meses completos y qué hacer ante una demora",
-        "pubDate": "2026-12-04T11:56:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Choque en cadena entre seis vehículos genera demoras en Sorrento y Circunvalación",
-        "link": "https://www.rosario3.com/informaciongeneral/choque-en-cadena-entre-seis-vehiculos-genera-demoras-en-sorrento-y-circunvalacion-20261204-0052.html",
-        "image": "https://www.rosario3.com/__export/1796416848470/sites/rosario3/img/2026/12/04/choque_cadena_sorrento.jpg_506286608.jpg",
-        "summary": "Un desperfecto mecánico de un camión desató un accidente múltiple durante la tarde de este viernes. A pesar del fuerte impacto, solo se registraron heridos con golpes leves. Se montó un operativo de tránsito sobre el puente de Sorrento",
         "pubDate": "2026-12-04T11:55:00+00:00",
         "approxTime": true
       },
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Fin de semana a puro Seven: Los Pumas 7’s van por la revancha en Ciudad del Cabo y GER vibra con su tradicional torneo nocturno",
-        "link": "https://www.rosario3.com/deportes/fin-de-semana-a-puro-seven-los-pumas-7s-van-por-la-revancha-en-ciudad-del-cabo-y-ger-vibra-con-su-tradicional-torneo-nocturno-20261204-0042.html",
-        "image": "https://www.rosario3.com/__export/1796406876780/sites/rosario3/img/2026/12/04/foto1.jpg_928314580.jpg",
-        "summary": "Con la temporada de XV ya cerrada, el juego reducido toma el protagonismo. El seleccionadoargentino disputa la segunda etapa del Circuito Mundial en Sudáfrica, Rosario disfruta de la 58ª edición del SevenNocturno de Gimnasia y Esgrima en el Parque Independencia, y la URBA ya…",
+        "title": "Aguinaldo de diciembre 2026: cómo calcular cuánto se cobra y hasta cuándo pueden pagarlo",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/aguinaldo-de-diciembre-2026-como-calcular-cuanto-se-cobra-y-hasta-cuando-pueden-pagarlo-20261204-0041.html",
+        "image": "https://www.rosario3.com/__export/1796406425110/sites/rosario3/img/2026/05/13/aguinaldo.jpg_1768679257.jpg",
+        "summary": "El Sueldo Anual Complementario debe abonarse antes de Navidad. Se calcula sobre la mitad de la mejor remuneración bruta del semestre y contempla descuentos. Quiénes lo cobran, cómo hacer la cuenta si no se trabajó los seis meses completos y qué hacer ante una demora",
         "pubDate": "2026-12-04T11:51:00+00:00",
         "approxTime": true
       },
@@ -121,10 +121,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Santa Fe profundiza la baja de impuestos para el campo, el transporte, la logística y el comercio exterior",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/santa-fe-profundiza-la-baja-de-impuestos-para-el-campo-el-transporte-la-logistica-y-el-comercio-exterior-20261204-0050.html",
-        "image": "https://www.rosario3.com/__export/1796415285136/sites/rosario3/img/2026/12/04/agro.jpg_982625323.jpg",
-        "summary": "El sector agropecuario continuará exento del pago de Ingresos Brutos, y lo que pague de Impuesto Inmobiliario irá exclusivamente al arreglo de caminos rurales. También se ampliarán los beneficios impositivos para el transporte de cargas y pasajeros, incorporando una alícuota…",
+        "title": "Choque en cadena entre seis vehículos generó demoras en Sorrento y Circunvalación",
+        "link": "https://www.rosario3.com/informaciongeneral/choque-en-cadena-entre-seis-vehiculos-genera-demoras-en-sorrento-y-circunvalacion-20261204-0052.html",
+        "image": "https://www.rosario3.com/__export/1796416848470/sites/rosario3/img/2026/12/04/choque_cadena_sorrento.jpg_506286608.jpg",
+        "summary": "Un desperfecto mecánico de un camión desató un accidente múltiple durante la tarde de este viernes. A pesar del fuerte impacto, solo se registraron heridos con golpes leves. Se montó un operativo de tránsito sobre el puente de Sorrento",
         "pubDate": "2026-12-04T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Juicio por jurados: declararon culpable a un hombre por intento de femicidio",
+        "link": "https://www.lacapital.com.ar/policiales/juicio-jurados-declararon-culpable-un-hombre-intento-femicidio-n10295828.html",
+        "image": "https://media.lacapital.com.ar/p/6b990f2b3d948e477f6ba4b3f40733a7/adjuntos/203/imagenes/103/571/0103571979/1200x675/smart/fisia.webp",
+        "summary": "Quiso incinerar su pareja en febrero de 2025 y 12 personas lo encontraron culpable. Una jueza decidirá la pena correspondiente",
+        "pubDate": "2026-12-04T22:47:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Unanimidad y consenso político: Benjamín Perruccio fue reelecto presidente del Concejo de Alvear",
+        "link": "https://www.lacapital.com.ar/la-region/unanimidad-y-consenso-politico-benjamin-perruccio-fue-reelecto-presidente-del-concejo-alvear-n10295926.html",
+        "image": "https://media.lacapital.com.ar/p/f986b16568597d271a97883c707eb819/adjuntos/203/imagenes/103/572/0103572824/1200x675/smart/perruccio.jpg",
+        "summary": "Con el respaldo de todos los bloques políticos, el edil continuará al frente del cuerpo legislativo local. El diálogo y la articulación institucional marcaron su desempeño durante el último período.",
+        "pubDate": "2026-12-04T22:32:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Quiénes son los jóvenes de La Libertad Avanza denunciados por el video que simula un secuestro ilegal",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d3de74f5de63955225649302b647e451/adjuntos/203/imagenes/103/572/0103572579/1200x675/smart/image.png",
         "summary": "Los flamantes ministros del máximo tribunal coincidieron en ejes centrales sobre el rol del Poder Judicial y su vínculo con la sociedad",
         "pubDate": "2026-12-04T19:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ladrillo visto y tecnología: así será el nuevo hospital público que tendrá Zavalla",
-        "link": "https://www.lacapital.com.ar/la-region/ladrillo-visto-y-tecnologia-asi-sera-el-nuevo-hospital-publico-que-tendra-zavalla-n10295668.html",
-        "image": "https://media.lacapital.com.ar/p/cb1e3cb5b96c43942d345b502be54d81/adjuntos/203/imagenes/103/570/0103570020/1200x675/smart/zavalla-nuevo-samco-1.jpeg",
-        "summary": "La provincia invertirá $3.604 millones en un edificio de planta única con seis consultorios, sala de rayos y área de urgencias",
-        "pubDate": "2026-12-04T18:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Las siete vidas de Jorge Sampaoli: ahora es candidato a dirigir a una selección que quiere ir al Mundial 2030",
-        "link": "https://www.lacapital.com.ar/ovacion/las-siete-vidas-jorge-sampaoli-ahora-es-candidato-dirigir-una-seleccion-que-quiere-ir-al-mundial-2030-n10295871.html",
-        "image": "https://media.lacapital.com.ar/p/04e6d4b96cff310eb655ff61ea41b9f1/adjuntos/203/imagenes/103/572/0103572378/1200x675/smart/image-1.jpg",
-        "summary": "El último paso del director técnico nacido en Casilda fue por Talleres, donde le fue muy mal. Ahora vinieron a buscarlo desde Africa",
-        "pubDate": "2026-12-04T17:59:00+00:00",
         "approxTime": false
       }
     ]
