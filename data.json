@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:01:06.500076+00:00",
+  "generatedAt": "2026-12-04T23:30:56.949860+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El dólar apiló otra semana de subas pero el riesgo país aflojó sobre el final",
+        "link": "https://www.lacapital.com.ar/economia/el-dolar-apilo-otra-semana-subas-pero-el-riesgo-pais-aflojo-el-final-n10295927.html",
+        "image": "https://media.lacapital.com.ar/p/6a8de0745da3198bc3aab993f4d57f7a/adjuntos/203/imagenes/103/304/0103304684/1200x675/smart/bcra-317.jpg",
+        "summary": "En medio de rumores sobre intervención oficial, el tipo de cambio mayorista cerró en $1.621. El BCRA volvió a comprar divisas. Los gurúes de la city empeoraron sus pronósticos para el final del año",
+        "pubDate": "2026-12-04T23:14:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Zona sur: una familia denunció a una mujer que quiere apropiarse de su casa",
+        "link": "https://www.lacapital.com.ar/policiales/zona-sur-una-familia-denuncio-una-mujer-que-quiere-apropiarse-su-casa-n10295793.html",
+        "image": "https://media.lacapital.com.ar/p/e0d751c9350adfad8bb33a6eaa6023e1/adjuntos/203/imagenes/103/572/0103572869/1200x675/smart/image-2026-12-04t195247190.png",
+        "summary": "Ingresó como inquilina a un departamento y según la denuncia comenzó a agredir virtual y físicamente a integrantes de la familia, entre ellos a una menor",
+        "pubDate": "2026-12-04T23:01:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Juicio por jurados: declararon culpable a un hombre por intento de femicidio",
         "link": "https://www.lacapital.com.ar/policiales/juicio-jurados-declararon-culpable-un-hombre-intento-femicidio-n10295828.html",
         "image": "https://media.lacapital.com.ar/p/6b990f2b3d948e477f6ba4b3f40733a7/adjuntos/203/imagenes/103/571/0103571979/1200x675/smart/fisia.webp",
@@ -253,24 +271,6 @@
         "link": "https://www.lacapital.com.ar/ovacion/ultimo-cupo-la-copa-libertadores-2027-que-equipos-argentinos-pueden-clasificar-n10295872.html",
         "image": "https://media.lacapital.com.ar/p/64b5398a694d24924e37a1a8b2b839ce/adjuntos/203/imagenes/103/572/0103572402/1200x675/smart/copa-libertadores-2026-2.jpg",
         "summary": "El campeón del Clausura se quedará con un boleto al certamen continental, aunque este cupo podría ir a otro club si Boca o Central se quedan con el título",
-        "pubDate": "2026-12-04T19:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Pasillo, sí o pasillo no: la postura de Central para recibir a Boca el domingo en el Gigante",
-        "link": "https://www.lacapital.com.ar/pasillo-si-o-pasillo-no-la-postura-central-recibir-boca-el-domingo-el-gigante-n10295873.html",
-        "image": "https://media.lacapital.com.ar/p/dc668e5004c72dd5703dde302f1bfb8d/adjuntos/203/imagenes/103/572/0103572478/fide.jpg",
-        "summary": "El domingo, a las 22, Central jugará la semifinal del Clausura ante el Xeneize, que viene de coronarse en la Copa Argentina. ¿Habrá pasillo canalla?",
-        "pubDate": "2026-12-04T19:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Con el juramento de Genghini y Alurralde, se completó la nueva Corte Suprema de Santa Fe",
-        "link": "https://www.lacapital.com.ar/politica/con-el-juramento-genghini-y-alurralde-se-completo-la-nueva-corte-suprema-santa-fe-n10295884.html",
-        "image": "https://media.lacapital.com.ar/p/d3de74f5de63955225649302b647e451/adjuntos/203/imagenes/103/572/0103572579/1200x675/smart/image.png",
-        "summary": "Los flamantes ministros del máximo tribunal coincidieron en ejes centrales sobre el rol del Poder Judicial y su vínculo con la sociedad",
         "pubDate": "2026-12-04T19:03:00+00:00",
         "approxTime": false
       }
