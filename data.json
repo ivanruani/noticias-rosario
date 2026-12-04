@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:01:18.046923+00:00",
+  "generatedAt": "2026-12-04T15:31:04.561238+00:00",
   "sites": {
     "rosario3": [
       {
@@ -15,7 +15,7 @@
         "source": "Rosario3",
         "title": "Milei asume la presidencia pro tempore para un Mercosur: compartió una foto general con Lula pero no se saludaron",
         "link": "https://www.rosario3.com/informaciongeneral/antes-de-llegar-a-rosario-javier-milei-viaja-a-uruguay-para-asumir-la-presidencia-del-mercosur-20261203-0078.html",
-        "image": "https://www.rosario3.com/__export/1796396007532/sites/rosario3/img/2026/12/04/milei_orsi.jpg_982625323.jpg",
+        "image": "https://www.rosario3.com/__export/1796396499433/sites/rosario3/img/2026/12/04/foto_oficial.jpg_982625323.jpg",
         "summary": "El presidente argentino llegó a Montevideo para asumir la dirección del organismo intergubernamental. Según adelantó el canciller Pablo Quirno, el objetivo es reducir los obstáculos de comercialización entre los países parte. La apertura de la cumbre se da en un escenario de…",
         "pubDate": "2026-12-03T11:59:00+00:00",
         "approxTime": true
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Aunque no haya excepción a la prohibición, los cuidacoches del Laguito recibirán ayuda",
+        "link": "https://www.lacapital.com.ar/la-ciudad/aunque-no-haya-excepcion-la-prohibicion-los-cuidacoches-del-laguito-recibiran-ayuda-n10295803",
+        "image": "https://media.lacapital.com.ar/p/127e810e2009100f8c29a7ba4e3ba3fd/adjuntos/203/imagenes/102/965/0102965024/cuidacoches-42.jpg",
+        "summary": "La Municipalidad intervendrá en un operativo especial para garantizar el cumplimiento de la ordenanza durante el show de Tan Biónica en la cancha de Newell's",
+        "pubDate": "2026-12-04T14:59:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Franco Colapinto mejoró en la segunda práctica del GP de Abu Dhabi y terminó 12°",
         "link": "https://www.lacapital.com.ar/ovacion/franco-colapinto-mejoro-la-segunda-practica-del-gp-abu-dhabi-y-termino-12-n10295792",
         "image": "https://media.lacapital.com.ar/p/b026d7aa6d62e10fb6ed4b4991b98a0f/adjuntos/203/imagenes/103/571/0103571617/1200x675/smart/fp2-colapinto-abu-dhabi.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/aad19859e613e4d942d7c6e07dba49d6/adjuntos/203/imagenes/103/571/0103571063/1200x675/smart/busqueda-paradero-chico.png",
         "summary": "Benjamín Ciro Ramírez fue visto por última vez el miércoles a las 23.30, cuando se retiró de su domicilio. Fiscalía solicitó colaboración",
         "pubDate": "2026-12-04T11:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ampliaron la imputación al exfiscal Mariano Ríos Artacho por corrupción en el MPA",
-        "link": "https://www.lacapital.com.ar/policiales/ampliaron-la-imputacion-al-exfiscal-mariano-rios-artacho-corrupcion-el-mpa-n10295736",
-        "image": "https://media.lacapital.com.ar/p/8489b3b01cdef051bd38badd5e2d94b0/adjuntos/203/imagenes/103/374/0103374522/1200x675/smart/mariano-rios-artacho.jpg",
-        "summary": "El abogado reconoció los delitos que le atribuyeron pero negó haber armado una asociación ilícita para el desvío de dinero de causas judiciales",
-        "pubDate": "2026-12-04T11:48:00+00:00",
         "approxTime": false
       }
     ]
