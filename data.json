@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-04T13:30:55.065308+00:00",
+  "generatedAt": "2026-12-04T14:01:18.606841+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "El crudo relato de una referente comunitaria que asiste a familias hace 31 años en Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/el-crudo-relato-de-una-referente-comunitaria-que-asiste-a-familias-hace-31-anos-en-rosario-20261204-0017.html",
-        "image": "https://www.rosario3.com/__export/1796385935912/sites/rosario3/img/2026/12/04/comedor.jpg_928314581.jpg",
-        "summary": "La responsable comunitaria Carolina Vanessa Acosta, al frente del comedor Los Conejitos, analizó el impacto del 43% de personas bajo la línea de carencias básicas y cuestionó la falta de transformaciones de fondo tras más de tres décadas de labor barrial. Explicó cómo la demanda…",
+        "title": "El piso de las universidades para 2027: $10 billones innegociables y la mira puesta en un fallo judicial clave",
+        "link": "https://www.rosario3.com/politica/el-piso-de-las-universidades-para-2027-10-billones-innegociables-y-la-mira-puesta-en-un-fallo-judicial-clave-20261204-0025.html",
+        "image": "https://www.rosario3.com/__export/1796391853757/sites/rosario3/img/2026/07/20/universidad.jpg_1768679257.jpg",
+        "summary": "Mientras Bullrich busca un acuerdo en el Senado para evitar un veto de Milei, los rectores defienden el reparto de fondos que votó Diputados y esperan una definición de la Cámara sobre el cumplimiento de la ley de financiamiento. Advierten que, sin esos recursos, algunas…",
         "pubDate": "2026-12-04T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Milei asume la presidencia pro tempore para un Mercosur \"más abierto, flexible y competitivo\"",
+        "link": "https://www.rosario3.com/informaciongeneral/antes-de-llegar-a-rosario-javier-milei-viaja-a-uruguay-para-asumir-la-presidencia-del-mercosur-20261203-0078.html",
+        "image": "https://www.rosario3.com/__export/1796329587539/sites/rosario3/img/2026/12/03/milei_presidente.jpg_1825222445.jpg",
+        "summary": "El presidente argentino llegó a Montevideo para asumir la dirección del organismo intergubernamental. Según adelantó el canciller Pablo Quirno, el objetivo es reducir los obstáculos de comercialización entre los países parte. La apertura de la cumbre se da en un escenario de…",
+        "pubDate": "2026-12-03T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/buscan-a-coraje-el-perro-de-un-paciente-oncologico-perdido-es-mi-companero-y-nos-necesitamos-20261204-0021.html",
         "image": "https://www.rosario3.com/__export/1796390422753/sites/rosario3/img/2026/12/04/coraje1.jpg_928314581.jpg",
         "summary": "Un hombre que afronta un tratamiento médico en Rosario busca de manera desesperada a su mascota de diez años, extraviada en las inmediaciones del efector de salud. El animal, de raza salchicha y con una seña particular visible en la cabeza, desapareció el viernes luego de una…",
-        "pubDate": "2026-12-04T11:59:00+00:00",
+        "pubDate": "2026-12-04T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,25 +35,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/guardavidas-daran-un-taller-de-saltos-al-agua-desde-altura-para-simular-rescates-reales-en-el-invencible-centro-acuatico-20261204-0006.html",
         "image": "https://www.rosario3.com/__export/1796377510279/sites/rosario3/img/2026/12/04/invencible_acuatico.jpg_928314580.jpg",
         "summary": "La práctica convocada por el Instituto de Actividades Deportivas se realizará este viernes a las 20 en la piscina de saltos ornamentales de La Bajada 600, un escenario real para simular rescates desde muelles o estructuras elevadas",
-        "pubDate": "2026-12-04T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "En Rosario se mantienen las mesas de examen de la UNR a pesar del reclamo  presupuestario y salarial",
-        "link": "https://www.rosario3.com/informaciongeneral/en-rosario-se-mantienen-las-mesas-de-examen-de-la-unr-a-pesar-del-reclamo--presupuestario-y-salarial-20261204-0011.html",
-        "image": "https://www.rosario3.com/__export/1796382147950/sites/rosario3/img/2026/12/04/unrok.jpg_928314581.jpg",
-        "summary": "A diferencia de la postura adoptada a nivel nacional, la asamblea docente local definió garantizar el turno evaluativo de fin de año en las distintas facultades de Rosario. El secretario general del gremio universitario, Federico Gayoso, remarcó que suspender las evaluaciones…",
         "pubDate": "2026-12-04T11:57:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Tan Biónica, Lebón y Aznar, Festival Satélite y propuestas navideñas: qué hacer este fin de semana largo en Rosario",
-        "link": "https://www.rosario3.com/ocio/tan-bionica-lebon-y-aznar-festival-satelite-y-propuestas-navidenas-que-hacer-este-fin-de-semana-largo-en-rosario-20261203-0031.html",
-        "image": "https://www.rosario3.com/__export/1796385932278/sites/rosario3/img/2026/12/04/agebda.jpg_31451543.jpg",
-        "summary": "Recitales, espectáculos infantiles, ferias y el tradicional encendido del arbolito de Navidad, entre las propuestas",
-        "pubDate": "2026-12-03T11:56:00+00:00",
+        "title": "El crudo relato de una referente comunitaria que asiste a familias hace 31 años en Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/el-crudo-relato-de-una-referente-comunitaria-que-asiste-a-familias-hace-31-anos-en-rosario-20261204-0017.html",
+        "image": "https://www.rosario3.com/__export/1796385935912/sites/rosario3/img/2026/12/04/comedor.jpg_928314581.jpg",
+        "summary": "La responsable comunitaria Carolina Vanessa Acosta, al frente del comedor Los Conejitos, analizó el impacto del 43% de personas bajo la línea de carencias básicas y cuestionó la falta de transformaciones de fondo tras más de tres décadas de labor barrial. Explicó cómo la demanda…",
+        "pubDate": "2026-12-04T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -67,20 +67,29 @@
       },
       {
         "source": "Rosario3",
-        "title": "Docentes y no docentes de la UNR harán un paro el día que el Senado trate el Presupuesto 2027",
-        "link": "https://www.rosario3.com/informaciongeneral/docentes-y-no-docentes-de-la-unr-haran-un-paro-el-dia-que-el-senado-trate-el-presupuesto-2027-20261203-0087.html",
-        "image": "https://www.rosario3.com/__export/1796337506597/sites/rosario3/img/2026/12/03/unr.jpg_1825222445.jpg",
-        "summary": "La medida de fuerza está prevista para el 17 de diciembre e incluirá una jornada de movilización al Congreso. Los gremios universitarios reclaman que se mantengan los fondos destinados al sistema público, incorporados al proyecto durante el debate en Diputados",
-        "pubDate": "2026-12-03T11:53:00+00:00",
+        "title": "En Rosario se mantienen las mesas de examen de la UNR a pesar del reclamo  presupuestario y salarial",
+        "link": "https://www.rosario3.com/informaciongeneral/en-rosario-se-mantienen-las-mesas-de-examen-de-la-unr-a-pesar-del-reclamo--presupuestario-y-salarial-20261204-0011.html",
+        "image": "https://www.rosario3.com/__export/1796382147950/sites/rosario3/img/2026/12/04/unrok.jpg_928314581.jpg",
+        "summary": "A diferencia de la postura adoptada a nivel nacional, la asamblea docente local definió garantizar el turno evaluativo de fin de año en las distintas facultades de Rosario. El secretario general del gremio universitario, Federico Gayoso, remarcó que suspender las evaluaciones…",
+        "pubDate": "2026-12-04T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El Senado demora el presupuesto: el gobierno abre negociaciones por los fondos para universidades",
-        "link": "https://www.rosario3.com/politica/el-senado-demora-el-presupuesto-para-buscar-un-acuerdo-por-los-fondos-para-las-universidades-20261203-0062.html",
-        "image": "https://www.rosario3.com/__export/1795557715299/sites/rosario3/img/2026/11/24/universidad.jpg_1825222445.jpg",
-        "summary": "Según el secretario de Hacienda, Carlos Guberman, la partida de 11 billones de pesos que votó Diputados rompe el equilibrio fiscal. Buscarán acordar con rectores y legisladores aliados una cifra intermedia",
+        "title": "Docentes y no docentes de la UNR harán un paro el día que el Senado trate el Presupuesto 2027",
+        "link": "https://www.rosario3.com/informaciongeneral/docentes-y-no-docentes-de-la-unr-haran-un-paro-el-dia-que-el-senado-trate-el-presupuesto-2027-20261203-0087.html",
+        "image": "https://www.rosario3.com/__export/1796337506597/sites/rosario3/img/2026/12/03/unr.jpg_1825222445.jpg",
+        "summary": "La medida de fuerza está prevista para el 17 de diciembre e incluirá una jornada de movilización al Congreso. Los gremios universitarios reclaman que se mantengan los fondos destinados al sistema público, incorporados al proyecto durante el debate en Diputados",
         "pubDate": "2026-12-03T11:52:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Tan Biónica, Lebón y Aznar, Festival Satélite y propuestas navideñas: qué hacer este fin de semana largo en Rosario",
+        "link": "https://www.rosario3.com/ocio/tan-bionica-lebon-y-aznar-festival-satelite-y-propuestas-navidenas-que-hacer-este-fin-de-semana-largo-en-rosario-20261203-0031.html",
+        "image": "https://www.rosario3.com/__export/1796385932278/sites/rosario3/img/2026/12/04/agebda.jpg_31451543.jpg",
+        "summary": "Recitales, espectáculos infantiles, ferias y el tradicional encendido del arbolito de Navidad, entre las propuestas",
+        "pubDate": "2026-12-03T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -89,7 +98,7 @@
         "link": "https://www.rosario3.com/policiales/desbarataron-una-organizacion-narco-en-cordoba-y-santa-fe-27-detenidos-y-mas-de-29-mil-dosis-de-cocaina-secuestradas-20261204-0020.html",
         "image": "https://www.rosario3.com/__export/1796389106459/sites/rosario3/img/2026/12/04/whatsapp_image_2026-12-04_at_09_31_19.jpeg_1825222445.jpeg",
         "summary": "La Fuerza Policial Antinarcotráfico realizó 43 allanamientos en nueve localidades de ambas provincias, entre ellas Frontera, Josefina y Sauce Viejo. También incautaron marihuana, dinero, vehículos y cerraron 24 puntos de venta de drogas",
-        "pubDate": "2026-12-04T11:51:00+00:00",
+        "pubDate": "2026-12-04T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/cientificos-del-conicet-crean-moleculas-para-frenar-la-hipertension-y-abren-paso-a-nuevos-farmacos-cardiovasculares-20261203-0050.html",
         "image": "https://www.rosario3.com/__export/1796317272014/sites/rosario3/img/2026/12/03/estudio.png_786111822.png",
         "summary": "A diferencia de los intentos realizados en el mundo durante las últimas tres décadas, el equipo argentino atacó un dominio distinto de la proteína GRK2. Así consiguieron mayor selectividad para prevenir la hipertrofia y la fibrosis cardíaca",
-        "pubDate": "2026-12-03T11:50:00+00:00",
+        "pubDate": "2026-12-03T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/un-juez-de-villa-constitucion-declaro-inconstitucional-la-baja-de-edad-de-imputabilidad-a-14-anos-20261204-0014.html",
         "image": "https://www.rosario3.com/__export/1796383763607/sites/rosario3/img/2026/12/04/delincuencia-juvenil.jpg_928314581.jpg",
         "summary": "Gabriel Fajardo, juez Penal y Juvenil sostuvo que el nuevo Régimen Penal Juvenil restringe derechos y además vulnera el interés superior del niño, cuando respondió a un planteo de los defensores de un adolescente de 15 años, actualmente detenido por un delito sexual en…",
-        "pubDate": "2026-12-04T11:49:00+00:00",
+        "pubDate": "2026-12-04T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/politica/la-cgt-definio-un-paro-de-cuatro-horas-para-el-21-de-diciembre-sin-movilizacion-20261204-0010.html",
         "image": "https://www.rosario3.com/__export/1796381548762/sites/rosario3/img/2026/10/02/cristian_jerxnimo_cgt_1.jpg_1763706424.jpg",
         "summary": "La central obrera resolvió este jueves en su Consejo Directivo una interrupción parcial de tareas previa a las fiestas. La medida apunta contra las políticas del Gobierno y reclama por el salario real y las paritarias",
-        "pubDate": "2026-12-04T11:48:00+00:00",
+        "pubDate": "2026-12-04T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,24 +134,33 @@
         "link": "https://www.rosario3.com/informaciongeneral/dia-del-municipal-lunes-no-laborable-y-feriado-del-8-como-funcionaran-los-servicios-en-rosario-20261203-0074.html",
         "image": "https://www.rosario3.com/__export/1796326490260/sites/rosario3/img/2026/12/03/servicios_jpg_1756841869.jpg_1825222445.jpg",
         "summary": "La Municipalidad difundió el funcionamiento de oficinas públicas entre este viernes y el martes próximo con motivo de jornadas festivas o parcialmente laborales, según el sector. Los bancos no atenderán por cuatro días. Los detalles",
-        "pubDate": "2026-12-03T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Joven fotógrafo se volvió viral tras salir en Antes de Salir por El Tres: “Fue una locura”",
-        "link": "https://www.rosario3.com/informaciongeneral/joven-fotografo-se-volvio-viral-tras-salir-en-antes-de-salir-por-el-tres-fue-una-locura-20261204-0019.html",
-        "image": "https://www.rosario3.com/__export/1796388816965/sites/rosario3/img/2026/12/04/ciro1.jpg_928314581.jpg",
-        "summary": "Ciro Laurenti cursa el último tramo de la secundaria y contó sobre el impacto del video que superó los 5 millones de reproducciones en Instagram. El joven detalló cómo nació su vocación detrás de la lente con viejos equipos familiares y remarcó la importancia de animarse a crear…",
-        "pubDate": "2026-12-04T11:46:00+00:00",
+        "pubDate": "2026-12-03T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Rosario Central vs. Boca por las semifinales del Clausura: hora, canal y posibles formaciones",
+        "link": "https://www.lacapital.com.ar/ovacion/rosario-central-vs-boca-las-semifinales-del-clausura-hora-canal-y-posibles-formaciones-n10295789.html",
+        "image": "https://media.lacapital.com.ar/p/368abe20ef740878ec2cbdc328ee89e0/adjuntos/203/imagenes/103/571/0103571542/1200x675/smart/central-boca-1.jpg",
+        "summary": "El Canalla enfrentará al Xeneize este domingo en el Gigante de Arroyito por un lugar en la final del campeonato. Detalles y estadísticas del partido",
+        "pubDate": "2026-12-04T13:44:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Colapinto en la cena de pilotos de la Fórmula 1: qué pasó, quiénes faltaron y quién pagó",
+        "link": "https://www.lacapital.com.ar/ovacion/colapinto-la-cena-pilotos-la-formula-1-que-paso-quienes-faltaron-y-quien-pago-n10295771.html",
+        "image": "https://media.lacapital.com.ar/p/d22e5883fbc9b43bd336ef98bc2e86e5/adjuntos/203/imagenes/103/571/0103571490/1200x675/smart/cena-pilotos-formula-1.png",
+        "summary": "El argentino volvió a compartir la tradicional reunión de fin de temporada. Anécdotas de una juntada que ya se volvió tradición",
+        "pubDate": "2026-12-04T13:43:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Narcomenudeo biprovincial: desbarataron una banda que operaba en Santa Fe y Córdoba",
-        "link": "https://www.lacapital.com.ar/policiales/narcomenudeo-biprovincial-desbarataron-una-banda-que-operaba-santa-fe-y-cordoba-n10295762",
+        "link": "https://www.lacapital.com.ar/policiales/narcomenudeo-biprovincial-desbarataron-una-banda-que-operaba-santa-fe-y-cordoba-n10295762.html",
         "image": "https://media.lacapital.com.ar/p/03e39b2d7a5869e20e94b936ad688c88/adjuntos/203/imagenes/103/571/0103571256/allanamientos-frontera-4.jpeg",
         "summary": "Los allanamientos concluyeron con 27 personas detenidas. La investigación se enfocó en la zona de San Francisco y Frontera, pero el jefe estaba en Sauce Viejo",
         "pubDate": "2026-12-04T13:19:00+00:00",
@@ -151,7 +169,7 @@
       {
         "source": "La Capital",
         "title": "Políticos en Redes:  las hornallas de Pullaro, la estatuita de Estanislao y la banquina libertaria",
-        "link": "https://www.lacapital.com.ar/politica/politicos-redes-las-hornallas-pullaro-la-estatuita-estanislao-y-la-banquina-libertaria-n10295621",
+        "link": "https://www.lacapital.com.ar/politica/politicos-redes-las-hornallas-pullaro-la-estatuita-estanislao-y-la-banquina-libertaria-n10295621.html",
         "image": "https://media.lacapital.com.ar/p/0fa3a27b0e17daf0ed74101c50cea43f/adjuntos/203/imagenes/103/571/0103571482/1200x675/smart/pullaro-hornalla.jpg",
         "summary": "Un espacio de La Capital que busca mostrar y analizar algunos contenidos de redes sociales de los políticos",
         "pubDate": "2026-12-04T13:10:00+00:00",
@@ -160,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "La Corte de Santa Fe tiene desde hoy dos nuevos integrantes: quiénes son",
-        "link": "https://www.lacapital.com.ar/politica/la-corte-santa-fe-tiene-hoy-dos-nuevos-integrantes-quienes-son-n10295757",
+        "link": "https://www.lacapital.com.ar/politica/la-corte-santa-fe-tiene-hoy-dos-nuevos-integrantes-quienes-son-n10295757.html",
         "image": "https://media.lacapital.com.ar/p/07d95d6a8dc618c82d0759907b710483/adjuntos/203/imagenes/103/571/0103571064/1200x675/smart/jueces.jpg",
         "summary": "Aldo Alurralde y Jorgelina Genghini reemplazan oficialmente a Rafael Gutiérrez y Roberto Falistocco. Sus perfiles",
         "pubDate": "2026-12-04T13:02:00+00:00",
@@ -169,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "General Lagos celebró la colación de la primera cohorte de técnicos en Industria de Procesos",
-        "link": "https://www.lacapital.com.ar/la-region/general-lagos-celebro-la-colacion-la-primera-cohorte-tecnicos-industria-procesos-n10295673",
+        "link": "https://www.lacapital.com.ar/la-region/general-lagos-celebro-la-colacion-la-primera-cohorte-tecnicos-industria-procesos-n10295673.html",
         "image": "https://media.lacapital.com.ar/p/8a2de1228a03a200413c6204f8e45b75/adjuntos/203/imagenes/103/570/0103570026/1200x675/smart/grallagos-egresados.jpeg",
         "summary": "Son 25 los alumnos que egresaron de la Escuela Técnica Preuniversitaria Sara Bartfield Rietti, dependiente de la Universidad Nacional de Rosario",
         "pubDate": "2026-12-04T13:00:00+00:00",
@@ -178,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "La Sole confirmó fecha de estreno de \"Alma misionera\" con una gran campaña solidaria",
-        "link": "https://www.lacapital.com.ar/zoom/la-sole-confirmo-fecha-estreno-alma-misionera-una-gran-campana-solidaria-n10295777",
+        "link": "https://www.lacapital.com.ar/zoom/la-sole-confirmo-fecha-estreno-alma-misionera-una-gran-campana-solidaria-n10295777.html",
         "image": "https://media.lacapital.com.ar/p/5ab813273c05a250305e0a66ec49caf2/adjuntos/203/imagenes/103/535/0103535907/soledad-pastorutti-alma-misionera-papa.jpg",
         "summary": "La artista santafesina donará las regalías de la canción al Cottolengo Don Orione y al Fondo de Catástrofes Naturales de Fundación Sí",
         "pubDate": "2026-12-04T12:55:00+00:00",
@@ -187,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Boca: Arruabarrena confía en contar con su base principal para enfrentar a Central",
-        "link": "https://www.lacapital.com.ar/ovacion/boca-arruabarrena-confia-contar-su-base-principal-enfrentar-central-n10295750",
+        "link": "https://www.lacapital.com.ar/ovacion/boca-arruabarrena-confia-contar-su-base-principal-enfrentar-central-n10295750.html",
         "image": "https://media.lacapital.com.ar/p/5ff0e5000e78e4f68866049a5e0bb148/adjuntos/203/imagenes/103/571/0103571039/1200x675/smart/image-4.jpg",
         "summary": "Si bien el Vasco tiene siete jugadores con algunas molestias, llegarían en condiciones para estar el domingo en la semifinal ante el Canalla",
         "pubDate": "2026-12-04T12:54:00+00:00",
@@ -196,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "Quién fue Enrique Shaw, el empresario argentino que será beatificado en 2027",
-        "link": "https://www.lacapital.com.ar/informacion-general/quien-fue-enrique-shaw-el-empresario-argentino-que-sera-beatificado-2027-n10295772",
+        "link": "https://www.lacapital.com.ar/informacion-general/quien-fue-enrique-shaw-el-empresario-argentino-que-sera-beatificado-2027-n10295772.html",
         "image": "https://media.lacapital.com.ar/p/7a899e1d41b3697e16c8332a4325d365/adjuntos/203/imagenes/103/522/0103522117/1200x675/smart/enrique-shaw.png",
         "summary": "La ceremonia se hará el 17 de abril en la Catedral Metropolitana. La Iglesia reconoció un milagro atribuido a su intercesión",
         "pubDate": "2026-12-04T12:54:00+00:00",
@@ -205,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Franco Colapinto terminó 15° en la primera práctica del GP de Abu Dhabi en la Fórmula 1",
-        "link": "https://www.lacapital.com.ar/ovacion/franco-colapinto-termino-15-la-primera-practica-del-gp-abu-dhabi-la-formula-1-n10295765",
+        "link": "https://www.lacapital.com.ar/ovacion/franco-colapinto-termino-15-la-primera-practica-del-gp-abu-dhabi-la-formula-1-n10295765.html",
         "image": "https://media.lacapital.com.ar/p/91122889733b52373b3b66c1b844bf59/adjuntos/203/imagenes/103/571/0103571131/1200x675/smart/image-2026-12-04t085554826.png",
         "summary": "El piloto argentino registró 1:27.583 en Yas Marina y quedó a 1.202 segundos de Max Verstappen, el más rápido de la FP1. La actividad continuará este viernes",
         "pubDate": "2026-12-04T12:18:00+00:00",
@@ -214,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Buscan a un adolescente de 17 años que desapareció en Villa Constitución",
-        "link": "https://www.lacapital.com.ar/policiales/buscan-un-adolescente-17-anos-que-desaparecio-villa-constitucion-n10295758",
+        "link": "https://www.lacapital.com.ar/policiales/buscan-un-adolescente-17-anos-que-desaparecio-villa-constitucion-n10295758.html",
         "image": "https://media.lacapital.com.ar/p/aad19859e613e4d942d7c6e07dba49d6/adjuntos/203/imagenes/103/571/0103571063/1200x675/smart/busqueda-paradero-chico.png",
         "summary": "Benjamín Ciro Ramírez fue visto por última vez el miércoles a las 23.30, cuando se retiró de su domicilio. Fiscalía solicitó colaboración",
         "pubDate": "2026-12-04T11:50:00+00:00",
@@ -223,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Ampliaron la imputación al exfiscal Mariano Ríos Artacho por corrupción en el MPA",
-        "link": "https://www.lacapital.com.ar/policiales/ampliaron-la-imputacion-al-exfiscal-mariano-rios-artacho-corrupcion-el-mpa-n10295736",
+        "link": "https://www.lacapital.com.ar/policiales/ampliaron-la-imputacion-al-exfiscal-mariano-rios-artacho-corrupcion-el-mpa-n10295736.html",
         "image": "https://media.lacapital.com.ar/p/8489b3b01cdef051bd38badd5e2d94b0/adjuntos/203/imagenes/103/374/0103374522/1200x675/smart/mariano-rios-artacho.jpg",
         "summary": "El abogado reconoció los delitos que le atribuyeron pero negó haber armado una asociación ilícita para el desvío de dinero de causas judiciales",
         "pubDate": "2026-12-04T11:48:00+00:00",
@@ -232,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Día del Municipal y finde largo: cómo funcionan los servicios en la ciudad",
-        "link": "https://www.lacapital.com.ar/la-ciudad/dia-del-municipal-y-finde-largo-como-funcionan-los-servicios-la-ciudad-n10295746",
+        "link": "https://www.lacapital.com.ar/la-ciudad/dia-del-municipal-y-finde-largo-como-funcionan-los-servicios-la-ciudad-n10295746.html",
         "image": "https://media.lacapital.com.ar/p/cec7b30562513596ff8b6a6cf91566cf/adjuntos/203/imagenes/100/086/0100086756/1200x675/smart/basura-0101jpg.jpg",
         "summary": "La Municipalidad precisó cómo operarán la salud pública, el transporte, la recolección de residuos y las dependencias locales entre el viernes 4 y el martes 8",
         "pubDate": "2026-12-04T11:46:00+00:00",
@@ -241,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Allanamientos por balacera derivan en secuestro de cocaína y armas: hay tres detenidos",
-        "link": "https://www.lacapital.com.ar/policiales/allanamientos-balacera-derivan-secuestro-cocaina-y-armas-hay-tres-detenidos-n10295752",
+        "link": "https://www.lacapital.com.ar/policiales/allanamientos-balacera-derivan-secuestro-cocaina-y-armas-hay-tres-detenidos-n10295752.html",
         "image": "https://media.lacapital.com.ar/p/4ea9626f2f04a0ae19e5c428641cdf28/adjuntos/203/imagenes/103/570/0103570992/1200x675/smart/allanamientos-canada.png",
         "summary": "El incidente que se investiga sucedió en Cañada de Gómez en agosto pasado. Entre los demorados hay una adolescente de 16 años",
         "pubDate": "2026-12-04T11:29:00+00:00",
@@ -250,28 +268,10 @@
       {
         "source": "La Capital",
         "title": "Verón le apuntó a Tapia por su ausencia en la Supercopa Argentina: \"No le llegó el avión\"",
-        "link": "https://www.lacapital.com.ar/ovacion/veron-le-apunto-tapia-su-ausencia-la-supercopa-argentina-no-le-llego-el-avion-n10295572",
+        "link": "https://www.lacapital.com.ar/ovacion/veron-le-apunto-tapia-su-ausencia-la-supercopa-argentina-no-le-llego-el-avion-n10295572.html",
         "image": "https://media.lacapital.com.ar/p/f81c17e53fe791db8e4acb7b254f1bcb/adjuntos/203/imagenes/103/570/0103570839/1200x675/smart/image-3.jpg",
         "summary": "El presidente de Estudiantes también habló del frío saludo que tuvo con el mandamás de la AFA en la final de la Libertadores. \"No lo vi, estiré la mano\", expresó la Brujita",
         "pubDate": "2026-12-04T11:25:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ya llegó a Netflix la nueva adaptación de \"Orgullo y prejuicio\"",
-        "link": "https://www.lacapital.com.ar/zoom/ya-llego-netflix-la-nueva-adaptacion-orgullo-y-prejuicio-n10295635",
-        "image": "https://media.lacapital.com.ar/p/79a6dffb79801b80f922aeacb93d1364/adjuntos/203/imagenes/103/569/0103569762/1200x675/smart/image-12.png",
-        "summary": "La icónica novela de Jane Austen volvió con una adaptación en formato serie, con Emma Corrin y Jack Lowden a la cabeza",
-        "pubDate": "2026-12-04T11:24:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tres detenidos por el asalto a una joyería en Villa Gobernador Gálvez",
-        "link": "https://www.lacapital.com.ar/policiales/tres-detenidos-el-asalto-una-joyeria-villa-gobernador-galvez-n10295739",
-        "image": "https://media.lacapital.com.ar/p/3562e3d5174fa9691c5929afd2229ec8/adjuntos/203/imagenes/103/570/0103570772/1200x675/smart/asalto-joyeria-vgg.png",
-        "summary": "El atraco sucedió el jueves a la mañana en un local de Mitre al 300. Los detenidos tienen entre 30 y 40 años y se recuperaron elementos sustraídos",
-        "pubDate": "2026-12-04T11:07:00+00:00",
         "approxTime": false
       }
     ]
