@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:01:05.655309+00:00",
+  "generatedAt": "2026-12-04T00:31:08.218630+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,10 +141,19 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Jensen Huang respondió en el Senado sobre contrabando de chips y relaciones extramaritales",
+        "link": "https://www.lacapital.com.ar/informacion-general/jensen-huang-respondio-el-senado-contrabando-chips-y-relaciones-extramaritales-n10295720.html",
+        "image": "https://media.lacapital.com.ar/p/040048ad59ab884e342b3ba49c3de091/adjuntos/203/imagenes/103/570/0103570553/2026-12-03-jensen-huang-82923439.jpg",
+        "summary": "Demócratas y republicanos lo acorralaron con preguntas en un tensa audiencia. Lo acusan de poner \"en riesgo la seguridad de Estados Unidos\"",
+        "pubDate": "2026-12-04T00:28:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Bullrich y Santilli negocian con senadores aliados los fondos para las universidades",
         "link": "https://www.lacapital.com.ar/politica/bullrich-y-santilli-negocian-senadores-aliados-los-fondos-las-universidades-n10295712.html",
         "image": "https://media.lacapital.com.ar/p/639f0352cde886243aba5796211ed093/adjuntos/203/imagenes/103/570/0103570424/1200x675/smart/santilli-bullrich-universidades-web.jpg",
-        "summary": "El gobierno busca reducir los $11 billones aprobados en Diputados. Sin acuerdo, el Senado postergó el dictamen hasta la próxima semana",
+        "summary": "El gobierno busca reducir los $11 billones aprobados en Diputados. Sin acuerdo, el Senado postergó el dictamen hasta la semana próxima",
         "pubDate": "2026-12-03T23:41:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ce181605c73156a5bf031a7996991056/adjuntos/203/imagenes/103/570/0103570022/1200x675/smart/milei-y-lula-mercosur-web.jpg",
         "summary": "El presidente argentino asumirá este viernes en Montevideo la conducción del bloque, en medio de las tensiones con Brasil por los acuerdos comerciales",
         "pubDate": "2026-12-03T20:59:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Pullaro en Rosario: \"Si hay un sueño que tenemos es que todos tengan las mismas oportunidades\"",
-        "link": "https://www.lacapital.com.ar/politica/pullaro-rosario-si-hay-un-sueno-que-tenemos-es-que-todos-tengan-las-mismas-oportunidades-n10295678.html",
-        "image": "https://media.lacapital.com.ar/p/3441bebeeb571264ee3fb51e7119b69e/adjuntos/203/imagenes/103/570/0103570054/1200x675/smart/pullaro-1.jpg",
-        "summary": "En un conversatorio con jóvenes, el gobernador cerró el congreso sobre políticas públicas para prevención de la violencia \"Construyendo Comunidad\"",
-        "pubDate": "2026-12-03T20:57:52+00:00",
         "approxTime": false
       }
     ]
