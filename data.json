@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:01:05.698966+00:00",
+  "generatedAt": "2026-12-04T02:30:51.728778+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: viernes parcialmente nublado con la máxima subiendo a 30º",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-viernes-parcialmente-nublado-la-maxima-subiendo-30-n10295730.html",
+        "image": "https://media.lacapital.com.ar/p/2b61e3fd9941f084e94ec133b4f2a4e0/adjuntos/203/imagenes/103/570/0103570644/2026-12-03-clima-by-vbenedetto-eb591bde-7566-4413-8437-62ab9663f9c5.jpg",
+        "summary": "La mínima no superaría los 11º. El sábado podría tener chaparrones desde la tarde, pero el domingo volvería a subir la temperatura",
+        "pubDate": "2026-12-04T02:24:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Asociación Rosarina de Futbol: ya están los semifinalistas del Ivancich",
+        "link": "https://www.lacapital.com.ar/ovacion/asociacion-rosarina-futbol-ya-estan-los-semifinalistas-del-ivancich-n10295729.html",
+        "image": "https://media.lacapital.com.ar/p/c844c58937706dad10fde0096c1a9094/adjuntos/203/imagenes/103/570/0103570619/2026-12-03-rosarina.jpg",
+        "summary": "Unión de Álvarez ante Pablo VI y Provincial vs. Morning Star serán los cruces del martes feriado en canchas neutrales",
+        "pubDate": "2026-12-04T02:09:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La CGT convocó a un cese de actividades por cuatro horas el 21 de diciembre",
         "link": "https://www.lacapital.com.ar/economia/la-cgt-convoco-un-cese-actividades-cuatro-horas-el-21-diciembre-n10295724.html",
         "image": "https://media.lacapital.com.ar/p/d58542914d361cff98de6737a7b63cf1/adjuntos/203/imagenes/103/313/0103313296/1200x675/smart/image.png",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/42e46fafcd20fbf20395c6f5e4bae222/adjuntos/203/imagenes/102/570/0102570342/1200x675/smart/image-52.png",
         "summary": "La productora compartió un video con una de las canciones de la ficción y le dedicó unas palabras a su hija y a su nieta, fallecidas en 2010 y 2025",
         "pubDate": "2026-12-03T21:34:15+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Suspendieron las clases en una isla del río Paraná porque un toro se metió en la escuela",
-        "link": "https://www.lacapital.com.ar/la-ciudad/suspendieron-las-clases-una-isla-del-rio-parana-porque-un-toro-se-metio-la-escuela-n10295577.html",
-        "image": "https://media.lacapital.com.ar/p/896eda58f287c7043b1133710a9fd108/adjuntos/203/imagenes/103/569/0103569162/escuela.jpg",
-        "summary": "El animal entró al predio ubicado frente a Puerto Norte y destrozó parte de las instalaciones que utilizan alumnos de nivel inicial y primario",
-        "pubDate": "2026-12-03T21:29:06+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Piden investigar a referentes de LLA por un video que simula un secuestro",
-        "link": "https://www.lacapital.com.ar/politica/piden-investigar-referentes-lla-un-video-que-simula-un-secuestro-n10295685.html",
-        "image": "https://media.lacapital.com.ar/p/8b15e7696942a4af04a049cd96645ad7/adjuntos/203/imagenes/103/570/0103570059/1200x675/smart/video.jpg",
-        "summary": "El fiscal federal Adolfo Villate sostiene que el registro podría constituir una apología del crimen y la reivindicación de los métodos represivos de la última dictadura militar",
-        "pubDate": "2026-12-03T21:12:00+00:00",
         "approxTime": false
       }
     ]
