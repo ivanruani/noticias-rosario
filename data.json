@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:30:54.782301+00:00",
+  "generatedAt": "2026-12-04T10:01:21.923123+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Quién es Sofi Gazzaniga, la rosarina que cantó el Himno en un amistoso y fue elogiada por el Chiqui Tapia",
+        "link": "https://www.lacapital.com.ar/zoom/quien-es-sofi-gazzaniga-la-rosarina-que-canto-el-himno-un-amistoso-y-fue-elogiada-el-chiqui-tapia-n10295642.html",
+        "image": "https://media.lacapital.com.ar/p/8b670fa538444a2f706103c9a1787a2f/adjuntos/203/imagenes/103/569/0103569986/1200x675/smart/image-2026-12-03t161142947.png",
+        "summary": "\"Los Palmeras fueron los primeros que confiaron en mí”, contó a La Capital la cantante de cumbia que vive en Funes, trabaja en una droguería y este año pasó por “Un Poco de Ruido”",
+        "pubDate": "2026-12-04T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El Paseo del Siglo proyecta extenderse hasta Ovidio Lagos, mientras los locales priorizan sostener las ventas",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-paseo-del-siglo-proyecta-extenderse-ovidio-lagos-mientras-los-locales-priorizan-sostener-las-ventas-n10295338.html",
+        "image": "https://media.lacapital.com.ar/p/5c764b41e709c9046ab49919cbdb2f38/adjuntos/203/imagenes/103/567/0103567763/img20261202203329jpg.jpeg",
+        "summary": "El plan apunta a sumar cuadras al emblemático centro comercial a cielo abierto. Mientras tanto, los negocios enfocan sus esfuerzos en renovar propuestas y mantenerse abiertos",
+        "pubDate": "2026-12-04T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Santa Fe y los frigoríficos exportadores coordinan la trazabilidad de la carne",
         "link": "https://www.lacapital.com.ar/agro/santa-fe-y-los-frigorificos-exportadores-coordinan-la-trazabilidad-la-carne-n10295671.html",
         "image": "https://media.lacapital.com.ar/p/31aee2746fbf6b1465001093db698be3/adjuntos/203/imagenes/103/570/0103570023/1200x675/smart/visec-santafe.jpeg",
@@ -168,19 +186,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Cruce Alberdi: derriban una parte la exfábrica Minetti y extenderán calle Cafferata",
-        "link": "https://www.lacapital.com.ar/la-ciudad/cruce-alberdi-derriban-una-parte-la-exfabrica-minetti-y-extenderan-calle-cafferata-n10295654.html",
-        "image": "https://media.lacapital.com.ar/p/89d26453baac3a4f61b90449ae1e485f/adjuntos/203/imagenes/103/570/0103570335/1200x675/smart/cafferatax1.jpg",
-        "summary": "Este triángulo urbano comenzó a ser intervenido para su reconversión. Proyectan más de 500 viviendas para la clase media en un predio de 70 mil metros cuadrados",
+        "title": "De aquel gol que ilusionó en Newell's a un posible adiós, aunque no está todo dicho",
+        "link": "https://www.lacapital.com.ar/ovacion/de-aquel-gol-que-ilusiono-newells-un-posible-adios-aunque-no-esta-todo-dicho-n10295679.html",
+        "image": "https://media.lacapital.com.ar/p/9b6d138701e89e7222e430d427170611/adjuntos/203/imagenes/103/570/0103570056/1200x675/smart/image-72.png",
+        "summary": "Walter Núñez arrancó el año con un tanto, pero perdió terreno y además hay una deuda en el medio. Es díficil que siga, lo mismo que Nicolás Goitea",
         "pubDate": "2026-12-04T09:10:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "De aquel gol que ilusionó en Newell's a un posible adiós, aunque no está todo dicho",
-        "link": "https://www.lacapital.com.ar/ovacion/de-aquel-gol-que-ilusiono-newells-un-posible-adios-aunque-no-esta-todo-dicho-n10295679.html",
-        "image": "https://media.lacapital.com.ar/p/9b6d138701e89e7222e430d427170611/adjuntos/203/imagenes/103/570/0103570056/1200x675/smart/image-72.png",
-        "summary": "Walter Núñez arrancó el año con un tanto, pero perdió terreno y además hay una deuda en el medio. Es díficil que siga, lo mismo que Nicolás Goitea",
+        "title": "Cruce Alberdi: derriban una parte la exfábrica Minetti y extenderán calle Cafferata",
+        "link": "https://www.lacapital.com.ar/la-ciudad/cruce-alberdi-derriban-una-parte-la-exfabrica-minetti-y-extenderan-calle-cafferata-n10295654.html",
+        "image": "https://media.lacapital.com.ar/p/89d26453baac3a4f61b90449ae1e485f/adjuntos/203/imagenes/103/570/0103570335/1200x675/smart/cafferatax1.jpg",
+        "summary": "Este triángulo urbano comenzó a ser intervenido para su reconversión. Proyectan más de 500 viviendas para la clase media en un predio de 70 mil metros cuadrados",
         "pubDate": "2026-12-04T09:10:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/639f0352cde886243aba5796211ed093/adjuntos/203/imagenes/103/570/0103570424/1200x675/smart/santilli-bullrich-universidades-web.jpg",
         "summary": "El gobierno busca reducir los $11 billones aprobados en Diputados. Sin acuerdo, el Senado postergó el dictamen hasta la semana próxima",
         "pubDate": "2026-12-03T23:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Hipódromo tecno: Deborah De Luca regresa a Rosario el 11 de diciembre",
-        "link": "https://www.lacapital.com.ar/novedades/hipodromo-tecno-deborah-luca-regresa-rosario-el-11-diciembre-n10295575.html",
-        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
-        "summary": "La reconocida DJ y productora italiana se presentará nuevamente en Rosario de la mano de Unidos. La acompañarán Nicolás Taboada, uno de los productores argentinos con mayor proyección internacional, y Viccy, representante de la escena tecno local",
-        "pubDate": "2026-12-03T23:38:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Murió Maceo Parker, la leyenda del funk que deslumbró a James Brown y Prince",
-        "link": "https://www.lacapital.com.ar/zoom/murio-maceo-parker-la-leyenda-del-funk-que-deslumbro-james-brown-y-prince-n10295709.html",
-        "image": "https://media.lacapital.com.ar/p/66b1b6be70421b56990977038a0e533e/adjuntos/203/imagenes/103/570/0103570413/2026-12-03-maceo-parker.jpg",
-        "summary": "“Un 2 por ciento de jazz y un 98 por ciento de funk”, definía él mismo su característico sonido, tan rítmico como expresivo y frenético.",
-        "pubDate": "2026-12-03T23:12:00+00:00",
         "approxTime": false
       }
     ]
