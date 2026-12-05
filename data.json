@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:01:08.628946+00:00",
+  "generatedAt": "2026-12-05T00:31:11.238996+00:00",
   "sites": {
     "rosario3": [
       {
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "El cantante Rodrigo Tapari fue internado de urgencia y está en terapia intensiva",
+        "link": "https://www.rosario3.com/ocio/el-cantante-rodrigo-tapari-fue-internado-de-urgencia-y-permanece-en-terapia-intensiva-20261204-0062.html",
+        "image": "https://www.rosario3.com/__export/1796429239496/sites/rosario3/img/2026/12/04/rodrigo_tapari.jpg_506286608.jpg",
+        "summary": "El exvocalista de Ráfaga fue operado de apendicitis y continúa bajo observación en la Clínica Monte Grande, debido a que los médicos detectaron líquido en uno de sus pulmones. Qué le dijo a sus fans",
+        "pubDate": "2026-12-04T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Tragedia en Perú: murieron cuatro futbolistas al caer con una camioneta por un barranco de 600 metros",
         "link": "https://www.rosario3.com/informaciongeneral/tragedia-en-peru-murieron-cuatro-futbolistas-al-caer-con-una-camioneta-por-un-barranco-de-600-metros-20261204-0061.html",
         "image": "https://www.rosario3.com/__export/1796425983226/sites/rosario3/img/2026/12/04/camioneta.jpg_928314582.jpg",
         "summary": "Los deportistas regresaban de disputar un torneo amateur en la región de Arequipa cuando el vehículo se despistó y cayó por una ladera. Un quinto ocupante sobrevivió, aunque sufrió heridas de gravedad. Las autoridades investigan las causas del accidente",
-        "pubDate": "2026-12-04T11:49:00+00:00",
+        "pubDate": "2026-12-04T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,15 +125,6 @@
         "link": "https://www.rosario3.com/politica/patricia-bullrich-cuestiono-el-video-de-milei-golpeando-periodistas-hecho-con-ia-cuando-se-esta-en-el-poder-hay-que-bancarse-lo-que-te-digan-20261204-0054.html",
         "image": "https://www.rosario3.com/__export/1796418107359/sites/rosario3/img/2026/12/04/bullrich-milei.jpg_928314581.jpg",
         "summary": "La jefa del bloque de La Libertad Avanza en el Senado criticó que el Presidente haya compartido la producción realizada con IA por la Juventud Libertaria. Dijo que quienes están en el poder deben aceptar las críticas de la prensa y adelantó que volverá a hablar del tema con Milei",
-        "pubDate": "2026-12-04T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Choque en cadena entre seis vehículos generó demoras en Sorrento y Circunvalación",
-        "link": "https://www.rosario3.com/informaciongeneral/choque-en-cadena-entre-seis-vehiculos-genera-demoras-en-sorrento-y-circunvalacion-20261204-0052.html",
-        "image": "https://www.rosario3.com/__export/1796416848470/sites/rosario3/img/2026/12/04/choque_cadena_sorrento.jpg_506286608.jpg",
-        "summary": "Un desperfecto mecánico de un camión desató un accidente múltiple durante la tarde de este viernes. A pesar del fuerte impacto, solo se registraron heridos con golpes leves. Se montó un operativo de tránsito sobre el puente de Sorrento",
         "pubDate": "2026-12-04T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,51 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Mario Pergolini llamó a Andy Kusnetzoff para desafiarlo a pelear en \"Párense de Manos\"",
+        "link": "https://www.lacapital.com.ar/zoom/mario-pergolini-llamo-andy-kusnetzoff-desafiarlo-pelear-parense-manos-n10295864.html",
+        "image": "https://media.lacapital.com.ar/p/dc59f95fd0e155f826c78ec23c017aa9/adjuntos/203/imagenes/103/572/0103572377/1200x675/smart/image-2026-12-04t144812838.png",
+        "summary": "El conductor se comunicó con su excompañero de CQC para convocarlo a “Párense de Manos IV”. Andy rechazó la propuesta y redobló la apuesta",
+        "pubDate": "2026-12-05T00:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Waterpolo: GER no dejó dudas y se adueñó en pileta ajena del cetro de la Liga de Honor",
+        "link": "https://www.lacapital.com.ar/ovacion/waterpolo-ger-no-dejo-dudas-y-se-adueno-pileta-ajena-del-cetro-la-liga-honor-n10295936.html",
+        "image": "https://media.lacapital.com.ar/p/b630a165c7593fb59eaf0184ca450313/adjuntos/203/imagenes/103/572/0103572996/w1.jpg",
+        "summary": "Se impuso 14-9 a Provincial en la tercera y definitiva final de la competencia nacional, que se disputó en el country del Rojo",
+        "pubDate": "2026-12-05T00:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La artista argentina que integra el ranking de los mejores discos pop de 2026 y y se presentará en Rosario",
+        "link": "https://www.lacapital.com.ar/zoom/la-artista-argentina-que-integra-el-ranking-los-mejores-discos-pop-2026-y-y-se-presentara-rosario-n10295830.html",
+        "image": "https://media.lacapital.com.ar/p/1d42767156839bd1cb4fb064b1be0b6d/adjuntos/203/imagenes/103/572/0103572075/1200x675/smart/image-2026-12-04t130404179.png",
+        "summary": "La cantante fue destacada por la revista Pitchfork entre los 30 mejores álbumes pop de 2026 por su disco debut. Se presentará en la ciudad en diciembre",
+        "pubDate": "2026-12-05T00:11:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Industrial será escenario de una nueva Noche en mi Barrio",
+        "link": "https://www.lacapital.com.ar/industrial-sera-escenario-una-nueva-noche-mi-barrio-n10295933.html",
+        "image": "https://media.lacapital.com.ar/p/6194e2baa211a35341f0c5215966ff12/adjuntos/203/imagenes/103/572/0103572936/1200x675/smart/timthumb-74.jpg",
+        "summary": "Las calles del populoso sector de la zona norte ofrecerán, desde las 20 hasta las 24, cumbia en vivo, ferias, gastronomía y juegos",
+        "pubDate": "2026-12-05T00:03:36+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Asociación Rosarina de Fútbol: confirmados los cruces por las semifinales del torneo Ivancich",
+        "link": "https://www.lacapital.com.ar/ovacion/asociacion-rosarina-futbol-confirmados-los-cruces-las-semifinales-del-torneo-ivancich-n10295932.html",
+        "image": "https://media.lacapital.com.ar/p/0c6922bb67a89e40509af7ae04717170/adjuntos/203/imagenes/103/572/0103572937/1200x675/smart/image-2026-12-04t204324286.png",
+        "summary": "Los partidos se jugarán el martes a las 10: Unión de Álvarez contra Pablo VI, en Pérez, y Provincial A ante Morning Star, en Álvarez",
+        "pubDate": "2026-12-05T00:02:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Gaudio mencionó al capitán de Newell's como un refuerzo que le gustaría sumar a Independiente",
@@ -186,8 +231,8 @@
       },
       {
         "source": "La Capital",
-        "title": "Quiénes son los jóvenes de La Libertad Avanza denunciados por el video que simula un secuestro ilegal",
-        "link": "https://www.lacapital.com.ar/politica/quienes-son-los-jovenes-la-libertad-avanza-denunciados-el-video-que-simula-un-secuestro-ilegal-n10295916.html",
+        "title": "Quiénes son los jóvenes de La Libertad Avanza denunciados por el video que simula un secuestro",
+        "link": "https://www.lacapital.com.ar/politica/quienes-son-los-jovenes-la-libertad-avanza-denunciados-el-video-que-simula-un-secuestro-n10295916.html",
         "image": "https://media.lacapital.com.ar/p/8b15e7696942a4af04a049cd96645ad7/adjuntos/203/imagenes/103/570/0103570059/1200x675/smart/video.jpg",
         "summary": "La presentación judicial apunta contra Eugenia Rolón y Franco Namor, quienes desmintieron cualquier alusión a la dictadura militar en el registro destinado a promover el congreso partidario que Milei encabezará en Rosario",
         "pubDate": "2026-12-04T21:46:00+00:00",
@@ -227,51 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f586b5ea25576737233f33d96d85376e/adjuntos/203/imagenes/101/092/0101092183/1200x675/smart/churreria-funesjpg.jpg",
         "summary": "El emprendimiento dejará de atender al público el próximo 24 de diciembre. Su dueña explicó que la caída del consumo, el aumento de los alquileres y la consolidación de un nuevo polo comercial en la ciudad dificultaron la continuidad del negocio",
         "pubDate": "2026-12-04T21:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Municipalidad quiere instalar una estación de GNC propia para los nuevos colectivos",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-municipalidad-quiere-instalar-una-estacion-gnc-propia-los-nuevos-colectivos-n10295810.html",
-        "image": "https://media.lacapital.com.ar/p/979d0d93da71def3a7b679149f3b45a3/adjuntos/203/imagenes/103/571/0103571851/colectivo-gnc.jpg",
-        "summary": "El intendente Pablo Javkin dijo que el proyecto involucra a YPF y apunta a potenciar el recambio en el sistema de Transporte Urbano de Pasajeros",
-        "pubDate": "2026-12-04T20:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Nicolás Ramírez renovó como presidente del Concejo Municipal de Villa Gobernador Gálvez hasta 2027",
-        "link": "https://www.lacapital.com.ar/la-region/nicolas-ramirez-renovo-como-presidente-del-concejo-municipal-villa-gobernador-galvez-2027-n10295889.html",
-        "image": "https://media.lacapital.com.ar/p/e3a5449546005bffc8f9c9d21526131d/adjuntos/203/imagenes/103/572/0103572585/1200x675/smart/vgg-concejoautoridades.jpg",
-        "summary": "La nueva conducción se completará con Juan Acosta como primer vicepresidente y Pamela Moro como segunda vicepresidenta",
-        "pubDate": "2026-12-04T20:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "San Lorenzo: el Club de Leones donó un autorrefactómetro al Hospital Granaderos a Caballo",
-        "link": "https://www.lacapital.com.ar/la-region/san-lorenzo-el-club-leones-dono-un-autorrefactometro-al-hospital-granaderos-caballo-n10295821.html",
-        "image": "https://media.lacapital.com.ar/p/39a91494c989e835ef436c907af59697/adjuntos/203/imagenes/103/571/0103571942/1200x675/smart/hospital-granaderos-caballo-2.jpeg",
-        "summary": "La institución benéfica de San Lorenzo entregó el autorrefactómetro con queratómetro para estudios oftalmológicos al Hospital Granaderos a Caballo",
-        "pubDate": "2026-12-04T19:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ley tributaria 2027 en Santa Fe: menos impuestos para el campo, la logística y el comercio exterior",
-        "link": "https://www.lacapital.com.ar/economia/ley-tributaria-2027-santa-fe-menos-impuestos-el-campo-la-logistica-y-el-comercio-exterior-n10295890.html",
-        "image": "https://media.lacapital.com.ar/p/2a44f35b614cb81fd451ece022303759/adjuntos/203/imagenes/101/267/0101267305/1200x675/smart/apijpg.jpg",
-        "summary": "Entre los beneficios, el sector agropecuario continuará exento del pago de Ingresos Brutos, y lo que pague de Impuesto Inmobiliario irá exclusivamente al arreglo de caminos rurales.",
-        "pubDate": "2026-12-04T19:40:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Fútbol playa: Argentino perdió en Brasil y jugará por el séptimo lugar en la Copa Libertadores",
-        "link": "https://www.lacapital.com.ar/ovacion/futbol-playa-argentino-perdio-brasil-y-jugara-el-septimo-lugar-la-copa-libertadores-n10295880.html",
-        "image": "https://media.lacapital.com.ar/p/73fea6e559d0bf72f1ebb2c5293c3134/adjuntos/203/imagenes/103/572/0103572514/1200x675/smart/image-2026-12-04t154138426.png",
-        "summary": "El equipo dirigido por Maximiliano Ponzetti perdió ante América FC por 4 a 2 y este sábado a las 12 disputará el último cotejo en Santos ante Cerrito de Uruguay",
-        "pubDate": "2026-12-04T19:21:00+00:00",
         "approxTime": false
       }
     ]
