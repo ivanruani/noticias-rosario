@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-05T13:30:53.207964+00:00",
+  "generatedAt": "2026-12-05T14:01:10.549963+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Santa Fe alcanzó un récord de donación de órganos: 118 donantes hicieron posibles 315 trasplantes",
+        "link": "https://www.rosario3.com/salud/santa-fe-alcanzo-un-record-de-donacion-de-organos-118-donantes-hicieron-posibles-315-trasplantes-20261205-0009.html",
+        "image": "https://www.rosario3.com/__export/1796477595488/sites/rosario3/img/2026/12/05/whatsapp_image_2026-12-05_at_09_37_10_version1796477594924.jpeg_436775915.jpeg",
+        "summary": "La cifra representa el 15,6% de los implantes realizados en todo el país durante 2026. Es la primera vez que la provincia supera los 300 trasplantes en un año y deja atrás la marca anterior, de 239, registrada en 2025. Los órganos llegaron a pacientes de las 24 jurisdicciones…",
+        "pubDate": "2026-12-05T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "El Banco de Alimentos Rosario prepara otro Gondolazo, en un marco de demanda creciente de asistencia",
         "link": "https://www.rosario3.com/informaciongeneral/el-banco-de-alimentos-rosario-prepara-otro-gondolazo-en-un-marco-de-demanda-creciente-de-asistencia-20261204-0028.html",
         "image": "https://www.rosario3.com/__export/1796394439046/sites/rosario3/img/2026/12/04/gondolazo_8.png_982625323.png",
         "summary": "La novena edición de la colecta se realizará el viernes 11 y el sábado 12 de diciembre en supermercados de la ciudad y la región. “La necesidad es alta y constante y en esta época del año se siente un poco más”, dicen desde la institución",
-        "pubDate": "2026-12-04T12:00:00+00:00",
+        "pubDate": "2026-12-04T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/misterio-en-barrio-rucci-por-un-fuerte-olor-a-gas-obligo-a-los-vecinos-a-levantarse-20261205-0004.html",
         "image": "https://www.rosario3.com/__export/1796472108176/sites/rosario3/img/2026/12/05/disen-o_sin_ti-tulo_-71-.png_928314581.png",
         "summary": "El episodio ocurrió durante la madrugada de este sábado en la esquina de Bufano y Peirano. Los equipos de emergencia recorrieron los medidores para intentar detectar el origen, pero no encontraron ninguna fuga en la red",
-        "pubDate": "2026-12-05T11:59:00+00:00",
+        "pubDate": "2026-12-05T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/deportes/domingo-tremendo-domingo-choque-de-trenes-en-arroyito-y-un-clasico-en-nunez-que-casi-siempre-gana-el-mismo-20261204-0015.html",
         "image": "https://www.rosario3.com/__export/1796390993041/sites/rosario3/img/2026/12/04/domingo_que_domingo.jpg_928314581.jpg",
         "summary": "Central-Boca y River-Independiente definen los finalistas del torneo Clausura que se enfrentarán el sábado próximo en La Plata",
-        "pubDate": "2026-12-04T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Milei llega este sábado a Rosario y tendrá el apoyo de la juventud de LLA en el Parque España: también habrá una movilización en su contra",
-        "link": "https://www.rosario3.com/informaciongeneral/milei-llega-este-sabado-a-rosario-y-tendra-el-apoyo-de-la-juventud-de-lla-en-el-parque-espana-tambien-habra-una-movilizacion-en-su-contra-20261204-0059.html",
-        "image": "https://www.rosario3.com/__export/1796422382796/sites/rosario3/img/2026/12/04/milei_y_karina_en_rosario.jpg_1825222445.jpg",
-        "summary": "El presidente encabezará el cierre del encuentro nacional de la Juventud de La Libertad Avanza, junto a su hermana Karina Milei. Las actividades comenzarán a las 19 y el discurso presidencial está previsto para las 20. En paralelo, gremios del transporte convocaron a una…",
         "pubDate": "2026-12-04T11:57:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Manuel Paniagua hizo historia: cortó una sequía de diez años para el tenis argentino en Estados Unidos",
+        "link": "https://www.rosario3.com/deportes/manuel-paniagua-hizo-historia-corto-una-sequia-de-diez-anos-para-el-tenis-argentino-en-estados-unidos-20261205-0006.html",
+        "image": "https://www.rosario3.com/__export/1796473269915/sites/rosario3/img/2026/12/05/manuel_paniagua.jpg_930824724.jpg",
+        "summary": "El tenista de Roldán alcanzó los cuartos de final del IMG Academy International Championships Sub 14, en Bradenton, y se convirtió en el primer argentino en llegar a esa instancia desde 2016. Aunque quedó eliminado ante el segundo preclasificado, Soulaimane Jamji, completó una…",
+        "pubDate": "2026-12-05T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El clima en Rosario: sábado inestable y con calor",
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-sabado-inestable-y-con-calor-20261205-0001.html",
         "image": "https://www.rosario3.com/__export/1796470484868/sites/rosario3/img/2025/03/05/miercoles4.jpg_928314581.jpg",
         "summary": "El Servicio Meteorológico Nacional anticipa chaparrones durante la mañana y posibles tormentas aisladas por la tarde y la noche. Para los próximos días se espera un aumento de la temperatura, con un pico de 33 grados el lunes",
-        "pubDate": "2026-12-05T11:50:00+00:00",
+        "pubDate": "2026-12-05T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/policiales/un-par-de-corchazos-y-una-notita-tiratiros-al-servicio-de-reclusos-condenado-a-9-anos-de-prision-por-balaceras-e-intimidacion-publica-20261204-0056.html",
         "image": "https://www.rosario3.com/__export/1796419386051/sites/rosario3/img/2024/01/06/ataque_dc3.jpeg_1825222445.jpeg",
         "summary": "Brian Ayala fue sentenciado en un juicio abreviado por integrar la estructura de 'Faturita' Robledo. Le atribuyeron una serie de atentados contra comercios, colectivos y personas, ejecutados por encargo de presos ligados a la narcocriminalidad entre fines de 2023 y principios de…",
-        "pubDate": "2026-12-04T11:49:00+00:00",
+        "pubDate": "2026-12-04T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/ocio/el-cantante-rodrigo-tapari-fue-internado-de-urgencia-y-permanece-en-terapia-intensiva-20261204-0062.html",
         "image": "https://www.rosario3.com/__export/1796429239496/sites/rosario3/img/2026/12/04/rodrigo_tapari.jpg_506286608.jpg",
         "summary": "El exvocalista de Ráfaga fue operado de apendicitis y continúa bajo observación en la Clínica Monte Grande, debido a que los médicos detectaron líquido en uno de sus pulmones. Qué le dijo a sus fans",
-        "pubDate": "2026-12-04T11:48:00+00:00",
+        "pubDate": "2026-12-04T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,29 @@
         "link": "https://www.rosario3.com/informaciongeneral/tragedia-en-peru-murieron-cuatro-futbolistas-al-caer-con-una-camioneta-por-un-barranco-de-600-metros-20261204-0061.html",
         "image": "https://www.rosario3.com/__export/1796425983226/sites/rosario3/img/2026/12/04/camioneta.jpg_928314582.jpg",
         "summary": "Los deportistas regresaban de disputar un torneo amateur en la región de Arequipa cuando el vehículo se despistó y cayó por una ladera. Un quinto ocupante sobrevivió, aunque sufrió heridas de gravedad. Las autoridades investigan las causas del accidente",
-        "pubDate": "2026-12-04T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La producción automotriz cayó 17,8% interanual en noviembre y las exportaciones se desplomaron 31,2%",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-produccion-automotriz-cayo-178-interanual-en-noviembre-y-las-exportaciones-se-desplomaron-312-20261204-0057.html",
-        "image": "https://www.rosario3.com/__export/1796419945731/sites/rosario3/img/2026/12/04/industria.jpg_982625323.jpg",
-        "summary": "El retroceso de la actividad en las terminales en el anteúltimo mes de 2026 profundizó la contracción anual del sector al 15,7%, mientras la comercialización local muestra señales mixtas y el debate por la apertura económica expone posturas contrapuestas",
         "pubDate": "2026-12-04T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Milei en Rosario: anunciaron cortes de tránsito durante 8 horas y media por el acto",
+        "link": "https://www.lacapital.com.ar/la-ciudad/milei-rosario-anunciaron-cortes-transito-8-horas-y-media-el-acto-n10295964.html",
+        "image": "https://media.lacapital.com.ar/p/476dd5fa3e5027e6d0d7a0556e06afe0/adjuntos/203/imagenes/103/573/0103573515/javier-milei.jpg",
+        "summary": "La Municipalidad recomendó evitar la zona de la ribera central este sábado, ya que se preparó un amplio operativo de seguridad para recibir al presidente",
+        "pubDate": "2026-12-05T13:56:18+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Día Mundial del Suelo: conservar la salud de los suelos es clave para garantizar la seguridad alimentaria",
+        "link": "https://www.lacapital.com.ar/agro/dia-mundial-del-suelo-conservar-la-salud-los-suelos-es-clave-garantizar-la-seguridad-alimentaria-n10295687.html",
+        "image": "https://media.lacapital.com.ar/p/a08a0ca3ee95303450fbeed3e009385a/adjuntos/203/imagenes/103/221/0103221681/1200x675/smart/suelo.jpg",
+        "summary": "El 5 de diciembre se conmemora el Día Mundial del Suelo. Se busca visibilizar la importancia de proteger este recurso estratégico para la producción de alimentos, el ambiente y el desarrollo sostenible",
+        "pubDate": "2026-12-05T13:30:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Cada cuánto hay que renovar la esponja de cocina, cómo limpiarla y por qué es importante",
@@ -204,46 +222,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Timbúes celebra dos décadas de la Fiesta Nacional de la Misa Criolla",
-        "link": "https://www.lacapital.com.ar/la-region/timbues-celebra-dos-decadas-la-fiesta-nacional-la-misa-criolla-n10295943.html",
-        "image": "https://media.lacapital.com.ar/p/55837fb948aaec7a5f33a0f80805e75f/adjuntos/203/imagenes/103/573/0103573310/timbues-misa-criolla-2025-8.jpg",
-        "summary": "El encuentro comenzó anoche y continuará hoy y el domingo en el Polideportivo Comunal “Paco” Cabral con entrada libre y gratuita y espectáculos de renombre",
-        "pubDate": "2026-12-05T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Creció la llegada de turistas extranjeros, pero Argentina sigue con saldo negativo",
-        "link": "https://www.lacapital.com.ar/turismo/crecio-la-llegada-turistas-extranjeros-pero-argentina-sigue-saldo-negativo-n10295885.html",
-        "image": "https://media.lacapital.com.ar/p/d4b270fc4e2c4208c4043b0dce672e28/adjuntos/203/imagenes/103/572/0103572567/coronavirus-8jpg.jpg",
-        "summary": "El turismo receptivo creció en octubre y se redujo la brecha frente a 2025, aunque las salidas de argentinos al exterior superaron a las llegadas",
-        "pubDate": "2026-12-05T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "De los Andes a un paisaje de otro planeta: tres maravillas argentinas reconocidas en el mundo",
-        "link": "https://www.lacapital.com.ar/turismo/de-los-andes-un-paisaje-otro-planeta-tres-maravillas-argentinas-reconocidas-el-mundo-n10295851.html",
-        "image": "https://media.lacapital.com.ar/p/1d32d6789166f88865fd6f98fb48a092/adjuntos/203/imagenes/103/572/0103572412/aconcagua-2.jpg",
-        "summary": "El Aconcagua, el Campo de Piedra Pómez y el macizo del Fitz Roy ahora figuran en una selección internacional de sitios de valor geológico excepcional",
-        "pubDate": "2026-12-05T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "Machu Picchu ajusta los horarios de sus rutas alternativas para 2027",
         "link": "https://www.lacapital.com.ar/turismo/machu-picchu-ajusta-los-horarios-sus-rutas-alternativas-2027-n10295850.html",
         "image": "https://media.lacapital.com.ar/p/b39214667584dba9163ef500631c7797/adjuntos/203/imagenes/103/572/0103572119/1200x675/smart/imagen-nota.jpg",
         "summary": "A partir de enero, quienes visiten las montañas Waynapicchu y Machupicchu deberán cumplir nuevos horarios de ingreso y retorno",
-        "pubDate": "2026-12-05T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Eventos en Buenos Aires: cuatro espacios para vivir reuniones, gastronomía y experiencias",
-        "link": "https://www.lacapital.com.ar/turismo/eventos-buenos-aires-cuatro-espacios-vivir-reuniones-gastronomia-y-experiencias-n10295849.html",
-        "image": "https://media.lacapital.com.ar/p/1d270b1141c6a95f2de258e5d6da7e58/adjuntos/203/imagenes/103/572/0103572156/imagen-nota.jpg",
-        "summary": "Con locaciones en San Telmo, Recoleta, Belgrano y Villa Urquiza, Ker Hoteles ofrece salones para encuentros sociales y corporativos, tecnología y alojamiento",
         "pubDate": "2026-12-05T10:00:00+00:00",
         "approxTime": false
       },
@@ -258,20 +240,38 @@
       },
       {
         "source": "La Capital",
-        "title": "UNR: más de 300 alumnos retomaron sus estudios y se graduaron con el programa Regresar",
-        "link": "https://www.lacapital.com.ar/la-ciudad/unr-mas-300-alumnos-retomaron-sus-estudios-y-se-graduaron-el-programa-regresar-n10295787.html",
-        "image": "https://media.lacapital.com.ar/p/a8473c413c5096bc59e5db48b409c446/adjuntos/203/imagenes/103/571/0103571515/1200x675/smart/programa-regresar-unr.png",
-        "summary": "A través de la iniciativa, estudiantes que habían interrumpido sus estudios pudieron volver a las aulas y completar su formación. La iniciativa sigue creciendo",
-        "pubDate": "2026-12-05T09:30:00+00:00",
+        "title": "Eventos en Buenos Aires: cuatro espacios para vivir reuniones, gastronomía y experiencias",
+        "link": "https://www.lacapital.com.ar/turismo/eventos-buenos-aires-cuatro-espacios-vivir-reuniones-gastronomia-y-experiencias-n10295849.html",
+        "image": "https://media.lacapital.com.ar/p/1d270b1141c6a95f2de258e5d6da7e58/adjuntos/203/imagenes/103/572/0103572156/imagen-nota.jpg",
+        "summary": "Con locaciones en San Telmo, Recoleta, Belgrano y Villa Urquiza, Ker Hoteles ofrece salones para encuentros sociales y corporativos, tecnología y alojamiento",
+        "pubDate": "2026-12-05T10:00:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Easy reabrió en Portal Rosario con una tienda renovada y convocó a marcas de renombre",
-        "link": "https://www.lacapital.com.ar/negocios/easy-reabrio-portal-rosario-una-tienda-renovada-y-convoco-marcas-renombre-n10295614.html",
-        "image": "https://media.lacapital.com.ar/p/9cb55da1128196993583001d05011afe/adjuntos/203/imagenes/103/569/0103569637/1200x675/smart/easy-autoridades.jpg",
-        "summary": "La tienda de Cencosud creció de 9.000 m² a 12.000 m², sumó nuevos espacios, servicios y soluciones para clientes. Lo celebró con una feria el último fin de semana de noviembre",
-        "pubDate": "2026-12-05T09:30:00+00:00",
+        "title": "De los Andes a un paisaje de otro planeta: tres maravillas argentinas reconocidas en el mundo",
+        "link": "https://www.lacapital.com.ar/turismo/de-los-andes-un-paisaje-otro-planeta-tres-maravillas-argentinas-reconocidas-el-mundo-n10295851.html",
+        "image": "https://media.lacapital.com.ar/p/1d32d6789166f88865fd6f98fb48a092/adjuntos/203/imagenes/103/572/0103572412/aconcagua-2.jpg",
+        "summary": "El Aconcagua, el Campo de Piedra Pómez y el macizo del Fitz Roy ahora figuran en una selección internacional de sitios de valor geológico excepcional",
+        "pubDate": "2026-12-05T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Creció la llegada de turistas extranjeros, pero Argentina sigue con saldo negativo",
+        "link": "https://www.lacapital.com.ar/turismo/crecio-la-llegada-turistas-extranjeros-pero-argentina-sigue-saldo-negativo-n10295885.html",
+        "image": "https://media.lacapital.com.ar/p/d4b270fc4e2c4208c4043b0dce672e28/adjuntos/203/imagenes/103/572/0103572567/coronavirus-8jpg.jpg",
+        "summary": "El turismo receptivo creció en octubre y se redujo la brecha frente a 2025, aunque las salidas de argentinos al exterior superaron a las llegadas",
+        "pubDate": "2026-12-05T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Timbúes celebra dos décadas de la Fiesta Nacional de la Misa Criolla",
+        "link": "https://www.lacapital.com.ar/la-region/timbues-celebra-dos-decadas-la-fiesta-nacional-la-misa-criolla-n10295943.html",
+        "image": "https://media.lacapital.com.ar/p/55837fb948aaec7a5f33a0f80805e75f/adjuntos/203/imagenes/103/573/0103573310/timbues-misa-criolla-2025-8.jpg",
+        "summary": "El encuentro comenzó anoche y continuará hoy y el domingo en el Polideportivo Comunal “Paco” Cabral con entrada libre y gratuita y espectáculos de renombre",
+        "pubDate": "2026-12-05T10:00:00+00:00",
         "approxTime": false
       }
     ]
