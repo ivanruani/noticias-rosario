@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:01:05.445556+00:00",
+  "generatedAt": "2026-12-05T10:30:54.563976+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,11 +141,74 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "UNR: más de 300 alumnos retomaron sus estudios y se graduaron con el programa Regresar",
-        "link": "https://www.lacapital.com.ar/la-ciudad/unr-mas-300-alumnos-retomaron-sus-estudios-y-se-graduaron-el-programa-regresar-n10295787.html",
-        "image": "https://media.lacapital.com.ar/p/a8473c413c5096bc59e5db48b409c446/adjuntos/203/imagenes/103/571/0103571515/1200x675/smart/programa-regresar-unr.png",
-        "summary": "A través de la iniciativa, estudiantes que habían interrumpido sus estudios pudieron volver a las aulas y completar su formación. La iniciativa sigue creciendo",
-        "pubDate": "2026-12-05T09:30:00+00:00",
+        "title": "La IA puede escucharte, pero... ¿puede reemplazar la compañía de otro ser humano?",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-ia-puede-escucharte-pero-puede-reemplazar-la-compania-otro-ser-humano-n10295461.html",
+        "image": "https://media.lacapital.com.ar/p/e24583819efb457bd48e4976d57ed6dd/adjuntos/203/imagenes/103/013/0103013020/1200x675/smart/abuelos-y-nietos.png",
+        "summary": "En el Día Internacional del Voluntariado, la ONG Huellas invita a reflexionar sobre el valor de los vínculos humanos",
+        "pubDate": "2026-12-05T10:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cada cuánto hay que cambiar sábanas y toallas según la ciencia",
+        "link": "https://www.lacapital.com.ar/salud/cada-cuanto-hay-que-cambiar-sabanas-y-toallas-segun-la-ciencia-n10292660.html",
+        "image": "https://media.lacapital.com.ar/p/d2f417a794a2acc32bb8eef5d044b9bb/adjuntos/203/imagenes/103/536/0103536204/1200x675/smart/sabanas-cambiarlas-cada-cuanto.jpg",
+        "summary": "Expertos de la UNR ofrecen pautas con fundamento científico sobre hábitos que pueden afectar a la salud. Mitos y verdades. Revelaciones sorprendentes",
+        "pubDate": "2026-12-05T10:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Creció la llegada de turistas extranjeros, pero Argentina sigue con saldo negativo",
+        "link": "https://www.lacapital.com.ar/turismo/crecio-la-llegada-turistas-extranjeros-pero-argentina-sigue-saldo-negativo-n10295885.html",
+        "image": "https://media.lacapital.com.ar/p/d4b270fc4e2c4208c4043b0dce672e28/adjuntos/203/imagenes/103/572/0103572567/coronavirus-8jpg.jpg",
+        "summary": "El turismo receptivo creció en octubre y se redujo la brecha frente a 2025, aunque las salidas de argentinos al exterior superaron a las llegadas",
+        "pubDate": "2026-12-05T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "De los Andes a un paisaje de otro planeta: tres maravillas argentinas reconocidas en el mundo",
+        "link": "https://www.lacapital.com.ar/turismo/de-los-andes-un-paisaje-otro-planeta-tres-maravillas-argentinas-reconocidas-el-mundo-n10295851.html",
+        "image": "https://media.lacapital.com.ar/p/1d32d6789166f88865fd6f98fb48a092/adjuntos/203/imagenes/103/572/0103572412/aconcagua-2.jpg",
+        "summary": "El Aconcagua, el Campo de Piedra Pómez y el macizo del Fitz Roy ahora figuran en una selección internacional de sitios de valor geológico excepcional",
+        "pubDate": "2026-12-05T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Machu Picchu ajusta los horarios de sus rutas alternativas para 2027",
+        "link": "https://www.lacapital.com.ar/turismo/machu-picchu-ajusta-los-horarios-sus-rutas-alternativas-2027-n10295850.html",
+        "image": "https://media.lacapital.com.ar/p/b39214667584dba9163ef500631c7797/adjuntos/203/imagenes/103/572/0103572119/1200x675/smart/imagen-nota.jpg",
+        "summary": "A partir de enero, quienes visiten las montañas Waynapicchu y Machupicchu deberán cumplir nuevos horarios de ingreso y retorno",
+        "pubDate": "2026-12-05T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Eventos en Buenos Aires: cuatro espacios para vivir reuniones, gastronomía y experiencias",
+        "link": "https://www.lacapital.com.ar/turismo/eventos-buenos-aires-cuatro-espacios-vivir-reuniones-gastronomia-y-experiencias-n10295849.html",
+        "image": "https://media.lacapital.com.ar/p/1d270b1141c6a95f2de258e5d6da7e58/adjuntos/203/imagenes/103/572/0103572156/imagen-nota.jpg",
+        "summary": "Con locaciones en San Telmo, Recoleta, Belgrano y Villa Urquiza, Ker Hoteles ofrece salones para encuentros sociales y corporativos, tecnología y alojamiento",
+        "pubDate": "2026-12-05T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Panamá, Río de janeiro y Madrid: las conexiones que ganan protagonismo en Rosario",
+        "link": "https://www.lacapital.com.ar/turismo/panama-rio-janeiro-y-madrid-las-conexiones-que-ganan-protagonismo-rosario-n10295847.html",
+        "image": "https://media.lacapital.com.ar/p/b4e428ba15a7e6ce5890281449dcb027/adjuntos/203/imagenes/103/572/0103572524/copajpg.jpg",
+        "summary": "El aeropuerto local superó los 562 mil pasajeros entre enero y octubre de 2026. El balance muestra los destinos más elegidos y las rutas con mayor ocupación",
+        "pubDate": "2026-12-05T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Timbúes celebra dos décadas de la Fiesta Nacional de la Misa Criolla",
+        "link": "https://www.lacapital.com.ar/la-region/timbues-celebra-dos-decadas-la-fiesta-nacional-la-misa-criolla-n10295943.html",
+        "image": "https://media.lacapital.com.ar/p/c8682ff75ea0bc6a7ce84d5bbba84a35/adjuntos/203/imagenes/102/875/0102875877/1200x675/smart/timbues-misa-criolla-2025-8.jpg",
+        "summary": "El encuentro comenzó anoche y continuará hoy y el domingo en el Polideportivo Comunal “Paco” Cabral con entrada libre y gratuita y espectáculos de renombre",
+        "pubDate": "2026-12-05T10:00:00+00:00",
         "approxTime": false
       },
       {
@@ -159,10 +222,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Easy reabrió en Portal Rosario con una tienda renovada y convocó a marcas de renombre",
-        "link": "https://www.lacapital.com.ar/negocios/easy-reabrio-portal-rosario-una-tienda-renovada-y-convoco-marcas-renombre-n10295614.html",
-        "image": "https://media.lacapital.com.ar/p/9cb55da1128196993583001d05011afe/adjuntos/203/imagenes/103/569/0103569637/1200x675/smart/easy-autoridades.jpg",
-        "summary": "La tienda de Cencosud creció de 9.000 m² a 12.000 m², sumó nuevos espacios, servicios y soluciones para clientes. Lo celebró con una feria el último fin de semana de noviembre",
+        "title": "UNR: más de 300 alumnos retomaron sus estudios y se graduaron con el programa Regresar",
+        "link": "https://www.lacapital.com.ar/la-ciudad/unr-mas-300-alumnos-retomaron-sus-estudios-y-se-graduaron-el-programa-regresar-n10295787.html",
+        "image": "https://media.lacapital.com.ar/p/a8473c413c5096bc59e5db48b409c446/adjuntos/203/imagenes/103/571/0103571515/1200x675/smart/programa-regresar-unr.png",
+        "summary": "A través de la iniciativa, estudiantes que habían interrumpido sus estudios pudieron volver a las aulas y completar su formación. La iniciativa sigue creciendo",
         "pubDate": "2026-12-05T09:30:00+00:00",
         "approxTime": false
       },
@@ -186,6 +249,15 @@
       },
       {
         "source": "La Capital",
+        "title": "Easy reabrió en Portal Rosario con una tienda renovada y convocó a marcas de renombre",
+        "link": "https://www.lacapital.com.ar/negocios/easy-reabrio-portal-rosario-una-tienda-renovada-y-convoco-marcas-renombre-n10295614.html",
+        "image": "https://media.lacapital.com.ar/p/9cb55da1128196993583001d05011afe/adjuntos/203/imagenes/103/569/0103569637/1200x675/smart/easy-autoridades.jpg",
+        "summary": "La tienda de Cencosud creció de 9.000 m² a 12.000 m², sumó nuevos espacios, servicios y soluciones para clientes. Lo celebró con una feria el último fin de semana de noviembre",
+        "pubDate": "2026-12-05T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Newell's: Kudelka daría una respuesta a la dirigencia este fin de semana",
         "link": "https://www.lacapital.com.ar/ovacion/newells-kudelka-daria-una-respuesta-la-dirigencia-este-fin-semana-n10295935.html",
         "image": "https://media.lacapital.com.ar/p/dda8a09d012f4bbd9b8afc4e12b4dd67/adjuntos/203/imagenes/103/572/0103572973/nob-kud-234-152.jpg",
@@ -200,78 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1c1400f7183b8df757a0d228ea544147/adjuntos/203/imagenes/103/569/0103569982/1200x675/smart/carmonaaa2.jpg",
         "summary": "Marcelo Carmona, profesor de Fitopatología de la UBA, explicó por qué la sanidad de la semilla y el seguimiento de las lluvias pueden ayudar a proteger el rendimiento de la campaña 2026/27",
         "pubDate": "2026-12-05T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Black Shopping Days en Alto Rosario",
-        "link": "https://www.lacapital.com.ar/es-social/black-shopping-days-alto-rosario-n10295194.html",
-        "image": "https://media.lacapital.com.ar/p/028d7a00f98f6b0cd72f942aa7bc1d6d/adjuntos/203/imagenes/103/564/0103564676/1200x675/smart/altoblack-1.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-05T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Oame despidió el año en el marco de sus 60 años",
-        "link": "https://www.lacapital.com.ar/es-social/oame-despidio-el-ano-el-marco-sus-60-anos-n10295195.html",
-        "image": "https://media.lacapital.com.ar/p/669b270d4b118c53ee3bf9e1450310c7/adjuntos/203/imagenes/103/564/0103564670/1200x675/smart/oame-1.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-05T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Gallega inauguró su innovador complejo en Funes",
-        "link": "https://www.lacapital.com.ar/es-social/la-gallega-inauguro-su-innovador-complejo-funes-n10295196.html",
-        "image": "https://media.lacapital.com.ar/p/2684c7305e128a852af2b50740aa6cbb/adjuntos/203/imagenes/103/564/0103564696/1200x675/smart/lagallega-4.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-05T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Festival Fontanarrosa, un homenaje al mejor",
-        "link": "https://www.lacapital.com.ar/es-social/festival-fontanarrosa-un-homenaje-al-mejor-n10295201.html",
-        "image": "https://media.lacapital.com.ar/p/94aaa988d238f5a893db55bd74d87c0b/adjuntos/203/imagenes/103/564/0103564707/1200x675/smart/festivalfontanarrosa-francella-1.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-05T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El tiempo en Rosario: sábado con nubes y posibles tormentas",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-sabado-nubes-y-posibles-tormentas-n10295942.html",
-        "image": "https://media.lacapital.com.ar/p/3235d969363ec1c9257cb6e8f2207288/adjuntos/203/imagenes/100/004/0100004697/1200x675/smart/tiempojueves11jpg.jpg",
-        "summary": "El fin de semana comienza con cielo mayormente nublado y probabilidad de lluvias que irá aumentando con el correr de las horas",
-        "pubDate": "2026-12-05T01:54:44+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Qué ver en streaming: tres producciones para el fin de semana",
-        "link": "https://www.lacapital.com.ar/que-ver-streaming-tres-producciones-el-fin-semana-n10295892.html",
-        "image": "https://media.lacapital.com.ar/p/ebd63a5f01a8c2a78fc271a4481748f6/adjuntos/203/imagenes/103/572/0103572633/1200x675/smart/image-18.png",
-        "summary": "Historias dramáticas, románticas e inquietantes para disfrutar en las distintas plataformas de streaming",
-        "pubDate": "2026-12-05T01:42:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Argentino de Rosario fue el gran protagonista del fútbol playa en los premios Alumni",
-        "link": "https://www.lacapital.com.ar/argentino-rosario-fue-el-gran-protagonista-del-futbol-playa-los-premios-alumni-n10295939.html",
-        "image": "https://media.lacapital.com.ar/p/3016e0dc3f61079ac1c1c74ca23dc4b6/adjuntos/203/imagenes/103/573/0103573056/1200x675/smart/image-2026-12-04t222136623.png",
-        "summary": "La institución rosarina cosechó cuatro distinciones en la tradicional gala organizada por el Círculo de Directivos y Ex Directivos del Fútbol Argentino, consolidando su hegemonía en la disciplina",
-        "pubDate": "2026-12-05T01:19:44+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Mario Pergolini llamó a Andy Kusnetzoff para desafiarlo a pelear en \"Párense de Manos\"",
-        "link": "https://www.lacapital.com.ar/zoom/mario-pergolini-llamo-andy-kusnetzoff-desafiarlo-pelear-parense-manos-n10295864.html",
-        "image": "https://media.lacapital.com.ar/p/dc59f95fd0e155f826c78ec23c017aa9/adjuntos/203/imagenes/103/572/0103572377/1200x675/smart/image-2026-12-04t144812838.png",
-        "summary": "El conductor se comunicó con su excompañero de CQC para convocarlo a “Párense de Manos IV”. Andy rechazó la propuesta y redobló la apuesta",
-        "pubDate": "2026-12-05T00:25:00+00:00",
         "approxTime": false
       }
     ]
