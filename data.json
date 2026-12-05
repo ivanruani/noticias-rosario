@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:01:11.967611+00:00",
+  "generatedAt": "2026-12-05T11:30:59.275439+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Estuvimos acá: Matilda celebra 25 años con un disco recopilatorio",
+        "link": "https://www.lacapital.com.ar/zoom/estuvimos-aca-matilda-celebra-25-anos-un-disco-recopilatorio-n10295861.html",
+        "image": "https://media.lacapital.com.ar/p/109331f37a208d42331d4657e2dbb984/adjuntos/203/imagenes/103/572/0103572376/1200x675/smart/image-2026-12-04t152752717.jpg",
+        "summary": "El dúo electropop presenta “Reconstrucciones 2001 – 2026”, un repaso renovado por sus clásicos, este lunes 7 de diciembre en Casa Brava",
+        "pubDate": "2026-12-05T11:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La IA puede escucharte, pero... ¿puede reemplazar la compañía de otro ser humano?",
         "link": "https://www.lacapital.com.ar/la-ciudad/la-ia-puede-escucharte-pero-puede-reemplazar-la-compania-otro-ser-humano-n10295461.html",
         "image": "https://media.lacapital.com.ar/p/e24583819efb457bd48e4976d57ed6dd/adjuntos/203/imagenes/103/013/0103013020/1200x675/smart/abuelos-y-nietos.png",
@@ -155,6 +164,15 @@
         "image": "https://media.lacapital.com.ar/p/d2f417a794a2acc32bb8eef5d044b9bb/adjuntos/203/imagenes/103/536/0103536204/1200x675/smart/sabanas-cambiarlas-cada-cuanto.jpg",
         "summary": "Expertos de la UNR ofrecen pautas con fundamento científico sobre hábitos que pueden afectar a la salud. Mitos y verdades. Revelaciones sorprendentes",
         "pubDate": "2026-12-05T10:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Timbúes celebra dos décadas de la Fiesta Nacional de la Misa Criolla",
+        "link": "https://www.lacapital.com.ar/la-region/timbues-celebra-dos-decadas-la-fiesta-nacional-la-misa-criolla-n10295943.html",
+        "image": "https://media.lacapital.com.ar/p/c8682ff75ea0bc6a7ce84d5bbba84a35/adjuntos/203/imagenes/102/875/0102875877/1200x675/smart/timbues-misa-criolla-2025-8.jpg",
+        "summary": "El encuentro comenzó anoche y continuará hoy y el domingo en el Polideportivo Comunal “Paco” Cabral con entrada libre y gratuita y espectáculos de renombre",
+        "pubDate": "2026-12-05T10:00:00+00:00",
         "approxTime": false
       },
       {
@@ -199,15 +217,6 @@
         "link": "https://www.lacapital.com.ar/turismo/panama-rio-janeiro-y-madrid-las-conexiones-que-ganan-protagonismo-rosario-n10295847.html",
         "image": "https://media.lacapital.com.ar/p/b4e428ba15a7e6ce5890281449dcb027/adjuntos/203/imagenes/103/572/0103572524/copajpg.jpg",
         "summary": "El aeropuerto local superó los 562 mil pasajeros entre enero y octubre de 2026. El balance muestra los destinos más elegidos y las rutas con mayor ocupación",
-        "pubDate": "2026-12-05T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Timbúes celebra dos décadas de la Fiesta Nacional de la Misa Criolla",
-        "link": "https://www.lacapital.com.ar/la-region/timbues-celebra-dos-decadas-la-fiesta-nacional-la-misa-criolla-n10295943.html",
-        "image": "https://media.lacapital.com.ar/p/c8682ff75ea0bc6a7ce84d5bbba84a35/adjuntos/203/imagenes/102/875/0102875877/1200x675/smart/timbues-misa-criolla-2025-8.jpg",
-        "summary": "El encuentro comenzó anoche y continuará hoy y el domingo en el Polideportivo Comunal “Paco” Cabral con entrada libre y gratuita y espectáculos de renombre",
         "pubDate": "2026-12-05T10:00:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/dda8a09d012f4bbd9b8afc4e12b4dd67/adjuntos/203/imagenes/103/572/0103572973/nob-kud-234-152.jpg",
         "summary": "Gran expectativa en el pueblo de Newell's por la determinación de continuidad del entrenador, que estaría al caer en el Parque",
         "pubDate": "2026-12-05T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Niño pone a prueba el manejo de la soja en la zona núcleo",
-        "link": "https://www.lacapital.com.ar/agro/el-nino-pone-prueba-el-manejo-la-soja-la-zona-nucleo-n10295659.html",
-        "image": "https://media.lacapital.com.ar/p/1c1400f7183b8df757a0d228ea544147/adjuntos/203/imagenes/103/569/0103569982/1200x675/smart/carmonaaa2.jpg",
-        "summary": "Marcelo Carmona, profesor de Fitopatología de la UBA, explicó por qué la sanidad de la semilla y el seguimiento de las lluvias pueden ayudar a proteger el rendimiento de la campaña 2026/27",
-        "pubDate": "2026-12-05T09:10:00+00:00",
         "approxTime": false
       }
     ]
