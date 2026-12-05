@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:01:09.367363+00:00",
+  "generatedAt": "2026-12-05T22:30:54.365304+00:00",
   "sites": {
     "rosario3": [
       {
@@ -40,11 +40,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Fotogalería: la Juventud de LLA dijo presente para acompañar a Javier Milei en Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/fotogaleria-las-imagenes-de-la-previa-del-acto-de-javier-milei-en-rosario-20261205-0028.html",
+        "image": "https://www.rosario3.com/__export/1796506287287/sites/rosario3/img/2026/12/05/seguidores-9.jpg_928314580.jpg",
+        "summary": "El presidente encabeza el cierre del encuentro nacional de la Juventud de La Libertad Avanza, junto a su hermana Karina Milei",
+        "pubDate": "2026-12-05T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Milei en Rosario: se realiza un importante operativo de tránsito y de seguridad en la Costa Central",
         "link": "https://www.rosario3.com/informaciongeneral/milei-en-rosario-habra-un-importante-operativo-de-transito-en-la-costa-central-desde-las-15-20261205-0011.html",
         "image": "https://www.rosario3.com/__export/1796499003070/sites/rosario3/img/2026/12/05/operativo_1.jpg_982625323.jpg",
         "summary": "Se extenderá hasta las 23.30 de este sábado y afectará a 13 esquinas del sector. La Municipalidad recomendó evitar la zona y circular por vías alternativas y aclaró que el operativo fue dispuesto por autoridades nacionales",
-        "pubDate": "2026-12-05T11:56:00+00:00",
+        "pubDate": "2026-12-05T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/policiales/villa-banana-cayo-parte-de-la-estructura-narco-que-heredo-el-negocio-de-sapo-saravia-20261205-0008.html",
         "image": "https://www.rosario3.com/__export/1796477593646/sites/rosario3/img/2026/12/05/villa_banana_pfa.jpeg_672794304.jpeg",
         "summary": "Once personas fueron detenidas en una redada de la Policía Federal. La organización, ligada al clan Saravia Muñoz, quedó bajo la lupa tras el asesinato del agente Rodolfo Manfredi y el ataque a otros dos policías federales en junio pasado",
-        "pubDate": "2026-12-05T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Charlas de Mercado: \"Médica Valores\" el nuevo AN que desembarca en Bolsa y mano a mano privado con Sturzenegger",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/charlas-de-mercado-medica-valores-el-nuevo-an-que-desembarca-en-bolsa-y-mano-a-mano-privado-con-sturzenegger-20261205-0010.html",
-        "image": "https://www.rosario3.com/__export/1796478399909/sites/rosario3/img/2026/12/05/reservado.jpg_1008328344.jpg",
-        "summary": "Además: el CFI sale a jugar fuerte como avalista de colocaciones pymes, Nasini debutó con éxito como organizador de emisión pyme, la familia Williner consiguió u$s4M de la mano de LBO, cada vez más empresas se suben al panel de colocaciones primarias pymes A3, se viene suba de…",
         "pubDate": "2026-12-05T11:54:00+00:00",
         "approxTime": true
       },
@@ -142,7 +142,7 @@
       {
         "source": "La Capital",
         "title": "Ansés: qué es la Puam y cuánto se cobra en diciembre",
-        "link": "https://www.lacapital.com.ar/informacion-general/anses-que-es-la-puam-y-cuanto-se-cobra-diciembre-n10295867.html",
+        "link": "https://www.lacapital.com.ar/informacion-general/anses-que-es-la-puam-y-cuanto-se-cobra-diciembre-n10295867",
         "image": "https://media.lacapital.com.ar/p/41073248fa7a45de444303bff1cd9243/adjuntos/203/imagenes/101/634/0101634796/1200x675/smart/jubilados-pensionados-ansesjpg.jpg",
         "summary": "Este beneficio está dirigido a personas mayores de 65 años que no tienen acceso a una jubilación tradicional. Los detalles, en esta nota",
         "pubDate": "2026-12-05T20:42:00+00:00",
@@ -151,7 +151,7 @@
       {
         "source": "La Capital",
         "title": "Un supermercado británico abrió en Malvinas y exhibió un retrato de Thatcher",
-        "link": "https://www.lacapital.com.ar/politica/un-supermercado-britanico-abrio-malvinas-y-exhibio-un-retrato-thatcher-n10296013.html",
+        "link": "https://www.lacapital.com.ar/politica/un-supermercado-britanico-abrio-malvinas-y-exhibio-un-retrato-thatcher-n10296013",
         "image": "https://media.lacapital.com.ar/p/29547601f2403f528a4e112c7d537225/adjuntos/203/imagenes/103/574/0103574162/1200x675/smart/inauguracion-cadena-britanica-malvinas-web.jpg",
         "summary": "La cadena Iceland inauguró una sucursal en las islas y anunció que no venderá vinos argentinos. Regalarán cajas navideñas a militares",
         "pubDate": "2026-12-05T20:30:00+00:00",
@@ -160,7 +160,7 @@
       {
         "source": "La Capital",
         "title": "Tras el tenso encuentro en la cumbre del Mercosur, Milei volvió a cargar contra Lula",
-        "link": "https://www.lacapital.com.ar/politica/tras-el-tenso-encuentro-la-cumbre-del-mercosur-milei-volvio-cargar-contra-lula-n10296022.html",
+        "link": "https://www.lacapital.com.ar/politica/tras-el-tenso-encuentro-la-cumbre-del-mercosur-milei-volvio-cargar-contra-lula-n10296022",
         "image": "https://media.lacapital.com.ar/p/2b687318cd71149688fa553ea236f026/adjuntos/203/imagenes/103/574/0103574218/1200x675/smart/image.png",
         "summary": "El mandatario argentino se refirió a una publicación que realizó un usuario en redes sociales, en la que puso en duda los datos sobre la pobreza en Brasil",
         "pubDate": "2026-12-05T20:26:00+00:00",
@@ -169,7 +169,7 @@
       {
         "source": "La Capital",
         "title": "Rosario Central vs. Boca por las semifinales del Clausura: hora, canal y posibles formaciones",
-        "link": "https://www.lacapital.com.ar/ovacion/rosario-central-vs-boca-las-semifinales-del-clausura-hora-canal-y-posibles-formaciones-n10295789.html",
+        "link": "https://www.lacapital.com.ar/ovacion/rosario-central-vs-boca-las-semifinales-del-clausura-hora-canal-y-posibles-formaciones-n10295789",
         "image": "https://media.lacapital.com.ar/p/368abe20ef740878ec2cbdc328ee89e0/adjuntos/203/imagenes/103/571/0103571542/1200x675/smart/central-boca-1.jpg",
         "summary": "El Canalla enfrentará al Xeneize este domingo en el Gigante de Arroyito por un lugar en la final del torneo. Detalles y estadísticas del partido",
         "pubDate": "2026-12-05T20:20:00+00:00",
@@ -178,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "River vs. Independiente por las semifinales del Clausura: hora, canal y posibles formaciones",
-        "link": "https://www.lacapital.com.ar/ovacion/river-vs-independiente-las-semifinales-del-clausura-hora-canal-y-posibles-formaciones-n10295795.html",
+        "link": "https://www.lacapital.com.ar/ovacion/river-vs-independiente-las-semifinales-del-clausura-hora-canal-y-posibles-formaciones-n10295795",
         "image": "https://media.lacapital.com.ar/p/1ff3c386195c22b94ce7b609c958d8d9/adjuntos/203/imagenes/103/571/0103571590/1200x675/smart/river-independiente.jpg",
         "summary": "El Millonario enfrentará al Rojo en el estadio Monumental por un lugar en la final del torneo. Detalles y estadísticas del partido",
         "pubDate": "2026-12-05T20:20:00+00:00",
@@ -186,17 +186,17 @@
       },
       {
         "source": "La Capital",
-        "title": "Rosario se tiñe de violeta: la Juventud de La Libertad Avanza copó el Monumento a la Bandera",
-        "link": "https://www.lacapital.com.ar/politica/rosario-se-tine-violeta-la-juventud-la-libertad-avanza-copo-el-monumento-la-bandera-n10296021.html",
-        "image": "https://media.lacapital.com.ar/p/3714b7c2c6e4b5d967b599ec4fd2c051/adjuntos/203/imagenes/103/574/0103574193/1200x675/smart/milei-rosario.png",
-        "summary": "Llegaron desde todo el país y aguardan la presencia de referentes nacionales y del presidente Javier Milei, que hablará a las 20 en el parque de España",
+        "title": "La Juventud de La Libertad Avanza ya espera por Javier Milei en el parque de España",
+        "link": "https://www.lacapital.com.ar/politica/la-juventud-la-libertad-avanza-ya-espera-javier-milei-el-parque-espana-n10296021",
+        "image": "https://media.lacapital.com.ar/p/67e69d2c2c5d3988b3a7d0d7fa419fdc/adjuntos/203/imagenes/103/574/0103574429/1200x675/smart/milei-rosario.jpeg",
+        "summary": "Llegaron desde todo el país para cerrar los congresos federales de la agrupación. Se espera que el presidente hable a las 20",
         "pubDate": "2026-12-05T20:14:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
         "title": "Un prófugo buscado hace 20 meses fue capturado a pocos minutos de Rosario",
-        "link": "https://www.lacapital.com.ar/policiales/un-profugo-buscado-hace-20-meses-fue-capturado-pocos-minutos-rosario-n10296018.html",
+        "link": "https://www.lacapital.com.ar/policiales/un-profugo-buscado-hace-20-meses-fue-capturado-pocos-minutos-rosario-n10296018",
         "image": "https://media.lacapital.com.ar/p/096b13616cbdf17e2bdf8b81f2840bf7/adjuntos/203/imagenes/103/574/0103574170/1200x675/smart/image-2026-12-05t165356972.png",
         "summary": "Había una recompensa de 10 millones de pesos y es investigado por tentativa de homicidio ocurrida en abril de 2025",
         "pubDate": "2026-12-05T19:56:00+00:00",
@@ -205,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Anmat prohibió el uso de una sonda para succión",
-        "link": "https://www.lacapital.com.ar/informacion-general/anmat-prohibio-el-uso-una-sonda-succion-n10295882.html",
+        "link": "https://www.lacapital.com.ar/informacion-general/anmat-prohibio-el-uso-una-sonda-succion-n10295882",
         "image": "https://media.lacapital.com.ar/p/5313a4056c960c1c0031be9d7f9c3e69/adjuntos/203/imagenes/103/572/0103572513/1200x675/smart/image-16.png",
         "summary": "La medida alcanza a distintos lotes del producto, por fallas de calidad y suciedad al interior de los mismos",
         "pubDate": "2026-12-05T19:30:00+00:00",
@@ -214,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "Central y otro desafío gigante: cómo le fue la última vez que recibió a los cinco grandes",
-        "link": "https://www.lacapital.com.ar/ovacion/central-y-otro-desafio-gigante-como-le-fue-la-ultima-vez-que-recibio-los-cinco-grandes-n10295940.html",
+        "link": "https://www.lacapital.com.ar/ovacion/central-y-otro-desafio-gigante-como-le-fue-la-ultima-vez-que-recibio-los-cinco-grandes-n10295940",
         "image": "https://media.lacapital.com.ar/p/3dafc0aa8de34fcf489428045aec176a/adjuntos/203/imagenes/103/573/0103573672/grandesssm.jpg",
         "summary": "De cara al choque ante Boca, por las semifinales del Clausura, el repaso de los últimos cruces en Arroyito ante los más poderosos. No perdió ninguno",
         "pubDate": "2026-12-05T18:44:00+00:00",
@@ -223,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "El electrodoméstico que hay que desenchufar para evitar incendios",
-        "link": "https://www.lacapital.com.ar/informacion-general/el-electrodomestico-que-hay-que-desenchufar-evitar-incendios-n10295911.html",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-electrodomestico-que-hay-que-desenchufar-evitar-incendios-n10295911",
         "image": "https://media.lacapital.com.ar/p/1ff4969cf7bb91f5229915eaa7116333/adjuntos/203/imagenes/103/572/0103572725/1200x675/smart/image-19.png",
         "summary": "Un aparato muy común en los hogares es una fuente de peligro si se mantiene enchufado por un largo periodo de tiempo, pero pocos lo saben",
         "pubDate": "2026-12-05T18:41:00+00:00",
@@ -232,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Newell's podría reforzarse con un arquero de su cantera que está a préstamo hasta fin de año",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-podria-reforzarse-un-arquero-su-cantera-que-esta-prestamo-fin-ano-n10296008.html",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-podria-reforzarse-un-arquero-su-cantera-que-esta-prestamo-fin-ano-n10296008",
         "image": "https://media.lacapital.com.ar/p/36796acc8b0a291c1278ad836750170e/adjuntos/203/imagenes/103/574/0103574111/1200x675/smart/image-4.jpg",
         "summary": "Está a préstamo en un club de Paraguay que no hará uso de la opción de compra. Debe regresar al Parque el 1 de enero.",
         "pubDate": "2026-12-05T18:32:00+00:00",
@@ -241,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Controles a cuidacoches: debut con intervenciones y los eventos del fin de semana a atender",
-        "link": "https://www.lacapital.com.ar/la-ciudad/controles-cuidacoches-debut-intervenciones-y-los-eventos-del-fin-semana-atender-n10296002.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/controles-cuidacoches-debut-intervenciones-y-los-eventos-del-fin-semana-atender-n10296002",
         "image": "https://media.lacapital.com.ar/p/1fd3e06f8c3312fab4e2dbae4a3622ec/adjuntos/203/imagenes/103/574/0103574088/1200x675/smart/controles-cuidacoches-trapitos.png",
         "summary": "Disuadieron a 14 personas y se incautaron baldes y palos. Este sábado habrá un nuevo despliegue y ya se proyectan los próximos operativos",
         "pubDate": "2026-12-05T18:25:00+00:00",
@@ -250,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Tres novedades para disfrutar en Netflix el fin de semana",
-        "link": "https://www.lacapital.com.ar/zoom/tres-novedades-disfrutar-netflix-el-fin-semana-n10295887.html",
+        "link": "https://www.lacapital.com.ar/zoom/tres-novedades-disfrutar-netflix-el-fin-semana-n10295887",
         "image": "https://media.lacapital.com.ar/p/342a8835cb8524811e7a9d1b3cccf071/adjuntos/203/imagenes/103/572/0103572582/1200x675/smart/image-17.png",
         "summary": "Entre los últimos estrenos, producciones de romance, drama y suspenso se están llevando todas las reproducciones. Cuáles son las historias imperdibles en la plataforma",
         "pubDate": "2026-12-05T18:24:00+00:00",
@@ -259,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Arriba los pibes de Central: campeón en quinta y ganador de la acumulada en todas las categorías",
-        "link": "https://www.lacapital.com.ar/ovacion/arriba-los-pibes-central-campeon-quinta-y-ganador-la-acumulada-todas-las-categorias-n10296001.html",
+        "link": "https://www.lacapital.com.ar/ovacion/arriba-los-pibes-central-campeon-quinta-y-ganador-la-acumulada-todas-las-categorias-n10296001",
         "image": "https://media.lacapital.com.ar/p/d0ecca6d615395cf33f00c50dcdbaeab/adjuntos/203/imagenes/103/574/0103574076/quinta.jpg",
         "summary": "El Canalla logró el título en esa división tras vencer 1-0 a Quilmes de visitante. En la sumatoria, el club de Arroyito se ubicó por encima del resto",
         "pubDate": "2026-12-05T18:01:00+00:00",
@@ -268,7 +268,7 @@
       {
         "source": "La Capital",
         "title": "Ante Central, Boca jugaría con el equipo que ganó la Copa Argentina: la única duda es Lautaro Blanco",
-        "link": "https://www.lacapital.com.ar/ovacion/ante-central-boca-jugaria-el-equipo-que-gano-la-copa-argentina-la-unica-duda-es-lautaro-blanco-n10296004.html",
+        "link": "https://www.lacapital.com.ar/ovacion/ante-central-boca-jugaria-el-equipo-que-gano-la-copa-argentina-la-unica-duda-es-lautaro-blanco-n10296004",
         "image": "https://media.lacapital.com.ar/p/92a46a1f01b2ebc04403ac2cec59dd10/adjuntos/203/imagenes/103/404/0103404411/1200x675/smart/image-8.jpg",
         "summary": "El lateral que se formó en la cantera canalla arrastra una sobrecarga muscular. Arruabarrena espera que pueda jugar",
         "pubDate": "2026-12-05T17:58:00+00:00",
