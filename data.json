@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-06T16:01:08.329104+00:00",
+  "generatedAt": "2026-12-06T16:30:59.177981+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "La responsabilidad de cuidar tiene rostro de mujer: las desigualdades detrás de la crianza",
+        "link": "https://www.rosario3.com/informaciongeneral/la-responsabilidad-de-cuidar-tiene-rostro-de-mujer-las-desigualdades-detras-de-la-crianza-20261202-0055.html",
+        "image": "https://www.rosario3.com/__export/1792531173382/sites/rosario3/img/2026/10/20/hogares_monoparentales.jpg_982625323.jpg",
+        "summary": "La organización cotidiana y el sostenimiento económico de las familias argentinas siguen recayendo principalmente sobre las madres, abuelas o hermanas de cada hogar. Un recorrido con testimonios y estadísticas del trabajo invisible, la doble carga y los malabares maternos",
+        "pubDate": "2026-12-02T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Run Run: bandera de largada en las negociaciones para extender la concesión de Puerto Rosario",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/run-run-bandera-de-largada-en-las-negociaciones-para-extender-la-concesion-de-puerto-rosario-20261206-0009.html",
         "image": "https://www.rosario3.com/__export/1796564315785/sites/rosario3/img/2026/12/06/puertito.jpg_1512881304.jpg",
         "summary": "El gobierno provincial y la concesionaria TPR saben que se deben concretar ahora grandes inversiones en la terminal para poder capitalizar las perspectivas que genera el desarrollo minero en la cordillera porque sino se irán por los puertos de Buenos Aires. Además, la idea es…",
-        "pubDate": "2026-12-06T12:00:00+00:00",
+        "pubDate": "2026-12-06T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-peso-de-la-cruz-y-la-nueva-arquitectura-del-poder-santafesino-20261206-0012.html",
         "image": "https://www.rosario3.com/__export/1796566570745/sites/rosario3/img/2026/12/06/gemini_generated_image_uqlkwzuqlkwzuqlk_version1796566570274.jpg_1755711753.jpg",
         "summary": "La asunción de Jorgelina Genghini y Aldo Alurralde en la renovación de la Corte Suprema de Justicia se suma a la reforma constitucional, otro punto fuerte del año ¿El que reforma se queda con todo?",
-        "pubDate": "2026-12-06T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Un superjueves radical, la visita “deslucida” de Kicillof y la decisión de mantener el rumbo aunque la economía no ayude",
-        "link": "https://www.rosario3.com/opinion/un-superjueves-radical-la-visita-deslucida-de-kicillof-y-la-decision-de-mantener-el-rumbo-aunque-la-economia-no-ayude-20261206-0002.html",
-        "image": "https://www.rosario3.com/__export/1765665791058/sites/rosario3/img/2025/01/28/olviares_y_pullaro.jpeg_1825222445.jpeg",
-        "summary": "La UCR santafesina exhibirá músculo político antes de abrir las negociaciones electorales de 2027, mientras el peronismo procesa las señales que dejó el paso del gobernador bonaerense por la provincia. En paralelo, la Casa Gris apuesta a sostener la inversión pública y los…",
         "pubDate": "2026-12-06T11:58:00+00:00",
         "approxTime": true
       },
@@ -76,11 +76,38 @@
       },
       {
         "source": "Rosario3",
+        "title": "Un superjueves radical, la visita “deslucida” de Kicillof y la decisión de mantener el rumbo aunque la economía no ayude",
+        "link": "https://www.rosario3.com/opinion/un-superjueves-radical-la-visita-deslucida-de-kicillof-y-la-decision-de-mantener-el-rumbo-aunque-la-economia-no-ayude-20261206-0002.html",
+        "image": "https://www.rosario3.com/__export/1765665791058/sites/rosario3/img/2025/01/28/olviares_y_pullaro.jpeg_1825222445.jpeg",
+        "summary": "La UCR santafesina exhibirá músculo político antes de abrir las negociaciones electorales de 2027, mientras el peronismo procesa las señales que dejó el paso del gobernador bonaerense por la provincia. En paralelo, la Casa Gris apuesta a sostener la inversión pública y los…",
+        "pubDate": "2026-12-06T11:52:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Milei buscó en Rosario retomar la épica del outsider y lanzó una apelación a los jóvenes: \"Hagamos que el futuro le gane al pasado\"",
         "link": "https://www.rosario3.com/politica/milei-busco-en-rosario-retomar-la-epica-del-outsider-y-lanzo-una-apelacion-a-los-jovenes-hagamos-que-el-futuro-le-gane-al-pasado-20261205-0033.html",
         "image": "https://www.rosario3.com/__export/1796523505376/sites/rosario3/img/2026/12/05/milei_euforia.jpg_982625323.jpg",
         "summary": "El presidente delineó en el Parque España las líneas argumentales de su campaña para la reelección, con un discurso más centrado en la confrontación con sus adversarios que en los logros de su gestión. La apuesta es reeditar el fenómeno generacional que lo llevó al poder en…",
-        "pubDate": "2026-12-05T11:52:00+00:00",
+        "pubDate": "2026-12-05T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Comienza el 34° Festival Internacional de Poesía de Rosario",
+        "link": "https://www.rosario3.com/ocio/comienza-el-34-festival-internacional-de-poesia-de-rosario-20261206-0016.html",
+        "image": "https://www.rosario3.com/__export/1796573557217/sites/rosario3/img/2026/12/06/fipr_version1796573556789.jpg_734311246.jpg",
+        "summary": "Las actividades del encuentro empiezan este lunes y se extienden hasta el sábado 12 de diciembre, con la participación de poetas nacionales e internacionales en una programación que contempla lecturas, charlas, entrevistas públicas, talleres, mesas de debate, espectáculos…",
+        "pubDate": "2026-12-06T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La celebración de la Noche en mi Barrio en Industrial fue reprogramada para este lunes",
+        "link": "https://www.rosario3.com/informaciongeneral/la-celebracion-de-la-noche-en-mi-barrio-en-industrial-fue-reprogramada-para-este-20261206-0004.html",
+        "image": "https://www.rosario3.com/__export/1796559236163/sites/rosario3/img/2026/12/06/noche_en_mi_barrio_version1796559235677.jpg_199081511.jpg",
+        "summary": "Por mal tiempo, el evento previsto para el último sábado se pasó para el 7 de diciembre, también de 20 a 24. Habrá shows de cumbia en vivo, ferias de emprendedores y productores locales, entre otras acciones. Se peatonalizarán calle Junín, entre República Dominicana y Bahía…",
+        "pubDate": "2026-12-06T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -89,7 +116,7 @@
         "link": "https://www.rosario3.com/ocio/se-pico-los-insultos-de-javier-milei-al-periodismo-enfrentaron-a-maria-odonnell-y-gabriel-anello-20261206-0014.html",
         "image": "https://www.rosario3.com/__export/1796568025384/sites/rosario3/img/2026/12/06/maria_y_garbeil.jpg_1768679257.jpg",
         "summary": "Juana Viale abrió el debate al consultarle a los comunicadores sobre el video creado con IA en el que el presidente argentino “fomenta” la violencia hacia trabajadores de prensa. Fue entonces cuando ambos compartieron sus posturas opuestas",
-        "pubDate": "2026-12-06T11:51:00+00:00",
+        "pubDate": "2026-12-06T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -98,34 +125,7 @@
         "link": "https://www.rosario3.com/deportes/franco-colapinto-cierra-su-primera-temporada-completa-en-la-formula-1-en-abu-dhabi-los-horarios-20261201-0054.html",
         "image": "https://www.rosario3.com/__export/1796569870747/sites/rosario3/img/2026/12/06/alpine_version1796569870347.jpg_1753201588.jpg",
         "summary": "Tras caer al 17° puesto en la largada, el piloto argentino pudo recuperar terreno en el circuito de Yas Marina este domingo. Quedó a solo dos segundos de la zona de puntuación. A bordo de red Bull, Max Verstappen ganó la última carrera de 2026, escoltado en el podio por los…",
-        "pubDate": "2026-12-01T11:50:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Controles a cuidacoches: siete demorados en operativo de agentes municipales durante el recital de Tan Biónica",
-        "link": "https://www.rosario3.com/informaciongeneral/controles-a-cuidacoches-siete-demorados-en-operativo-de-agentes-municipales-durante-el-recital-de-tan-bionica-20261206-0013.html",
-        "image": "https://www.rosario3.com/__export/1796566108803/sites/rosario3/img/2026/12/06/cuida_coches_2.jpg_1768679257.jpg",
-        "summary": "En el marco de la nueva ordenanza, se realizaron patrullajes preventivos con casi 30 intervenciones en los alrededores del estadio de Newell's y el Parque Independencia",
-        "pubDate": "2026-12-06T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Cayó Nafez Sabih, el jefe militar de Hamas, durante un ataque aéreo de Israel en Gaza",
-        "link": "https://www.rosario3.com/informaciongeneral/cayo-nafez-sabih-el-jefe-militar-de-hamas-durante-un-ataque-aereo-de-israel-en-gaza-20261206-0007.html",
-        "image": "https://www.rosario3.com/__export/1796563611748/sites/rosario3/img/2026/12/06/sabih.jpg_1768679257.jpg",
-        "summary": "El primer ministro Benjamin Netanyahu y el titular de Defensa Israel Katz confirmaron el operativo contra un edificio residencial del barrio al-Sahaba",
-        "pubDate": "2026-12-06T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La celebración de la Noche en mi Barrio en Industrial fue reprogramada para este",
-        "link": "https://www.rosario3.com/informaciongeneral/la-celebracion-de-la-noche-en-mi-barrio-en-industrial-fue-reprogramada-para-este-20261206-0004.html",
-        "image": "https://www.rosario3.com/__export/1796559236163/sites/rosario3/img/2026/12/06/noche_en_mi_barrio_version1796559235677.jpg_199081511.jpg",
-        "summary": "Por mal tiempo, el evento previsto para el último sábado se pasó para el 7 de diciembre, también de 20 a 24. Habrá shows de cumbia en vivo, ferias de emprendedores y productores locales, entre otras acciones. Se peatonalizarán calle Junín, entre República Dominicana y Bahía…",
-        "pubDate": "2026-12-06T11:47:00+00:00",
+        "pubDate": "2026-12-01T11:47:00+00:00",
         "approxTime": true
       },
       {
