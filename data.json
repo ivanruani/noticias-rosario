@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:30:58.327052+00:00",
+  "generatedAt": "2026-12-06T21:47:30.579183+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Israel: Gadi Eisenkot anunció que tiene los apoyos para formar gobierno y desplazar a Netanyahu",
+        "link": "https://www.lacapital.com.ar/el-mundo/israel-gadi-eisenkot-anuncio-que-tiene-los-apoyos-formar-gobierno-y-desplazar-netanyahu-n10296131",
+        "image": "https://media.lacapital.com.ar/p/396d87fd0f79cbde90c0978b075db0aa/adjuntos/203/imagenes/103/575/0103575610/1200x675/smart/imagegady.jpg",
+        "summary": "El exjefe militar comunicó su decisión al presidente Isaac Herzog y busca consolidar una mayoría parlamentaria para conformar un gobierno de emergencia. La investidura deberá resolverse en la Knéset.",
+        "pubDate": "2026-12-06T21:31:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Día no laborable y feriado: cómo funcionarán los servicios públicos",
         "link": "https://www.lacapital.com.ar/la-ciudad/dia-no-laborable-y-feriado-como-funcionaran-los-servicios-publicos-n10296118",
         "image": "https://media.lacapital.com.ar/p/ad69ebab4af2a14dba5a0769ca85ab00/adjuntos/203/imagenes/100/368/0100368425/1200x675/smart/recoleccion-residuosjpg.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8d711d1cbbe247c6794fbc87eb14654c/adjuntos/203/imagenes/103/574/0103574736/1200x675/smart/image-2.jpg",
         "summary": "El argentino perdió mucho en la largada, Alpine falló en la estrategia pero así y todo quedó a 2 segundos de sumar en Abu Dabi",
         "pubDate": "2026-12-06T14:37:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ruta provincial 21 y una transformación que mejora la conectividad y la calidad de vida en Arroyo Seco",
-        "link": "https://www.lacapital.com.ar/la-region/ruta-provincial-21-y-una-transformacion-que-mejora-la-conectividad-y-la-calidad-vida-arroyo-seco-n10295683",
-        "image": "https://media.lacapital.com.ar/p/1bed9d21456c1f7ec30e05da54854b5b/adjuntos/203/imagenes/103/570/0103570064/1200x675/smart/arroyo-seco-ruta-21-5.jpeg",
-        "summary": "La obra del gobierno de Santa Fe permitió mejorar la infraestructura, el drenaje pluvial, la seguridad vial y los accesos",
-        "pubDate": "2026-12-06T14:30:00+00:00",
         "approxTime": false
       }
     ]
