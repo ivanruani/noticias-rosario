@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:01:02.717253+00:00",
+  "generatedAt": "2026-12-06T21:30:58.327052+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Día no laborable y feriado: cómo funcionarán los servicios públicos",
+        "link": "https://www.lacapital.com.ar/la-ciudad/dia-no-laborable-y-feriado-como-funcionaran-los-servicios-publicos-n10296118",
+        "image": "https://media.lacapital.com.ar/p/ad69ebab4af2a14dba5a0769ca85ab00/adjuntos/203/imagenes/100/368/0100368425/1200x675/smart/recoleccion-residuosjpg.jpg",
+        "summary": "El lunes 7 y martes 8 contarán con un esquema diferenciado de atención y servicios municipales",
+        "pubDate": "2026-12-06T21:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Córdoba: un músico murió tras volcar con su camioneta en la ruta nacional 9",
+        "link": "https://www.lacapital.com.ar/informacion-general/cordoba-un-musico-murio-volcar-su-camioneta-la-ruta-nacional-9-n10296125",
+        "image": "https://media.lacapital.com.ar/p/9f4dec24871d98d1c4009104a2cc1acd/adjuntos/203/imagenes/103/575/0103575600/1200x675/smart/imageruta.jpg",
+        "summary": "Walter Acevedo, oriundo de Río Tercero, murió tras perder el control de su Ford EcoSport en un trágico vuelco.",
+        "pubDate": "2026-12-06T21:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El Fito Páez de los años 80: imágenes recuperadas de su casa en Rosario",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-fito-paez-los-anos-80-imagenes-recuperadas-su-casa-rosario-n10296122",
         "image": "https://media.lacapital.com.ar/p/cdaf6efb01226d9495ef678370839b99/adjuntos/203/imagenes/103/575/0103575532/1200x675/smart/imagefito.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1bed9d21456c1f7ec30e05da54854b5b/adjuntos/203/imagenes/103/570/0103570064/1200x675/smart/arroyo-seco-ruta-21-5.jpeg",
         "summary": "La obra del gobierno de Santa Fe permitió mejorar la infraestructura, el drenaje pluvial, la seguridad vial y los accesos",
         "pubDate": "2026-12-06T14:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Nueva ordenanza de cuidacoches: hubo siete demorados durante el recital de Tan Biónica",
-        "link": "https://www.lacapital.com.ar/la-ciudad/nueva-ordenanza-cuidacoches-hubo-siete-demorados-el-recital-tan-bionica-n10296085",
-        "image": "https://media.lacapital.com.ar/p/c66b9ed3e41bf10e3850e3d9b1705344/adjuntos/203/imagenes/103/575/0103575092/1200x675/smart/cuidacoches.jpeg",
-        "summary": "En el marco de la prohibición de la actividad, se realizaron patrullajes preventivos con casi 30 intervenciones en los alrededores del estadio de Newell's y el Parque Independencia",
-        "pubDate": "2026-12-06T14:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Reactivación del Hospital Regional Sur: ya se trabaja en los tres niveles del edificio",
-        "link": "https://www.lacapital.com.ar/la-ciudad/reactivacion-del-hospital-regional-sur-ya-se-trabaja-los-tres-niveles-del-edificio-n10296074",
-        "image": "https://media.lacapital.com.ar/p/bb7a8cbfbd1f58f6d5825d07a566b9c0/adjuntos/203/imagenes/103/574/0103574830/1200x675/smart/hospital-regional-sur-2.jpg",
-        "summary": "La estructura de San Martín y Circunvalación tiene más de 38.000 metros cuadrados y brindará atención de alta complejidad a adultos, niños y embarazadas",
-        "pubDate": "2026-12-06T13:11:00+00:00",
         "approxTime": false
       }
     ]
