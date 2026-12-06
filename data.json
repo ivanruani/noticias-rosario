@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:01:08.564792+00:00",
+  "generatedAt": "2026-12-06T13:18:14.204490+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La reactivación del Hospital Regional Sur: ya se trabaja en los tres niveles del edificio",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-reactivacion-del-hospital-regional-sur-ya-se-trabaja-los-tres-niveles-del-edificio-n10296074.html",
+        "image": "https://media.lacapital.com.ar/p/bb7a8cbfbd1f58f6d5825d07a566b9c0/adjuntos/203/imagenes/103/574/0103574830/1200x675/smart/hospital-regional-sur-2.jpg",
+        "summary": "El edificio de San Martín y Circunvalación tiene más de 38.000 metros cuadrados y brindará atención de alta complejidad a adultos, niños y embarazadas",
+        "pubDate": "2026-12-06T13:11:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Semana decisiva en el Senado por el Presupuesto 2027: el financiamiento universitario, en el centro de la negociación",
         "link": "https://www.lacapital.com.ar/politica/semana-decisiva-el-senado-el-presupuesto-2027-el-financiamiento-universitario-el-centro-la-negociacion-n10296071.html",
         "image": "https://media.lacapital.com.ar/p/44e7cec05a83e2829d632e4afa854898/adjuntos/203/imagenes/101/312/0101312402/1200x675/smart/congresojpg.jpg",
@@ -249,28 +258,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Central, sus ganas y su sueño: enfrenta a Boca en una semifinal para alquilar balcones",
-        "link": "https://www.lacapital.com.ar/ovacion/central-sus-ganas-y-su-sueno-enfrenta-boca-una-semifinal-alquilar-balcones-n10295941.html",
-        "image": "https://media.lacapital.com.ar/p/816357c20852eaad6590ea64239d53d8/adjuntos/203/imagenes/103/573/0103573069/cencml.jpeg",
-        "summary": "El Canalla quiere llegar a la gran definición en La Plata, pero para eso debe sortear un Xeneize súper entonado. Primero y el segundo de la anual, cara a cara",
-        "pubDate": "2026-12-06T09:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Garat presenta un libro de cuentos de Central: \"Fontanarrosa es el gran responsable de que yo escriba\"",
-        "link": "https://www.lacapital.com.ar/informacion-general/garat-presenta-un-libro-cuentos-central-fontanarrosa-es-el-gran-responsable-que-yo-escriba-n10296031.html",
-        "image": "https://media.lacapital.com.ar/p/6bbe618bb20c6e616ba33864cc825020/adjuntos/203/imagenes/103/574/0103574378/1200x675/smart/santiago-garat.jpg",
-        "summary": "El libro de cuentos canayas \"De mi vida, vos sos la alegría\" , del periodista, escritor y militante de Hijos, Santiago Garat, será presentado este martes, a las 19.30, en la Sede Fundacional de Rosario Central",
-        "pubDate": "2026-12-06T09:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "El escudo del Capitán Milei, el salto de Kicillof y la lapicera de Pullaro",
         "link": "https://www.lacapital.com.ar/suscriptores/el-escudo-del-capitan-milei-el-salto-kicillof-y-la-lapicera-pullaro-n10296039.html",
         "image": "https://media.lacapital.com.ar/p/58f69e951b9f8e31ebaf8943eb8700c0/adjuntos/203/imagenes/103/574/0103574422/1200x675/smart/milei-video-capitan-america-web.jpg",
         "summary": "El presidente apela a la provocación como combustible en un contexto inflamable. El paso del gobernador bonaerense por Santa Fe: gestos, ausentes y una propuesta del massismo para resolver la interna. El jefe de la Casa Gris marca el pulso en Unidos",
+        "pubDate": "2026-12-06T09:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Central, sus ganas y su sueño: enfrenta a Boca en una semifinal para alquilar balcones",
+        "link": "https://www.lacapital.com.ar/ovacion/central-sus-ganas-y-su-sueno-enfrenta-boca-una-semifinal-alquilar-balcones-n10295941.html",
+        "image": "https://media.lacapital.com.ar/p/816357c20852eaad6590ea64239d53d8/adjuntos/203/imagenes/103/573/0103573069/cencml.jpeg",
+        "summary": "El Canalla quiere llegar a la gran definición en La Plata, pero para eso debe sortear un Xeneize súper entonado. Primero y el segundo de la anual, cara a cara",
         "pubDate": "2026-12-06T09:00:00+00:00",
         "approxTime": false
       }
