@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:30:58.490723+00:00",
+  "generatedAt": "2026-12-07T13:01:12.957232+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,8 +141,17 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Tiempo inestable: rige alerta amarillo por fuertes tormentas en toda la provincia",
+        "link": "https://www.lacapital.com.ar/la-ciudad/tiempo-inestable-rige-alerta-amarillo-fuertes-tormentas-toda-la-provincia-n10296203",
+        "image": "https://media.lacapital.com.ar/p/d47d239edfd2f23795e32265554ac9c6/adjuntos/203/imagenes/004/707/0004707948/1200x675/smart/rosario-presenta-una-manana-martes-lluvias-intermitentes.jpg",
+        "summary": "El Servicio Meteorológico Nacional difundió una advertencia por la probables malas condiciones de tiempo para este martes",
+        "pubDate": "2026-12-07T12:51:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Los hinchas de Central tendrán más de 20 mil entradas para la final ante River",
-        "link": "https://www.lacapital.com.ar/los-hinchas-central-tendran-mas-20-mil-entradas-la-final-river-n10296190",
+        "link": "https://www.lacapital.com.ar/ovacion/los-hinchas-central-tendran-mas-20-mil-entradas-la-final-river-n10296190",
         "image": "https://media.lacapital.com.ar/p/9f343deec78ea1f85f33528899635185/adjuntos/203/imagenes/103/576/0103576600/1200x675/smart/hinchas-central.jpg",
         "summary": "Gran expectativa por la definición del torneo Clausura, que se jugará el sábado, en el Estadio Único de La Plata",
         "pubDate": "2026-12-07T12:13:00+00:00",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/a5388724780b2e81d9f73b82113463bc/adjuntos/203/imagenes/103/572/0103572375/1200x675/smart/pobreza.jpg",
         "summary": "El vicepresidente de Cáritas Rosario y delegado episcopal de la Pastoral Social, Fabián Monte, aseguró que hay cada vez más rosarinos que se acercan con distintas necesidades",
         "pubDate": "2026-12-07T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Que siga el baile: Central bajó a Boca y va a La Plata en busca del oro ante River",
-        "link": "https://www.lacapital.com.ar/ovacion/que-siga-el-baile-central-boca-y-va-la-plata-busca-del-oro-river-n10296182",
-        "image": "https://media.lacapital.com.ar/p/c4d989f96ad9e096b1e0de17f4f0d54a/adjuntos/203/imagenes/103/576/0103576518/dimmm.jpeg",
-        "summary": "Central trabajó mucho para ganar un partido durísimo frente al Xeneize y obtuvo un premio gigante: sacó pasaje para la final ante River",
-        "pubDate": "2026-12-07T04:16:00+00:00",
         "approxTime": false
       }
     ]
