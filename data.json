@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-07T20:01:07.537020+00:00",
+  "generatedAt": "2026-12-07T20:30:56.932833+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Emitieron aviso a corto plazo por tormentas fuertes para Rosario: intensa granizada en varias zonas",
+        "link": "https://www.rosario3.com/informaciongeneral/emitieron-un-aviso-a-corto-plazo-por-tormentas-fuertes-para-rosario-20261207-0054.html",
+        "image": "https://www.rosario3.com/__export/1796674401620/sites/rosario3/img/2026/12/07/dsc02938_version1796674400526.jpg_1096344066.jpg",
+        "summary": "El alerta fue difundido este lunes a las 16.36 por el Servicio Meteorológico Nacional y tiene una vigencia de dos horas. Advierten por lluvias intensas, ráfagas y ocasional caída de granizo en Rosario y Victoria",
+        "pubDate": "2026-12-07T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Los detalles de la caída de Brian, sicario involucrado en dos crímenes y una tentativa de homicidio",
         "link": "https://www.rosario3.com/policiales/los-detalles-de-la-caida-de-brian-sicario-involucrado-en-dos-crimenes-y-una-tentativa-de-homicidio-20261207-0038.html",
         "image": "https://www.rosario3.com/__export/1796503067073/sites/rosario3/img/2026/12/05/profugado.jpg_429292019.jpg",
         "summary": "El delincuente, de 27 años, fue arrestado el sábado pasado en Álvarez, durante un sigiloso operativo de la Unidad de Capturas de Alto Perfil de la Policía de Investigaciones, que lo encontró en una casa de alquiler temporario de Álvarez en el que estaba hace dos días. Su vínculo…",
-        "pubDate": "2026-12-07T12:00:00+00:00",
+        "pubDate": "2026-12-07T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/como-sobrevive-el-cine-porno-de-rosario-tras-casi-40-anos-una-clientela-fiel-y-algunos-curiosos-20261207-0049.html",
         "image": "https://www.rosario3.com/__export/1796671351052/sites/rosario3/img/2026/12/07/microcine_cortada.jpg_672794304.jpg",
         "summary": "La entrada cuesta apenas 6 mil pesos y permite permanecer hasta seis horas en un ciclo continuado de películas. Lejos del auge de las grandes producciones porno de los 90, el Microcine de la Cortada resiste con habitués de toda la vida, pocos visitantes nuevos y un bar donde los…",
-        "pubDate": "2026-12-07T11:59:00+00:00",
+        "pubDate": "2026-12-07T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/un-tren-choco-contra-un-camion-cargado-de-trigo-en-un-cruce-ferroviario-de-san-lorenzo-20261207-0042.html",
         "image": "https://www.rosario3.com/__export/1796660130682/sites/rosario3/img/2026/12/07/111sin_txtulo.png_928314581.png",
         "summary": "El siniestro ocurrió en la ruta A012, a pocos metros de la ruta 11. El acoplado del camión terminó volcado y parte de la carga quedó desparramada sobre las vías y la calzada. El tránsito está habilitado, aunque se circula con precaución",
-        "pubDate": "2026-12-07T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Detectaron la presencia del mosquito transmisor de dengue en varias zonas de Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/detectaron-la-presencia-del-mosquito-transmisor-de-dengue-en-varias-zonas-de-rosario-20261207-0030.html",
-        "image": "https://www.rosario3.com/__export/1770748881844/sites/rosario3/img/2025/02/09/dengue.jpg_506286608.jpg",
-        "summary": "La confirmación llegó a partir de la lectura de las ovitrampas instaladas en los distritos, según informó el municipio. Ante esta situación es fundamental el uso de repelente para prevenir el contagio de la enfermedad. Por ahora, solo se registró en el departamento Rosario un…",
         "pubDate": "2026-12-07T11:57:00+00:00",
         "approxTime": true
       },
