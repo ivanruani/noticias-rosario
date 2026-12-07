@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:01:09.646935+00:00",
+  "generatedAt": "2026-12-07T22:30:59.350266+00:00",
   "sites": {
     "rosario3": [
       {
@@ -85,11 +85,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Papá Noel llega a El Tres: Antes de Salir recibirá cartas y deseos navideños en el Museo Castagnino",
-        "link": "https://www.rosario3.com/informaciongeneral/papa-noel-llega-a-el-tres-antes-de-salir-recibira-cartas-y-deseos-navidenos-en-el-museo-castagnino-20261207-0033.html",
-        "image": "https://www.rosario3.com/__export/1796658047803/sites/rosario3/img/2026/12/07/20241223-_dsc9794_version1796658047163.jpg_1087259741.jpg",
-        "summary": "La actividad será este miércoles 9 de diciembre, desde las 8, en las escalinatas del museo, en Pellegrini y Oroño. Los chicos de entre 3 y 12 años podrán acercarse con sus cartas y encontrarse con Papá Noel, Mamá Noel y sus duendes",
-        "pubDate": "2026-12-07T11:51:00+00:00",
+        "title": "Final con horario confirmado: cuándo y dónde se juega el duelo entre Rosario Central y River",
+        "link": "https://www.rosario3.com/deportes/cuando-y-donde-se-juega-la-final-del-torneo-clausura-river-espera-por-central-o-boca-20261206-0031.html",
+        "image": "https://www.rosario3.com/__export/1796645858279/sites/rosario3/img/2026/12/07/central_river_2026.jpg_506286608.jpg",
+        "summary": "El partido por el título se disputará el sábado 12 de diciembre en el Estadio Único Diego Armando Maradona-Tricampeones del Mundo de La Plata. River aseguró su lugar tras golear 6-1 a Independiente en el Monumental, mientras que el Canalla se impuso 2-0 en Arroyito ante Boca. La…",
+        "pubDate": "2026-12-06T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -141,8 +141,26 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El Niño: Santa Fe define caminos rurales prioritarios para la salida de la producción",
+        "link": "https://www.lacapital.com.ar/agro/el-nino-santa-fe-define-caminos-rurales-prioritarios-la-salida-la-produccion-n10296305.html",
+        "image": "https://media.lacapital.com.ar/p/e6604f78c89f905de503a3ec020496c1/adjuntos/203/imagenes/103/578/0103578064/1200x675/697x450:717x470/caminosrurales.jpg",
+        "summary": "La provincia elabora un mapa de corredores de impacto productivo. Busca orientar la maquinaria si el agua impide la circulación",
+        "pubDate": "2026-12-07T22:23:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Lluvias, tormentas y calor: cómo seguirá el tiempo en Rosario durante esta semana",
+        "link": "https://www.lacapital.com.ar/la-ciudad/lluvias-tormentas-y-calor-como-seguira-el-tiempo-rosario-esta-semana-n10296321.html",
+        "image": "https://media.lacapital.com.ar/p/037e7e9661e4f377614cbee6b87a785d/adjuntos/203/imagenes/102/252/0102252006/2025-03-11-clima-by-mbustamante-80606519jpg.jpg",
+        "summary": "Después del calor y la fuerte tormenta que marcaron este lunes, el Servicio Meteorológico Nacional anticipa nuevas precipitaciones",
+        "pubDate": "2026-12-07T22:21:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Ya se sabe a qué hora juegan Central y River la final del Clausura en La Plata",
-        "link": "https://www.lacapital.com.ar/ovacion/ya-se-sabe-que-hora-juegan-central-y-river-la-final-del-clausura-la-plata-n10296313",
+        "link": "https://www.lacapital.com.ar/ovacion/ya-se-sabe-que-hora-juegan-central-y-river-la-final-del-clausura-la-plata-n10296313.html",
         "image": "https://media.lacapital.com.ar/p/95f86c545f08f71b7d1f9e81bec7bc80/adjuntos/203/imagenes/103/577/0103577947/1200x675/smart/image-76.png",
         "summary": "La Liga Profesional confirmó que el Canalla buscará el título este sábado 12 de diciembre a las 19. El partido se retrasó dos horas por las altas temperaturas",
         "pubDate": "2026-12-07T21:47:00+00:00",
@@ -151,7 +169,7 @@
       {
         "source": "La Capital",
         "title": "El gurú rosarino del blue aseguró que sería una buena noticia que el dólar llegue a $1.700",
-        "link": "https://www.lacapital.com.ar/economia/el-guru-rosarino-del-blue-aseguro-que-seria-una-buena-noticia-que-el-dolar-llegue-1700-n10296311",
+        "link": "https://www.lacapital.com.ar/economia/el-guru-rosarino-del-blue-aseguro-que-seria-una-buena-noticia-que-el-dolar-llegue-1700-n10296311.html",
         "image": "https://media.lacapital.com.ar/p/764b16e5e55a4149b5c4c121c43bfdc5/adjuntos/203/imagenes/103/524/0103524822/image-2026-11-11t122810699.png",
         "summary": "Salvador Di Stefano relativizó la preocupación por la suba de la divisa y explicó por qué un dólar más alto beneficiaría a las economías del interior del país.",
         "pubDate": "2026-12-07T21:27:00+00:00",
@@ -160,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "Colón va por el ascenso a primera: cuándo se jugarían las finales de la Primera Nacional",
-        "link": "https://www.lacapital.com.ar/ovacion/colon-va-el-ascenso-primera-cuando-se-jugarian-las-finales-la-primera-nacional-n10296185",
+        "link": "https://www.lacapital.com.ar/ovacion/colon-va-el-ascenso-primera-cuando-se-jugarian-las-finales-la-primera-nacional-n10296185.html",
         "image": "https://media.lacapital.com.ar/p/4a613f642e3150bbac84ee136ddcc492/adjuntos/203/imagenes/103/576/0103576959/1200x675/smart/image.png",
         "summary": "El Sabalero dejó en el camino a Tristán Suárez y ahora se enfrentará con Deportivo Madryn. El partido de ida lo jugará de local y la revancha en el sur del país",
         "pubDate": "2026-12-07T20:50:00+00:00",
@@ -169,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "Cococcioni cruzó al juez que declaró inconstitucional la ley de baja de la imputabilidad",
-        "link": "https://www.lacapital.com.ar/policiales/cococcioni-cruzo-al-juez-que-declaro-inconstitucional-la-ley-baja-la-imputabilidad-n10296262",
+        "link": "https://www.lacapital.com.ar/policiales/cococcioni-cruzo-al-juez-que-declaro-inconstitucional-la-ley-baja-la-imputabilidad-n10296262.html",
         "image": "https://media.lacapital.com.ar/p/3ec3bd3ee9e90f205c909dffc40018d4/adjuntos/203/imagenes/103/202/0103202092/1200x675/smart/cococcioni.png",
         "summary": "El ministro de Justicia y Seguridad lanzó duras críticas contra Gabriel Fajardo, el magistrado de Villa Constitución que dio lugar a un planteo por un adolescente de 15 años",
         "pubDate": "2026-12-07T20:50:00+00:00",
@@ -178,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Lanzan en Rosario un Observatorio de Economías Regionales",
-        "link": "https://www.lacapital.com.ar/economia/lanzan-rosario-un-observatorio-economias-regionales-n10296282",
+        "link": "https://www.lacapital.com.ar/economia/lanzan-rosario-un-observatorio-economias-regionales-n10296282.html",
         "image": "https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg",
         "summary": "El Cepa presentará en la Facultad de Ciencia Política de la UNR una herramienta para monitorear 26 cadenas productivas del país. Julia Strada, Julio Calzada y Alfonso Romero participarán de un panel sobre los desafíos de la producción y la exportación",
         "pubDate": "2026-12-07T20:50:00+00:00",
@@ -187,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Rosario: suben en dólares los precios de venta de departamentos y los alquileres pierden contra la inflación",
-        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-suben-dolares-los-precios-venta-departamentos-y-los-alquileres-pierden-contra-la-inflacion-n10296301",
+        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-suben-dolares-los-precios-venta-departamentos-y-los-alquileres-pierden-contra-la-inflacion-n10296301.html",
         "image": "https://media.lacapital.com.ar/p/3c45a066bf7246851bf54c1af1bf73c6/adjuntos/203/imagenes/103/577/0103577825/1200x675/smart/imagedpto.jpg",
         "summary": "El precio del metro cuadrado de los departamentos en venta subió 8,2% en un año, mientras que los alquileres aumentaron 26,2% en pesos, por debajo del costo de vida. Cuánto cuesta comprar una propiedad en cada zona de la ciudad.",
         "pubDate": "2026-12-07T20:32:00+00:00",
@@ -196,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "Quiénes son los 13 nuevos miembros de la Academia de Ciencias Médicas de Santa Fe",
-        "link": "https://www.lacapital.com.ar/la-ciudad/quienes-son-los-13-nuevos-miembros-la-academia-ciencias-medicas-santa-fe-n10296195",
+        "link": "https://www.lacapital.com.ar/la-ciudad/quienes-son-los-13-nuevos-miembros-la-academia-ciencias-medicas-santa-fe-n10296195.html",
         "image": "https://media.lacapital.com.ar/p/edf44feabf8bbb095fa2b735073f4659/adjuntos/203/imagenes/103/576/0103576636/img-20261204-wa0087.jpg",
         "summary": "La entidad, que nuclea a médicos, bioquímicos, farmacéuticos, veterinarios, incorporó académicos. La importancia del trabajo transdisciplinario",
         "pubDate": "2026-12-07T19:25:00+00:00",
@@ -205,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Un periodista de TyC Sports denunció una agresión de plateístas en el Gigante y lanzó un furioso descargo",
-        "link": "https://www.lacapital.com.ar/ovacion/un-periodista-tyc-sports-denuncio-una-agresion-plateistas-el-gigante-y-lanzo-un-furioso-descargo-n10296292",
+        "link": "https://www.lacapital.com.ar/ovacion/un-periodista-tyc-sports-denuncio-una-agresion-plateistas-el-gigante-y-lanzo-un-furioso-descargo-n10296292.html",
         "image": "https://media.lacapital.com.ar/p/2134976bbdb1daa4507390749129bfe7/adjuntos/203/imagenes/103/577/0103577753/1200x675/smart/imagetato.jpg",
         "summary": "El periodista Tato Aguilera aseguró que este domingo le tiraron un objeto mientras cubría la semifinal entre Central y Boca. Su fuerte descargo en redes sociales.",
         "pubDate": "2026-12-07T19:23:00+00:00",
@@ -214,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Tarjeta Alimentar de Anses: cuánto se cobra en diciembre con el bono extraordinario",
-        "link": "https://www.lacapital.com.ar/informacion-general/tarjeta-alimentar-anses-cuanto-se-cobra-diciembre-el-bono-extraordinario-n10296146",
+        "link": "https://www.lacapital.com.ar/informacion-general/tarjeta-alimentar-anses-cuanto-se-cobra-diciembre-el-bono-extraordinario-n10296146.html",
         "image": "https://media.lacapital.com.ar/p/57b543749de6663b2ddaf0a27f948b1a/adjuntos/203/imagenes/102/586/0102586745/2025-08-05-anses.jpg",
         "summary": "Esta prestación está destinada a cubrir los gastos de la canasta básica. En diciembre, se suma a su valor un complemento adicional extraordinario",
         "pubDate": "2026-12-07T19:00:00+00:00",
@@ -223,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Un adolescente de 13 años volvió a vandalizar su escuela: es la segunda vez en 10 días",
-        "link": "https://www.lacapital.com.ar/la-region/un-adolescente-13-anos-volvio-vandalizar-su-escuela-es-la-segunda-vez-10-dias-n10296272",
+        "link": "https://www.lacapital.com.ar/la-region/un-adolescente-13-anos-volvio-vandalizar-su-escuela-es-la-segunda-vez-10-dias-n10296272.html",
         "image": "https://media.lacapital.com.ar/p/62cb3c7230de563bd871b7825f9d1c40/adjuntos/203/imagenes/103/577/0103577556/1200x675/smart/calchaqui-712.webp",
         "summary": "El adolescente de Calchaquí fue detenido, pero al ser no punible fue restituido con su familia. La fiscal pidió la intervención de la Secretaría la Niñez de Santa Fe",
         "pubDate": "2026-12-07T18:59:00+00:00",
@@ -232,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Horror en Firmat: rescataron a un galgo que había sido arrojado a un canal con el hocico y las patas atadas",
-        "link": "https://www.lacapital.com.ar/la-region/horror-firmat-rescataron-un-galgo-que-habia-sido-arrojado-un-canal-el-hocico-y-las-patas-atadas-n10296275",
+        "link": "https://www.lacapital.com.ar/la-region/horror-firmat-rescataron-un-galgo-que-habia-sido-arrojado-un-canal-el-hocico-y-las-patas-atadas-n10296275.html",
         "image": "https://media.lacapital.com.ar/p/2ac4e98d94b120d6476b097d37333b0f/adjuntos/203/imagenes/103/577/0103577670/1200x675/smart/image-65.jpg",
         "summary": "Un vecino escuchó los quejidos del animal y dio aviso a rescatistas. El perro sobrevivió pero piden ayuda económica para costear su internación",
         "pubDate": "2026-12-07T18:54:00+00:00",
@@ -241,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Por qué Gimnasia e Independiente Rivadavia quieren que Central gane la final del Clausura",
-        "link": "https://www.lacapital.com.ar/ovacion/por-que-gimnasia-e-independiente-rivadavia-quieren-que-central-gane-la-final-del-clausura-n10296288",
+        "link": "https://www.lacapital.com.ar/ovacion/por-que-gimnasia-e-independiente-rivadavia-quieren-que-central-gane-la-final-del-clausura-n10296288.html",
         "image": "https://media.lacapital.com.ar/p/9043f9eba7d8ba75a4eb5e2a901633ef/adjuntos/203/imagenes/103/577/0103577705/1200x675/smart/imagecentral.jpg",
         "summary": "Una consagración del Canalla beneficiaría a ambos equipos de cara a la Copa Libertadores 2027: la Lepra mendocina accedería directamente a la fase de grupos y el Lobo platense al repechaje.",
         "pubDate": "2026-12-07T18:53:00+00:00",
@@ -250,28 +268,10 @@
       {
         "source": "La Capital",
         "title": "Argentina dejó escapar dos goles de ventaja y cayó ante España en el Mundial sub-17",
-        "link": "https://www.lacapital.com.ar/ovacion/argentina-dejo-escapar-dos-goles-ventaja-y-cayo-espana-el-mundial-sub-17-n10296271",
+        "link": "https://www.lacapital.com.ar/ovacion/argentina-dejo-escapar-dos-goles-ventaja-y-cayo-espana-el-mundial-sub-17-n10296271.html",
         "image": "https://media.lacapital.com.ar/p/50f6a58ff401b4c83ae69d10a70b1f2e/adjuntos/203/imagenes/103/577/0103577555/1200x675/smart/argentina-espana-mundial-sub-17.jpg",
         "summary": "El equipo dirigido por Diego Placente no pudo sostener el triunfo y fue eliminada por penales ante la Roja en los cuartos de final de la Copa del Mundo juvenil",
         "pubDate": "2026-12-07T18:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El interior versus Buenos Aires: cómo fueron las últimas diez finales del fútbol argentino",
-        "link": "https://www.lacapital.com.ar/ovacion/el-interior-versus-buenos-aires-como-fueron-las-ultimas-diez-finales-del-futbol-argentino-n10296194",
-        "image": "https://media.lacapital.com.ar/p/302756e05cdadfc463bf64adc824176c/adjuntos/203/imagenes/103/576/0103576601/1200x675/smart/di-maria.png",
-        "summary": "Tras ganarle Central a Boca, Di María acusó a los medios de Buenos Aires de haber impulsado una campaña para que hubiera un superclásico en la final",
-        "pubDate": "2026-12-07T18:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La nueva Toyota Hilux ya está en Ginza y genera gran expectativa en Rosario",
-        "link": "https://www.lacapital.com.ar/novedades/la-nueva-toyota-hilux-ya-esta-ginza-y-genera-gran-expectativa-rosario-n10296264",
-        "image": "https://media.lacapital.com.ar/p/04af04faefe7cfdef590cb5fc455bdaf/adjuntos/203/imagenes/103/577/0103577396/1200x675/smart/whatsapp-image-2026-12-07-at-110455-1.jpeg",
-        "summary": "En Rosario, la nueva Toyota Hilux ya se encuentra en el showroom de Ginza y genera gran expectativa, a la espera de su develación oficial.",
-        "pubDate": "2026-12-07T17:08:00+00:00",
         "approxTime": false
       }
     ]
