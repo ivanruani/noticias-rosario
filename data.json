@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T03:01:10.301983+00:00",
+  "generatedAt": "2026-12-07T03:22:45.645709+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Central resiste los ataques de Boca y busca alguna contra que le permita cerrar el partido",
+        "title": "Impacto Gigante: Central le ganó a Boca y está en la final del Torneo Clausura donde lo espera River",
         "link": "https://www.rosario3.com/deportes/central-busca-la-final-del-clausura-ante-boca-en-el-gigante-y-hay-duelo-entre-campeones-del-mundo-como-atractivo-extra-20261205-0023.html",
-        "image": "https://www.rosario3.com/__export/1796610359371/sites/rosario3/img/2026/12/06/pizarro.jpg_982625323.jpg",
-        "summary": "El Canalla y el Xeneize se enfrentan este domingo desde las 22 en el Gigante de Arroyito por un lugar en la final del Torneo Clausura. Facundo Tello será el árbitro. Transmite Radio 2",
+        "image": "https://www.rosario3.com/__export/1796612520851/sites/rosario3/img/2026/12/06/fideo_y_pizarro.jpg_982625323.jpg",
+        "summary": "El equipo de Jorge Almirón se impuso ante el Xeneize por 2 a 0 gracias a los goles de Ángel Di María y Vicente Pizarro. El Canalla jugará en La Plata ante el Millonario con el sueño de ser campeón a cuestas",
         "pubDate": "2026-12-05T12:00:00+00:00",
         "approxTime": true
       },
@@ -141,8 +141,17 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "El ébola no para de crecer en Congo y la violencia complica la asistencia sanitaria",
-        "link": "https://www.lacapital.com.ar/informacion-general/el-ebola-no-crecer-congo-y-la-violencia-complica-la-asistencia-sanitaria-n10296169.html",
+        "title": "En vivo: Central fue puro corazón, venció a Boca 2 a 0 y jugará la gran final con River",
+        "link": "https://www.lacapital.com.ar/ovacion/en-vivo-central-fue-puro-corazon-vencio-boca-2-0-y-jugara-la-gran-final-river-n10296140.html",
+        "image": "https://media.lacapital.com.ar/p/d7cfb4c30ed1e56f4e2388151b9b270b/adjuntos/203/imagenes/103/576/0103576312/pizza.jpg",
+        "summary": "Central derrotó 2 a 0 a Boca en el Gigante de Arroyito en un partidazo dramático, con goles de Di María y Pizarro.",
+        "pubDate": "2026-12-07T03:04:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La violencia complica la asistencia sanitaria en Congo y el brote de ébola no para de crecer",
+        "link": "https://www.lacapital.com.ar/informacion-general/la-violencia-complica-la-asistencia-sanitaria-congo-y-el-brote-ebola-no-crecer-n10296169.html",
         "image": "https://media.lacapital.com.ar/p/5fd9badee5d1dffb439901d15c6dca8a/adjuntos/203/imagenes/103/576/0103576247/2026-12-06-congo-violencia-ebola.jpg",
         "summary": "Dos hombres que transportaban suministros médicos fueron asesinados en un ataque armado, mientras los casos suman doce mil y los muertos ascienden a seis mil",
         "pubDate": "2026-12-07T02:38:00+00:00",
@@ -200,15 +209,6 @@
         "image": "https://media.lacapital.com.ar/p/fb7efd6288daa942313232a1c1861cb1/adjuntos/203/imagenes/103/576/0103576040/pasillo7.jpg",
         "summary": "En la previa de la semifinal en el Gigante, los jugadores de Central aplaudieron a sus colegas de Boca por ganar la Copa Argentina",
         "pubDate": "2026-12-07T01:27:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "En vivo: Central pegó de nuevo y lo gana 2 a 0 con goles de Di María y Pizarro",
-        "link": "https://www.lacapital.com.ar/ovacion/en-vivo-central-pego-nuevo-y-lo-gana-2-0-goles-di-maria-y-pizarro-n10296140.html",
-        "image": "https://media.lacapital.com.ar/p/b20642b2d77c2c26fb9d349501b46986/adjuntos/203/imagenes/103/576/0103576017/gollllll.jpg",
-        "summary": "Central recibe a Boca en el Gigante de Arroyito en un partidazo que definirá a uno de los finalistas del torneo Clausura. Seguilo en vivo por La Capital.",
-        "pubDate": "2026-12-07T00:59:00+00:00",
         "approxTime": false
       },
       {
