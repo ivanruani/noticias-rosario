@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-07T14:31:01.927402+00:00",
+  "generatedAt": "2026-12-07T15:01:13.797962+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Aldo Alurralde y su desembarco en la Corte: \"No voy a estar de visita en Rosario\"",
+        "link": "https://www.rosario3.com/informaciongeneral/aldo-alurralde-y-su-desembarco-en-la-corte-no-voy-a-estar-de-visita-en-rosario-20261207-0022.html",
+        "image": "https://www.rosario3.com/__export/1796650528194/sites/rosario3/img/2026/12/07/alurralde.jpg_928314581.jpg",
+        "summary": "El flamante integrante del máximo tribunal provincial detalló sus metas de trabajo en el territorio, rememoró el femicidio de su hermana para advertir las secuelas de la falta de castigo penal y abordó presiones del crimen organizado. “Ni siquiera lo intentan”, remarcó el ex…",
+        "pubDate": "2026-12-07T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Debutaron los controles contra cuidacoches en Rosario con 89 intervenciones y 7 demorados este fin de semana",
         "link": "https://www.rosario3.com/informaciongeneral/debutaron-los-controles-contra-cuidacoches-en-rosario-con-89-intervenciones-y-7-demorados-este-fin-de-semana-20261207-0018.html",
         "image": "https://www.rosario3.com/__export/1796647459620/sites/rosario3/img/2026/12/07/controlcuidacoches.jpg_928314581.jpg",
         "summary": "Tras la puesta en marcha de la ordenanza que prohíbe a los cuidacoches en Rosario en sintonía con la normativa de la provincia, el secretario de Control y Convivencia, Diego Herrera, brindó un balance sobre las primeras actuaciones del fin de semana. Detalló que las tareas se…",
-        "pubDate": "2026-12-07T12:00:00+00:00",
+        "pubDate": "2026-12-07T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La Libertad Avanza en 2027: “Estamos en condiciones de competir en toda la provincia y en todos los casilleros”",
+        "link": "https://www.rosario3.com/informaciongeneral/la-libertad-avanza-en-2027-estamos-en-condiciones-de-competir-en-toda-la-provincia-y-en-todos-los-casilleros-20261207-0026.html",
+        "image": "https://www.rosario3.com/__export/1796654338462/sites/rosario3/img/2026/12/07/mileiparque.jpg_928314581.jpg",
+        "summary": "El apoderado del partido libertario en la provincia, Marcos Peyrano, analizó la visita del jefe de Estado al Parque España y el armado electoral hacia los comicios ejecutivos. Ratificó que presentarán listas para disputar la Casa Gris y el Palacio de los Leones, al tiempo que…",
+        "pubDate": "2026-12-07T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,24 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/padre-e-hija-sufrieron-graves-quemaduras-en-un-incendio-de-su-casa-en-san-lorenzo-20261207-0020.html",
         "image": "https://www.rosario3.com/__export/1796648725815/sites/rosario3/img/2026/12/07/incendio_san_lorenzo.jpg_506286608.jpg",
         "summary": "Un hombre de 64 años sufrió quemaduras en el 90% del cuerpo y su hija, de 21, en el 50%, tras una explosión por una presunta acumulación de gas en una casa de Colón al 1700. Ambos fueron derivados al Sanatorio Parque de Rosario",
-        "pubDate": "2026-12-07T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Violenta entradera en zona oeste: ladrones armados maniataron a una familia y robaron su auto",
-        "link": "https://www.rosario3.com/policiales/violenta-entradera-en-zona-oeste-ladrones-armados-maniataron-a-una-familia-y-robaron-su-auto-20261207-0017.html",
-        "image": "https://www.rosario3.com/__export/1796647860479/sites/rosario3/img/2026/12/07/valparaiso_2600.jpg_506286608.jpg",
-        "summary": "Tres asaltantes irrumpieron en una vivienda de Valparaíso al 2600, este domingo, cuando el hijo del dueño guardaba el vehículo tras su jornada laboral, redujeron a los integrantes del hogar y los ataron. Tras permanecer quince minutos adentro, escaparon en el rodado que el joven…",
-        "pubDate": "2026-12-07T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Balance económico de Santa Fe: \"No abandonamos la expectativa de que vaya a haber un crecimiento\"",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/balance-economico-de-santa-fe-no-abandonamos-la-expectativa-de-que-vaya-a-haber-un-crecimiento-20261207-0013.html",
-        "image": "https://www.rosario3.com/__export/1782821215647/sites/rosario3/img/2025/05/09/economxa.jpg_982625323.jpg",
-        "summary": "El ministro de Economía, Pablo Olivares, evaluó la coyuntura del país y su impacto en el territorio santafesino. Admitió que tras una primera mitad de año con rebote, el nivel productivo ingresó en una meseta. No obstante, ratificó sus esperanzas de cara al próximo período…",
         "pubDate": "2026-12-07T11:57:00+00:00",
         "approxTime": true
       },
@@ -76,20 +76,29 @@
       },
       {
         "source": "Rosario3",
-        "title": "Seguimiento individual Canalla: Pizarro para jugar y Werner para resistir",
-        "link": "https://www.rosario3.com/deportes/seguimiento-individual-canalla-pizarro-para-jugar-y-werner-para-resistir-20261206-0035.html",
-        "image": "https://www.rosario3.com/__export/1796609661012/sites/rosario3/img/2026/12/06/seguimiento_rc.jpg_982625323.jpg",
-        "summary": "El rendimiento de los futbolistas auriazules en la semifinal ante Boca Juniors, que le dio la clasificación al equipo Almirón",
-        "pubDate": "2026-12-06T11:52:00+00:00",
+        "title": "Seis adolescentes fueron detenidos en Francia por un supuesto plan para secuestrar a Kylian Mbappé",
+        "link": "https://www.rosario3.com/informaciongeneral/seis-adolescentes-fueron-detenidos-en-francia-por-un-supuesto-plan-para-secuestrar-a-kylian-mbappe-20261207-0024.html",
+        "image": "https://www.rosario3.com/__export/1796652520858/sites/rosario3/img/2026/08/26/mbappe.jpg_928314580.jpg",
+        "summary": "Fueron arrestados cerca de París como presuntos partícipes en múltiples tentativas de robo con agresión y un supuesto plan de secuestro que tenía como objetivos a un rapero francés, además del delantero",
+        "pubDate": "2026-12-07T11:52:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Quini 6 recargado: más de de 5.791 millones  de pesos se fueron para Tandil, provincia de Buenos Aires",
-        "link": "https://www.rosario3.com/informaciongeneral/quini-6-recargado-mas-de-de-5.791-millones--de-pesos-se-fueron-para-tandil-provincia-de-buenos-aires-20261207-0021.html",
-        "image": "https://www.rosario3.com/__export/1796650048964/sites/rosario3/img/2026/12/07/quini1.jpg_928314581.jpg",
-        "summary": "La provincia de Buenos Aires festejó doble en una sola noche. Una apuesta de Tandil se llevó la Revancha y otra de Berazategui el Siempre Sale: entre las dos sumaron más de $6.303 millones",
+        "title": "Violenta entradera en zona oeste: ladrones armados maniataron a una familia y robaron su auto",
+        "link": "https://www.rosario3.com/policiales/violenta-entradera-en-zona-oeste-ladrones-armados-maniataron-a-una-familia-y-robaron-su-auto-20261207-0017.html",
+        "image": "https://www.rosario3.com/__export/1796647860479/sites/rosario3/img/2026/12/07/valparaiso_2600.jpg_506286608.jpg",
+        "summary": "Tres asaltantes irrumpieron en una vivienda de Valparaíso al 2600, este domingo, cuando el hijo del dueño guardaba el vehículo tras su jornada laboral, redujeron a los integrantes del hogar y los ataron. Tras permanecer quince minutos adentro, escaparon en el rodado que el joven…",
         "pubDate": "2026-12-07T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Balance económico de Santa Fe: \"No abandonamos la expectativa de que vaya a haber un crecimiento\"",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/balance-economico-de-santa-fe-no-abandonamos-la-expectativa-de-que-vaya-a-haber-un-crecimiento-20261207-0013.html",
+        "image": "https://www.rosario3.com/__export/1782821215647/sites/rosario3/img/2025/05/09/economxa.jpg_982625323.jpg",
+        "summary": "El ministro de Economía, Pablo Olivares, evaluó la coyuntura del país y su impacto en el territorio santafesino. Admitió que tras una primera mitad de año con rebote, el nivel productivo ingresó en una meseta. No obstante, ratificó sus esperanzas de cara al próximo período…",
+        "pubDate": "2026-12-07T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +107,7 @@
         "link": "https://www.rosario3.com/policiales/cinco-intervenciones-por-tribuna-segura-durante-el-operativo-por-el-partido-entre-central-y-boca-20261207-0014.html",
         "image": "https://www.rosario3.com/__export/1796642822093/sites/rosario3/img/2026/12/07/befunky-collage_-22-.jpg_928314581.jpg",
         "summary": "La Dirección de Seguridad en Eventos Masivos del Ministerio de Justicia y Seguridad de Santa Fe coordinó acciones de control e identificación en el marco del operativo policial dispuesto para el encuentro correspondiente a la semifinal de la Liga Profesional de Fútbol",
-        "pubDate": "2026-12-07T11:50:00+00:00",
+        "pubDate": "2026-12-07T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,15 +116,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/horror-en-firmat-rescataron-a-un-galgo-que-habia-sido-arrojado-a-un-canal-con-el-hocico-y-las-patas-atadas-20261207-0009.html",
         "image": "https://www.rosario3.com/__export/1796639017347/sites/rosario3/img/2026/12/07/befunky-collage_-21-.jpg_928314581.jpg",
         "summary": "Un vecino escuchó el llanto del animal en una zona de difícil acceso y dio aviso a rescatistas. Trabajaron bomberos y proteccionistas para ponerlo a salvo. Ahora piden colaboración económica para costear su traslado e internación",
-        "pubDate": "2026-12-07T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El clima en Rosario: arranque de semana a puro calor antes de que vuelvan las tormentas",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-arranque-de-semana-a-puro-calor-antes-de-que-vuelvan-las-tormentas-20261207-0003.html",
-        "image": "https://www.rosario3.com/__export/1796644718372/sites/rosario3/img/2026/11/29/calor_rosario.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico Nacional anticipa una jornada pesada y con cielo variable en la región. El termómetro trepa con fuerza en el comienzo del feriado, aunque la inestabilidad ya asoma para mañana",
         "pubDate": "2026-12-07T11:48:00+00:00",
         "approxTime": true
       },
@@ -130,11 +130,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Impacto Gigante: Central le ganó a Boca y está en la final del Torneo Clausura donde lo espera River",
-        "link": "https://www.rosario3.com/deportes/central-busca-la-final-del-clausura-ante-boca-en-el-gigante-y-hay-duelo-entre-campeones-del-mundo-como-atractivo-extra-20261205-0023.html",
-        "image": "https://www.rosario3.com/__export/1796612520851/sites/rosario3/img/2026/12/06/fideo_y_pizarro.jpg_982625323.jpg",
-        "summary": "El equipo de Jorge Almirón se impuso ante el Xeneize por 2 a 0 gracias a los goles de Ángel Di María y Vicente Pizarro. El Canalla jugará en La Plata ante el Millonario con el sueño de ser campeón a cuestas",
-        "pubDate": "2026-12-05T11:46:00+00:00",
+        "title": "Seguimiento individual Canalla: Pizarro para jugar y Werner para resistir",
+        "link": "https://www.rosario3.com/deportes/seguimiento-individual-canalla-pizarro-para-jugar-y-werner-para-resistir-20261206-0035.html",
+        "image": "https://www.rosario3.com/__export/1796609661012/sites/rosario3/img/2026/12/06/seguimiento_rc.jpg_982625323.jpg",
+        "summary": "El rendimiento de los futbolistas auriazules en la semifinal ante Boca Juniors, que le dio la clasificación al equipo Almirón",
+        "pubDate": "2026-12-06T11:46:00+00:00",
         "approxTime": true
       }
     ],
