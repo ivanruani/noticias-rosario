@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-08T10:01:12.575012+00:00",
+  "generatedAt": "2026-12-08T10:30:56.226124+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Cómo funcionan los servicios en Rosario este martes feriado",
+        "link": "https://www.rosario3.com/informaciongeneral/dia-del-municipal-lunes-no-laborable-y-feriado-del-8-como-funcionaran-los-servicios-en-rosario-20261203-0074.html",
+        "image": "https://www.rosario3.com/__export/1796326490260/sites/rosario3/img/2026/12/03/servicios_jpg_1756841869.jpg_1825222445.jpg",
+        "summary": "La Municipalidad difundió el funcionamiento de oficinas públicas con motivo de jornadas festivas o parcialmente laborales, según el sector. Los bancos no atenderán por cuatro días. Los detalles",
+        "pubDate": "2026-12-03T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Agresión de una patota a un chico en Totoras: \"Yo vi a un Fernando Báez Sosa\"",
         "link": "https://www.rosario3.com/informaciongeneral/agresion-de-una-patota-a-un-chico-en-totoras-yo-vi-a-un-fernando-baez-sosa-20261207-0061.html",
         "image": "https://www.rosario3.com/__export/1796690629721/sites/rosario3/img/2026/12/07/mirko.jpg_1119854327.jpg",
         "summary": "Mirko, de 16 años, habló con Telenoche (El Tres) sobre el ataque a golpes que sufrió a la salida de un boliche. 'Si vuelvo a salir, voy a tener el miedo de que me pase lo mismo', aseguró. Magalí, su madre, denunció “una guerra: hay una bandita que espera afuera a los de San…",
-        "pubDate": "2026-12-07T12:00:00+00:00",
+        "pubDate": "2026-12-07T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,25 +26,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/emitieron-un-aviso-a-corto-plazo-por-tormentas-fuertes-para-rosario-20261207-0054.html",
         "image": "https://www.rosario3.com/__export/1796677290912/sites/rosario3/img/2026/12/07/946872063_1645187876694005_5259125269687153594_n.jpg_928314580.jpg",
         "summary": "El paso de un frente de rápida formación provocó desprendimientos de ramas y diversas complicaciones en diferentes sectores de la ciudad. Tras una jornada sofocante este lunes, rige una advertencia de nivel amarillo para la noche y la madrugada de martes",
-        "pubDate": "2026-12-07T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Aumento de la pobreza: profesionales del Conicet respaldaron a Salvia, un \"reconocido investigador\", tras los ataques del gobierno",
-        "link": "https://www.rosario3.com/informaciongeneral/aumento-de-la-pobreza-profesionales-del-conicet-respaldaron-a-salvia-un-reconocido-investigador-tras-los-ataques-del-gobierno-20261207-0062.html",
-        "image": "https://www.rosario3.com/__export/1796693204733/sites/rosario3/img/2026/12/07/salvia.jpg_1119854327.jpg",
-        "summary": "Los profesionales repudiaron a Milei y a Caputo por amenazar 'la libertad de pensamiento, de investigación y de publicación'. Es porque el director del Observatorio de la Deuda Social de la UCA, Agustín Salvia, precisó que la pobreza alcanzó el 43,4% y subió 7,1% en un año",
         "pubDate": "2026-12-07T11:58:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Secuestran un Corsa vinculado a una balacera y encuentran una cinta con la inscripción \"Policía de Santa Fe\"",
-        "link": "https://www.rosario3.com/policiales/secuestran-un-corsa-vinculado-a-una-balacera-y-encuentran-una-cinta-con-la-inscripcion-policia-de-santa-fe-20261207-0059.html",
-        "image": "https://www.rosario3.com/__export/1796684329008/sites/rosario3/img/2026/12/07/baleado_vgg_2_version1796684314411.jpeg_1018832496.jpeg",
-        "summary": "El ataque ocurrió el viernes en Villa Gobernador Gálvez y dejó a un joven de 18 años baleado en una pierna. El Comando Radioeléctrico secuestró el vehículo, que habría participado del episodio, y demoró a una pareja. En la vivienda encontraron además una cinta reflectiva con la…",
-        "pubDate": "2026-12-07T11:57:00+00:00",
+        "title": "El clima en Rosario: martes tormentoso que mejora hacia tarde, pero hay alerta amarillo para este miércoles",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-martes-tormentoso-que-mejora-hacia-tarde-pero-hay-alerta-amarillo-para-este-miercoles-20261208-0002.html",
+        "image": "https://www.rosario3.com/__export/1790508751751/sites/rosario3/img/2026/09/27/clima_tiempo_lluvia-15.jpg_1825222445.jpg",
+        "summary": "El feriado por el Día de la Inmaculada Concepción de María comenzó con tormentas fuertes y el pronóstico del Servicio Meteorológico Nacional indica que la inestabilidad continuará hasta la tarde, con una temperatura máxima de 30 grados. En tanto que para mañana, el organismo…",
+        "pubDate": "2026-12-08T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El encendido del arbolito de Navidad en Rosario tendrá un homenaje a la cumbia santafesina",
+        "link": "https://www.lacapital.com.ar/zoom/el-encendido-del-arbolito-navidad-rosario-tendra-un-homenaje-la-cumbia-santafesina-n10296246",
+        "image": "https://media.lacapital.com.ar/p/170b75b296dda2265d02ef3b683d281b/adjuntos/203/imagenes/102/855/0102855616/1200x675/smart/image-2025-12-07t182853042.jpg",
+        "summary": "La tradicional celebración será hoy en Oroño y Pellegrini, con música en vivo y entrada libre. Cinco artistas locales se reunirán para interpretar clásicos del género junto a Los Rosales.",
+        "pubDate": "2026-12-08T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Baños públicos: proponen que Rosario tenga un mapa para encontrarlos",
         "link": "https://www.lacapital.com.ar/la-ciudad/banos-publicos-proponen-que-rosario-tenga-un-mapa-encontrarlos-n10296279",
         "image": "https://media.lacapital.com.ar/p/250a6c12af899767d4e4ef7c0eb1ec8f/adjuntos/203/imagenes/103/577/0103577755/1200x675/smart/78935511.jpg",
@@ -197,7 +206,7 @@
         "source": "La Capital",
         "title": "La UNR entrega el título de Doctor Honoris Causa a los jueces del Juicio a las Juntas",
         "link": "https://www.lacapital.com.ar/la-ciudad/la-unr-entrega-el-titulo-doctor-honoris-causa-los-jueces-del-juicio-las-juntas-n10296289",
-        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
+        "image": "https://media.lacapital.com.ar/p/269e1aa85ff3f62068641606effe5669/adjuntos/203/imagenes/103/578/0103578479/juicio-las-juntas-dictadura.png",
         "summary": "El gremio docente cuestionó la distinción de uno de los magistrados por su actuación profesional como defensor de imputados en delitos de lesa humanidad",
         "pubDate": "2026-12-08T08:05:00+00:00",
         "approxTime": false
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c13f7cb20507da126f525e2d66d8e2b8/adjuntos/203/imagenes/103/578/0103578168/2026-12-07-fuga-carcel-bruselas.jpg",
         "summary": "Ocurrió en una prisión de alta seguridad al norte de Bruselas. Un guardia de seguridad descubrió el engaño cuando encontró a la adolescente en la celda de su madre",
         "pubDate": "2026-12-07T23:28:10+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Reanudan la búsqueda del vuelo MH370, uno de los mayores misterios de la aviación",
-        "link": "https://www.lacapital.com.ar/informacion-general/reanudan-la-busqueda-del-vuelo-mh370-uno-los-mayores-misterios-la-aviacion-n10296334",
-        "image": "https://media.lacapital.com.ar/p/a608b42c1df828827ab6044be6efd31e/adjuntos/203/imagenes/103/578/0103578244/2026-12-07-vuelo-malaysia-mh370.jpg",
-        "summary": "El nuevo operativo de búsqueda del avión de Malaysia Airlines es realizado por Ocean Infinity, que en Argentina encontró el submarino ARA San Juan",
-        "pubDate": "2026-12-07T23:27:00+00:00",
         "approxTime": false
       }
     ]
