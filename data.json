@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:30:59.299372+00:00",
+  "generatedAt": "2026-12-08T12:01:09.828180+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Dengue en Rosario: el mosquito transmisor tiene mayor presencia en cuatro distritos",
+        "link": "https://www.lacapital.com.ar/la-ciudad/dengue-rosario-el-mosquito-transmisor-tiene-mayor-presencia-cuatro-distritos-n10296354",
+        "image": "https://media.lacapital.com.ar/p/b0ce2d97c6581ac931de4964aff92c3a/adjuntos/203/imagenes/103/578/0103578522/aedes-dengue-mosquitojpg.jpg",
+        "summary": "La Municipalidad confirmó la presencia del Aedes aegypti a través del análisis de ovitrampas en 38 centros de salud de la ciudad",
+        "pubDate": "2026-12-08T11:36:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Rosario amaneció pasada por agua y sumó un alerta por tormentas para este miércoles",
         "link": "https://www.lacapital.com.ar/la-ciudad/rosario-amanecio-pasada-agua-y-sumo-un-alerta-tormentas-este-miercoles-n10296353",
         "image": "https://media.lacapital.com.ar/p/a85ba93063f42ba2762aa04355429a2f/adjuntos/203/imagenes/102/838/0102838387/1200x675/smart/tormenta-lluvia-rosario.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/2baaadfa3a8d69429617007aceb5553b/adjuntos/203/imagenes/102/813/0102813362/1200x675/510x339:530x359/image-2025-11-16t191640770.jpg",
         "summary": "La CGT convocó a un paro de cuatro horas para el 21 de diciembre. Los trabajadores químicos de Pampa Energía marchan el miércoles",
         "pubDate": "2026-12-08T00:00:50+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Detuvieron a un policía en Vera por filtrar datos de allanamientos a narcos",
-        "link": "https://www.lacapital.com.ar/policiales/detuvieron-un-policia-vera-filtrar-datos-allanamientos-narcos-n10296339",
-        "image": "https://media.lacapital.com.ar/p/29700250c83764da15d9b9bcf414f8e3/adjuntos/203/imagenes/103/578/0103578267/image-2026-12-07t174805411.jpg",
-        "summary": "Fue investigado a partir del testimonio de una persona ligada a una banda criminal. Lo acusan de encubrir, cobrar coimas y adelantar información sobre operativos",
-        "pubDate": "2026-12-08T00:00:00+00:00",
         "approxTime": false
       }
     ]
