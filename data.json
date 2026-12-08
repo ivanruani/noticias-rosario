@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-07T23:31:04.508355+00:00",
+  "generatedAt": "2026-12-08T00:01:05.826208+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Lluvia intensa y granizo en varias zonas de la ciudad: se mantienen dos alertas vigentes",
+        "title": "Temporal con granizo en Rosario: la tormenta tuvo una intensidad dispar y rige alerta para la madrugada",
         "link": "https://www.rosario3.com/informaciongeneral/emitieron-un-aviso-a-corto-plazo-por-tormentas-fuertes-para-rosario-20261207-0054.html",
-        "image": "https://www.rosario3.com/__export/1796677290912/sites/rosario3/img/2026/12/07/946872063_1645187876694005_5259125269687153594_n.jpg_928314580.jpg",
-        "summary": "El primer aviso de corto plazo fue difundido este lunes a las 16.36 por el Servicio Meteorológico Nacional y más tarde lanzaron un segundo comunicado. En paralelo, rige para el martes a la mañana una advertencia por lluvias intensas, ráfagas y ocasional caída de granizo",
+        "image": "https://www.rosario3.com/__export/1796677291011/sites/rosario3/img/2026/12/07/whatsapp_image_2026-12-07_at_17_57_17.jpeg_928314580.jpeg",
+        "summary": "El paso de un frente de rápida formación provocó desprendimientos de ramas y diversas complicaciones en diferentes sectores de la ciudad. Tras una jornada sofocante este lunes, rige una advertencia de nivel amarillo para la noche y la madrugada de martes",
         "pubDate": "2026-12-07T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Secuestran un Corsa vinculado a una balacera y encuentran una cinta con la inscripción \"Policía de Santa Fe\"",
+        "link": "https://www.rosario3.com/policiales/secuestran-un-corsa-vinculado-a-una-balacera-y-encuentran-una-cinta-con-la-inscripcion-policia-de-santa-fe-20261207-0059.html",
+        "image": "https://www.rosario3.com/__export/1796684329008/sites/rosario3/img/2026/12/07/baleado_vgg_2_version1796684314411.jpeg_1018832496.jpeg",
+        "summary": "El ataque ocurrió el viernes en Villa Gobernador Gálvez y dejó a un joven de 18 años baleado en una pierna. El Comando Radioeléctrico secuestró el vehículo, que habría participado del episodio, y demoró a una pareja. En la vivienda encontraron además una cinta reflectiva con la…",
+        "pubDate": "2026-12-07T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/santa-fe-logro-subir-18-su-masa-de-ingresos-reales-entre-2023-y-2026-aunque-perdio-empleo-formal-privado-20261207-0058.html",
         "image": "https://www.rosario3.com/__export/1796682491110/sites/rosario3/img/2026/12/07/salarios.jpg_982625323.jpg",
         "summary": "La provincia integra el grupo de nueve jurisdicciones que mejoraron el ingreso real agregado de los hogares entre el segundo trimestre de 2023 y el mismo período de 2026, pero muestra caídas en el empleo asalariado privado registrado y en las masas salariales y previsionales",
-        "pubDate": "2026-12-07T11:59:00+00:00",
+        "pubDate": "2026-12-07T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/policiales/una-patota-golpeo-y-le-robo-a-un-adolescente-a-la-salida-de-un-boliche-de-totoras-termino-internado-20261207-0056.html",
         "image": "https://www.rosario3.com/__export/1796677128808/sites/rosario3/img/2026/12/07/mirko_juarez_web.jpg_786111822.jpg",
         "summary": "El joven, de 16 años, fue atacado recibió un ladrillazo y patadas en la cabeza. Estuvo internado en el Samco y ya recibió el alta. La Fiscalía investiga el caso y busca identificar a los agresores, que serían del pueblo local",
-        "pubDate": "2026-12-07T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Calchaquí: vinculan al adolescente investigado por el incendio de una escuela con nuevos daños en el edificio",
-        "link": "https://www.rosario3.com/informaciongeneral/calchaqui-vinculan-al-adolescente-investigado-por-el-incendio-de-una-escuela-con-nuevos-danos-en-el-edificio-20261207-0052.html",
-        "image": "https://www.rosario3.com/__export/1796673233662/sites/rosario3/img/2026/12/07/in1796651622145_1.png_928314580.png",
-        "summary": "La Policía encontró una ventana rota y un buzo dentro de la Escuela Nº 6117 Remedios de Escalada de San Martín. La madre del chico de 13 años reconoció la prenda y poco después los agentes lo localizaron en la vía pública",
         "pubDate": "2026-12-07T11:57:00+00:00",
         "approxTime": true
       },
@@ -195,10 +195,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Lanzan en Rosario un Observatorio de Economías Regionales",
-        "link": "https://www.lacapital.com.ar/economia/lanzan-rosario-un-observatorio-economias-regionales-n10296282.html",
-        "image": "https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg",
-        "summary": "El Cepa presentará en la Facultad de Ciencia Política de la UNR una herramienta para monitorear 26 cadenas productivas del país. Julia Strada, Julio Calzada y Alfonso Romero participarán de un panel sobre los desafíos de la producción y la exportación",
+        "title": "Colón va por el ascenso a primera: cuándo se jugarían las finales de la Primera Nacional",
+        "link": "https://www.lacapital.com.ar/ovacion/colon-va-el-ascenso-primera-cuando-se-jugarian-las-finales-la-primera-nacional-n10296185.html",
+        "image": "https://media.lacapital.com.ar/p/4a613f642e3150bbac84ee136ddcc492/adjuntos/203/imagenes/103/576/0103576959/1200x675/smart/image.png",
+        "summary": "El Sabalero dejó en el camino a Tristán Suárez y ahora se enfrentará con Deportivo Madryn. El partido de ida lo jugará de local y la revancha en el sur del país",
         "pubDate": "2026-12-07T20:50:00+00:00",
         "approxTime": false
       },
@@ -213,10 +213,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Colón va por el ascenso a primera: cuándo se jugarían las finales de la Primera Nacional",
-        "link": "https://www.lacapital.com.ar/ovacion/colon-va-el-ascenso-primera-cuando-se-jugarian-las-finales-la-primera-nacional-n10296185.html",
-        "image": "https://media.lacapital.com.ar/p/4a613f642e3150bbac84ee136ddcc492/adjuntos/203/imagenes/103/576/0103576959/1200x675/smart/image.png",
-        "summary": "El Sabalero dejó en el camino a Tristán Suárez y ahora se enfrentará con Deportivo Madryn. El partido de ida lo jugará de local y la revancha en el sur del país",
+        "title": "Lanzan en Rosario un Observatorio de Economías Regionales",
+        "link": "https://www.lacapital.com.ar/economia/lanzan-rosario-un-observatorio-economias-regionales-n10296282.html",
+        "image": "https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg",
+        "summary": "El Cepa presentará en la Facultad de Ciencia Política de la UNR una herramienta para monitorear 26 cadenas productivas del país. Julia Strada, Julio Calzada y Alfonso Romero participarán de un panel sobre los desafíos de la producción y la exportación",
         "pubDate": "2026-12-07T20:50:00+00:00",
         "approxTime": false
       },
