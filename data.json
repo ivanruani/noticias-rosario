@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:01:05.229689+00:00",
+  "generatedAt": "2026-12-08T02:31:00.228897+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Acusan a tres menores de asesinar a golpes a un chef chino en Nueva York",
+        "link": "https://www.lacapital.com.ar/informacion-general/acusan-tres-menores-asesinar-golpes-un-chef-chino-nueva-york-n10296350.html",
+        "image": "https://media.lacapital.com.ar/p/e235433305321aab5aaced8316a6db00/adjuntos/203/imagenes/103/578/0103578452/2026-12-07-ataque-new-york-metro.jpg",
+        "summary": "El de 17 años será juzgado como adulto y \"enfrenta la posibilidad de pasar el resto de su vida en prisión\". Los de 15 y 13 declararon ante un tribunal de familia",
+        "pubDate": "2026-12-08T02:23:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Luis Miguel vuelve a Argentina: anunció dos fechas en Vélez y una en Córdoba",
         "link": "https://www.lacapital.com.ar/zoom/luis-miguel-vuelve-argentina-anuncio-dos-fechas-velez-y-una-cordoba-n10296349.html",
         "image": "https://media.lacapital.com.ar/p/3d8f2464436949889f5ae219e3f5c755/adjuntos/203/imagenes/103/578/0103578430/2026-12-07-luis-miguel.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg",
         "summary": "El Cepa presentará en la Facultad de Ciencia Política de la UNR una herramienta para monitorear 26 cadenas productivas del país. Julia Strada, Julio Calzada y Alfonso Romero participarán de un panel sobre los desafíos de la producción y la exportación",
         "pubDate": "2026-12-07T20:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rosario: suben en dólares los precios de venta de departamentos y los alquileres pierden contra la inflación",
-        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-suben-dolares-los-precios-venta-departamentos-y-los-alquileres-pierden-contra-la-inflacion-n10296301.html",
-        "image": "https://media.lacapital.com.ar/p/3c45a066bf7246851bf54c1af1bf73c6/adjuntos/203/imagenes/103/577/0103577825/1200x675/smart/imagedpto.jpg",
-        "summary": "El precio del metro cuadrado de los departamentos en venta subió 8,2% en un año, mientras que los alquileres aumentaron 26,2% en pesos, por debajo del costo de vida. Cuánto cuesta comprar una propiedad en cada zona de la ciudad.",
-        "pubDate": "2026-12-07T20:32:00+00:00",
         "approxTime": false
       }
     ]
