@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:01:11.472920+00:00",
+  "generatedAt": "2026-12-08T23:31:10.890042+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Por primera vez desde el nazismo, un partido de ultraderecha gobernará un Estado en Alemania",
+        "link": "https://www.lacapital.com.ar/el-mundo/por-primera-vez-el-nazismo-un-partido-ultraderecha-gobernara-un-estado-alemania-n10296482.html",
+        "image": "https://media.lacapital.com.ar/p/7bac3bb1bd786a66694a832610e4039b/adjuntos/203/imagenes/103/580/0103580314/2026-12-08-alemania-ultraderecha-afd-82936548.jpg",
+        "summary": "Ulrich Siegmund, de AfD, rompió el \"cortafuegos\" político que bloqueaba el ascenso al poder de la extrema derecha y gobernará el Estado federado Sajonia-Anhalt",
+        "pubDate": "2026-12-08T23:08:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Central: la decisión correcta en el peor momento y la satisfacción de la nueva final como consecuencia",
         "link": "https://www.lacapital.com.ar/ovacion/central-la-decision-correcta-el-peor-momento-y-la-satisfaccion-la-nueva-final-como-consecuencia-n10296480.html",
         "image": "https://media.lacapital.com.ar/p/23c17b67d5a094a6f915c09d88b9891f/adjuntos/203/imagenes/103/580/0103580241/nota.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/456b7a73654b3ef496b1cb7bd6515638/adjuntos/203/imagenes/103/579/0103579534/1200x675/smart/messi-ken.jpg",
         "summary": "La figura de colección de Lionel Messi inspirada en el Ken de Barbie tiene un diseño detallado que incluye sus tatuajes y su icónica indumentaria argentina",
         "pubDate": "2026-12-08T17:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Javier Milei acusó a la UCA de \"manipulación política\" por su informe de pobreza",
-        "link": "https://www.lacapital.com.ar/politica/javier-milei-acuso-la-uca-manipulacion-politica-su-informe-pobreza-n10296415.html",
-        "image": "https://media.lacapital.com.ar/p/7fee048e34e8d657cb5fe9070fd505f4/adjuntos/203/imagenes/103/490/0103490444/1200x675/smart/milei-fundacion-faro.jpg",
-        "summary": "Apuntando al índice de pobreza que difundió esa universidad, Milei publicó en X un posteo titulado \"UCA o KUKA\"",
-        "pubDate": "2026-12-08T17:05:00+00:00",
         "approxTime": false
       }
     ]
