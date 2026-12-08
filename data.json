@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-08T00:30:59.908422+00:00",
+  "generatedAt": "2026-12-08T01:01:10.338693+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Agresión de una patota a un chico en Totoras: \"Yo vi a un Fernando Báez Sosa\"",
+        "link": "https://www.rosario3.com/informaciongeneral/agresion-de-una-patota-a-un-chico-en-totoras-yo-vi-a-un-fernando-baez-sosa-20261207-0061.html",
+        "image": "https://www.rosario3.com/__export/1796690629721/sites/rosario3/img/2026/12/07/mirko.jpg_1119854327.jpg",
+        "summary": "Mirko, de 16 años, habló con Telenoche (El Tres) sobre el ataque a golpes que sufrió a la salida de un boliche. 'Si vuelvo a salir, voy a tener el miedo de que me pase lo mismo', aseguró. Magalí, su madre, denunció “una guerra: hay una bandita que espera afuera a los de San…",
+        "pubDate": "2026-12-07T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Temporal con granizo en Rosario: la tormenta tuvo una intensidad dispar y rige alerta para la madrugada",
         "link": "https://www.rosario3.com/informaciongeneral/emitieron-un-aviso-a-corto-plazo-por-tormentas-fuertes-para-rosario-20261207-0054.html",
         "image": "https://www.rosario3.com/__export/1796677290912/sites/rosario3/img/2026/12/07/946872063_1645187876694005_5259125269687153594_n.jpg_928314580.jpg",
         "summary": "El paso de un frente de rápida formación provocó desprendimientos de ramas y diversas complicaciones en diferentes sectores de la ciudad. Tras una jornada sofocante este lunes, rige una advertencia de nivel amarillo para la noche y la madrugada de martes",
-        "pubDate": "2026-12-07T12:00:00+00:00",
+        "pubDate": "2026-12-07T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/secuestran-un-corsa-vinculado-a-una-balacera-y-encuentran-una-cinta-con-la-inscripcion-policia-de-santa-fe-20261207-0059.html",
         "image": "https://www.rosario3.com/__export/1796684329008/sites/rosario3/img/2026/12/07/baleado_vgg_2_version1796684314411.jpeg_1018832496.jpeg",
         "summary": "El ataque ocurrió el viernes en Villa Gobernador Gálvez y dejó a un joven de 18 años baleado en una pierna. El Comando Radioeléctrico secuestró el vehículo, que habría participado del episodio, y demoró a una pareja. En la vivienda encontraron además una cinta reflectiva con la…",
-        "pubDate": "2026-12-07T11:59:00+00:00",
+        "pubDate": "2026-12-07T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/santa-fe-logro-subir-18-su-masa-de-ingresos-reales-entre-2023-y-2026-aunque-perdio-empleo-formal-privado-20261207-0058.html",
         "image": "https://www.rosario3.com/__export/1796682491110/sites/rosario3/img/2026/12/07/salarios.jpg_982625323.jpg",
         "summary": "La provincia integra el grupo de nueve jurisdicciones que mejoraron el ingreso real agregado de los hogares entre el segundo trimestre de 2023 y el mismo período de 2026, pero muestra caídas en el empleo asalariado privado registrado y en las masas salariales y previsionales",
-        "pubDate": "2026-12-07T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Una patota golpeó y le robó a un adolescente a la salida de un boliche de Totoras: terminó internado",
-        "link": "https://www.rosario3.com/policiales/una-patota-golpeo-y-le-robo-a-un-adolescente-a-la-salida-de-un-boliche-de-totoras-termino-internado-20261207-0056.html",
-        "image": "https://www.rosario3.com/__export/1796677128808/sites/rosario3/img/2026/12/07/mirko_juarez_web.jpg_786111822.jpg",
-        "summary": "El joven, de 16 años, fue atacado recibió un ladrillazo y patadas en la cabeza. Estuvo internado en el Samco y ya recibió el alta. La Fiscalía investiga el caso y busca identificar a los agresores, que serían del pueblo local",
         "pubDate": "2026-12-07T11:57:00+00:00",
         "approxTime": true
       },
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Una patota golpeó y le robó a un adolescente a la salida de un boliche de Totoras: terminó internado",
+        "link": "https://www.rosario3.com/policiales/una-patota-golpeo-y-le-robo-a-un-adolescente-a-la-salida-de-un-boliche-de-totoras-termino-internado-20261207-0056.html",
+        "image": "https://www.rosario3.com/__export/1796677128808/sites/rosario3/img/2026/12/07/mirko_juarez_web.jpg_786111822.jpg",
+        "summary": "El joven, de 16 años, fue atacado recibió un ladrillazo y patadas en la cabeza. Estuvo internado en el Samco y ya recibió el alta. La Fiscalía investiga el caso y busca identificar a los agresores, que serían del pueblo local",
+        "pubDate": "2026-12-07T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "La OMS clasificó por primera vez el cannabis fumado como “probablemente cancerígeno” para los humanos",
         "link": "https://www.rosario3.com/salud/la-oms-clasifico-por-primera-vez-el-cannabis-fumado-como-probablemente-cancerigeno-para-los-humanos-20261207-0051.html",
         "image": "https://www.rosario3.com/__export/1796673220997/sites/rosario3/img/2026/12/07/omscannabis.jpg_982625323.jpg",
         "summary": "La Agencia Internacional para la Investigación del Cáncer ubicó el consumo de marihuana mediante combustión en el Grupo 2A, tras la revisión de un panel de 20 expertos de 10 países basada en evidencia limitada en personas pero técnicamente sólida",
-        "pubDate": "2026-12-07T11:49:00+00:00",
+        "pubDate": "2026-12-07T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/un-chef-chino-murio-tras-ser-golpeado-por-tres-adolescentes-en-nueva-york-las-repercusiones-del-crimen-que-conmociona-a-estados-unidos-20261207-0050.html",
         "image": "https://www.rosario3.com/__export/1796672213304/sites/rosario3/img/2026/12/07/chef_chino_-1-.png_786111822.png",
         "summary": "La víctima tenía 42 años, trabajaba en un restaurante y había emigrado con la esperanza de reunirse con su hijo de 11 años. El caso desató marchas y reclamos de justicia, mientras el presidente estadounidense autorizó visas para que sus familiares puedan viajar y despedirlo",
-        "pubDate": "2026-12-07T11:48:00+00:00",
+        "pubDate": "2026-12-07T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,15 +134,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/investigan-grupo-de-telegram-que-difundia-fotos-intimas-de-mujeres-hay-mas-de-50-denuncias-y-ya-identificaron-a-varios-integrantes-20261207-0047.html",
         "image": "https://www.rosario3.com/__export/1796669423009/sites/rosario3/img/2026/12/07/telegram_san_juan.png_786111822.png",
         "summary": "La investigación apunta a un espacio privado con 97 miembros donde circulaban fotografías y videos de mujeres, algunos manipulados con inteligencia artificial. Una de las damnificadas contó que encontró su nombre asociado a una imagen que nunca se había tomado y relató cómo…",
-        "pubDate": "2026-12-07T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Turista desaparecida en El Calafate: sumaron un drone térmico y ampliaron los rastrillajes",
-        "link": "https://www.rosario3.com/informaciongeneral/turista-desaparecida-en-el-calafate-sumaron-un-drone-termico-y-ampliaron-los-rastrillajes-20261207-0048.html",
-        "image": "https://www.rosario3.com/__export/1796669181843/sites/rosario3/img/2026/12/07/busqueda_el_calafate.png_928314580.png",
-        "summary": "El operativo para encontrar a Romina Lescano Díaz, de 38 años, se reforzó con un avión, perros rastreadores y bomberos que inspeccionarán grietas y sectores de difícil acceso. También continúa el análisis de cámaras de seguridad y registros telefónicos para reconstruir sus…",
         "pubDate": "2026-12-07T11:46:00+00:00",
         "approxTime": true
       }
