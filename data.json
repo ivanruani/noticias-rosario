@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:01:08.358446+00:00",
+  "generatedAt": "2026-12-08T08:30:54.380456+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La UNR entrega el título de Doctor Honoris Causa a los jueces del Juicio a las Juntas",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-unr-entrega-el-titulo-doctor-honoris-causa-los-jueces-del-juicio-las-juntas-n10296289.html",
+        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
+        "summary": "El gremio docente cuestionó la distinción de uno de los magistrados por su actuación profesional como defensor de imputados en delitos de lesa humanidad",
+        "pubDate": "2026-12-08T08:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Acusan a tres menores de asesinar a golpes a un chef chino en Nueva York",
         "link": "https://www.lacapital.com.ar/informacion-general/acusan-tres-menores-asesinar-golpes-un-chef-chino-nueva-york-n10296350.html",
         "image": "https://media.lacapital.com.ar/p/e235433305321aab5aaced8316a6db00/adjuntos/203/imagenes/103/578/0103578452/2026-12-07-ataque-new-york-metro.jpg",
@@ -249,15 +258,6 @@
       },
       {
         "source": "La Capital",
-        "title": "Colón va por el ascenso a primera: cuándo se jugarían las finales de la Primera Nacional",
-        "link": "https://www.lacapital.com.ar/ovacion/colon-va-el-ascenso-primera-cuando-se-jugarian-las-finales-la-primera-nacional-n10296185.html",
-        "image": "https://media.lacapital.com.ar/p/4a613f642e3150bbac84ee136ddcc492/adjuntos/203/imagenes/103/576/0103576959/1200x675/smart/image.png",
-        "summary": "El Sabalero dejó en el camino a Tristán Suárez y ahora se enfrentará con Deportivo Madryn. El partido de ida lo jugará de local y la revancha en el sur del país",
-        "pubDate": "2026-12-07T20:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "Cococcioni cruzó al juez que declaró inconstitucional la ley de baja de la imputabilidad",
         "link": "https://www.lacapital.com.ar/policiales/cococcioni-cruzo-al-juez-que-declaro-inconstitucional-la-ley-baja-la-imputabilidad-n10296262.html",
         "image": "https://media.lacapital.com.ar/p/3ec3bd3ee9e90f205c909dffc40018d4/adjuntos/203/imagenes/103/202/0103202092/1200x675/smart/cococcioni.png",
@@ -267,10 +267,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Lanzan en Rosario un Observatorio de Economías Regionales",
-        "link": "https://www.lacapital.com.ar/economia/lanzan-rosario-un-observatorio-economias-regionales-n10296282.html",
-        "image": "https://media.lacapital.com.ar/p/69cf29e43a0d547b1e3dae24e3cc6ed1/adjuntos/203/imagenes/103/577/0103577704/1200x675/smart/facultadcienciapolitica-unr.jpg",
-        "summary": "El Cepa presentará en la Facultad de Ciencia Política de la UNR una herramienta para monitorear 26 cadenas productivas del país. Julia Strada, Julio Calzada y Alfonso Romero participarán de un panel sobre los desafíos de la producción y la exportación",
+        "title": "Colón va por el ascenso a primera: cuándo se jugarían las finales de la Primera Nacional",
+        "link": "https://www.lacapital.com.ar/ovacion/colon-va-el-ascenso-primera-cuando-se-jugarian-las-finales-la-primera-nacional-n10296185.html",
+        "image": "https://media.lacapital.com.ar/p/4a613f642e3150bbac84ee136ddcc492/adjuntos/203/imagenes/103/576/0103576959/1200x675/smart/image.png",
+        "summary": "El Sabalero dejó en el camino a Tristán Suárez y ahora se enfrentará con Deportivo Madryn. El partido de ida lo jugará de local y la revancha en el sur del país",
         "pubDate": "2026-12-07T20:50:00+00:00",
         "approxTime": false
       }
