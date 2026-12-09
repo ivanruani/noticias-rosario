@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:01:09.879133+00:00",
+  "generatedAt": "2026-12-09T02:30:56.408821+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: miércoles con tormentas fuertes y alerta amarillo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-tormentas-fuertes-y-alerta-amarillo-n10296505.html",
+        "image": "https://media.lacapital.com.ar/p/ddfc57d871572e88cdbbd3adc1ccf637/adjuntos/203/imagenes/103/580/0103580683/2026-12-08-clima-lvincenti-79701622.jpg",
+        "summary": "La temperatura máxima no superaría los 28º y estaría en paulatino aumento en los próximos días",
+        "pubDate": "2026-12-09T02:22:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La turista que murió en El Calafate habría caído de unos 30 metros",
+        "link": "https://www.lacapital.com.ar/informacion-general/la-turista-que-murio-el-calafate-habria-caido-unos-30-metros-n10296503.html",
+        "image": "https://media.lacapital.com.ar/p/4e50b61a074a3babdf8fe3cd373f0335/adjuntos/203/imagenes/103/580/0103580661/2026-12-08-turista-calafate.jpg",
+        "summary": "La autopsia confirmaría la causa de la muerte de Romina Soledad Lezcano Díaz, de 38 años",
+        "pubDate": "2026-12-09T01:59:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Allanamientos por la escalada de una guerra narco entre dos clanes familiares del Cordón",
         "link": "https://www.lacapital.com.ar/policiales/allanamientos-la-escalada-una-guerra-narco-dos-clanes-familiares-del-cordon-n10296419.html",
         "image": "https://media.lacapital.com.ar/p/b87bafdd18ccc8e641c0b7e87114c7b2/adjuntos/203/imagenes/103/579/0103579601/1200x675/smart/alll.png",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4b04d65989c597052ef7adbca9e65d2b/adjuntos/203/imagenes/103/579/0103579945/nob-mazzantti-0149.jpg",
         "summary": "Como la opción de compra es muy alta, en Newell's piensan en varias opciones para que pueda seguir en el Parque. Saben que no es sencillo, pero lo intentarán",
         "pubDate": "2026-12-08T20:56:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Santa Fe pone en marcha la ley para combatir la venta de celulares robados",
-        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-pone-marcha-la-ley-combatir-la-venta-celulares-robados-n10292854.html",
-        "image": "https://media.lacapital.com.ar/p/46fea3adcd126833368443409d6aa030/adjuntos/203/imagenes/103/146/0103146220/1200x675/smart/celulares-robados-2.jpg",
-        "summary": "La norma crea un registro obligatorio para comerciantes de equipos usados y establece controles para detectar dispositivos denunciados por robo, hurto o extravío",
-        "pubDate": "2026-12-08T20:53:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Santa Fe capacita a policías de Rosario para controlar si los celulares son robados",
-        "link": "https://www.lacapital.com.ar/santa-fe-capacita-policias-rosario-controlar-si-los-celulares-son-robados-n10296456.html",
-        "image": "https://media.lacapital.com.ar/p/0da05c65a4854bced13625ced4f3f60c/adjuntos/203/imagenes/102/000/0102000554/1200x675/smart/secuestro-celularesjpg.jpg",
-        "summary": "La provincia comenzó a preparar al personal de la Unidad Regional II para utilizar dispositivos que permiten consultar el IMEI de los teléfonos e identificar si tienen denuncia por robo",
-        "pubDate": "2026-12-08T20:53:00+00:00",
         "approxTime": false
       }
     ]
