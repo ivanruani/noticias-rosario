@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:31:09.408359+00:00",
+  "generatedAt": "2026-12-09T14:01:14.646404+00:00",
   "sites": {
     "rosario3": [
       {
@@ -76,10 +76,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "El clima en Rosario: alerta amarilla por tormentas en la ciudad y la región",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-alerta-amarilla-por-tormentas-en-la-ciudad-y-la-region-20261209-0001.html",
-        "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico lanzó una advertencia para el sur de la provincia. Para los próximas días no se esperan lluvias, pero sí calor en aumento",
+        "title": "Básquet: Temperley derrotó a Gimnasia, barrió la serie y se coronó bicampeón de la Superliga",
+        "link": "https://www.rosario3.com/deportes/basquet-temperley-derroto-a-gimnasia-barrio-la-serie-y-se-corono-bicampeon-de-la-superliga-20261209-0015.html",
+        "image": "https://www.rosario3.com/__export/1796823393061/sites/rosario3/img/2026/12/09/temperley.jpg_928314580.jpg",
+        "summary": "El equipo de calle Ayacucho se quedó con el segundo partido por 70 a 62, jugado en el estadio Invencible Rosario y se ratificó como el mejor equipo de la ciudad",
         "pubDate": "2026-12-09T11:52:00+00:00",
         "approxTime": true
       },
@@ -121,24 +121,33 @@
       },
       {
         "source": "Rosario3",
-        "title": "Se encendió el arbolito y Rosario se llena del espíritu de la Navidad",
-        "link": "https://www.rosario3.com/informaciongeneral/el-8-de-diciembre-se-enciende-el-arbolito-de-navidad-de-rosario-con-musica-en-vivo-y-una-gran-fiesta-popular-20261201-0057.html",
-        "image": "https://www.rosario3.com/__export/1796777452420/sites/rosario3/img/2026/12/08/arbolito_2.jpg_982625323.jpg",
-        "summary": "El tradicional árbol de bulevar Oroño y avenida Pellegrini volvió a brillar este martes, feriado nacional. DJ Edgardo Mancinell comenzó con su set musical la programación, que contempla un homenaje a cumbia santafesina",
-        "pubDate": "2026-12-01T11:47:00+00:00",
+        "title": "Clásico rosarino en Párense de Manos: Brian Sarmiento subirá al ring con Emiliano Vecchio",
+        "link": "https://www.rosario3.com/deportes/clasico-rosarino-en-parense-de-manos-brian-sarmiento-subira-al-ring-con-emiliano-vecchio-20261209-0014.html",
+        "image": "https://www.rosario3.com/__export/1796822090065/sites/rosario3/img/2026/12/09/sarmiento_vecchio_boxeo.jpg_506286608.jpg",
+        "summary": "El ex Newell’s se iba a medir con el cantante El Polaco, pero su baja por problemas de salud modificó los planes. El ex Rosario Central aceptó el desafío y protagonizará un duelo con condimento especial para los hinchas de la Lepra y el Canalla",
+        "pubDate": "2026-12-09T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La Orquesta Sinfónica Provincial de Rosario despide la temporada 2026 con un concierto gratuito",
-        "link": "https://www.rosario3.com/ocio/la-orquesta-sinfonica-provincial-de-rosario-despide-la-temporada-2026-con-un-concierto-gratuito-20261209-0010.html",
-        "image": "https://www.rosario3.com/__export/1796820577090/sites/rosario3/img/2026/12/09/2025-05-22-orquesta-sinfonica-provincial-de-rosario-concierto-solidario-aniversario-ph-gustavo-villordo-30-2048x1365_version1796820576430.jpg_828001685.jpg",
-        "summary": "La presentación contará con la participación especial del barítono Ismael Barrile. La cita es este jueves a las 22, en el teatro El Círculo. Las entradas se retiran desde este miércoles",
+        "title": "El clima en Rosario: alerta amarilla por tormentas en la ciudad y la región",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-alerta-amarilla-por-tormentas-en-la-ciudad-y-la-region-20261209-0001.html",
+        "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico lanzó una advertencia para el sur de la provincia. Para los próximas días no se esperan lluvias, pero sí calor en aumento",
         "pubDate": "2026-12-09T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Roldán encendió la magia de la Navidad",
+        "link": "https://www.lacapital.com.ar/la-region/roldan-encendio-la-magia-la-navidad-n10296553.html",
+        "image": "https://media.lacapital.com.ar/p/1ebc41ecea70e7f5922473fb2b9d5897/adjuntos/203/imagenes/103/581/0103581249/1200x675/smart/roldan-navidad-3.jpeg",
+        "summary": "Con decoración navideña sobre Bulevar San Martín y el Paseo de la Estación, la ciudad dio inicio a las fiestas con música, duendes y feria de artesanos y emprendedores",
+        "pubDate": "2026-12-09T13:33:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Alerta sarampión: tres santafesinos en vigilancia por un caso en Neuquén",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/b11b409d82ba8e6ea515cf1d135f4aa1/adjuntos/203/imagenes/103/580/0103580767/1200x675/531x430:551x450/el-mangrullo-saladillo-fotografo-emiliano-saggion-nubes-tormenta-agro.jpg",
         "summary": "Las lluvias de esta semana mejoran la humedad superficial, pero el 90% de la región núcleo aún presenta reservas regulares o escasas",
         "pubDate": "2026-12-09T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Estación Transformadora Belgrano: la provincia lanza la licitación junto a una reforma integral",
-        "link": "https://www.lacapital.com.ar/la-ciudad/estacion-transformadora-belgrano-la-provincia-lanza-la-licitacion-junto-una-reforma-integral-n10296435.html",
-        "image": "https://media.lacapital.com.ar/p/1d878ecb52b49a943a4b6724ffd1bf4b/adjuntos/203/imagenes/101/885/0101885857/1200x675/smart/megatorre2jpg.jpg",
-        "summary": "La estación transformadora es clave en la potenciación energética con una inversión de 25 millones de dólares. Cambia la esquina de Catamarca y San Martín",
-        "pubDate": "2026-12-09T09:10:00+00:00",
         "approxTime": false
       }
     ]
