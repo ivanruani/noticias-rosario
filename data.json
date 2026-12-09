@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-09T11:01:10.007304+00:00",
+  "generatedAt": "2026-12-09T11:30:54.557919+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "El gobierno evalúa llevar a 9,3 billones el presupuesto universitario, pero los rectores creen que no alcanza y se aferran a la ley de financiamiento",
+        "link": "https://www.rosario3.com/politica/el-gobierno-evalua-llevar-a-93-billones-el-presupuesto-universitario-pero-los-rectores-creen-que-no-alcanza-y-se-aferran-a-la-ley-de-financiamiento-20261209-0002.html",
+        "image": "https://www.rosario3.com/__export/1796814163084/sites/rosario3/img/2026/05/12/marcha4.jpg_982625323.jpg",
+        "summary": "El Consejo Interuniversitario Nacional se reúne este miércoles sin haber recibido aún ninguna propuesta concreta del oficialismo. La posibilidad de un acuerdo aún parece compleja, a pesar de que Economía hace trascender una postura más flexible",
+        "pubDate": "2026-12-09T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Pullaro recibe en Casa de Gobierno a la nueva Corte Suprema de Santa Fe",
         "link": "https://www.rosario3.com/informaciongeneral/pullaro-recibe-en-casa-de-gobierno-a-la-nueva-corte-suprema-de-santa-fe-20261209-0003.html",
         "image": "https://www.rosario3.com/__export/1796813706972/sites/rosario3/img/2026/12/09/cs.jpg_928314581.jpg",
         "summary": "Los flamantes ministros del máximo tribunal provincial mantendrán este miércoles a las 10 un encuentro con el gobernador en la sede del Ejecutivo, previo al habitual cónclave semanal de los magistrados. La audiencia fue solicitada por la presidencia del cuerpo judicial a modo de…",
-        "pubDate": "2026-12-09T12:00:00+00:00",
+        "pubDate": "2026-12-09T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-alerta-amarilla-por-tormentas-en-la-ciudad-y-la-region-20261209-0001.html",
         "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
         "summary": "El Servicio Meteorológico lanzó una advertencia para el sur de la provincia. Para los próximas días no se esperan lluvias, pero sí calor en aumento",
-        "pubDate": "2026-12-09T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Volcó en Circunvalación y quedó sobre el cantero central",
-        "link": "https://www.rosario3.com/informaciongeneral/volco-en-circunvalacion-y-quedo-sobre-el-cantero-central-20261209-0004.html",
-        "image": "https://www.rosario3.com/__export/1796813482650/sites/rosario3/img/2026/12/09/auto_volcado.jpg_928314554.jpg",
-        "summary": "Un persona que manejaba un Peugeot 207 se accidentó este miércoles por la madrugada. El coche quedo dañado en el cantero central, sin rastros de su conductos o conductora y sin obstaculizar el tránsito. Se desconocen las causas del siniestro",
         "pubDate": "2026-12-09T11:58:00+00:00",
         "approxTime": true
       },
@@ -49,20 +49,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "El Gobierno escaló la tensión con Lula y cuestionó su “doble vara” para los acuerdos comerciales por fuera del Mercosur",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-escalo-la-tension-con-lula-y-cuestiono-su-doble-vara-para-los-acuerdos-comerciales-por-fuera-del-mercosur-20261208-0039.html",
-        "image": "https://www.rosario3.com/__export/1796759685676/sites/rosario3/img/2026/12/08/mercosur.jpg_2106848869.jpg",
-        "summary": "El canciller Pablo Quirno apuntó contra el presidente de Brasil y reclamó una mayor flexibilización de las reglas comerciales del bloque de países",
-        "pubDate": "2026-12-08T11:55:00+00:00",
+        "title": "Volcó en Circunvalación y quedó sobre el cantero central",
+        "link": "https://www.rosario3.com/informaciongeneral/volco-en-circunvalacion-y-quedo-sobre-el-cantero-central-20261209-0004.html",
+        "image": "https://www.rosario3.com/__export/1796813482650/sites/rosario3/img/2026/12/09/auto_volcado.jpg_928314554.jpg",
+        "summary": "Un persona que manejaba un Peugeot 207 se accidentó este miércoles por la madrugada. El coche quedo dañado en el cantero central, sin rastros de su conductos o conductora y sin obstaculizar el tránsito. Se desconocen las causas del siniestro",
+        "pubDate": "2026-12-09T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Gendarmería secuestró más de 225 kilos de marihuana en el peaje de General Lagos",
-        "link": "https://www.rosario3.com/policiales/gendarmeria-secuestro-mas-de-225-kilos-de-marihuana-en-el-peaje-de-general-lagos-20261208-0048.html",
-        "image": "https://www.rosario3.com/__export/1796770361591/sites/rosario3/img/2026/12/08/imagenoperativo.jpeg_1073143217.jpeg",
-        "summary": "El cargamento, valuado en más de 900 millones de pesos, era trasladado en una camioneta Ford F-100 durante la noche del lunes. El conductor quedó detenido e incomunicado",
-        "pubDate": "2026-12-08T11:54:00+00:00",
+        "title": "Papá Noel llega a El Tres: Antes de Salir recibirá cartas y deseos navideños en el Museo Castagnino",
+        "link": "https://www.rosario3.com/informaciongeneral/papa-noel-llega-a-el-tres-antes-de-salir-recibira-cartas-y-deseos-navidenos-en-el-museo-castagnino-20261207-0033.html",
+        "image": "https://www.rosario3.com/__export/1796658047803/sites/rosario3/img/2026/12/07/20241223-_dsc9794_version1796658047163.jpg_1087259741.jpg",
+        "summary": "La actividad será este miércoles 9 de diciembre, desde las 8, en las escalinatas del museo, en Pellegrini y Oroño. Los chicos de entre 3 y 12 años podrán acercarse con sus cartas y encontrarse con Papá Noel, Mamá Noel y sus duendes",
+        "pubDate": "2026-12-07T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -85,11 +85,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Gendarmería secuestró más de 225 kilos de marihuana en el peaje de General Lagos",
+        "link": "https://www.rosario3.com/policiales/gendarmeria-secuestro-mas-de-225-kilos-de-marihuana-en-el-peaje-de-general-lagos-20261208-0048.html",
+        "image": "https://www.rosario3.com/__export/1796770361591/sites/rosario3/img/2026/12/08/imagenoperativo.jpeg_1073143217.jpeg",
+        "summary": "El cargamento, valuado en más de 900 millones de pesos, era trasladado en una camioneta Ford F-100 durante la noche del lunes. El conductor quedó detenido e incomunicado",
+        "pubDate": "2026-12-08T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Leandro Paredes involucrado en una pelea callejera: \"Nos faltaron el respeto\"",
         "link": "https://www.rosario3.com/informaciongeneral/leandro-paredes-involucrado-en-una-pelea-callejera-nos-faltaron-el-respeto-20261208-0050.html",
         "image": "https://www.rosario3.com/__export/1796776893597/sites/rosario3/img/2026/12/08/paredes.jpg_1559198253.jpg",
         "summary": "El mediocampista de Boca salió a contar su versión sobre los hechos. El hecho ocurrió en una panchería de Buenos Aires, donde el jugador estaba acompañado por familiares y amigos",
-        "pubDate": "2026-12-08T11:51:00+00:00",
+        "pubDate": "2026-12-08T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,16 +107,16 @@
         "link": "https://www.rosario3.com/politica/el-gobierno-quiere-aprobar-el-acuerdo-comercial-con-ee.-uu.-antes-de-fin-de-ano-y-buscara-dictamen-del-senado-esta-semana-20261208-0045.html",
         "image": "https://www.rosario3.com/__export/1796769629111/sites/rosario3/img/2026/12/08/senado.jpg_2106848869.jpg",
         "summary": "El oficialismo apunta a conseguir el dictamen de comisión este jueves 10 de diciembre, con el objetivo de llevar el proyecto al recinto el próximo 17. Durante la reunión de comisión surgieron diferencias respecto de los plazos para analizar el documento, que comprende alrededor…",
-        "pubDate": "2026-12-08T11:50:00+00:00",
+        "pubDate": "2026-12-08T11:49:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "De nave ferroviaria a polo de salud: la obra de la nueva Escuela de Enfermería de Rosario ya alcanzó un 45% de avance",
-        "link": "https://www.rosario3.com/informaciongeneral/de-nave-ferroviaria-a-polo-de-salud-la-obra-de-la-nueva-escuela-de-enfermeria-de-rosario-ya-alcanzo-un-45-de-avance-20261208-0044.html",
-        "image": "https://www.rosario3.com/__export/1796765837994/sites/rosario3/img/2026/12/08/enfermerixa.jpg_2106848869.jpg",
-        "summary": "Una histórica nave ferroviaria del complejo Scalabrini Ortiz se transforma para albergar dos espacios clave de capacitación sanitaria en la ciudad, con una inversión provincial que supera los 2.300 millones de pesos",
-        "pubDate": "2026-12-08T11:49:00+00:00",
+        "title": "El Gobierno escaló la tensión con Lula y cuestionó su “doble vara” para los acuerdos comerciales por fuera del Mercosur",
+        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-escalo-la-tension-con-lula-y-cuestiono-su-doble-vara-para-los-acuerdos-comerciales-por-fuera-del-mercosur-20261208-0039.html",
+        "image": "https://www.rosario3.com/__export/1796759685676/sites/rosario3/img/2026/12/08/mercosur.jpg_2106848869.jpg",
+        "summary": "El canciller Pablo Quirno apuntó contra el presidente de Brasil y reclamó una mayor flexibilización de las reglas comerciales del bloque de países",
+        "pubDate": "2026-12-08T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/los-libros-de-milei-en-el-centro-de-la-polemica-la-revelacion-de-lilia-lemoine-sobre-el-uso-de-ia-se-suma-a-la-discusion-por-el-tamano-20261208-0042.html",
         "image": "https://www.rosario3.com/__export/1796763131946/sites/rosario3/img/2026/12/08/los_libros_de_milei.jpg_879139882.jpg",
         "summary": "La diputada confirmó que la trilogía presidencial se armó en apenas una semana con ayuda de inteligencia artificial. La controversia había comenzado cuando el periodista Ernesto Tenembaum mostró los ejemplares que recibió y advirtió que eran mucho más finos que los que Javier…",
-        "pubDate": "2026-12-08T11:48:00+00:00",
+        "pubDate": "2026-12-08T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,15 +134,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/milei-arremetio-contra-la-uca-por-su-informe-de-pobreza-y-exigio-medidas-contra-agustin-salvia-20261208-0035.html",
         "image": "https://www.rosario3.com/__export/1796752218027/sites/rosario3/img/2026/12/08/milei.jpg_2106848869.jpg",
         "summary": "Tras el informe del Observatorio de la Deuda Social que ubicó la pobreza en 43,4% y desató cuestionamientos oficiales frente al 32,3% del INDEC, el presidente acusó de manipulación política al titular del centro de estudios y reclamó sanciones de la universidad, mientras el…",
-        "pubDate": "2026-12-08T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Germán Martínez sobre el ataque contra la sede del PJ en Rosario: “Es una afrenta contra cada uno de los peronistas”",
-        "link": "https://www.rosario3.com/informaciongeneral/german-martinez-sobre-el-ataque-contra-la-sede-del-pj-en-rosario-es-una-afrenta-contra-cada-uno-de-los-peronistas-20261208-0027.html",
-        "image": "https://www.rosario3.com/__export/1796743379708/sites/rosario3/img/2026/12/08/german_martinez.jpg_54252853.jpg",
-        "summary": "El diputado nacional por Santa Fe y presidente del bloque de Unión por la Patria en la Cámara de Diputados se acercó al local de calle Sarmiento al 1700 este martes por la mañana. Tras una recorrida por el lugar, dijo que se había iniciado las “acciones judiciales necesarias”",
         "pubDate": "2026-12-08T11:46:00+00:00",
         "approxTime": true
       }
@@ -141,8 +141,44 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Interceptaron un cargamento de 225 kilos de marihuana en el peaje de General Lagos",
+        "link": "https://www.lacapital.com.ar/policiales/interceptaron-un-cargamento-225-kilos-marihuana-el-peaje-general-lagos-n10296518",
+        "image": "https://media.lacapital.com.ar/p/bfd7368b4e6581eb59888b52d7b5be00/adjuntos/203/imagenes/103/580/0103580766/1200x675/smart/marihuana-general-lagos.png",
+        "summary": "La droga viajaba escondida en un camión, cuyo conductor fue detenido y puesto a disposición de la Justicia Federal de Rosario",
+        "pubDate": "2026-12-09T11:22:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Arranca la venta de entradas para la final Central-River: cuánto salen y cómo comprar",
+        "link": "https://www.lacapital.com.ar/ovacion/arranca-la-venta-entradas-la-final-central-river-cuanto-salen-y-como-comprar-n10296511",
+        "image": "https://media.lacapital.com.ar/p/27f6570b1af0d8e4c704c2a85a292e84/adjuntos/203/imagenes/103/580/0103580723/1200x675/smart/central-river.jpg",
+        "summary": "El Canalla va por el título del torneo Clausura cuando el sábado se enfrente con el Millonario, a las 19, en el estadio Único de La Plata. Precios ydetalles del expendio de boletos",
+        "pubDate": "2026-12-09T11:21:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cuáles son los requisitos para viajar con mascotas en colectivos de larga distancia",
+        "link": "https://www.lacapital.com.ar/informacion-general/cuales-son-los-requisitos-viajar-mascotas-colectivos-larga-distancia-n10296465",
+        "image": "https://media.lacapital.com.ar/p/af51ff12265dd67082ac349b7add89a8/adjuntos/203/imagenes/103/580/0103580096/1200x675/smart/image.png",
+        "summary": "Perros y gatos pueden viajar en micros de larga distancia siguiendo una serie de formalidades. Los detalles en esta nota",
+        "pubDate": "2026-12-09T11:18:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Violencia familiar en la Terminal de Ómnibus: un nene lesionado y dos mujeres demoradas",
+        "link": "https://www.lacapital.com.ar/la-ciudad/violencia-familiar-la-terminal-omnibus-un-nene-lesionado-y-dos-mujeres-demoradas-n10296510",
+        "image": "https://media.lacapital.com.ar/p/f7bed06d4bfaaa08773b4b90b4f6b51b/adjuntos/203/imagenes/103/580/0103580711/paro-transportejpg.jpg",
+        "summary": "El chico de 12 años fue golpeado a la madrugada, durante una pelea en una de las plataformas de la estación Mariano Moreno",
+        "pubDate": "2026-12-09T11:12:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La española Eddi Circa llega a Argentina de la mano del Festival de Poesía de Rosario",
-        "link": "https://www.lacapital.com.ar/zoom/la-espanola-eddi-circa-llega-argentina-la-mano-del-festival-poesia-rosario-n10296267.html",
+        "link": "https://www.lacapital.com.ar/zoom/la-espanola-eddi-circa-llega-argentina-la-mano-del-festival-poesia-rosario-n10296267",
         "image": "https://media.lacapital.com.ar/p/7034291626ff32e46da237040069025e/adjuntos/203/imagenes/103/577/0103577487/1200x675/smart/image-83.jpg",
         "summary": "La artista, que viene de lanzar su segundo disco “Por los signos”, hará su primera visita al país para participar de distintas instancias del emblemático evento rosarino",
         "pubDate": "2026-12-09T09:30:00+00:00",
@@ -151,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "Clima y agro: la recuperación hídrica marcará la campaña agrícola 2026/27",
-        "link": "https://www.lacapital.com.ar/agro/clima-y-agro-la-recuperacion-hidrica-marcara-la-campana-agricola-202627-n10296504.html",
+        "link": "https://www.lacapital.com.ar/agro/clima-y-agro-la-recuperacion-hidrica-marcara-la-campana-agricola-202627-n10296504",
         "image": "https://media.lacapital.com.ar/p/d6734cc9b7b59f24cedff93b5b72dd58/adjuntos/203/imagenes/103/580/0103580650/1200x675/822x490:842x510/anomalia-precipitaciones-y-temperaturas.png",
         "summary": "Las lluvias de esta semana mejoran la humedad superficial, pero el 90% de la región núcleo aún presenta reservas regulares o escasas",
         "pubDate": "2026-12-09T09:15:00+00:00",
@@ -160,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Estación Transformadora Belgrano: la provincia lanza la licitación junto a una reforma integral",
-        "link": "https://www.lacapital.com.ar/la-ciudad/estacion-transformadora-belgrano-la-provincia-lanza-la-licitacion-junto-una-reforma-integral-n10296435.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/estacion-transformadora-belgrano-la-provincia-lanza-la-licitacion-junto-una-reforma-integral-n10296435",
         "image": "https://media.lacapital.com.ar/p/1d878ecb52b49a943a4b6724ffd1bf4b/adjuntos/203/imagenes/101/885/0101885857/1200x675/smart/megatorre2jpg.jpg",
         "summary": "La estación transformadora es clave en la potenciación energética con una inversión de 25 millones de dólares. Cambia la esquina de Catamarca y San Martín",
         "pubDate": "2026-12-09T09:10:00+00:00",
@@ -169,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Tres decisiones para la Rosario que viene",
-        "link": "https://www.lacapital.com.ar/la-ciudad/tres-decisiones-la-rosario-que-viene-n10296459.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/tres-decisiones-la-rosario-que-viene-n10296459",
         "image": "https://media.lacapital.com.ar/p/a136c1ca9c76ffc4afbb78997b1a084e/adjuntos/203/imagenes/103/580/0103580278/1200x675/smart/81045420.jpg",
         "summary": "La presidenta del Concejo Municipal sugiere caminos para una Rosario que se libró de la violencia y va en busca del futuro",
         "pubDate": "2026-12-09T09:10:00+00:00",
@@ -178,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "Rosarinos por el mundo: el visitador médico que emigró a la Suiza de sus abuelos",
-        "link": "https://www.lacapital.com.ar/la-ciudad/rosarinos-el-mundo-el-visitador-medico-que-emigro-la-suiza-sus-abuelos-n10295176.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/rosarinos-el-mundo-el-visitador-medico-que-emigro-la-suiza-sus-abuelos-n10295176",
         "image": "https://media.lacapital.com.ar/p/4127a9f9b6f2daed2e93a42640f614db/adjuntos/203/imagenes/103/564/0103564350/1200x675/smart/luis-scarabino-suiza-1.jpg",
         "summary": "Luis Scarabino tiene 70 años y desde hace 36 que vive en Suiza con su familia. Cuando regresa al país se reencuentra con amigos en los bares de la ciudad",
         "pubDate": "2026-12-09T09:00:00+00:00",
@@ -187,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "En Central, Vicente Pizarro cambió resistencia por elogios y hoy ya le cabe el gentilicio",
-        "link": "https://www.lacapital.com.ar/ovacion/en-central-vicente-pizarro-cambio-resistencia-elogios-y-hoy-ya-le-cabe-el-gentilicio-n10296455.html",
+        "link": "https://www.lacapital.com.ar/ovacion/en-central-vicente-pizarro-cambio-resistencia-elogios-y-hoy-ya-le-cabe-el-gentilicio-n10296455",
         "image": "https://media.lacapital.com.ar/p/6e4d60709badf0dc2e2149ecd33c5c7a/adjuntos/203/imagenes/103/579/0103579970/pizarro.jpeg",
         "summary": "Por primera vez desde que llegó a Arroyito, el hincha canalla le cantó “chileno, chileno”. Fue una de las figuras en la gran victoria ante Boca",
         "pubDate": "2026-12-09T09:00:00+00:00",
@@ -196,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Vacaciones cerca de Rosario: cuánto cuesta alquilar una casa con pileta en Funes y Roldán",
-        "link": "https://www.lacapital.com.ar/la-ciudad/vacaciones-cerca-rosario-cuanto-cuesta-alquilar-una-casa-pileta-funes-y-roldan-n10296429.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/vacaciones-cerca-rosario-cuanto-cuesta-alquilar-una-casa-pileta-funes-y-roldan-n10296429",
         "image": "https://media.lacapital.com.ar/p/c4639d579040c6e90f61704af8f1e075/adjuntos/203/imagenes/103/579/0103579749/1200x675/smart/alquiler-funes4.jpeg",
         "summary": "Un relevamiento sobre la oferta de portales inmobiliarios muestra opciones por mes, quincena o semana y precios en dólares superiores a los del año pasado",
         "pubDate": "2026-12-09T08:05:00+00:00",
@@ -205,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Temperley barrió a Gimnasia en la final y es el bicampeón de la Superliga de básquet rosarina",
-        "link": "https://www.lacapital.com.ar/ovacion/temperley-barrio-gimnasia-la-final-y-es-el-bicampeon-la-superliga-basquet-rosarina-n10296506.html",
+        "link": "https://www.lacapital.com.ar/ovacion/temperley-barrio-gimnasia-la-final-y-es-el-bicampeon-la-superliga-basquet-rosarina-n10296506",
         "image": "https://media.lacapital.com.ar/p/19e619b23091bee10bd37b01c0cf5029/adjuntos/203/imagenes/103/580/0103580700/1200x675/smart/13affbb5-336a-4607-80f7-32e34f41d6f0.jpg",
         "summary": "El Negro de la calle Ayacucho se impuso 70-62, quedó 2-0 arriba y dio la vuelta Olímpica en el miniestadio Invencible",
         "pubDate": "2026-12-09T03:54:00+00:00",
@@ -214,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "El tiempo en Rosario: miércoles con tormentas fuertes y alerta amarillo",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-tormentas-fuertes-y-alerta-amarillo-n10296505.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-tormentas-fuertes-y-alerta-amarillo-n10296505",
         "image": "https://media.lacapital.com.ar/p/ddfc57d871572e88cdbbd3adc1ccf637/adjuntos/203/imagenes/103/580/0103580683/2026-12-08-clima-lvincenti-79701622.jpg",
         "summary": "La temperatura máxima no superaría los 28º y estaría en paulatino aumento en los próximos días",
         "pubDate": "2026-12-09T02:22:00+00:00",
@@ -223,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "La turista que murió en El Calafate habría caído de unos 30 metros",
-        "link": "https://www.lacapital.com.ar/informacion-general/la-turista-que-murio-el-calafate-habria-caido-unos-30-metros-n10296503.html",
+        "link": "https://www.lacapital.com.ar/informacion-general/la-turista-que-murio-el-calafate-habria-caido-unos-30-metros-n10296503",
         "image": "https://media.lacapital.com.ar/p/4e50b61a074a3babdf8fe3cd373f0335/adjuntos/203/imagenes/103/580/0103580661/2026-12-08-turista-calafate.jpg",
         "summary": "La autopsia confirmaría la causa de la muerte de Romina Soledad Lezcano Díaz, de 38 años",
         "pubDate": "2026-12-09T01:59:00+00:00",
@@ -232,46 +268,10 @@
       {
         "source": "La Capital",
         "title": "Allanamientos por la escalada de una guerra narco entre dos clanes familiares del Cordón",
-        "link": "https://www.lacapital.com.ar/policiales/allanamientos-la-escalada-una-guerra-narco-dos-clanes-familiares-del-cordon-n10296419.html",
+        "link": "https://www.lacapital.com.ar/policiales/allanamientos-la-escalada-una-guerra-narco-dos-clanes-familiares-del-cordon-n10296419",
         "image": "https://media.lacapital.com.ar/p/b87bafdd18ccc8e641c0b7e87114c7b2/adjuntos/203/imagenes/103/579/0103579601/1200x675/smart/alll.png",
         "summary": "Son las familias Monzón y Silvera. El sábado se hicieron 30 operativos. Los fiscales investigan a los grupos desde 2023",
         "pubDate": "2026-12-09T01:19:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Pullaro recibe a la nueva Corte y se abre otra etapa en la relación con la Justicia",
-        "link": "https://www.lacapital.com.ar/politica/pullaro-recibe-la-nueva-corte-y-se-abre-otra-etapa-la-relacion-la-justicia-n10296493.html",
-        "image": "https://media.lacapital.com.ar/p/0fe2970b61b50d15fb9749097962fbdd/adjuntos/203/imagenes/103/580/0103580427/1200x675/smart/nueva-corte-suprema-justicia-santa-fe-web.jpg",
-        "summary": "El encuentro será este miércoles en la Casa Gris. Seis de los siete integrantes fueron designados durante su gestión, con aval de la Legislatura",
-        "pubDate": "2026-12-09T01:06:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Se fue de gira el Canciller: murió Vitico, el legendario bajista de Riff",
-        "link": "https://www.lacapital.com.ar/zoom/se-fue-gira-el-canciller-murio-vitico-el-legendario-bajista-riff-n10296498.html",
-        "image": "https://media.lacapital.com.ar/p/3f39fef305a05ba385a698bdebd84ba3/adjuntos/203/imagenes/103/580/0103580529/2026-12-08-vitico.jpg",
-        "summary": "Hace solamente dos semanas había celebrado 60 años de trayectoria y tenía planes para grabar y salir de gira en 2027",
-        "pubDate": "2026-12-09T00:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El encendido del arbolito se vivió en un encuentro a pura cumbia santafesina",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-encendido-del-arbolito-se-vivio-un-encuentro-pura-cumbia-santafesina-n10296491.html",
-        "image": "https://media.lacapital.com.ar/p/68a774d31baf67f0cd18241929020c04/adjuntos/203/imagenes/103/580/0103580415/2026-12-08-arbolito1.jpg",
-        "summary": "La tradicional ceremonia se realizó en la noche de este martes en la rotonda de bulevar Oroño y avenida Pellegrini ante una multitud",
-        "pubDate": "2026-12-09T00:02:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tenis: Sorrento Open se quedó con la Copa Vandalia",
-        "link": "https://www.lacapital.com.ar/ovacion/tenis-sorrento-open-se-quedo-la-copa-vandalia-n10296479.html",
-        "image": "https://media.lacapital.com.ar/p/f20453f802d966b03dd35c3aa97bae91/adjuntos/203/imagenes/103/580/0103580263/tenis-1111-916.jpg",
-        "summary": "El último Interclubes de tenis del año organizado por la FST se disputó en Rosario Rowing ante un marco importante de público",
-        "pubDate": "2026-12-08T23:41:00+00:00",
         "approxTime": false
       }
     ]
