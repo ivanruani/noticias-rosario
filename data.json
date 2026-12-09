@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-09T16:31:03.713615+00:00",
+  "generatedAt": "2026-12-09T17:01:15.009133+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Encontraron un matrimonio sin vida en su casa de Granadero Baigorria: investigan posible femicidio seguido de suicidio",
+        "link": "https://www.rosario3.com/policiales/encontraron-un-matrimonio-sin-vida-en-su-casa-de-granadero-baigorria-investigan-posible-femicidio-seguido-de-suicidio-20261209-0034.html",
+        "image": "https://www.rosario3.com/__export/1794074257707/sites/rosario3/img/2026/10/07/pdi.jpg_928314581.jpg",
+        "summary": "Ocurrió en la mañana de este miércoles en un domicilio de Chaco al 600, donde fueron encontrados los cadáveres de una mujer de 83 años y de un hombre de 85. Ambos cuerpos tenían impactos de balas",
+        "pubDate": "2026-12-09T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Comenzó la transformación del Bajo Catamarca: estación eléctrica, patrimonio y un polo ambiental junto al río",
         "link": "https://www.rosario3.com/informaciongeneral/comenzo-la-transformacion-del-bajo-catamarca-estacion-electrica-patrimonio-y-un-polo-ambiental-junto-al-rio-20261209-0024.html",
         "image": "https://www.rosario3.com/__export/1796828383565/sites/rosario3/img/2026/12/09/bajo_catamarca_1.jpg_982625323.jpg",
         "summary": "El proyecto en San Martín y Catamarca, que también contempla un espacio gastronómico y un sector para viviendas en el viejo edificio del siglo XIX, demandará unos tres años de obra y 25 millones de dólares de inversión pública. La nueva estación transformadora de 80 megavatios…",
-        "pubDate": "2026-12-09T12:00:00+00:00",
+        "pubDate": "2026-12-09T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-alerta-amarilla-por-tormentas-en-la-ciudad-y-la-region-20261209-0001.html",
         "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
         "summary": "El Servicio Meteorológico actualizó la advertencia para el sur de la provincia. Para los próximas días no se esperan lluvias, pero sí calor en aumento",
-        "pubDate": "2026-12-09T11:59:00+00:00",
+        "pubDate": "2026-12-09T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/politica/el-gobierno-evalua-llevar-a-93-billones-el-presupuesto-universitario-pero-los-rectores-creen-que-no-alcanza-y-se-aferran-a-la-ley-de-financiamiento-20261209-0002.html",
         "image": "https://www.rosario3.com/__export/1796814163084/sites/rosario3/img/2026/05/12/marcha4.jpg_982625323.jpg",
         "summary": "El Consejo Interuniversitario Nacional se reúne este miércoles. Antes del encuentro y de que llegara la oferta a través de Patricia Bullrich insistían en que el piso que necesitan es de 10 billones",
-        "pubDate": "2026-12-09T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Monitorean a tres personas de Rosario y la región por contacto con un caso de sarampión: \"La vacuna reduce muchísimo el riesgo\"",
-        "link": "https://www.rosario3.com/informaciongeneral/monitorean-a-tres-personas-de-rosario-y-la-region-por-contacto-con-un-caso-de-sarampion-la-vacuna-reduce-muchisimo-el-riesgo-20261209-0016.html",
-        "image": "https://www.rosario3.com/__export/1796824532868/sites/rosario3/img/2025/06/21/sarampion.jpg_928314580.jpg",
-        "summary": "El Ministerio de Salud santafesino vigila a dos residentes del departamento Rosario y uno de Villa Constitución que compartieron viaje con un pasajero proveniente de Cancún con diagnóstico positivo confirmado. Detallaron los protocolos de seguimiento y remarcaron la importancia…",
         "pubDate": "2026-12-09T11:57:00+00:00",
         "approxTime": true
       },
@@ -141,8 +141,71 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Pami: cuáles son las credenciales vigentes hasta que termine el año",
+        "link": "https://www.lacapital.com.ar/informacion-general/pami-cuales-son-las-credenciales-vigentes-que-termine-el-ano-n10296555",
+        "image": "https://media.lacapital.com.ar/p/7825bb9ad419a9c13fc288a1141f92c4/adjuntos/203/imagenes/025/730/0025730995/1200x675/smart/2019-05-03-lc-credencial-pamijpg.jpg",
+        "summary": "Distintas credenciales de Pami mantienen su validez durante 2026. Cuáles son y para qué funcionan",
+        "pubDate": "2026-12-09T16:53:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Duki habló con Mario Pergolini sobre su lucha contra las drogas: \"No era yo\"",
+        "link": "https://www.lacapital.com.ar/zoom/duki-hablo-mario-pergolini-su-lucha-contra-las-drogas-no-era-yo-n10296598",
+        "image": "https://media.lacapital.com.ar/p/808b29e4198ac978c91bc5f9189da1db/adjuntos/203/imagenes/103/581/0103581940/1200x675/smart/image-2026-12-09t124419861.png",
+        "summary": "En el programa \"Otro día perdido\", el cantante habló sobre el consumo problemático y el proceso de recuperación que atravesó",
+        "pubDate": "2026-12-09T16:51:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Lali Espósito habló sobre la posibilidad de tener un hijo con Pedro Rosemblat",
+        "link": "https://www.lacapital.com.ar/zoom/lali-esposito-hablo-la-posibilidad-tener-un-hijo-pedro-rosemblat-n10296609",
+        "image": "https://media.lacapital.com.ar/p/522f3dcfb0fe4f8e4f6b8f5d08bb2094/adjuntos/203/imagenes/103/582/0103582106/1200x675/smart/image-2026-12-09t133955402.png",
+        "summary": "La cantante fue interceptada por un móvil de LAM, hizo un balance de su año y habló sobre sus planes a futuro",
+        "pubDate": "2026-12-09T16:49:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cada vez más mágico: Messi protagoniza el anuncio de la serie de \"Harry Potter\"",
+        "link": "https://www.lacapital.com.ar/zoom/cada-vez-mas-magico-messi-protagoniza-el-anuncio-la-serie-harry-potter-n10296592",
+        "image": "https://media.lacapital.com.ar/p/c34630a33f3e98d7d7f8091996284754/adjuntos/203/imagenes/103/581/0103581793/1200x675/smart/image-2026-12-09t125029210.jpg",
+        "summary": "El futbolista sorprendió al estar presente el spot que anticipa el inminente estreno de la nueva ficción original de HBO",
+        "pubDate": "2026-12-09T16:41:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Policía encontró un auto volcado en Circunvalación pero sin conductor: ¿qué pasó?",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-policia-encontro-un-auto-volcado-circunvalacion-pero-conductor-que-paso-n10296606",
+        "image": "https://media.lacapital.com.ar/p/2f732b03f2f62b50e41b1f7c86986a4d/adjuntos/203/imagenes/103/581/0103581969/1200x675/smart/auto-volcado-circunvalacion-912-1.jpg",
+        "summary": "El vehículo despistó. La Policía llegó al lugar tras una alerta de la nueva concesionaria de la traza nacional",
+        "pubDate": "2026-12-09T16:40:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Pullaro recibió a la nueva Corte Suprema: lo que pasó y lo que viene",
+        "link": "https://www.lacapital.com.ar/pullaro-recibio-la-nueva-corte-suprema-lo-que-paso-y-lo-que-viene-n10296552",
+        "image": "https://media.lacapital.com.ar/p/bb7e69da35a7e0fa940b1c5622d05b49/adjuntos/203/imagenes/103/581/0103581826/1200x675/smart/corte-pullaro.jpeg",
+        "summary": "Después de una fuerte renovación de la cúpula de la Justicia, el gobernador tuvo un encuentro con el máximo tribunal. Reunión cordial, hoja de ruta y pedidos",
+        "pubDate": "2026-12-09T16:32:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Soja: un biofertilizante con dos bacterias mejoró hasta 611 kilos el rendimiento en ensayos",
+        "link": "https://www.lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611",
+        "image": "https://media.lacapital.com.ar/p/1cbacab0ef2d4d656157196280508335/adjuntos/203/imagenes/103/582/0103582084/1200x675/smart/soja-cultivo.jpg",
+        "summary": "Un tratamiento de semillas con dos bacterias sumó hasta 611 kg/ha en ensayos del Crea Mar y Sierras, lo que llevó a su fabricante, Novonesis, a cuadruplicar su producción en su planta de Pilar.",
+        "pubDate": "2026-12-09T16:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Cierre anual a pura música en Venado: la Escuela Municipal \"Cayetano Alberto Silva\" tuvo su muestra",
-        "link": "https://www.lacapital.com.ar/la-region/cierre-anual-pura-musica-venado-la-escuela-municipal-cayetano-alberto-silva-tuvo-su-muestra-n10296564.html",
+        "link": "https://www.lacapital.com.ar/la-region/cierre-anual-pura-musica-venado-la-escuela-municipal-cayetano-alberto-silva-tuvo-su-muestra-n10296564",
         "image": "https://media.lacapital.com.ar/p/57f34a911d85e5a47f09f2a8ef587f63/adjuntos/203/imagenes/103/581/0103581392/1200x675/smart/venadocierre-bandas.jpg",
         "summary": "Los diferentes bloques musicales permitieron visibilizar el avance técnico y expresivo de los alumnos logrado a lo largo de un nuevo año de formación gratuita",
         "pubDate": "2026-12-09T15:40:00+00:00",
@@ -151,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "¿ACV en vuelo? Un aterrizaje de emergencia en Rosario, y cómo sigue la paciente",
-        "link": "https://www.lacapital.com.ar/la-ciudad/acv-vuelo-un-aterrizaje-emergencia-rosario-y-como-sigue-la-paciente-n10296520.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/acv-vuelo-un-aterrizaje-emergencia-rosario-y-como-sigue-la-paciente-n10296520",
         "image": "https://media.lacapital.com.ar/p/0fc876c4a90875fbf4bd5efd0c0fecfa/adjuntos/203/imagenes/103/580/0103580886/1200x675/smart/aterrizaje-aerolineas.jpg",
         "summary": "Durante el feriado se activó el protocolo por una mujer con síntomas de un ataque cerebral. El avión había salido de Buenos Aires y su destino final era San Juan. Qué le pasó",
         "pubDate": "2026-12-09T15:01:00+00:00",
@@ -160,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Quién era el empresario argentino que murió durante el feroz temporal en Paraguay",
-        "link": "https://www.lacapital.com.ar/informacion-general/quien-era-el-empresario-argentino-que-murio-el-feroz-temporal-paraguay-n10296580.html",
+        "link": "https://www.lacapital.com.ar/informacion-general/quien-era-el-empresario-argentino-que-murio-el-feroz-temporal-paraguay-n10296580",
         "image": "https://media.lacapital.com.ar/p/d059da0bddd9963bbcc8bbda402a240f/adjuntos/203/imagenes/103/581/0103581445/1200x675/smart/empresario-constantino-tudera.jpeg",
         "summary": "Raúl Tutera presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios. Murió en Asunción cuando una placa de vidrio se desprendió de un edificio y lo golpeó",
         "pubDate": "2026-12-09T15:00:00+00:00",
@@ -169,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Farolitos celebra 25 años de rock con un recital en el barrio donde nació",
-        "link": "https://www.lacapital.com.ar/zoom/farolitos-celebra-25-anos-rock-un-recital-el-barrio-donde-nacio-n10296590.html",
+        "link": "https://www.lacapital.com.ar/zoom/farolitos-celebra-25-anos-rock-un-recital-el-barrio-donde-nacio-n10296590",
         "image": "https://media.lacapital.com.ar/p/3649bc20ee49e4b9d6fce4e78d1fd9a9/adjuntos/203/imagenes/006/777/0006777216/1200x675/smart/farolitos-sale-la-cancha-el-grupo-presenta-su-disco-y-lo-mejor-sus-14-anos-carrera-el-gabino-sosa.jpg",
         "summary": "La banda rosarina festejará su trayectoria en la plaza Estación Rosario Oeste, con entrada a la gorra y aporte libre",
         "pubDate": "2026-12-09T14:58:00+00:00",
@@ -178,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "El alerta por tormentas en Rosario se elevó a nivel naranja para este miércoles",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-alerta-tormentas-rosario-se-elevo-nivel-naranja-este-miercoles-n10296568.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-alerta-tormentas-rosario-se-elevo-nivel-naranja-este-miercoles-n10296568",
         "image": "https://media.lacapital.com.ar/p/2e2351a3d039a6a121cd1554a8b9aa11/adjuntos/203/imagenes/103/581/0103581423/lluvia01.jpg",
         "summary": "El Servicio Meteorológico Nacional actualizó el aviso especial sobre lluvias abundantes, ráfagas de viento y caída de granizo, entre otros fenómenos",
         "pubDate": "2026-12-09T14:33:00+00:00",
@@ -187,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Un ránking ubicó a Rosario entre las tres grandes ciudades con mejor calidad de vida de Argentina",
-        "link": "https://www.lacapital.com.ar/la-ciudad/un-ranking-ubico-rosario-las-tres-grandes-ciudades-mejor-calidad-vida-argentina-n10296579.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/un-ranking-ubico-rosario-las-tres-grandes-ciudades-mejor-calidad-vida-argentina-n10296579",
         "image": "https://media.lacapital.com.ar/p/d39356bd5d67ea2971e29569d8353460/adjuntos/203/imagenes/103/581/0103581550/1200x675/smart/rosario-turismo.png",
         "summary": "La consultora Enclave ubicó a Rosario en el podio de las grandes urbes argentinas, reconociendo sus avances en desarrollo económico",
         "pubDate": "2026-12-09T14:28:00+00:00",
@@ -196,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Quién: el discurso viral de Anne Carson, la escritora ganadora del Nobel",
-        "link": "https://www.lacapital.com.ar/zoom/quien-el-discurso-viral-anne-carson-la-escritora-ganadora-del-nobel-n10296566.html",
+        "link": "https://www.lacapital.com.ar/zoom/quien-el-discurso-viral-anne-carson-la-escritora-ganadora-del-nobel-n10296566",
         "image": "https://media.lacapital.com.ar/p/fdcae52133ffddbbfa3c9f44d1226919/adjuntos/203/imagenes/103/581/0103581446/1200x675/smart/image-2026-12-09t120142936.jpg",
         "summary": "La escritora estadounidense dio una clase magistral en Estocolmo, en la previa a recibir el prestigioso galardón por su obra literaria",
         "pubDate": "2026-12-09T14:21:00+00:00",
@@ -205,73 +268,10 @@
       {
         "source": "La Capital",
         "title": "Estación transformadora de la EPE: lo que se viene en la esquina de San Martín y Catamarca",
-        "link": "https://www.lacapital.com.ar/estacion-transformadora-la-epe-lo-que-se-viene-la-esquina-san-martin-y-catamarca-n10296549.html",
+        "link": "https://www.lacapital.com.ar/estacion-transformadora/estacion-transformadora-la-epe-lo-que-se-viene-la-esquina-san-martin-y-catamarca-n10296549",
         "image": "https://media.lacapital.com.ar/p/ef93d19d2bf71936a6d5d3cb85df917f/adjuntos/203/imagenes/103/581/0103581318/1200x675/smart/estacion-trasnformadora-epe.png",
         "summary": "\"La ciudad tenía pendiente desarrollar esta zona\", dijo el intendente Javkin, quien dio conferencia junto a los ministros Puccini y Estévez",
         "pubDate": "2026-12-09T14:12:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Libertad Avanza repudió el ataque incendiario a la sede del PJ en Rosario",
-        "link": "https://www.lacapital.com.ar/politica/la-libertad-avanza-repudio-el-ataque-incendiario-la-sede-del-pj-rosario-n10296538.html",
-        "image": "https://media.lacapital.com.ar/p/bccd2d5c2edfb91bd70a59548e9fba21/adjuntos/203/imagenes/103/578/0103578994/incendio-pj-sarmiento-1700-3.jpeg",
-        "summary": "El apoderado del partido en Santa Fe, Marcos Peyrano, dijo que \"la intolerancia y la violencia jamás pueden reemplazar al debate de ideas\"",
-        "pubDate": "2026-12-09T14:08:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Roldán encendió la magia de la Navidad",
-        "link": "https://www.lacapital.com.ar/la-region/roldan-encendio-la-magia-la-navidad-n10296553.html",
-        "image": "https://media.lacapital.com.ar/p/1ebc41ecea70e7f5922473fb2b9d5897/adjuntos/203/imagenes/103/581/0103581249/1200x675/smart/roldan-navidad-3.jpeg",
-        "summary": "Con decoración navideña sobre Bulevar San Martín y el Paseo de la Estación, la ciudad dio inicio a las fiestas con música, duendes y feria de artesanos y emprendedores",
-        "pubDate": "2026-12-09T13:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Alerta sarampión: tres santafesinos en vigilancia por un caso en Neuquén",
-        "link": "https://www.lacapital.com.ar/la-ciudad/alerta-sarampion-tres-santafesinos-vigilancia-un-caso-neuquen-n10296529.html",
-        "image": "https://media.lacapital.com.ar/p/59c129933ad40eb14dc86b6c46a67f92/adjuntos/203/imagenes/103/580/0103580913/1200x675/smart/sarampion-santa-fe.jpg",
-        "summary": "Cómo fue el recorrido del paciente que obligó a tomar medidas en Rosario y zona. Los riesgos de una enfermedad que resurge por la falta de vacunación",
-        "pubDate": "2026-12-09T13:11:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Lagos bajo la Luna: una noche de magia, talento local, encuentro y espíritu navideño",
-        "link": "https://www.lacapital.com.ar/la-region/lagos-la-luna-una-noche-magia-talento-local-encuentro-y-espiritu-navideno-n10296545.html",
-        "image": "https://media.lacapital.com.ar/p/63a2f4b6cce5c57b80ccd1661d1b8f82/adjuntos/203/imagenes/103/581/0103581222/1200x675/smart/gral-lagos-navidad-2.jpeg",
-        "summary": "La propuesta convocó a familias y vecinos que disfrutaron de una noche especial, con feria de emprendedores, buffet, la visita de Papá Noel y una gran ambientación navideña",
-        "pubDate": "2026-12-09T13:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Insólito: Real Madrid lanzó un comunicado con la lesión del presidente como si fuera un jugador",
-        "link": "https://www.lacapital.com.ar/ovacion/insolito-real-madrid-lanzo-un-comunicado-la-lesion-del-presidente-como-si-fuera-un-jugador-n10296517.html",
-        "image": "https://media.lacapital.com.ar/p/debd1200a4ea6f536b7e2e11c81d0f2e/adjuntos/203/imagenes/103/580/0103580874/1200x675/smart/image-4.jpg",
-        "summary": "El mandamás de Real Madrid, Florentino Pérez, fue operado tras sufrir la rotura del tendón de Aquiles de la pierna derecha. La noticia difundida por la red social del club generó comentarios de todo tipo",
-        "pubDate": "2026-12-09T13:04:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Dejó a su perro en el auto durante tres horas y lo arrestaron cuando volvió",
-        "link": "https://www.lacapital.com.ar/la-ciudad/dejo-su-perro-el-auto-tres-horas-y-lo-arrestaron-cuando-volvio-n10296516.html",
-        "image": "https://media.lacapital.com.ar/p/9e1cd8d680dfdf1d53d23340903b61e3/adjuntos/203/imagenes/103/580/0103580782/detenido-san-lorenzo-1100-2.jpg",
-        "summary": "La policía rosarina demoró a un hombre de 58 años porque su mascota había quedado sola adentro de un vehículo estacionado en el microcentro",
-        "pubDate": "2026-12-09T12:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "San Cristóbal sale a jugar fuerte en el mercado de los seguros Todo Riesgo",
-        "link": "https://www.lacapital.com.ar/negocios/san-cristobal-sale-jugar-fuerte-el-mercado-los-seguros-todo-riesgo-n10296277.html",
-        "image": "https://media.lacapital.com.ar/p/1659895b59e7eb38a44b6835171aa03d/adjuntos/203/imagenes/103/577/0103577633/ariel-levi.jpeg",
-        "summary": "La compañía empezó a ofrecer seguros Todo Riesgo al precio de Terceros Completo para acercar clientes a una cobertura más amplia. Qué cubre cada póliza y cómo funcionan las franquicias",
-        "pubDate": "2026-12-09T12:46:06+00:00",
         "approxTime": false
       }
     ]
