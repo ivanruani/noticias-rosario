@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:30:56.997429+00:00",
+  "generatedAt": "2026-12-09T19:01:08.757145+00:00",
   "sites": {
     "rosario3": [
       {
@@ -40,10 +40,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Comenzó la transformación del Bajo Catamarca: estación eléctrica, patrimonio y un polo ambiental junto al río",
-        "link": "https://www.rosario3.com/informaciongeneral/comenzo-la-transformacion-del-bajo-catamarca-estacion-electrica-patrimonio-y-un-polo-ambiental-junto-al-rio-20261209-0024.html",
-        "image": "https://www.rosario3.com/__export/1796828383565/sites/rosario3/img/2026/12/09/bajo_catamarca_1.jpg_49278217.jpg",
-        "summary": "El proyecto en San Martín y Catamarca, que también contempla un espacio gastronómico y un sector para viviendas en el viejo edificio del siglo XIX, demandará unos tres años de obra y 25 millones de dólares de inversión pública. La nueva estación transformadora de 80 megavatios…",
+        "title": "De amarillo a naranja: se incrementó el nivel de alerta por tormentas en Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-alerta-amarilla-por-tormentas-en-la-ciudad-y-la-region-20261209-0001.html",
+        "image": "https://www.rosario3.com/__export/1796068870432/sites/rosario3/img/2026/09/30/lluvia.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico actualizó la advertencia para el sur de la provincia. Para los próximas días no se esperan lluvias, pero sí calor en aumento",
         "pubDate": "2026-12-09T11:56:00+00:00",
         "approxTime": true
       },
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Lionel Messi develó el misterio y llegó a Hogwarts: su participación en el video de la nueva serie de Harry Potter",
-        "link": "https://www.rosario3.com/informaciongeneral/lionel-messi-develo-el-misterio-y-llego-a-hogwarts-su-participacion-en-el-video-de-la-nueva-serie-de-harry-potter-20261209-0028.html",
-        "image": "https://www.rosario3.com/__export/1796830941599/sites/rosario3/img/2026/12/09/messi-hp.jpg_928314580.jpg",
-        "summary": "El excapitán de la selección argentina compartió en sus redes sociales un clip en el Mundo Mágico para anticipar el estreno de la producción basada en la obra de J. K Rowling, previsto para el próximo 25 de diciembre",
+        "title": "Comenzó la transformación del Bajo Catamarca: estación eléctrica, patrimonio y un polo ambiental junto al río",
+        "link": "https://www.rosario3.com/informaciongeneral/comenzo-la-transformacion-del-bajo-catamarca-estacion-electrica-patrimonio-y-un-polo-ambiental-junto-al-rio-20261209-0024.html",
+        "image": "https://www.rosario3.com/__export/1796828383565/sites/rosario3/img/2026/12/09/bajo_catamarca_1.jpg_49278217.jpg",
+        "summary": "El proyecto en San Martín y Catamarca, que también contempla un espacio gastronómico y un sector para viviendas en el viejo edificio del siglo XIX, demandará unos tres años de obra y 25 millones de dólares de inversión pública. La nueva estación transformadora de 80 megavatios…",
         "pubDate": "2026-12-09T11:51:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Atención hinchas de Central: confirmaron el operativo policial para la final ante River",
+        "link": "https://www.lacapital.com.ar/ovacion/atencion-hinchas-central-confirmaron-el-operativo-policial-la-final-river-n10296629.html",
+        "image": "https://media.lacapital.com.ar/p/c34716a43268edb8c2eb89217303b3bb/adjuntos/203/imagenes/103/313/0103313232/estadio_unico_de_la_plata.jpg",
+        "summary": "Los canallas que viajarán a La Plata para la definición del torneo Clausura deberán seguir las indicaciones de las autoridades de seguridad de Buenos Aires",
+        "pubDate": "2026-12-09T18:56:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cuatro argentinos murieron en Chile en un accidente entre un camión y una camioneta",
+        "link": "https://www.lacapital.com.ar/informacion-general/cuatro-argentinos-murieron-chile-un-accidente-un-camion-y-una-camioneta-n10296644.html",
+        "image": "https://media.lacapital.com.ar/p/e7f9bf8c91362a91d6a448e56fc75d1d/adjuntos/203/imagenes/103/582/0103582379/1200x675/smart/imagechile.jpg",
+        "summary": "Un trágico choque frontal en la Ruta 60 en Chile, a la altura de Los Andes, dejó cuatro argentinos muertos y un herido grave.",
+        "pubDate": "2026-12-09T18:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Presupuesto universitario: el gobierno realizó una nueva oferta y los rectores analizan la propuesta",
         "link": "https://www.lacapital.com.ar/politica/presupuesto-universitario-el-gobierno-realizo-una-nueva-oferta-y-los-rectores-analizan-la-propuesta-n10296620.html",
         "image": "https://media.lacapital.com.ar/p/88df2009df12c5ad4d4e964cdab405db/adjuntos/203/imagenes/101/935/0101935317/2024-10-07-marcha-universitaria-by_lvincenti-80568459jpg.jpg",
@@ -152,7 +170,7 @@
         "source": "La Capital",
         "title": "Superliga de básquet: Temperley tiene a su generación dorada, es bicampeón y domina el básquet rosarino",
         "link": "https://www.lacapital.com.ar/ovacion/superliga-basquet-temperley-tiene-su-generacion-dorada-es-bicampeon-y-domina-el-basquet-rosarino-n10296640.html",
-        "image": "https://media.lacapital.com.ar/p/a369c3ceb097ec9e50f52ed6c4267735/adjuntos/203/imagenes/103/582/0103582345/1200x675/smart/image-7.jpg",
+        "image": "https://media.lacapital.com.ar/p/b039ad7edf4131cb4974fdc200999475/adjuntos/203/imagenes/103/582/0103582428/1200x675/smart/image-8.jpg",
         "summary": "Con una autoestima brutal, sentido de pertenencia y muchos argumentos basquetbolísticos, el Negro de la calle Ayacucho fue el mejor equipo de la temporada",
         "pubDate": "2026-12-09T18:13:00+00:00",
         "approxTime": false
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/7825bb9ad419a9c13fc288a1141f92c4/adjuntos/203/imagenes/025/730/0025730995/1200x675/smart/2019-05-03-lc-credencial-pamijpg.jpg",
         "summary": "Distintas credenciales de Pami mantienen su validez durante 2026. Cuáles son y para qué funcionan",
         "pubDate": "2026-12-09T16:53:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Duki habló con Mario Pergolini sobre su lucha contra las drogas: \"No era yo\"",
-        "link": "https://www.lacapital.com.ar/zoom/duki-hablo-mario-pergolini-su-lucha-contra-las-drogas-no-era-yo-n10296598.html",
-        "image": "https://media.lacapital.com.ar/p/808b29e4198ac978c91bc5f9189da1db/adjuntos/203/imagenes/103/581/0103581940/1200x675/smart/image-2026-12-09t124419861.png",
-        "summary": "En el programa \"Otro día perdido\", el cantante habló sobre el consumo problemático y el proceso de recuperación que atravesó",
-        "pubDate": "2026-12-09T16:51:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Lali Espósito habló sobre la posibilidad de tener un hijo con Pedro Rosemblat",
-        "link": "https://www.lacapital.com.ar/zoom/lali-esposito-hablo-la-posibilidad-tener-un-hijo-pedro-rosemblat-n10296609.html",
-        "image": "https://media.lacapital.com.ar/p/522f3dcfb0fe4f8e4f6b8f5d08bb2094/adjuntos/203/imagenes/103/582/0103582106/1200x675/smart/image-2026-12-09t133955402.png",
-        "summary": "La cantante fue interceptada por un móvil de LAM, hizo un balance de su año y habló sobre sus planes a futuro",
-        "pubDate": "2026-12-09T16:49:00+00:00",
         "approxTime": false
       }
     ]
