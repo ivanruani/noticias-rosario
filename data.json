@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:30:59.751544+00:00",
+  "generatedAt": "2026-12-09T04:01:18.375319+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Temperley barrió a Gimnasia en la final y es el bicampeón de la Superliga de básquet rosarina",
+        "link": "https://www.lacapital.com.ar/ovacion/temperley-barrio-gimnasia-la-final-y-es-el-bicampeon-la-superliga-basquet-rosarina-n10296506.html",
+        "image": "https://media.lacapital.com.ar/p/19e619b23091bee10bd37b01c0cf5029/adjuntos/203/imagenes/103/580/0103580700/1200x675/smart/13affbb5-336a-4607-80f7-32e34f41d6f0.jpg",
+        "summary": "El Negro de la calle Ayacucho se impuso 70-62, quedó 2-0 arriba y dio la vuelta Olímpica en el miniestadio Invencible",
+        "pubDate": "2026-12-09T03:54:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: miércoles con tormentas fuertes y alerta amarillo",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-tormentas-fuertes-y-alerta-amarillo-n10296505.html",
         "image": "https://media.lacapital.com.ar/p/ddfc57d871572e88cdbbd3adc1ccf637/adjuntos/203/imagenes/103/580/0103580683/2026-12-08-clima-lvincenti-79701622.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/240c66dcd6697d7cc1a17e29bb8ac9a7/adjuntos/203/imagenes/103/580/0103580616/colaapa.jpg",
         "summary": "El piloto argentino Franco Colapinto finalizó en la 10ª posición las pruebas de postemporada en el circuito de Abu Dhabi",
         "pubDate": "2026-12-08T20:58:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El plan de Newell's: las estrategias para tratar de retener a Walter Mazzantti",
-        "link": "https://www.lacapital.com.ar/ovacion/el-plan-newells-las-estrategias-tratar-retener-walter-mazzantti-n10296454.html",
-        "image": "https://media.lacapital.com.ar/p/4b04d65989c597052ef7adbca9e65d2b/adjuntos/203/imagenes/103/579/0103579945/nob-mazzantti-0149.jpg",
-        "summary": "Como la opción de compra es muy alta, en Newell's piensan en varias opciones para que pueda seguir en el Parque. Saben que no es sencillo, pero lo intentarán",
-        "pubDate": "2026-12-08T20:56:00+00:00",
         "approxTime": false
       }
     ]
