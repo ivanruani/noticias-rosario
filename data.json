@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-09T14:01:14.646404+00:00",
+  "generatedAt": "2026-12-09T14:31:05.746472+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Monitorean a tres personas de Rosario y la región por contacto con un caso de sarampión: \"La vacuna reduce muchísimo el riesgo\"",
+        "link": "https://www.rosario3.com/informaciongeneral/monitorean-a-tres-personas-de-rosario-y-la-region-por-contacto-con-un-caso-de-sarampion-la-vacuna-reduce-muchisimo-el-riesgo-20261209-0016.html",
+        "image": "https://www.rosario3.com/__export/1796824532868/sites/rosario3/img/2025/06/21/sarampion.jpg_928314580.jpg",
+        "summary": "El Ministerio de Salud santafesino vigila a dos residentes del departamento Rosario y uno de Villa Constitución que compartieron viaje con un pasajero proveniente de Cancún con diagnóstico positivo confirmado. Detallaron los protocolos de seguimiento y remarcaron la importancia…",
+        "pubDate": "2026-12-09T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Alerta por estafas en alquileres de verano: recomendaciones para evitar fraudes",
         "link": "https://www.rosario3.com/informaciongeneral/alerta-por-estafas-en-alquileres-de-verano-recomendaciones-para-evitar-fraudes-20261209-0011.html",
         "image": "https://www.rosario3.com/__export/1796072131527/sites/rosario3/img/2026/11/30/funes.jpg_1825222445.jpg",
         "summary": "La Defensoría del Pueblo advirtió por maniobras “cada vez más sofisticadas” y dio una serie de consejos para no caer en la trampa",
-        "pubDate": "2026-12-09T12:00:00+00:00",
+        "pubDate": "2026-12-09T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/politica/el-gobierno-evalua-llevar-a-93-billones-el-presupuesto-universitario-pero-los-rectores-creen-que-no-alcanza-y-se-aferran-a-la-ley-de-financiamiento-20261209-0002.html",
         "image": "https://www.rosario3.com/__export/1796814163084/sites/rosario3/img/2026/05/12/marcha4.jpg_982625323.jpg",
         "summary": "El Consejo Interuniversitario Nacional se reúne este miércoles sin haber recibido aún ninguna propuesta concreta del oficialismo, a pesar de los trascendidos. La posibilidad de un acuerdo aún parece compleja, a pesar de que Economía hace trascender una postura más flexible",
-        "pubDate": "2026-12-09T11:59:00+00:00",
+        "pubDate": "2026-12-09T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/pullaro-recibe-en-casa-de-gobierno-a-la-nueva-corte-suprema-de-santa-fe-20261209-0003.html",
         "image": "https://www.rosario3.com/__export/1796813706972/sites/rosario3/img/2026/12/09/cs.jpg_928314581.jpg",
         "summary": "Los flamantes ministros del máximo tribunal provincial mantendrán este miércoles a las 10 un encuentro con el gobernador en la sede del Ejecutivo, previo al habitual cónclave semanal de los magistrados. La audiencia fue solicitada por la presidencia del cuerpo judicial a modo de…",
-        "pubDate": "2026-12-09T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Claves del día: Funes pelea por las tasas, Paladini se expande y Rosario prepara una obra de US$25 millones | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-funes-pelea-por-las-tasas-paladini-se-expande-y-rosario-prepara-una-obra-de-us25-millones-20261209-0002.html",
-        "image": "https://www.rosario3.com/__export/1782934737307/sites/rosario3/img/2026/07/01/carga_tributaria.jpg_1697240521.jpg",
-        "summary": "La pelea tributaria sacude Funes mientras Paladini ensaya otro negocio y Rosario proyecta transformar una esquina estratégica. Tapebicuá busca inversores, las empresas estatales salen de gira. Los bonos recuperan terreno",
         "pubDate": "2026-12-09T11:57:00+00:00",
         "approxTime": true
       },
@@ -103,20 +103,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Volcó en Circunvalación y quedó sobre el cantero central",
-        "link": "https://www.rosario3.com/informaciongeneral/volco-en-circunvalacion-y-quedo-sobre-el-cantero-central-20261209-0004.html",
-        "image": "https://www.rosario3.com/__export/1796813482650/sites/rosario3/img/2026/12/09/auto_volcado.jpg_928314554.jpg",
-        "summary": "Un persona que manejaba un Peugeot 207 se accidentó este miércoles por la madrugada. El coche quedo dañado en el cantero central, sin rastros de su conductos o conductora y sin obstaculizar el tránsito. Se desconocen las causas del siniestro",
-        "pubDate": "2026-12-09T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Papá Noel llegó a El Tres: Antes de Salir recibió cartas y deseos navideños en el Museo Castagnino",
         "link": "https://www.rosario3.com/informaciongeneral/papa-noel-llega-a-el-tres-antes-de-salir-recibira-cartas-y-deseos-navidenos-en-el-museo-castagnino-20261207-0033.html",
         "image": "https://www.rosario3.com/__export/1796658047803/sites/rosario3/img/2026/12/07/20241223-_dsc9794_version1796658047163.jpg_1087259741.jpg",
         "summary": "La actividad fue este miércoles en las escalinatas del museo, en Pellegrini y Oroño. Los chicos de entre 3 y 12 años se acercaron con sus cartas y encontrarse con Santa Claus, Mamá Noel y sus duendes",
-        "pubDate": "2026-12-07T11:48:00+00:00",
+        "pubDate": "2026-12-07T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Claves del día: Funes pelea por las tasas, Paladini se expande y Rosario prepara una obra de US$25 millones | Ecos365",
+        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-funes-pelea-por-las-tasas-paladini-se-expande-y-rosario-prepara-una-obra-de-us25-millones-20261209-0002.html",
+        "image": "https://www.rosario3.com/__export/1782934737307/sites/rosario3/img/2026/07/01/carga_tributaria.jpg_1697240521.jpg",
+        "summary": "La pelea tributaria sacude Funes mientras Paladini ensaya otro negocio y Rosario proyecta transformar una esquina estratégica. Tapebicuá busca inversores, las empresas estatales salen de gira. Los bonos recuperan terreno",
+        "pubDate": "2026-12-09T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -141,8 +141,35 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Quién: el discurso viral de Anne Carson, la escritora ganadora del Nobel",
+        "link": "https://www.lacapital.com.ar/zoom/quien-el-discurso-viral-anne-carson-la-escritora-ganadora-del-nobel-n10296566",
+        "image": "https://media.lacapital.com.ar/p/fdcae52133ffddbbfa3c9f44d1226919/adjuntos/203/imagenes/103/581/0103581446/1200x675/smart/image-2026-12-09t120142936.jpg",
+        "summary": "La escritora estadounidense dio una clase magistral en Estocolmo, en la previa a recibir el prestigioso galardón por su obra literaria",
+        "pubDate": "2026-12-09T14:21:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Estación transformadora de la EPE: lo que se viene en la esquina de San Martín y Catamarca",
+        "link": "https://www.lacapital.com.ar/estacion-transformadora/estacion-transformadora-la-epe-lo-que-se-viene-la-esquina-san-martin-y-catamarca-n10296549",
+        "image": "https://media.lacapital.com.ar/p/ef93d19d2bf71936a6d5d3cb85df917f/adjuntos/203/imagenes/103/581/0103581318/1200x675/smart/estacion-trasnformadora-epe.png",
+        "summary": "\"La ciudad tenía pendiente desarrollar esta zona\", dijo el intendente Javkin, quien dio conferencia junto a los ministros Puccini y Estévez",
+        "pubDate": "2026-12-09T14:12:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Libertad Avanza repudió el ataque incendiario a la sede del PJ en Rosario",
+        "link": "https://www.lacapital.com.ar/politica/la-libertad-avanza-repudio-el-ataque-incendiario-la-sede-del-pj-rosario-n10296538",
+        "image": "https://media.lacapital.com.ar/p/bccd2d5c2edfb91bd70a59548e9fba21/adjuntos/203/imagenes/103/578/0103578994/incendio-pj-sarmiento-1700-3.jpeg",
+        "summary": "El apoderado del partido en Santa Fe, Marcos Peyrano, dijo que \"la intolerancia y la violencia jamás pueden reemplazar al debate de ideas\"",
+        "pubDate": "2026-12-09T14:08:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Roldán encendió la magia de la Navidad",
-        "link": "https://www.lacapital.com.ar/la-region/roldan-encendio-la-magia-la-navidad-n10296553.html",
+        "link": "https://www.lacapital.com.ar/la-region/roldan-encendio-la-magia-la-navidad-n10296553",
         "image": "https://media.lacapital.com.ar/p/1ebc41ecea70e7f5922473fb2b9d5897/adjuntos/203/imagenes/103/581/0103581249/1200x675/smart/roldan-navidad-3.jpeg",
         "summary": "Con decoración navideña sobre Bulevar San Martín y el Paseo de la Estación, la ciudad dio inicio a las fiestas con música, duendes y feria de artesanos y emprendedores",
         "pubDate": "2026-12-09T13:33:00+00:00",
@@ -151,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "Alerta sarampión: tres santafesinos en vigilancia por un caso en Neuquén",
-        "link": "https://www.lacapital.com.ar/la-ciudad/alerta-sarampion-tres-santafesinos-vigilancia-un-caso-neuquen-n10296529.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/alerta-sarampion-tres-santafesinos-vigilancia-un-caso-neuquen-n10296529",
         "image": "https://media.lacapital.com.ar/p/59c129933ad40eb14dc86b6c46a67f92/adjuntos/203/imagenes/103/580/0103580913/1200x675/smart/sarampion-santa-fe.jpg",
         "summary": "Cómo fue el recorrido del paciente que obligó a tomar medidas en Rosario y zona. Los riesgos de una enfermedad que resurge por la falta de vacunación",
         "pubDate": "2026-12-09T13:11:00+00:00",
@@ -160,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "Lagos bajo la Luna: una noche de magia, talento local, encuentro y espíritu navideño",
-        "link": "https://www.lacapital.com.ar/la-region/lagos-la-luna-una-noche-magia-talento-local-encuentro-y-espiritu-navideno-n10296545.html",
+        "link": "https://www.lacapital.com.ar/la-region/lagos-la-luna-una-noche-magia-talento-local-encuentro-y-espiritu-navideno-n10296545",
         "image": "https://media.lacapital.com.ar/p/63a2f4b6cce5c57b80ccd1661d1b8f82/adjuntos/203/imagenes/103/581/0103581222/1200x675/smart/gral-lagos-navidad-2.jpeg",
         "summary": "La propuesta convocó a familias y vecinos que disfrutaron de una noche especial, con feria de emprendedores, buffet, la visita de Papá Noel y una gran ambientación navideña",
         "pubDate": "2026-12-09T13:07:00+00:00",
@@ -169,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Insólito: Real Madrid lanzó un comunicado con la lesión del presidente como si fuera un jugador",
-        "link": "https://www.lacapital.com.ar/ovacion/insolito-real-madrid-lanzo-un-comunicado-la-lesion-del-presidente-como-si-fuera-un-jugador-n10296517.html",
+        "link": "https://www.lacapital.com.ar/ovacion/insolito-real-madrid-lanzo-un-comunicado-la-lesion-del-presidente-como-si-fuera-un-jugador-n10296517",
         "image": "https://media.lacapital.com.ar/p/debd1200a4ea6f536b7e2e11c81d0f2e/adjuntos/203/imagenes/103/580/0103580874/1200x675/smart/image-4.jpg",
         "summary": "El mandamás de Real Madrid, Florentino Pérez, fue operado tras sufrir la rotura del tendón de Aquiles de la pierna derecha. La noticia difundida por la red social del club generó comentarios de todo tipo",
         "pubDate": "2026-12-09T13:04:00+00:00",
@@ -178,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Dejó a su perro en el auto durante tres horas y lo arrestaron cuando volvió",
-        "link": "https://www.lacapital.com.ar/la-ciudad/dejo-su-perro-el-auto-tres-horas-y-lo-arrestaron-cuando-volvio-n10296516.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/dejo-su-perro-el-auto-tres-horas-y-lo-arrestaron-cuando-volvio-n10296516",
         "image": "https://media.lacapital.com.ar/p/9e1cd8d680dfdf1d53d23340903b61e3/adjuntos/203/imagenes/103/580/0103580782/detenido-san-lorenzo-1100-2.jpg",
         "summary": "La policía rosarina demoró a un hombre de 58 años porque su mascota había quedado sola adentro de un vehículo estacionado en el microcentro",
         "pubDate": "2026-12-09T12:50:00+00:00",
@@ -187,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "San Cristóbal sale a jugar fuerte en el mercado de los seguros Todo Riesgo",
-        "link": "https://www.lacapital.com.ar/negocios/san-cristobal-sale-jugar-fuerte-el-mercado-los-seguros-todo-riesgo-n10296277.html",
+        "link": "https://www.lacapital.com.ar/negocios/san-cristobal-sale-jugar-fuerte-el-mercado-los-seguros-todo-riesgo-n10296277",
         "image": "https://media.lacapital.com.ar/p/1659895b59e7eb38a44b6835171aa03d/adjuntos/203/imagenes/103/577/0103577633/ariel-levi.jpeg",
         "summary": "La compañía empezó a ofrecer seguros Todo Riesgo al precio de Terceros Completo para acercar clientes a una cobertura más amplia. Qué cubre cada póliza y cómo funcionan las franquicias",
         "pubDate": "2026-12-09T12:46:06+00:00",
@@ -196,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Anuncian un paro en los aeropuertos para Navidad y podría afectar los vuelos en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/anuncian-un-paro-los-aeropuertos-navidad-y-podria-afectar-los-vuelos-rosario-n10296525.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/anuncian-un-paro-los-aeropuertos-navidad-y-podria-afectar-los-vuelos-rosario-n10296525",
         "image": "https://media.lacapital.com.ar/p/5dd45c88559c5d8e021619a5c299fe8c/adjuntos/203/imagenes/102/970/0102970182/1200x675/smart/aeropuerto.png",
         "summary": "ATE convocó a medidas de fuerza durante quince días en 24 terminales del país. Reclaman aumentos salariales y mejoras en las condiciones de trabajo",
         "pubDate": "2026-12-09T12:13:00+00:00",
@@ -205,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Leandro Paredes quedó envuelto en una pelea en una panchería: insultos, corridas y patadas",
-        "link": "https://www.lacapital.com.ar/ovacion/leandro-paredes-quedo-envuelto-una-pelea-una-pancheria-insultos-corridas-y-patadas-n10296515.html",
+        "link": "https://www.lacapital.com.ar/ovacion/leandro-paredes-quedo-envuelto-una-pelea-una-pancheria-insultos-corridas-y-patadas-n10296515",
         "image": "https://media.lacapital.com.ar/p/5caed61882c7528d769deef37eefe9be/adjuntos/203/imagenes/103/580/0103580881/1200x675/smart/leandro-paredes.png",
         "summary": "El capitán de Boca, que había salido a comer con fammiliares y amigos, quedó en medio de un altercado. Luego, hizo un descargo y un empleado del local contó cómo terminó el episodio",
         "pubDate": "2026-12-09T12:06:00+00:00",
@@ -214,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Una miniserie colombiana de 8 capítulos enamora a los usuarios de Netflix",
-        "link": "https://www.lacapital.com.ar/zoom/una-miniserie-colombiana-8-capitulos-enamora-los-usuarios-netflix-n10296477.html",
+        "link": "https://www.lacapital.com.ar/zoom/una-miniserie-colombiana-8-capitulos-enamora-los-usuarios-netflix-n10296477",
         "image": "https://media.lacapital.com.ar/p/4f9dda85dc6fc27abc7b054108f688d6/adjuntos/203/imagenes/103/580/0103580207/1200x675/smart/image-4.png",
         "summary": "Basada en una novela, “En diciembre llegaban las brisas” sigue a cuatro amigas que crecen desafiando las reglas de la alta sociedad colombiana",
         "pubDate": "2026-12-09T11:32:00+00:00",
@@ -223,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "Interceptaron un cargamento de 225 kilos de marihuana en el peaje de General Lagos",
-        "link": "https://www.lacapital.com.ar/policiales/interceptaron-un-cargamento-225-kilos-marihuana-el-peaje-general-lagos-n10296518.html",
+        "link": "https://www.lacapital.com.ar/policiales/interceptaron-un-cargamento-225-kilos-marihuana-el-peaje-general-lagos-n10296518",
         "image": "https://media.lacapital.com.ar/p/bfd7368b4e6581eb59888b52d7b5be00/adjuntos/203/imagenes/103/580/0103580766/1200x675/smart/marihuana-general-lagos.png",
         "summary": "La droga viajaba escondida en una camioneta, cuyo conductor fue detenido y puesto a disposición de la Justicia Federal de Rosario",
         "pubDate": "2026-12-09T11:22:00+00:00",
@@ -232,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Arranca la venta de entradas para la final Central-River: cuánto salen y cómo comprar",
-        "link": "https://www.lacapital.com.ar/ovacion/arranca-la-venta-entradas-la-final-central-river-cuanto-salen-y-como-comprar-n10296511.html",
+        "link": "https://www.lacapital.com.ar/ovacion/arranca-la-venta-entradas-la-final-central-river-cuanto-salen-y-como-comprar-n10296511",
         "image": "https://media.lacapital.com.ar/p/27f6570b1af0d8e4c704c2a85a292e84/adjuntos/203/imagenes/103/580/0103580723/1200x675/smart/central-river.jpg",
         "summary": "El Canalla va por el título del torneo Clausura cuando el sábado se enfrente con el Millonario, a las 19, en el estadio Único de La Plata. Precios ydetalles del expendio de boletos",
         "pubDate": "2026-12-09T11:21:00+00:00",
@@ -241,37 +268,10 @@
       {
         "source": "La Capital",
         "title": "Cuáles son los requisitos para viajar con mascotas en colectivos de larga distancia",
-        "link": "https://www.lacapital.com.ar/informacion-general/cuales-son-los-requisitos-viajar-mascotas-colectivos-larga-distancia-n10296465.html",
+        "link": "https://www.lacapital.com.ar/informacion-general/cuales-son-los-requisitos-viajar-mascotas-colectivos-larga-distancia-n10296465",
         "image": "https://media.lacapital.com.ar/p/af51ff12265dd67082ac349b7add89a8/adjuntos/203/imagenes/103/580/0103580096/1200x675/smart/image.png",
         "summary": "Perros y gatos pueden viajar en micros de larga distancia siguiendo una serie de formalidades. Los detalles en esta nota",
         "pubDate": "2026-12-09T11:18:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Violencia familiar en la Terminal de Ómnibus: un nene lesionado y dos mujeres demoradas",
-        "link": "https://www.lacapital.com.ar/la-ciudad/violencia-familiar-la-terminal-omnibus-un-nene-lesionado-y-dos-mujeres-demoradas-n10296510.html",
-        "image": "https://media.lacapital.com.ar/p/f7bed06d4bfaaa08773b4b90b4f6b51b/adjuntos/203/imagenes/103/580/0103580711/paro-transportejpg.jpg",
-        "summary": "El chico de 12 años fue golpeado a la madrugada, durante una pelea en una de las plataformas de la estación Mariano Moreno",
-        "pubDate": "2026-12-09T11:12:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La española Eddi Circa llega a Argentina de la mano del Festival de Poesía de Rosario",
-        "link": "https://www.lacapital.com.ar/zoom/la-espanola-eddi-circa-llega-argentina-la-mano-del-festival-poesia-rosario-n10296267.html",
-        "image": "https://media.lacapital.com.ar/p/7034291626ff32e46da237040069025e/adjuntos/203/imagenes/103/577/0103577487/1200x675/smart/image-83.jpg",
-        "summary": "La artista, que viene de lanzar su segundo disco “Por los signos”, hará su primera visita al país para participar de distintas instancias del emblemático evento rosarino",
-        "pubDate": "2026-12-09T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Clima y agro: la recuperación hídrica marcará la campaña agrícola 2026/27",
-        "link": "https://www.lacapital.com.ar/agro/clima-y-agro-la-recuperacion-hidrica-marcara-la-campana-agricola-202627-n10296504.html",
-        "image": "https://media.lacapital.com.ar/p/b11b409d82ba8e6ea515cf1d135f4aa1/adjuntos/203/imagenes/103/580/0103580767/1200x675/531x430:551x450/el-mangrullo-saladillo-fotografo-emiliano-saggion-nubes-tormenta-agro.jpg",
-        "summary": "Las lluvias de esta semana mejoran la humedad superficial, pero el 90% de la región núcleo aún presenta reservas regulares o escasas",
-        "pubDate": "2026-12-09T09:15:00+00:00",
         "approxTime": false
       }
     ]
