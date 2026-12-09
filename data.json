@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:01:07.177933+00:00",
+  "generatedAt": "2026-12-09T00:31:11.165336+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El encendido del arbolito se vivió en un encuentro a pura cumbia santafesina",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-encendido-del-arbolito-se-vivio-un-encuentro-pura-cumbia-santafesina-n10296491.html",
+        "image": "https://media.lacapital.com.ar/p/68a774d31baf67f0cd18241929020c04/adjuntos/203/imagenes/103/580/0103580415/2026-12-08-arbolito1.jpg",
+        "summary": "La tradicional ceremonia se realizó en la noche de este martes en la rotonda de bulevar Oroño y avenida Pellegrini ante una multitud",
+        "pubDate": "2026-12-09T00:02:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Tenis: Sorrento Open se quedó con la Copa Vandalia",
         "link": "https://www.lacapital.com.ar/ovacion/tenis-sorrento-open-se-quedo-la-copa-vandalia-n10296479.html",
         "image": "https://media.lacapital.com.ar/p/f20453f802d966b03dd35c3aa97bae91/adjuntos/203/imagenes/103/580/0103580263/tenis-1111-916.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/a3ad83ee3980fe8c6556b6da71de8768/adjuntos/203/imagenes/103/579/0103579724/1200x675/smart/mario-roberto-santucho-web.jpg",
         "summary": "El acto será este viernes en ATE Capital, en la ciudad de Buenos Aires. \"Le pese a quien le pese\", dijeron desde el sindicato de los estatales",
         "pubDate": "2026-12-08T19:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Violenta agresión en Santo Tomé: atacaron a una joven de 20 años, pero no quiso denunciar",
-        "link": "https://www.lacapital.com.ar/policiales/violenta-agresion-santo-tome-atacaron-una-joven-20-anos-pero-no-quiso-denunciar-n10296427.html",
-        "image": "https://media.lacapital.com.ar/p/7930b8a658f5e8909df2cecd1395face/adjuntos/203/imagenes/103/579/0103579676/1200x675/smart/images-37.jpg",
-        "summary": "La víctima de 20 años no quiso instar la acción penal ni ser examinada por el médico policial",
-        "pubDate": "2026-12-08T19:15:00+00:00",
         "approxTime": false
       }
     ]
