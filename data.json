@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:01:11.689934+00:00",
+  "generatedAt": "2026-12-09T08:30:59.128873+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Vacaciones cerca de Rosario: cuánto cuesta alquilar una casa con pileta en Funes y Roldán",
+        "link": "https://www.lacapital.com.ar/la-ciudad/vacaciones-cerca-rosario-cuanto-cuesta-alquilar-una-casa-pileta-funes-y-roldan-n10296429.html",
+        "image": "https://media.lacapital.com.ar/p/c4639d579040c6e90f61704af8f1e075/adjuntos/203/imagenes/103/579/0103579749/1200x675/smart/alquiler-funes4.jpeg",
+        "summary": "Un relevamiento sobre la oferta de portales inmobiliarios muestra opciones por mes, quincena o semana y precios en dólares superiores a los del año pasado",
+        "pubDate": "2026-12-09T08:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Temperley barrió a Gimnasia en la final y es el bicampeón de la Superliga de básquet rosarina",
         "link": "https://www.lacapital.com.ar/ovacion/temperley-barrio-gimnasia-la-final-y-es-el-bicampeon-la-superliga-basquet-rosarina-n10296506.html",
         "image": "https://media.lacapital.com.ar/p/19e619b23091bee10bd37b01c0cf5029/adjuntos/203/imagenes/103/580/0103580700/1200x675/smart/13affbb5-336a-4607-80f7-32e34f41d6f0.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/23c17b67d5a094a6f915c09d88b9891f/adjuntos/203/imagenes/103/580/0103580241/nota.jpeg",
         "summary": "Cuando cayó con River en la semi del Apertura se profundizaron las críticas a Almirón y Belloso lo bancó. Ahora el Canalla va por la gran revancha",
         "pubDate": "2026-12-08T22:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Fórmula 1: Franco Colapinto empieza a preparar la temporada 2027",
-        "link": "https://www.lacapital.com.ar/ovacion/formula-1-franco-colapinto-empieza-preparar-la-temporada-2027-n10296449.html",
-        "image": "https://media.lacapital.com.ar/p/240c66dcd6697d7cc1a17e29bb8ac9a7/adjuntos/203/imagenes/103/580/0103580616/colaapa.jpg",
-        "summary": "El piloto argentino Franco Colapinto finalizó en la 10ª posición las pruebas de postemporada en el circuito de Abu Dhabi",
-        "pubDate": "2026-12-08T20:58:00+00:00",
         "approxTime": false
       }
     ]
