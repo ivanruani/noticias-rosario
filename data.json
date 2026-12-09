@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:30:58.881168+00:00",
+  "generatedAt": "2026-12-09T18:01:05.409214+00:00",
   "sites": {
     "rosario3": [
       {
@@ -7,7 +7,7 @@
         "title": "Encontraron un matrimonio sin vida en su casa de Granadero Baigorria: investigan posible femicidio seguido de suicidio",
         "link": "https://www.rosario3.com/policiales/encontraron-un-matrimonio-sin-vida-en-su-casa-de-granadero-baigorria-investigan-posible-femicidio-seguido-de-suicidio-20261209-0034.html",
         "image": "https://www.rosario3.com/__export/1796837107913/sites/rosario3/img/2026/12/09/muertos_baigorria_-1-.jpeg_982625323.jpeg",
-        "summary": "Ocurrió en la mañana de este miércoles en un domicilio de Chaco al 600, donde fueron encontrados los cadáveres de una mujer de 83 años y de un hombre de 85. Ambos cuerpos tenían impactos de balas",
+        "summary": "Ocurrió en la mañana de este miércoles en un domicilio de Chaco al 600, donde fueron encontrados los cadáveres de una mujer de 83 años y de un hombre de 85. Ambos cuerpos tenían impactos de balas en el tórax",
         "pubDate": "2026-12-09T12:00:00+00:00",
         "approxTime": true
       },
@@ -42,7 +42,7 @@
         "source": "Rosario3",
         "title": "Comenzó la transformación del Bajo Catamarca: estación eléctrica, patrimonio y un polo ambiental junto al río",
         "link": "https://www.rosario3.com/informaciongeneral/comenzo-la-transformacion-del-bajo-catamarca-estacion-electrica-patrimonio-y-un-polo-ambiental-junto-al-rio-20261209-0024.html",
-        "image": "https://www.rosario3.com/__export/1796828383565/sites/rosario3/img/2026/12/09/bajo_catamarca_1.jpg_982625323.jpg",
+        "image": "https://www.rosario3.com/__export/1796828383565/sites/rosario3/img/2026/12/09/bajo_catamarca_1.jpg_49278217.jpg",
         "summary": "El proyecto en San Martín y Catamarca, que también contempla un espacio gastronómico y un sector para viviendas en el viejo edificio del siglo XIX, demandará unos tres años de obra y 25 millones de dólares de inversión pública. La nueva estación transformadora de 80 megavatios…",
         "pubDate": "2026-12-09T11:56:00+00:00",
         "approxTime": true
@@ -141,8 +141,80 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Anses actualizó los topes para acceder al SUAF: cómo quedaron en diciembre",
+        "link": "https://www.lacapital.com.ar/informacion-general/anses-actualizo-los-topes-acceder-al-suaf-como-quedaron-diciembre-n10296551",
+        "image": "https://media.lacapital.com.ar/p/21cd1550178854582f892b5ccb2514d2/adjuntos/203/imagenes/102/105/0102105910/1200x675/smart/anses-3012jpg.jpg",
+        "summary": "El organismo oficializó la actualización en función del aumento de diciembre para las distintas prestaciones. Quiénes siguen accediendo al SUAF",
+        "pubDate": "2026-12-09T17:42:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Clásico rosarino en Párense de Manos IV: un exjugador de Central se enfrentará a Brian Sarmiento",
+        "link": "https://www.lacapital.com.ar/zoom/clasico-rosarino-parense-manos-iv-un-exjugador-central-se-enfrentara-brian-sarmiento-n10296534",
+        "image": "https://media.lacapital.com.ar/p/21240d3c5cb5053eeddb0ea79bd6acab/adjuntos/203/imagenes/103/581/0103581067/1200x675/smart/emiliano-vecchio-vs-brian-sarmiento.png",
+        "summary": "Emiliano Vecchio reemplazará a El Polaco, quien se bajó por una lesión, y se medirá el próximo 18 de diciembre ante el exfutbolista confeso hincha de Newell's",
+        "pubDate": "2026-12-09T17:39:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Google reveló qué fue lo más buscado por los argentinos durante el 2026",
+        "link": "https://www.lacapital.com.ar/informacion-general/google-revelo-que-fue-lo-mas-buscado-los-argentinos-el-2026-n10296605",
+        "image": "https://media.lacapital.com.ar/p/e476f9b6f76185c408e1789a7f7e9e54/adjuntos/203/imagenes/103/581/0103581971/1200x675/smart/google-mas-buscados-2026.png",
+        "summary": "El Mundial, la inteligencia artificial y Mirtha Legrand lideraron las tendencias del año. También se destacaron series, recitales y consultas cotidianas",
+        "pubDate": "2026-12-09T17:39:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La casa en la que Raúl Alfonsín vivió en Chascomús se convertirá en museo",
+        "link": "https://www.lacapital.com.ar/informacion-general/la-casa-la-que-raul-alfonsin-vivio-chascomus-se-convertira-museo-n10296621",
+        "image": "https://media.lacapital.com.ar/p/d805b13f737e71bf4e018de84df6ad3a/adjuntos/203/imagenes/103/582/0103582226/1200x675/smart/casa-alfonsin.jpg",
+        "summary": "Fue donada por sus hijos y abrirá sus puertas en marzo, en el marco del centenario del nacimiento del expresidente",
+        "pubDate": "2026-12-09T17:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "River recuperó a un jugador para la final con Central, pero su regreso dependerá de Ponzio",
+        "link": "https://www.lacapital.com.ar/ovacion/river-recupero-un-jugador-la-final-central-pero-su-regreso-dependera-ponzio-n10296604",
+        "image": "https://media.lacapital.com.ar/p/3177b30ce3b839478328052ff4b20559/adjuntos/203/imagenes/103/581/0103581899/central-river-copetti-fausto-vera.jpg",
+        "summary": "Un mediocampista del Millonario volvió a entrenar con normalidad esta semana y podría ser una alternativa en la final, aunque también se despediría del club",
+        "pubDate": "2026-12-09T17:36:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El historial de Yael Falcón Pérez con Central y River en la previa de la final del Clausura",
+        "link": "https://www.lacapital.com.ar/ovacion/el-historial-yael-falcon-perez-central-y-river-la-previa-la-final-del-clausura-n10296574",
+        "image": "https://media.lacapital.com.ar/p/4bd4630c1c3ce94fda46db0dc1948048/adjuntos/203/imagenes/103/581/0103581585/central-river-falcon-perez.jpg",
+        "summary": "Tanto el Canalla como el Millonario tienen un saldo favorable con el árbitro, que también dirigió duelos entre ambos equipos en varias oportunidades",
+        "pubDate": "2026-12-09T17:34:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Para el Central del segundo semestre nunca fue un dolor de cabeza jugar fuera del Gigante",
+        "link": "https://www.lacapital.com.ar/ovacion/para-el-central-del-segundo-semestre-nunca-fue-un-dolor-cabeza-jugar-fuera-del-gigante-n10296615",
+        "image": "https://media.lacapital.com.ar/p/fb550635782b72b93b07ac2d7aeac8ea/adjuntos/203/imagenes/103/582/0103582168/vis.jpg",
+        "summary": "En las nueve veces que al Canalla le tocó salir del Arroyito ganó mucho, incluyendo uno en cancha neutral, como ocurrirá el sábado ante River. Perdió sólo uno",
+        "pubDate": "2026-12-09T17:32:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Investigan posible femicidio seguido de suicidio en una casa de Granadero Baigorria",
+        "link": "https://www.lacapital.com.ar/policiales/investigan-posible-femicidio-seguido-suicidio-una-casa-granadero-baigorria-n10296622",
+        "image": "https://media.lacapital.com.ar/p/58e24256143b04dd90fce0895c8f7033/adjuntos/203/imagenes/103/582/0103582180/1200x675/smart/whatsapp-image-2026-12-09-at-135633.jpeg",
+        "summary": "Un hombre de 85 años y una mujer de 83 fueron hallados en la vivienda en la que convivían. Ambos tenían heridas de armas de fuego",
+        "pubDate": "2026-12-09T17:28:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Pami: cuáles son las credenciales vigentes hasta que termine el año",
-        "link": "https://www.lacapital.com.ar/informacion-general/pami-cuales-son-las-credenciales-vigentes-que-termine-el-ano-n10296555.html",
+        "link": "https://www.lacapital.com.ar/informacion-general/pami-cuales-son-las-credenciales-vigentes-que-termine-el-ano-n10296555",
         "image": "https://media.lacapital.com.ar/p/7825bb9ad419a9c13fc288a1141f92c4/adjuntos/203/imagenes/025/730/0025730995/1200x675/smart/2019-05-03-lc-credencial-pamijpg.jpg",
         "summary": "Distintas credenciales de Pami mantienen su validez durante 2026. Cuáles son y para qué funcionan",
         "pubDate": "2026-12-09T16:53:00+00:00",
@@ -151,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Duki habló con Mario Pergolini sobre su lucha contra las drogas: \"No era yo\"",
-        "link": "https://www.lacapital.com.ar/zoom/duki-hablo-mario-pergolini-su-lucha-contra-las-drogas-no-era-yo-n10296598.html",
+        "link": "https://www.lacapital.com.ar/zoom/duki-hablo-mario-pergolini-su-lucha-contra-las-drogas-no-era-yo-n10296598",
         "image": "https://media.lacapital.com.ar/p/808b29e4198ac978c91bc5f9189da1db/adjuntos/203/imagenes/103/581/0103581940/1200x675/smart/image-2026-12-09t124419861.png",
         "summary": "En el programa \"Otro día perdido\", el cantante habló sobre el consumo problemático y el proceso de recuperación que atravesó",
         "pubDate": "2026-12-09T16:51:00+00:00",
@@ -160,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Lali Espósito habló sobre la posibilidad de tener un hijo con Pedro Rosemblat",
-        "link": "https://www.lacapital.com.ar/zoom/lali-esposito-hablo-la-posibilidad-tener-un-hijo-pedro-rosemblat-n10296609.html",
+        "link": "https://www.lacapital.com.ar/zoom/lali-esposito-hablo-la-posibilidad-tener-un-hijo-pedro-rosemblat-n10296609",
         "image": "https://media.lacapital.com.ar/p/522f3dcfb0fe4f8e4f6b8f5d08bb2094/adjuntos/203/imagenes/103/582/0103582106/1200x675/smart/image-2026-12-09t133955402.png",
         "summary": "La cantante fue interceptada por un móvil de LAM, hizo un balance de su año y habló sobre sus planes a futuro",
         "pubDate": "2026-12-09T16:49:00+00:00",
@@ -169,7 +241,7 @@
       {
         "source": "La Capital",
         "title": "Cada vez más mágico: Messi protagoniza el anuncio de la serie de \"Harry Potter\"",
-        "link": "https://www.lacapital.com.ar/zoom/cada-vez-mas-magico-messi-protagoniza-el-anuncio-la-serie-harry-potter-n10296592.html",
+        "link": "https://www.lacapital.com.ar/zoom/cada-vez-mas-magico-messi-protagoniza-el-anuncio-la-serie-harry-potter-n10296592",
         "image": "https://media.lacapital.com.ar/p/c34630a33f3e98d7d7f8091996284754/adjuntos/203/imagenes/103/581/0103581793/1200x675/smart/image-2026-12-09t125029210.jpg",
         "summary": "El futbolista sorprendió al estar presente el spot que anticipa el inminente estreno de la nueva ficción original de HBO",
         "pubDate": "2026-12-09T16:41:00+00:00",
@@ -178,7 +250,7 @@
       {
         "source": "La Capital",
         "title": "La Policía encontró un auto volcado en Circunvalación pero sin conductor: ¿qué pasó?",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-policia-encontro-un-auto-volcado-circunvalacion-pero-conductor-que-paso-n10296606.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-policia-encontro-un-auto-volcado-circunvalacion-pero-conductor-que-paso-n10296606",
         "image": "https://media.lacapital.com.ar/p/2f732b03f2f62b50e41b1f7c86986a4d/adjuntos/203/imagenes/103/581/0103581969/1200x675/smart/auto-volcado-circunvalacion-912-1.jpg",
         "summary": "El vehículo despistó. La Policía llegó al lugar tras una alerta de la nueva concesionaria de la traza nacional",
         "pubDate": "2026-12-09T16:40:00+00:00",
@@ -187,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Pullaro recibió a la nueva Corte Suprema: lo que pasó y lo que viene",
-        "link": "https://www.lacapital.com.ar/pullaro-recibio-la-nueva-corte-suprema-lo-que-paso-y-lo-que-viene-n10296552.html",
+        "link": "https://www.lacapital.com.ar/pullaro-recibio-la-nueva-corte-suprema-lo-que-paso-y-lo-que-viene-n10296552",
         "image": "https://media.lacapital.com.ar/p/bb7e69da35a7e0fa940b1c5622d05b49/adjuntos/203/imagenes/103/581/0103581826/1200x675/smart/corte-pullaro.jpeg",
         "summary": "Después de una fuerte renovación de la cúpula de la Justicia, el gobernador tuvo un encuentro con el máximo tribunal. Reunión cordial, hoja de ruta y pedidos",
         "pubDate": "2026-12-09T16:32:00+00:00",
@@ -196,82 +268,10 @@
       {
         "source": "La Capital",
         "title": "Soja: un biofertilizante con dos bacterias mejoró hasta 611 kilos el rendimiento en ensayos",
-        "link": "https://www.lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611.html",
+        "link": "https://www.lacapital.com.ar/agro/soja-un-biofertilizante-dos-bacterias-mejoro-611-kilos-el-rendimiento-ensayos-n10296611",
         "image": "https://media.lacapital.com.ar/p/1cbacab0ef2d4d656157196280508335/adjuntos/203/imagenes/103/582/0103582084/1200x675/smart/soja-cultivo.jpg",
         "summary": "Un tratamiento de semillas con dos bacterias sumó hasta 611 kg/ha en ensayos del Crea Mar y Sierras, lo que llevó a su fabricante, Novonesis, a cuadruplicar su producción en su planta de Pilar.",
         "pubDate": "2026-12-09T16:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cierre anual a pura música en Venado: la Escuela Municipal \"Cayetano Alberto Silva\" tuvo su muestra",
-        "link": "https://www.lacapital.com.ar/la-region/cierre-anual-pura-musica-venado-la-escuela-municipal-cayetano-alberto-silva-tuvo-su-muestra-n10296564.html",
-        "image": "https://media.lacapital.com.ar/p/57f34a911d85e5a47f09f2a8ef587f63/adjuntos/203/imagenes/103/581/0103581392/1200x675/smart/venadocierre-bandas.jpg",
-        "summary": "Los diferentes bloques musicales permitieron visibilizar el avance técnico y expresivo de los alumnos logrado a lo largo de un nuevo año de formación gratuita",
-        "pubDate": "2026-12-09T15:40:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "¿ACV en vuelo? Un aterrizaje de emergencia en Rosario, y cómo sigue la paciente",
-        "link": "https://www.lacapital.com.ar/la-ciudad/acv-vuelo-un-aterrizaje-emergencia-rosario-y-como-sigue-la-paciente-n10296520.html",
-        "image": "https://media.lacapital.com.ar/p/0fc876c4a90875fbf4bd5efd0c0fecfa/adjuntos/203/imagenes/103/580/0103580886/1200x675/smart/aterrizaje-aerolineas.jpg",
-        "summary": "Durante el feriado se activó el protocolo por una mujer con síntomas de un ataque cerebral. El avión había salido de Buenos Aires y su destino final era San Juan. Qué le pasó",
-        "pubDate": "2026-12-09T15:01:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Quién era el empresario argentino que murió durante el feroz temporal en Paraguay",
-        "link": "https://www.lacapital.com.ar/informacion-general/quien-era-el-empresario-argentino-que-murio-el-feroz-temporal-paraguay-n10296580.html",
-        "image": "https://media.lacapital.com.ar/p/d059da0bddd9963bbcc8bbda402a240f/adjuntos/203/imagenes/103/581/0103581445/1200x675/smart/empresario-constantino-tudera.jpeg",
-        "summary": "Raúl Tutera presidía la Cámara Paraguaya de Desarrolladores Inmobiliarios. Murió en Asunción cuando una placa de vidrio se desprendió de un edificio y lo golpeó",
-        "pubDate": "2026-12-09T15:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Farolitos celebra 25 años de rock con un recital en el barrio donde nació",
-        "link": "https://www.lacapital.com.ar/zoom/farolitos-celebra-25-anos-rock-un-recital-el-barrio-donde-nacio-n10296590.html",
-        "image": "https://media.lacapital.com.ar/p/3649bc20ee49e4b9d6fce4e78d1fd9a9/adjuntos/203/imagenes/006/777/0006777216/1200x675/smart/farolitos-sale-la-cancha-el-grupo-presenta-su-disco-y-lo-mejor-sus-14-anos-carrera-el-gabino-sosa.jpg",
-        "summary": "La banda rosarina festejará su trayectoria en la plaza Estación Rosario Oeste, con entrada a la gorra y aporte libre",
-        "pubDate": "2026-12-09T14:58:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El alerta por tormentas en Rosario se elevó a nivel naranja para este miércoles",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-alerta-tormentas-rosario-se-elevo-nivel-naranja-este-miercoles-n10296568.html",
-        "image": "https://media.lacapital.com.ar/p/2e2351a3d039a6a121cd1554a8b9aa11/adjuntos/203/imagenes/103/581/0103581423/lluvia01.jpg",
-        "summary": "El Servicio Meteorológico Nacional actualizó el aviso especial sobre lluvias abundantes, ráfagas de viento y caída de granizo, entre otros fenómenos",
-        "pubDate": "2026-12-09T14:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un ránking ubicó a Rosario entre las tres grandes ciudades con mejor calidad de vida de Argentina",
-        "link": "https://www.lacapital.com.ar/la-ciudad/un-ranking-ubico-rosario-las-tres-grandes-ciudades-mejor-calidad-vida-argentina-n10296579.html",
-        "image": "https://media.lacapital.com.ar/p/d39356bd5d67ea2971e29569d8353460/adjuntos/203/imagenes/103/581/0103581550/1200x675/smart/rosario-turismo.png",
-        "summary": "La consultora Enclave ubicó a Rosario en el podio de las grandes urbes argentinas, reconociendo sus avances en desarrollo económico",
-        "pubDate": "2026-12-09T14:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Quién: el discurso viral de Anne Carson, la escritora ganadora del Nobel",
-        "link": "https://www.lacapital.com.ar/zoom/quien-el-discurso-viral-anne-carson-la-escritora-ganadora-del-nobel-n10296566.html",
-        "image": "https://media.lacapital.com.ar/p/fdcae52133ffddbbfa3c9f44d1226919/adjuntos/203/imagenes/103/581/0103581446/1200x675/smart/image-2026-12-09t120142936.jpg",
-        "summary": "La escritora estadounidense dio una clase magistral en Estocolmo, en la previa a recibir el prestigioso galardón por su obra literaria",
-        "pubDate": "2026-12-09T14:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Estación transformadora de la EPE: lo que se viene en la esquina de San Martín y Catamarca",
-        "link": "https://www.lacapital.com.ar/estacion-transformadora-la-epe-lo-que-se-viene-la-esquina-san-martin-y-catamarca-n10296549.html",
-        "image": "https://media.lacapital.com.ar/p/ef93d19d2bf71936a6d5d3cb85df917f/adjuntos/203/imagenes/103/581/0103581318/1200x675/smart/estacion-trasnformadora-epe.png",
-        "summary": "\"La ciudad tenía pendiente desarrollar esta zona\", dijo el intendente Javkin, quien dio conferencia junto a los ministros Puccini y Estévez",
-        "pubDate": "2026-12-09T14:12:00+00:00",
         "approxTime": false
       }
     ]
