@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:31:00.973067+00:00",
+  "generatedAt": "2026-12-10T03:01:09.115981+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: jueves sin lluvia, con nubes y temperatura en aumento",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-jueves-lluvia-nubes-y-temperatura-aumento-n10296739.html",
+        "image": "https://media.lacapital.com.ar/p/7814126c18213d9211c6584ee7ac9374/adjuntos/203/imagenes/103/583/0103583491/2026-12-09-clima-by_vbenedetto-81916064.jpg",
+        "summary": "Los registros máximos treparían hasta 29º y llegarían a 32º el viernes",
+        "pubDate": "2026-12-10T02:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La Nasa presentó las fotos de mayor resolución del universo",
         "link": "https://www.lacapital.com.ar/informacion-general/la-nasa-presento-las-fotos-mayor-resolucion-del-universo-n10296737.html",
         "image": "https://media.lacapital.com.ar/p/9e16a8226f268fd01964b2d3817aca12/adjuntos/203/imagenes/103/583/0103583462/2026-12-09-nasa-1-nebulosa-la-quilla-82935083.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/2ec62e2861801167641775987d6ed751/adjuntos/203/imagenes/103/582/0103582129/1200x675/smart/arroyo-espinillo-rios.jpeg",
         "summary": "Investigadores de la Universidad Nacional del Litoral detectaron altas concentraciones de plaguicidas y residuos industriales en cursos de agua de Entre Ríos. Advierten sobre los riesgos para la biodiversidad y la eventual afectación de la salud humana.",
         "pubDate": "2026-12-09T21:26:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un concurso en redes se propone premiar a los arbolitos de Navidad más feos",
-        "link": "https://www.lacapital.com.ar/informacion-general/un-concurso-redes-se-propone-premiar-los-arbolitos-navidad-mas-feos-n10296669.html",
-        "image": "https://media.lacapital.com.ar/p/8c55d4c6a70abeb5e2b4ec821f2243e3/adjuntos/203/imagenes/103/582/0103582600/1200x675/smart/image-6.png",
-        "summary": "El creador digital, “Capitán Intriga” recopila año a año fotos de los árboles de consorcio más feos. Cómo participar del concurso",
-        "pubDate": "2026-12-09T21:24:00+00:00",
         "approxTime": false
       }
     ]
