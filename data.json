@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:01:09.115981+00:00",
+  "generatedAt": "2026-12-10T03:30:58.051802+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Emerger sigue creciendo con la incorporación de nuevas unidades a su flota",
+        "link": "https://www.lacapital.com.ar/novedades/emerger-sigue-creciendo-la-incorporacion-nuevas-unidades-su-flota-n10295798.html",
+        "image": "https://media.lacapital.com.ar/p/57926aec2f0fc77a98c3a2d03d5e2125/adjuntos/203/imagenes/103/571/0103571589/1200x675/smart/imagen-publinota.jpg",
+        "summary": "La empresa continúa invirtiendo en su capacidad operativa para fortalecer la atención de urgencias y emergencias médicas y acompañar el crecimiento de sus servicios.",
+        "pubDate": "2026-12-10T03:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: jueves sin lluvia, con nubes y temperatura en aumento",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-jueves-lluvia-nubes-y-temperatura-aumento-n10296739.html",
         "image": "https://media.lacapital.com.ar/p/7814126c18213d9211c6584ee7ac9374/adjuntos/203/imagenes/103/583/0103583491/2026-12-09-clima-by_vbenedetto-81916064.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8346ff608011a59060bc368be903a0a3/adjuntos/203/imagenes/101/168/0101168212/1200x675/smart/daniel-erbetta-corte-suprema-santa-fejpg.jpg",
         "summary": "El máximo tribunal de Santa Fe planteó al gobernador la cobertura de vacantes y la mejora en los fueros de Rosario. Buena sintonía",
         "pubDate": "2026-12-09T21:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Alerta ambiental: dos arroyos que desembocan en el río Paraná se tiñeron de rojo por la contaminación",
-        "link": "https://www.lacapital.com.ar/la-region/alerta-ambiental-dos-arroyos-que-desembocan-el-rio-parana-se-tineron-rojo-la-contaminacion-n10295521.html",
-        "image": "https://media.lacapital.com.ar/p/2ec62e2861801167641775987d6ed751/adjuntos/203/imagenes/103/582/0103582129/1200x675/smart/arroyo-espinillo-rios.jpeg",
-        "summary": "Investigadores de la Universidad Nacional del Litoral detectaron altas concentraciones de plaguicidas y residuos industriales en cursos de agua de Entre Ríos. Advierten sobre los riesgos para la biodiversidad y la eventual afectación de la salud humana.",
-        "pubDate": "2026-12-09T21:26:00+00:00",
         "approxTime": false
       }
     ]
