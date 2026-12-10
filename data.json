@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:01:08.097149+00:00",
+  "generatedAt": "2026-12-10T02:31:00.973067+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La Nasa presentó las fotos de mayor resolución del universo",
+        "link": "https://www.lacapital.com.ar/informacion-general/la-nasa-presento-las-fotos-mayor-resolucion-del-universo-n10296737.html",
+        "image": "https://media.lacapital.com.ar/p/9e16a8226f268fd01964b2d3817aca12/adjuntos/203/imagenes/103/583/0103583462/2026-12-09-nasa-1-nebulosa-la-quilla-82935083.jpg",
+        "summary": "Las imágenes del telescopio Nancy Grace Roman permitirá identificar nuevos planetas más allá de nuestro Sistema Solar que podrían albergar vida",
+        "pubDate": "2026-12-10T02:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Argentino es tricampeón del fútbol playa en AFA",
         "link": "https://www.lacapital.com.ar/ovacion/argentino-es-tricampeon-del-futbol-playa-afa-n10296736.html",
         "image": "https://media.lacapital.com.ar/p/89ee4676b6504c9fdc39f69ea931874d/adjuntos/203/imagenes/103/583/0103583439/2026-12-09-futbol-playa-argentino.jpg",
@@ -262,15 +271,6 @@
         "link": "https://www.lacapital.com.ar/informacion-general/un-concurso-redes-se-propone-premiar-los-arbolitos-navidad-mas-feos-n10296669.html",
         "image": "https://media.lacapital.com.ar/p/8c55d4c6a70abeb5e2b4ec821f2243e3/adjuntos/203/imagenes/103/582/0103582600/1200x675/smart/image-6.png",
         "summary": "El creador digital, “Capitán Intriga” recopila año a año fotos de los árboles de consorcio más feos. Cómo participar del concurso",
-        "pubDate": "2026-12-09T21:24:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cómo hacer pionono salado para Navidad, el clásico exprés para no llegar con las manos vacías",
-        "link": "https://www.lacapital.com.ar/informacion-general/como-hacer-pionono-salado-navidad-el-clasico-expres-no-llegar-las-manos-vacias-n10296674.html",
-        "image": "https://media.lacapital.com.ar/p/2498f4a76dab7d809f965ac77a9e7e8b/adjuntos/203/imagenes/103/582/0103582627/1200x675/smart/image-8.png",
-        "summary": "iIdeal para quienes tienen poco tiempo, esta receta se convierte en la mejor aliada para cumplir con la mesa navideña",
         "pubDate": "2026-12-09T21:24:00+00:00",
         "approxTime": false
       }
