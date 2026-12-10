@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:31:09.587764+00:00",
+  "generatedAt": "2026-12-10T01:01:13.333340+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,11 +22,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Llega la Noche de Pellegrini: gastronomía en la vereda, música y descuentos navideños",
+        "link": "https://www.rosario3.com/informaciongeneral/llega-la-noche-de-pellegrini-gastronomia-en-la-vereda-musica-y-descuentos-navidenos-20261209-0055.html",
+        "image": "https://www.rosario3.com/__export/1796864235859/sites/rosario3/img/2026/12/09/paseo_p.jpg_196571368.jpg",
+        "summary": "Este viernes, el corredor comercial extenderá sus propuestas al aire libre entre Mitre y España. Habrá shows acústicos, ferias de emprendedores y promociones especiales en locales abiertos hasta la medianoche",
+        "pubDate": "2026-12-09T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Un León mojado en el Banco Central: Milei retiró una placa y habló ante sus militantes",
         "link": "https://www.rosario3.com/politica/un-leon-mojado-en-el-banco-central-milei-retiro-una-placa-y-hablo-ante-sus-militantes-20261209-0064.html",
         "image": "https://www.rosario3.com/__export/1796855775782/sites/rosario3/img/2026/12/09/cartel.jpg_1608372952.jpg",
         "summary": "El presidente despegó un cartel institucional del hall de entrada de la entidad financiera autárquica y luego encabezó un acto político con Las Fuerzas del Cielo en la puerta, bajo una intensa lluvia",
-        "pubDate": "2026-12-09T11:58:00+00:00",
+        "pubDate": "2026-12-09T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,15 +44,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/lanzan-medidas-de-fuerza-en-24-aeropuertos-del-pais-para-las-fiestas-que-pasa-en-rosario-20261209-0046.html",
         "image": "https://www.rosario3.com/__export/1796847919719/sites/rosario3/img/2026/12/09/manga_version1796847919240.jpg_1535680908.jpg",
         "summary": "La protesta del personal de la Anac se extenderá entre el 15 y el 31 de diciembre, con impacto en Rosario. El gremio ATE reclama recomposición salarial y responsabilizó al Gobierno nacional por eventuales demoras o cancelaciones en Navidad y Año Nuevo",
-        "pubDate": "2026-12-09T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "\"Hay que salvar el sifón de vidrio\": la cruzada de El Sodelier, catador y experto en soda",
-        "link": "https://www.rosario3.com/informaciongeneral/hay-que-salvar-el-sifon-de-vidrio-la-cruzada-de-el-sodelier-catador-y-experto-en-soda-20261209-0062.html",
-        "image": "https://www.rosario3.com/__export/1796853994154/sites/rosario3/img/2026/12/09/sifxn.jpg_1608372952.jpg",
-        "summary": "En una entrevista con Podría ser Peor (Radio 2), Martín Juárez defendió el sifón de vidrio, explicó su particular sistema de cata, reveló cuáles son sus favoritas y hasta dio una clase sobre el “vinisoda”. 'La soda merece respeto, análisis y jerarquía. Para mí es la única bebida…",
         "pubDate": "2026-12-09T11:56:00+00:00",
         "approxTime": true
       },
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Mariano Junco, un entrenador que hizo historia en el básquet rosarino: ganó nueve títulos en nueve años",
-        "link": "https://www.rosario3.com/deportes/mariano-junco-un-entrenador-que-hizo-historia-en-el-basquet-rosarino-gano-nueve-titulos-en-nueve-anos-20261209-0052.html",
-        "image": "https://www.rosario3.com/__export/1796846992887/sites/rosario3/img/2026/12/09/mariano_junco.jpg_928314580.jpg",
-        "summary": "El DT se consagró bicampeón de la Superliga Rosarina 2026 al frente de Temperley y alcanzó una marca histórica en el básquet local. A lo largo de su carrera, consiguió nueve campeonatos de Primera División con cuatro clubes diferentes",
+        "title": "\"Hay que salvar el sifón de vidrio\": la cruzada de El Sodelier, catador y experto en soda",
+        "link": "https://www.rosario3.com/informaciongeneral/hay-que-salvar-el-sifon-de-vidrio-la-cruzada-de-el-sodelier-catador-y-experto-en-soda-20261209-0062.html",
+        "image": "https://www.rosario3.com/__export/1796853994154/sites/rosario3/img/2026/12/09/sifxn.jpg_1608372952.jpg",
+        "summary": "En una entrevista con Podría ser Peor (Radio 2), Martín Juárez defendió el sifón de vidrio, explicó su particular sistema de cata, reveló cuáles son sus favoritas y hasta dio una clase sobre el “vinisoda”. 'La soda merece respeto, análisis y jerarquía. Para mí es la única bebida…",
         "pubDate": "2026-12-09T11:51:00+00:00",
         "approxTime": true
       },
@@ -130,15 +130,33 @@
       },
       {
         "source": "Rosario3",
-        "title": "Comenzaron las obras de la nueva unidad de trasplante pediátrico en el hospital Víctor Vilela",
-        "link": "https://www.rosario3.com/informaciongeneral/comenzaron-las-obras-de-la-nueva-unidad-de-trasplante-pediatrico-en-el-hospital-victor-vilela-20261209-0036.html",
-        "image": "https://www.rosario3.com/__export/1769264772397/sites/rosario3/img/2025/11/04/vilelaguardia.jpg_2106848869.jpg",
-        "summary": "El intendente Pablo Javkin y la ministra de Salud provincial, Silvia Ciancio, presentaron la ampliación y remodelación de la sala de trasplante de médula ósea en el hospital de niños. Permitirá intervenciones no emparentadas y evitará que unos 25 chicos por año deban viajar a…",
+        "title": "El posteo del padre de uno de los integrantes de la patota que golpeó a un chico en Totoras: “Uno da valores, enseña, pero no alcanza”",
+        "link": "https://www.rosario3.com/policiales/el-posteo-del-padre-de-uno-de-los-integrantes-de-la-patota-que-golpeo-a-un-chico-en-totoras-uno-da-valores-ensena-pero-no-alcanza-20261209-0027.html",
+        "image": "https://www.rosario3.com/__export/1796677128808/sites/rosario3/img/2026/12/07/mirko_juarez_web.jpg_786111822.jpg",
+        "summary": "El hombre se diferenció del accionar de su hijo a través de una publicación realizada en su cuenta de Facebook, donde contó que recibe amenazas de muerte por lo hecho por el adolescente el pasado lunes en horas de la madrugada a la salida de un boliche. “Aclaro, no viene de la…",
         "pubDate": "2026-12-09T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Rosarina de Fútbol: las semifinales del Ivancich se disputarán el domingo a las 17",
+        "link": "https://www.lacapital.com.ar/ovacion/rosarina-futbol-las-semifinales-del-ivancich-se-disputaran-el-domingo-las-17-n10296724.html",
+        "image": "https://media.lacapital.com.ar/p/44f443cf9290e55b9d872c70793ccbfe/adjuntos/203/imagenes/103/583/0103583186/1200x675/smart/cuatro.jpg",
+        "summary": "Este miércoles en la Rosarina se decidió el nuevo día y horario de Unión de Álvarez-Pablo VI y Provincial-Morning Star, los encuentros que se disputarán en Pérez y Álvarez",
+        "pubDate": "2026-12-10T00:38:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Nueve santafesinos ganaron más de 6,5 millones en el Siempre Sale del Quini 6",
+        "link": "https://www.lacapital.com.ar/informacion-general/nueve-santafesinos-ganaron-mas-65-millones-el-siempre-sale-del-quini-6-n10296727.html",
+        "image": "https://media.lacapital.com.ar/p/fbec3ad3f9fabe24cb856bea24436d2c/adjuntos/203/imagenes/103/583/0103583265/2026-12-09-quini-6-navidad.jpg",
+        "summary": "Tradicional, La Segunda y Revancha, vacantes. El próximo sorteo será el domingo, cuando se pondrán en juego 6.600 millones de pesos.",
+        "pubDate": "2026-12-10T00:33:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Milei celebró la reforma del Banco Central y volvió a la carga contra el kirchnerismo",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/88a1fa836e0b3af85728bac38a643ede/adjuntos/203/imagenes/103/536/0103536874/whatsapp-image-2026-11-17-at-162131.jpeg",
         "summary": "Un informe reveló que se perdieron 274 mil empleos privados formales y se crearon 363 mil informales desde noviembre de 2023.",
         "pubDate": "2026-12-09T20:39:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Recompensas: ofrecen $16 millones para dar con el autor de un asesinato en zona oeste",
-        "link": "https://www.lacapital.com.ar/policiales/recompensas-ofrecen-16-millones-dar-el-autor-un-asesinato-zona-oeste-n10296645.html",
-        "image": "https://media.lacapital.com.ar/p/4457d57deaaa56b668e8f738cd66f5dc/adjuntos/203/imagenes/103/582/0103582496/1200x675/smart/recompensa.jpg",
-        "summary": "Ya hay un detenido y Fiscalía busca al conductor de la moto desde la cual fue asesinada Verónica Zeballos en enero pasado en 27 de Febrero y Brasil",
-        "pubDate": "2026-12-09T20:37:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Advierten sobre incremento de estafas por falsos alquileres en verano",
-        "link": "https://www.lacapital.com.ar/la-region/advierten-incremento-estafas-falsos-alquileres-verano-n10296589.html",
-        "image": "https://media.lacapital.com.ar/p/b7ce4ccea1182f2efd0bbe3f0fb4f666/adjuntos/203/imagenes/100/161/0100161810/1200x675/smart/casa-verano-roldanjpg.jpg",
-        "summary": "La Defensoría del Pueblo de Santa Fe relanzó su compaña de prevención por fraudes digitales al detectar una suba de las denuncias",
-        "pubDate": "2026-12-09T20:36:00+00:00",
         "approxTime": false
       }
     ]
