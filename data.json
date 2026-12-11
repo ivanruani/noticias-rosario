@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-11T20:30:50.664956+00:00",
+  "generatedAt": "2026-12-11T21:01:11.753777+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Santa Fe definió las fechas del ciclo lectivo 2027 y del receso de invierno",
+        "link": "https://www.rosario3.com/informaciongeneral/santa-fe-definio-las-fechas-del-ciclo-lectivo-2027-y-del-receso-de-invierno-20261211-0055.html",
+        "image": "https://www.rosario3.com/__export/1797022455145/sites/rosario3/img/2026/12/11/escuela_aula.jpg_786111824.jpg",
+        "summary": "Las clases comenzarán el 1 de marzo y finalizarán el 17 de diciembre para los niveles Inicial, Primario y Especial. El Secundario tiene algunas variantes",
+        "pubDate": "2026-12-11T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Nuevas quejas de las víctimas del financista Herrerra por intento de cerrar la causa de la millonaria estafa",
         "link": "https://www.rosario3.com/informaciongeneral/nuevas-quejas-de-las-victimas-del-financista-herrerra-por-el-intento-de-cerrar-la-causa-de-la-millonaria-estafa-20261211-0043.html",
         "image": "https://www.rosario3.com/__export/1797009510031/sites/rosario3/img/2026/09/18/106501-juicio-por-jurados-salta-inicia-un-paso-historico-hacia-una-justicia-mas-participativa-y-transparente_-2-_-1-_1.jpg_1221028660.jpg",
         "summary": "Sostienen que el acuerdo, que evitaría el juicio pronto a iniciarse, suma más de 400 estafas que la acusación no incluía, pero le baja las penas en más de un 50 por ciento al empresario y sus dos hijos. Además, advierten que a su esposa, a la que Fiscalía le pidió 5 años de…",
-        "pubDate": "2026-12-11T12:00:00+00:00",
+        "pubDate": "2026-12-11T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/como-van-a-funcionar-las-estaciones-de-servicio-en-rosario-y-toda-la-provincia-durante-las-fiestas-20261211-0042.html",
         "image": "https://www.rosario3.com/__export/1790779104758/sites/rosario3/img/2026/09/30/nafta-generica-6abd0f8151571.jpg_1221028598.jpg",
         "summary": "El referente de la Cámara de Estaciones de Servicio, Juan Manuel Rumín, detalló cómo operará el expendio de nafta para Nochebuena y Fin de Año en Rosario y la provincia. Con el objetivo de que los empleados compartan con sus seres queridos, los surtidores frenarán la atención al…",
-        "pubDate": "2026-12-11T11:59:00+00:00",
+        "pubDate": "2026-12-11T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/policiales/cayo-el-ex-convicto-negro-rivero-en-una-redada-contra-la-venta-de-drogas-en-perez-20261211-0047.html",
         "image": "https://www.rosario3.com/__export/1797015132576/sites/rosario3/img/2026/12/11/walter_negro_rivero.jpeg_672794304.jpeg",
         "summary": "Rivero, de 58 años, fue detenido junto con seis personas bajo sospecha de integrar una red dedicada al narcomenudeo. Había sido detenido en 2014 y condenado a 12 años. En 2024, lo apresaron por extorsiones a un empresario bolichero",
-        "pubDate": "2026-12-11T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Los Menores, el microtráfico y los pasacalles para Los Monos",
-        "link": "https://www.rosario3.com/policiales/los-menores-el-microtrafico-y-los-pasacalles-para-los-monos-20261211-0040.html",
-        "image": "https://www.rosario3.com/__export/1774540472966/sites/rosario3/img/2026/03/26/grafiti_los_menores.jpg_928314580.jpg",
-        "summary": "Cuatro presuntos integrantes de la organización fueron imputados este jueves y viernes por la fiscal Brenda Debiasi, quien atribuyó delivery de droga y actividad en un búnker de Gallini al 1100 que fue allanado en mayo de 2025",
         "pubDate": "2026-12-11T11:57:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Central dio la lista de concentrados para la final: están Ovando, Ávila, Ibarra y Campaz",
+        "link": "https://www.lacapital.com.ar/ovacion/central-dio-la-lista-concentrados-la-final-estan-ovando-avila-ibarra-y-campaz-n10297114.html",
+        "image": "https://media.lacapital.com.ar/p/efd41aff703dc3efe72d7ff4ed351038/adjuntos/203/imagenes/103/462/0103462324/1200x675/smart/campaz.jpg",
+        "summary": "Los cuatro se recuperan de distintas lesiones pero fueron incluidos en la convocatoria del entrenador Jorge Almirón",
+        "pubDate": "2026-12-11T20:43:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Central: Jorge Almirón tiene el equipo en mente pero esperará hasta último momento",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/af97cfb29cf30c7e739289dcbc44e8a5/adjuntos/203/imagenes/103/587/0103587056/1200x675/smart/image.png",
         "summary": "Presente en la mayoría de los hogares, un dispositivo genera considerables gastos en la factura de luz, incluso estando apagado.",
         "pubDate": "2026-12-11T17:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Segunda temporada de \"El Eternauta\": cuándo comenzará el rodaje y cuándo podría estrenarse",
-        "link": "https://www.lacapital.com.ar/zoom/segunda-temporada-el-eternauta-cuando-comenzara-el-rodaje-y-cuando-podria-estrenarse-n10297052.html",
-        "image": "https://media.lacapital.com.ar/p/12697bd79007b1dac6b97b1639b84ccb/adjuntos/203/imagenes/102/363/0102363479/1200x675/smart/image-2025-04-30t114749881jpg.jpg",
-        "summary": "La productora ejecutiva de K&S Films adelantó detalles sobre los avances de la nueva entrega protagonizada por Ricardo Darín",
-        "pubDate": "2026-12-11T17:09:00+00:00",
         "approxTime": false
       }
     ]
