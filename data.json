@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:01:06.159689+00:00",
+  "generatedAt": "2026-12-11T18:30:53.986756+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Los Menores, el microtráfico y los pasacalles para Los Monos",
+        "link": "https://www.rosario3.com/policiales/los-menores-el-microtrafico-y-los-pasacalles-para-los-monos-20261211-0040.html",
+        "image": "https://www.rosario3.com/__export/1774540472966/sites/rosario3/img/2026/03/26/grafiti_los_menores.jpg_928314580.jpg",
+        "summary": "Cuatro presuntos integrantes de la organización fueron imputados este jueves y viernes por la fiscal Brenda Debiasi, quien atribuyó delivery de droga y actividad en un búnker de Gallini al 1100 que fue allanado en mayo de 2025",
+        "pubDate": "2026-12-11T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Reino Unido evalúa embargar activos argentinos como represalia a las sanciones a las empresas que participan en Sea Lion",
         "link": "https://www.rosario3.com/politica/reino-unido-evalua-embargar-activos-argentinos-como-represalia-a-las-sanciones-a-las-empresas-que-participan-en-sea-lion-20261211-0037.html",
         "image": "https://www.rosario3.com/__export/1796344809710/sites/rosario3/img/2026/12/03/sealion_.jpg_1825222445.jpg",
         "summary": "Sería parte de la respuesta de Londrés al endurecimiento del gobierno de Javier Milei por la explotación petrolera en Malvinas",
-        "pubDate": "2026-12-11T11:59:00+00:00",
+        "pubDate": "2026-12-11T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/condenaron-a-30-anos-de-prision-al-abogado-argentino-detenido-en-venezuela-german-giuliani-20261211-0035.html",
         "image": "https://www.rosario3.com/__export/1796998036789/sites/rosario3/img/2026/12/11/giuliani.png_928314580.png",
         "summary": "El letrado permanece preso desde mayo de 2025 y recibió la noticia de la sentencia durante una llamada telefónica a su familia desde la cárcel de Yare II. Sus allegados denunciaron que fue condenado sin pruebas y sin participar de la audiencia",
-        "pubDate": "2026-12-11T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La dura historia de vida de Ángel Correa, el hincha de Central que jugará la final para River",
-        "link": "https://www.rosario3.com/deportes/la-dura-historia-de-vida-de-angel-correa-el-hincha-de-central-que-jugara-la-final-para-river-20261211-0028.html",
-        "image": "https://www.rosario3.com/__export/1796995807660/sites/rosario3/img/2026/12/11/angel_correa.jpg_506286608.jpg",
-        "summary": "Creció en barrio Las Flores, atravesó una infancia marcada por las carencias y perdió a su papá cuando era chico. Fanático del Canalla y campeón del mundo en Qatar 2022, el delantero del Millonario tiene una historia de superación que lo une con Rosario y con el rival que tendrá…",
         "pubDate": "2026-12-11T11:57:00+00:00",
         "approxTime": true
       },
@@ -141,8 +141,35 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El Hospital Vilela ampliará su unidad de trasplante pediátrico y duplicará su capacidad",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-hospital-vilela-ampliara-su-unidad-trasplante-pediatrico-y-duplicara-su-capacidad-n10297009.html",
+        "image": "https://media.lacapital.com.ar/p/79ebe0dadf1b258e477dcbbaab5e6e11/adjuntos/203/imagenes/029/474/0029474011/1200x675/smart/vilelajpg.jpg",
+        "summary": "La ampliación permitirá atender a más chicos con enfermedades hematológicas y reducir derivaciones a otros centros. La inversión superará los $1.000 millones",
+        "pubDate": "2026-12-11T18:18:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Atención, Central: Ponzio pondrá en River al mismo equipo que vapuleó a Independiente",
+        "link": "https://www.lacapital.com.ar/ovacion/atencion-central-ponzio-pondra-river-al-mismo-equipo-que-vapuleo-independiente-n10297067.html",
+        "image": "https://media.lacapital.com.ar/p/0dfebd820cf5360667c8dea06ea3019d/adjuntos/203/imagenes/103/587/0103587205/1200x675/smart/image-10.jpg",
+        "summary": "El entrenador del Millonario recuperó a Otamendi y Andrada, que serán titulares ante el Canalla este sábado en la final del Clausura",
+        "pubDate": "2026-12-11T18:14:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "A un año de la muerte de Salvador Trapani colocarán una placa en su nombre",
+        "link": "https://www.lacapital.com.ar/la-ciudad/a-un-ano-la-muerte-salvador-trapani-colocaran-una-placa-su-nombre-n10297042.html",
+        "image": "https://media.lacapital.com.ar/p/9030353643e7e1020566e92f935069e4/adjuntos/203/imagenes/103/587/0103587031/1200x675/smart/trapani-salvador-muerte.jpg",
+        "summary": "El reconocido artista rosarino murió el 13 de diciembre de 2025 a causa de una severa enfermedad. El caso conmovió al país cuando la medicación que necesitaba no llegó a tiempo",
+        "pubDate": "2026-12-11T18:02:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Un ex-Newell's que no encuentra destino: estaba a préstamo y vuelve a su club, pero volverán a cederlo",
-        "link": "https://www.lacapital.com.ar/ovacion/un-ex-newells-que-no-encuentra-destino-estaba-prestamo-y-vuelve-su-club-pero-volveran-cederlo-n10297064",
+        "link": "https://www.lacapital.com.ar/ovacion/un-ex-newells-que-no-encuentra-destino-estaba-prestamo-y-vuelve-su-club-pero-volveran-cederlo-n10297064.html",
         "image": "https://media.lacapital.com.ar/p/974a4eeea40d7263a599e98fd703557d/adjuntos/203/imagenes/103/346/0103346079/1200x675/smart/image-5.jpg",
         "summary": "Juan Sforza jugó esta temporada en Talleres, pero ya no lo tendrán en cuenta. El club carioca tampoco lo tiene en sus planes",
         "pubDate": "2026-12-11T17:52:00+00:00",
@@ -151,7 +178,7 @@
       {
         "source": "La Capital",
         "title": "Cómo activar el reconocimiento facial en WhatsApp para que nadie pueda abrir la app",
-        "link": "https://www.lacapital.com.ar/informacion-general/como-activar-el-reconocimiento-facial-whatsapp-que-nadie-pueda-abrir-la-app-n10297037",
+        "link": "https://www.lacapital.com.ar/informacion-general/como-activar-el-reconocimiento-facial-whatsapp-que-nadie-pueda-abrir-la-app-n10297037.html",
         "image": "https://media.lacapital.com.ar/p/25189a1f571869d17980f90a0a212402/adjuntos/203/imagenes/102/632/0102632960/1200x675/smart/celular-whatsapp.png",
         "summary": "Los usuarios pueden bloquear la aplicación con sus datos biométricos y evitar el acceso por parte de otras personas. Cómo configurarlo",
         "pubDate": "2026-12-11T17:49:00+00:00",
@@ -160,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "El Partido Socialista busca impulsar una segunda ola de transformaciones en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-partido-socialista-busca-impulsar-una-segunda-ola-transformaciones-rosario-n10297063",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-partido-socialista-busca-impulsar-una-segunda-ola-transformaciones-rosario-n10297063.html",
         "image": "https://media.lacapital.com.ar/p/1936d7feac5da37a6a40a9e2bbfd4d16/adjuntos/203/imagenes/103/587/0103587196/1200x675/smart/socialismo.png",
         "summary": "Joaquín Blanco afirmó que la generación actual del socialismo tiene la tarea de liderar una nueva etapa en la ciudad",
         "pubDate": "2026-12-11T17:45:00+00:00",
@@ -169,7 +196,7 @@
       {
         "source": "La Capital",
         "title": "Idas y vueltas en Newell's: la continuidad del futsal en la AFA es una incógnita",
-        "link": "https://www.lacapital.com.ar/ovacion/idas-y-vueltas-newells-la-continuidad-del-futsal-la-afa-es-una-incognita-n10297046",
+        "link": "https://www.lacapital.com.ar/ovacion/idas-y-vueltas-newells-la-continuidad-del-futsal-la-afa-es-una-incognita-n10297046.html",
         "image": "https://media.lacapital.com.ar/p/2e75acbe7fc0aeb98b0cd6f86073057f/adjuntos/203/imagenes/103/529/0103529310/1200x675/smart/image.jpg",
         "summary": "Versiones de la dirigencia y los socios que apoyan a la disciplina apuntan a un conflicto en las negociaciones, que pone en peligro su continuidad en 2027",
         "pubDate": "2026-12-11T17:30:00+00:00",
@@ -178,7 +205,7 @@
       {
         "source": "La Capital",
         "title": "Cayó a la barranca del Paraná al intentar salvar a su perra y ambos fueron rescatados por bomberos",
-        "link": "https://www.lacapital.com.ar/la-ciudad/cayo-la-barranca-del-parana-al-intentar-salvar-su-perra-y-ambos-fueron-rescatados-bomberos-n10297028",
+        "link": "https://www.lacapital.com.ar/la-ciudad/cayo-la-barranca-del-parana-al-intentar-salvar-su-perra-y-ambos-fueron-rescatados-bomberos-n10297028.html",
         "image": "https://media.lacapital.com.ar/p/764b54b90af32a2d690ed09d05cc2f74/adjuntos/203/imagenes/103/586/0103586939/1200x675/smart/bomberos-voluntarios-1112.jpg",
         "summary": "Un hombre y su perra quedaron atrapados luego de que la mascota persiguiera unos gatos. Cómo fue el operativo",
         "pubDate": "2026-12-11T17:24:00+00:00",
@@ -187,7 +214,7 @@
       {
         "source": "La Capital",
         "title": "No es el aire ni la heladera: el electrodoméstico que gasta más energía incluso apagado",
-        "link": "https://www.lacapital.com.ar/informacion-general/no-es-el-aire-ni-la-heladera-el-electrodomestico-que-gasta-mas-energia-incluso-apagado-n10297047",
+        "link": "https://www.lacapital.com.ar/informacion-general/no-es-el-aire-ni-la-heladera-el-electrodomestico-que-gasta-mas-energia-incluso-apagado-n10297047.html",
         "image": "https://media.lacapital.com.ar/p/af97cfb29cf30c7e739289dcbc44e8a5/adjuntos/203/imagenes/103/587/0103587056/1200x675/smart/image.png",
         "summary": "Presente en la mayoría de los hogares, un dispositivo genera considerables gastos en la factura de luz, incluso estando apagado.",
         "pubDate": "2026-12-11T17:15:00+00:00",
@@ -196,7 +223,7 @@
       {
         "source": "La Capital",
         "title": "Segunda temporada de \"El Eternauta\": cuándo comenzará el rodaje y cuándo podría estrenarse",
-        "link": "https://www.lacapital.com.ar/zoom/segunda-temporada-el-eternauta-cuando-comenzara-el-rodaje-y-cuando-podria-estrenarse-n10297052",
+        "link": "https://www.lacapital.com.ar/zoom/segunda-temporada-el-eternauta-cuando-comenzara-el-rodaje-y-cuando-podria-estrenarse-n10297052.html",
         "image": "https://media.lacapital.com.ar/p/12697bd79007b1dac6b97b1639b84ccb/adjuntos/203/imagenes/102/363/0102363479/1200x675/smart/image-2025-04-30t114749881jpg.jpg",
         "summary": "La productora ejecutiva de K&S Films adelantó detalles sobre los avances de la nueva entrega protagonizada por Ricardo Darín",
         "pubDate": "2026-12-11T17:09:00+00:00",
@@ -205,7 +232,7 @@
       {
         "source": "La Capital",
         "title": "Newell's rechazó la oferta de un club brasileño por Facundo Guch, una de las joyas del equipo",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-rechazo-la-oferta-un-club-brasileno-facundo-guch-una-las-joyas-del-equipo-n10297057",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-rechazo-la-oferta-un-club-brasileno-facundo-guch-una-las-joyas-del-equipo-n10297057.html",
         "image": "https://media.lacapital.com.ar/p/8def5c1cddf41804f9c567e03680c95b/adjuntos/203/imagenes/103/388/0103388342/nob-guc-234-69.jpg",
         "summary": "Querían llevárselo a préstamo con una opción de compra obligatoria, aunque el monto ofrecido no conformó a los directivos rojinegros",
         "pubDate": "2026-12-11T17:04:00+00:00",
@@ -214,16 +241,16 @@
       {
         "source": "La Capital",
         "title": "Santa Fe confirmó el calendario escolar 2027: cuándo empiezan y terminan las clases",
-        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-confirmo-el-calendario-escolar-2027-cuando-empiezan-y-terminan-las-clases-n10297048",
+        "link": "https://www.lacapital.com.ar/la-ciudad/santa-fe-confirmo-el-calendario-escolar-2027-cuando-empiezan-y-terminan-las-clases-n10297048.html",
         "image": "https://media.lacapital.com.ar/p/8b7e3dd685127922bd7d941b8c781ac3/adjuntos/203/imagenes/102/222/0102222991/1200x675/smart/clasespng.png",
-        "summary": "El gobierno provincial fijó un calendario escolar de 190 días de clases, con fechas de inicio y fin diferenciadas para los niveles Inicial, Primario, Especial y Secundario",
+        "summary": "El gobierno provincial fijó formalmente un calendario escolar de 190 días de clases, con fechas de inicio y fin diferenciadas para los niveles Inicial, Primario, Especial y Secundario",
         "pubDate": "2026-12-11T16:48:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
         "title": "Reino Unido evalúa represalias contra Argentina por las sanciones a las petroleras en Malvinas",
-        "link": "https://www.lacapital.com.ar/informacion-general/reino-unido-evalua-represalias-contra-argentina-las-sanciones-las-petroleras-malvinas-n10297033",
+        "link": "https://www.lacapital.com.ar/informacion-general/reino-unido-evalua-represalias-contra-argentina-las-sanciones-las-petroleras-malvinas-n10297033.html",
         "image": "https://media.lacapital.com.ar/p/a666199b57b6191528ac36fd6810adc0/adjuntos/203/imagenes/103/586/0103586910/1200x675/smart/malvinas.png",
         "summary": "Un medio británico sostuvo que el gobierno de Londres analiza embargar activos argentinos para compensar a las empresas afectadas que operan en las islas",
         "pubDate": "2026-12-11T16:43:00+00:00",
@@ -232,7 +259,7 @@
       {
         "source": "La Capital",
         "title": "Tricampeón de la AFA: Argentino es amo y señor en el fútbol playa",
-        "link": "https://www.lacapital.com.ar/ovacion/tricampeon-la-afa-argentino-es-amo-y-senor-el-futbol-playa-n10296901",
+        "link": "https://www.lacapital.com.ar/ovacion/tricampeon-la-afa-argentino-es-amo-y-senor-el-futbol-playa-n10296901.html",
         "image": "https://media.lacapital.com.ar/p/5528d6ceaf9ff69dabc90e9468b4fbc8/adjuntos/203/imagenes/103/585/0103585477/1200x675/smart/image-2026-12-10t181302190.png",
         "summary": "Argentino cerró una temporada extraordinaria, logró el séptimo puesto en la Copa Libertadores y volvió a ser el mejor en la máxima categoría",
         "pubDate": "2026-12-11T16:37:00+00:00",
@@ -241,37 +268,10 @@
       {
         "source": "La Capital",
         "title": "Derribaron un búnker de drogas vinculado a una red de narcomenudeo en La Granada",
-        "link": "https://www.lacapital.com.ar/policiales/derribaron-un-bunker-drogas-vinculado-una-red-narcomenudeo-la-granada-n10297013",
+        "link": "https://www.lacapital.com.ar/policiales/derribaron-un-bunker-drogas-vinculado-una-red-narcomenudeo-la-granada-n10297013.html",
         "image": "https://media.lacapital.com.ar/p/602c2253b12fa9f3f1f638133c1bd1cd/adjuntos/203/imagenes/103/586/0103586832/bunker-pasaje-507-1700-2.jpeg",
         "summary": "La orden de inactivación se ejecutó cinco meses después del inicio de la investigación por un llamado al 911 en la zona sur de Rosario",
         "pubDate": "2026-12-11T16:16:03+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tras los rumores de conflicto, Antonela Roccuzzo y Sofi Martínez se mostraron juntas",
-        "link": "https://www.lacapital.com.ar/zoom/tras-los-rumores-conflicto-antonela-roccuzzo-y-sofi-martinez-se-mostraron-juntas-n10297034",
-        "image": "https://media.lacapital.com.ar/p/a46a4efdb9ae59a3b7060caf9769c5ac/adjuntos/203/imagenes/103/586/0103586933/1200x675/smart/image-2026-12-11t125144017.png",
-        "summary": "La periodista condujo un evento de entrenamiento organizado por la esposa de Lionel Messi. Después, compartieron fotos y se dedicaron mensajes en redes sociales",
-        "pubDate": "2026-12-11T16:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Quiénes pueden acceder a la Asignación por Matrimonio de Ansés y cuánto se paga en diciembre",
-        "link": "https://www.lacapital.com.ar/informacion-general/quienes-pueden-acceder-la-asignacion-matrimonio-anses-y-cuanto-se-paga-diciembre-n10297026",
-        "image": "https://media.lacapital.com.ar/p/61d97d991c6842ef297efe7abce73101/adjuntos/203/imagenes/102/663/0102663686/1200x675/smart/anses.png",
-        "summary": "Existe una ayuda económica que ciertos grupos pueden solicitar y se relaciona con el matrimonio. Los detalles, en esta nota",
-        "pubDate": "2026-12-11T15:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Mundial 2026: los jugadores de España revelaron el detrás de escena de los incidentes con Argentina",
-        "link": "https://www.lacapital.com.ar/ovacion/mundial-2026-los-jugadores-espana-revelaron-el-detras-escena-los-incidentes-argentina-n10297005",
-        "image": "https://media.lacapital.com.ar/p/b4cbadab8a547e3b0ac1c7d02a913f88/adjuntos/203/imagenes/103/586/0103586730/1200x675/smart/final-mundial-2026.png",
-        "summary": "Un documental mostró imágenes inéditas del vestuario español y las declaraciones de los jugadores sobre los incidentes tras finalizar el encuentro",
-        "pubDate": "2026-12-11T15:31:00+00:00",
         "approxTime": false
       }
     ]
