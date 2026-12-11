@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:01:07.574864+00:00",
+  "generatedAt": "2026-12-11T03:30:58.514253+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "13 de diciembre - Día del Oftalmólogo",
+        "link": "https://www.lacapital.com.ar/especiales1/13-diciembre-dia-del-oftalmologo-n10296795.html",
+        "image": "https://media.lacapital.com.ar/p/2cca52069734726c06397dad776f2adc/adjuntos/203/imagenes/103/584/0103584277/1200x675/smart/f1bb37ca-ac89-41bd-95cd-c97e40e1213a.jpg",
+        "summary": "La tecnología ha revolucionado la Oftalmología, permitiendo procedimientos quirúrgicos ambulatorios para mejorar la calidad de vida de los pacientes.",
+        "pubDate": "2026-12-11T03:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: viernes con posibles chaparrones y la máxima en baja",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-viernes-posibles-chaparrones-y-la-maxima-baja-n10296947.html",
         "image": "https://media.lacapital.com.ar/p/7635a7ce85af777e13055a14f3606264/adjuntos/203/imagenes/103/586/0103586069/2026-12-10-clima-cmutti-78755843.jpg",
@@ -231,15 +240,6 @@
       },
       {
         "source": "La Capital",
-        "title": "Tres mediocampistas de Newell's entre los jóvenes que más jugaron en Sudamérica",
-        "link": "https://www.lacapital.com.ar/ovacion/tres-mediocampistas-newells-los-jovenes-que-mas-jugaron-sudamerica-n10296893.html",
-        "image": "https://media.lacapital.com.ar/p/9f897eb5b3ccfc0f48e88e522b632650/adjuntos/203/imagenes/103/585/0103585440/1200x675/smart/image-78.png",
-        "summary": "Gómez Mattar quedó primero, Guch tercero y Regiardo sexto, en un informe del Observatorio del Deporte de Suiza sobre los más chicos con más de mil minutos de juego",
-        "pubDate": "2026-12-10T22:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "Freno a las apuestas online: el proyecto de Seisas para sacar de la cancha a la ludopatía",
         "link": "https://www.lacapital.com.ar/politica/freno-las-apuestas-online-el-proyecto-seisas-sacar-la-cancha-la-ludopatia-n10296920.html",
         "image": "https://media.lacapital.com.ar/p/92b911aed3eac81b59f34e8c5f6df66f/adjuntos/203/imagenes/103/585/0103585651/1200x675/smart/image-67.jpg",
@@ -249,11 +249,11 @@
       },
       {
         "source": "La Capital",
-        "title": "Con tres pedidos de perpetua, comenzó el juicio por un crimen en Empalme Graneros ordenado desde la cárcel",
-        "link": "https://www.lacapital.com.ar/policiales/con-tres-pedidos-perpetua-comenzo-el-juicio-un-crimen-empalme-graneros-ordenado-la-carcel-n10296874.html",
-        "image": "https://media.lacapital.com.ar/p/96efc117701895f8ba8a8faa29c88a9c/adjuntos/203/imagenes/100/332/0100332361/1200x675/smart/imagejpg.jpg",
-        "summary": "Alejandro Orona fue acribillado en enero de 2023 cuando fue en un taxi a cobrar el dinero de un préstamo. Según la pesquisa, el ataque fue ordenado desde la cárcel de Piñero por el jefe de la banda de Los Salteños",
-        "pubDate": "2026-12-10T21:57:00+00:00",
+        "title": "Tres mediocampistas de Newell's entre los jóvenes que más jugaron en Sudamérica",
+        "link": "https://www.lacapital.com.ar/ovacion/tres-mediocampistas-newells-los-jovenes-que-mas-jugaron-sudamerica-n10296893.html",
+        "image": "https://media.lacapital.com.ar/p/9f897eb5b3ccfc0f48e88e522b632650/adjuntos/203/imagenes/103/585/0103585440/1200x675/smart/image-78.png",
+        "summary": "Gómez Mattar quedó primero, Guch tercero y Regiardo sexto, en un informe del Observatorio del Deporte de Suiza sobre los más chicos con más de mil minutos de juego",
+        "pubDate": "2026-12-10T22:07:00+00:00",
         "approxTime": false
       },
       {
@@ -267,10 +267,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Un drama español conmueve a los usuarios en Netflix",
-        "link": "https://www.lacapital.com.ar/zoom/un-drama-espanol-conmueve-los-usuarios-netflix-n10296907.html",
-        "image": "https://media.lacapital.com.ar/p/198ccb1b79c4162c3b35510497190d61/adjuntos/203/imagenes/103/585/0103585505/1200x675/smart/image-10.png",
-        "summary": "Basado en una novela de Fernando Aramburu, el film gira en torno a una tragedia real ocurrida en España y el duelo de una familia que debe cargar con una brutal pérdida",
+        "title": "Con tres pedidos de perpetua, comenzó el juicio por un crimen en Empalme Graneros ordenado desde la cárcel",
+        "link": "https://www.lacapital.com.ar/policiales/con-tres-pedidos-perpetua-comenzo-el-juicio-un-crimen-empalme-graneros-ordenado-la-carcel-n10296874.html",
+        "image": "https://media.lacapital.com.ar/p/96efc117701895f8ba8a8faa29c88a9c/adjuntos/203/imagenes/100/332/0100332361/1200x675/smart/imagejpg.jpg",
+        "summary": "Alejandro Orona fue acribillado en enero de 2023 cuando fue en un taxi a cobrar el dinero de un préstamo. Según la pesquisa, el ataque fue ordenado desde la cárcel de Piñero por el jefe de la banda de Los Salteños",
         "pubDate": "2026-12-10T21:57:00+00:00",
         "approxTime": false
       }
