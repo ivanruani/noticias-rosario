@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:31:06.466307+00:00",
+  "generatedAt": "2026-12-11T16:01:21.147819+00:00",
   "sites": {
     "rosario3": [
       {
@@ -103,20 +103,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Lemon, Naranja X, Pomelo y Cocos: por qué las finanzas se llenaron de frutas | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/lemon-naranja-x-pomelo-y-cocos-por-que-las-finanzas-se-llenaron-de-frutas-20261211-0007.html",
-        "image": "https://www.rosario3.com/__export/1796997896632/sites/rosario3/img/2026/12/11/fintech_frutal_en_pantalla.png_446026524.png",
-        "summary": "Un fundador de Lemon reivindicó la acidez; Pomelo nació en un asado; Naranja viene del color de una tarjeta y Cocos, de un modelo económico. Las historias detrás de las marcas que disputan atención, confianza y dinero",
-        "pubDate": "2026-12-11T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "El Gobierno inició el proceso para vender su participación en la central termoeléctrica de Timbúes",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-gobierno-inicio-el-proceso-para-vender-su-participacion-en-la-central-termoelectrica-de-timbues-20261211-0024.html",
         "image": "https://www.rosario3.com/__export/1796992414778/sites/rosario3/img/2026/12/11/tsm_energia_1759173647_3732541540058344910_52524513906.jpg_928314581.jpg",
         "summary": "La resolución del Ministerio de Economía habilita una licitación pública nacional e internacional para desprenderse del 68,83% de las acciones que Enarsa tiene en la sociedad que opera la central José de San Martín. También se venderá la participación estatal en la central…",
-        "pubDate": "2026-12-11T11:48:00+00:00",
+        "pubDate": "2026-12-11T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -125,7 +116,7 @@
         "link": "https://www.rosario3.com/politica/el-socialismo-pone-a-rosario-en-el-centro-de-su-apuesta-para-2027-y-joaquin-blanco-se-perfila-para-liderarla-20261211-0018.html",
         "image": "https://www.rosario3.com/__export/1796988951712/sites/rosario3/img/2026/12/11/socialistas.jpg_982625323.jpg",
         "summary": "Con un acto en La Fluvial que tuvo clima de lanzamiento, el Partido Socialista presentó un documento con más de 40 propuestas para la ciudad. El secretario general del partido reivindicó lo hecho por la provincia en seguridad y planteó que es hora de abrir una nueva etapa en la…",
-        "pubDate": "2026-12-11T11:47:00+00:00",
+        "pubDate": "2026-12-11T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -134,11 +125,38 @@
         "link": "https://www.rosario3.com/informaciongeneral/ataque-fatal-de-tres-pitbulls-a-un-caniche-pretendemos-como-minimo-un-pedido-de-disculpas-20261211-0017.html",
         "image": "https://www.rosario3.com/__export/1796989127200/sites/rosario3/img/2026/12/11/raquelcanichito.jpg_928314581.jpg",
         "summary": "El letrado Rodrigo Navas, representante legal de Raquel, la dueña del caniche, confirmó la presentación judicial contra los responsables de los animales tras el grave episodio ocurrido en Mitre al 1500. Explicó que buscan una reparación integral por el severo daño psicológico…",
+        "pubDate": "2026-12-11T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "El Concejo sancionó el presupuesto municipal, con un 64% de recursos destinados a inversión social y tope para la TGI",
+        "link": "https://www.rosario3.com/politica/concejo-20261211-0014.html",
+        "image": "https://www.rosario3.com/__export/1766416490139/sites/rosario3/img/2023/12/11/concejo.jpg_928314581.jpg",
+        "summary": "Fue aprobado con el voto de todos los ediles menos los de Ciudad Futura, que se abstuvieron. Schmuck destacó que es el sexto presupuesto consecutivo con equilibrio fiscal",
         "pubDate": "2026-12-11T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Quiénes pueden acceder a la Asignación por Matrimonio de Ansés y cuánto se paga en diciembre",
+        "link": "https://www.lacapital.com.ar/informacion-general/quienes-pueden-acceder-la-asignacion-matrimonio-anses-y-cuanto-se-paga-diciembre-n10297026",
+        "image": "https://media.lacapital.com.ar/p/61d97d991c6842ef297efe7abce73101/adjuntos/203/imagenes/102/663/0102663686/1200x675/smart/anses.png",
+        "summary": "Existe una ayuda económica que ciertos grupos pueden solicitar y se relaciona con el matrimonio. Los detalles, en esta nota",
+        "pubDate": "2026-12-11T15:33:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Mundial 2026: los jugadores de España revelaron el detrás de escena de los incidentes con Argentina",
+        "link": "https://www.lacapital.com.ar/ovacion/mundial-2026-los-jugadores-espana-revelaron-el-detras-escena-los-incidentes-argentina-n10297005",
+        "image": "https://media.lacapital.com.ar/p/b4cbadab8a547e3b0ac1c7d02a913f88/adjuntos/203/imagenes/103/586/0103586730/1200x675/smart/final-mundial-2026.png",
+        "summary": "Un documental mostró imágenes inéditas del vestuario español y las declaraciones de los jugadores sobre los incidentes tras finalizar el encuentro",
+        "pubDate": "2026-12-11T15:31:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Verón cargó contra Belloso y apuntó a la AFA por la postergación de la Recopa de Campeones",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/51c2bc2db48c41c90fe76be9b950ecf4/adjuntos/203/imagenes/103/586/0103586343/allanamientos-totoras.jpeg",
         "summary": "La Fiscalía Regional de Rosario confirmó la identificación de tres menores de edad y un adulto luego de allanamientos en el cordón industrial",
         "pubDate": "2026-12-11T12:32:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El gobierno nacional acordó con las universidades y logró destrabar el Presupuesto 2027",
-        "link": "https://www.lacapital.com.ar/politica/el-gobierno-nacional-acordo-las-universidades-y-logro-destrabar-el-presupuesto-2027-n10296979",
-        "image": "https://media.lacapital.com.ar/p/b0f8b371c2c23866d379d72e7500d2b0/adjuntos/203/imagenes/103/086/0103086949/1200x675/830x360:850x380/unr-marcha-universitaria-financiamiento-universitario.png",
-        "summary": "El oficialismo consiguió el respaldo del Consejo Interuniversitario Nacional y ahora el proyecto se tratará en el recinto la semana próxima. Contempla $9,3 billones para las universidades",
-        "pubDate": "2026-12-11T12:16:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Más de mil vecinos cerraron el año de talleres municipales en Alvear",
-        "link": "https://www.lacapital.com.ar/la-region/mas-mil-vecinos-cerraron-el-ano-talleres-municipales-alvear-n10296927",
-        "image": "https://media.lacapital.com.ar/p/8c45b67c807bb1cecb3d3f55e6a3ba1d/adjuntos/203/imagenes/103/585/0103585715/1200x675/smart/alvear-cierre-talleres.jpeg",
-        "summary": "Con el tradicional encendido del arbolito de Navidad, las jornadas en el SUM del Distrito Oeste y el CEA reunieron muestras de veinte disciplinas, feria de emprendedores y anuncios de las obras a concretar",
-        "pubDate": "2026-12-11T12:00:00+00:00",
         "approxTime": false
       }
     ]
