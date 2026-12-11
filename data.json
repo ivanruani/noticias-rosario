@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:01:16.803070+00:00",
+  "generatedAt": "2026-12-11T02:30:58.078113+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El Vestido de la Venganza de Lady Di tiene nuevo dueño y se muda a Chile",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-vestido-la-venganza-lady-di-tiene-nuevo-dueno-y-se-muda-chile-n10296946.html",
+        "image": "https://media.lacapital.com.ar/p/0d13de3255714010dee730a417ed7898/adjuntos/203/imagenes/103/586/0103586047/2026-12-10-lady-di-vestido-la-verguenza.jpg",
+        "summary": "La mejor oferta en la subasta fue de Jorge Yarur Bascuñán, director del Museo de la Moda en Santiago de Chile, que pagó 5,8 millones de dólares más la \"prima del comprador\"",
+        "pubDate": "2026-12-11T02:04:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Cayó de un sexto piso y murió un funcionario de Pami Santa Cruz investigado por corrupción",
         "link": "https://www.lacapital.com.ar/politica/cayo-un-sexto-piso-y-murio-un-funcionario-pami-santa-cruz-investigado-corrupcion-n10296945.html",
         "image": "https://media.lacapital.com.ar/p/96627e06db8afd97d7dbe5ea3fbfcd12/adjuntos/203/imagenes/103/586/0103586026/2026-12-10-funcionario-pami-santa-cruz.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/17d021e6bc4dcc10d6f5c0ff10d385d4/adjuntos/203/imagenes/027/682/0027682864/1200x675/smart/15_dy_68777343__06-12-2019__300x840jpg.jpg",
         "summary": "El coordinador de la medición de pobreza que realiza la Universidad Católica denunció una operación de \"terrorismo psicológico\" por parte del gobierno",
         "pubDate": "2026-12-10T21:56:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Peter Lamelas dijo que Trump respalda totalmente \"a este gobierno, no a otro\"",
-        "link": "https://www.lacapital.com.ar/economia/peter-lamelas-dijo-que-trump-respalda-totalmente-a-este-gobierno-no-otro-n10296892.html",
-        "image": "https://media.lacapital.com.ar/p/ed45a00aa71f8b3a77321cc4c185d049/adjuntos/203/imagenes/103/585/0103585437/1200x675/366x422:386x442/lamelas.jpeg",
-        "summary": "El embajador de EEUU se sumó a la campaña electoral de Milei y lanzó una severa advertencia sobre los acuerdos con China",
-        "pubDate": "2026-12-10T21:54:00+00:00",
         "approxTime": false
       }
     ]
