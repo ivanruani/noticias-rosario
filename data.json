@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:30:57.616327+00:00",
+  "generatedAt": "2026-12-11T10:01:12.475714+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Nasir Catriel y Fasciolo celebran el disco rosarino del año en el Museo de la Memoria",
+        "link": "https://www.lacapital.com.ar/zoom/nasir-catriel-y-fasciolo-celebran-el-disco-rosarino-del-ano-el-museo-la-memoria-n10296842.html",
+        "image": "https://media.lacapital.com.ar/p/b5fbc7ad611f7f983890233590c77c5d/adjuntos/203/imagenes/103/584/0103584956/1200x675/smart/image-2026-12-10t150804679.jpg",
+        "summary": "Tras consagrarse en los Premios Rosario Edita, la dupla de raperos hará sonar por primera vez su destacado álbum debut “Ballet para las masas” en formato banda",
+        "pubDate": "2026-12-11T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Estación Rosario 300 recibió a más de 70 mil visitantes y se prepara para el verano",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-estacion-rosario-300-recibio-mas-70-mil-visitantes-y-se-prepara-el-verano-n10296836.html",
+        "image": "https://media.lacapital.com.ar/p/b56e67b3f155e10ecddc60aa4c7ccc38/adjuntos/203/imagenes/103/584/0103584862/1200x675/smart/estacion-rosario-300-guillermo-turin-bootello-11.jpg",
+        "summary": "El espacio inmersivo del Galpón 17, que ya tiene al turismo entre sus principales públicos, cambiará sus horarios durante la temporada de calor y proyecta nuevas experiencias",
+        "pubDate": "2026-12-11T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El invento que salió de un taller de Sunchales y cambió la forma de cosechar en el mundo",
         "link": "https://www.lacapital.com.ar/agro/el-invento-que-salio-un-taller-sunchales-y-cambio-la-forma-cosechar-el-mundo-n10296400.html",
         "image": "https://media.lacapital.com.ar/p/fca5ea2095d51e981ff486e4c7f47dc4/adjuntos/203/imagenes/103/585/0103585276/1200x675/871x540:891x560/cosechadora-rotania-wpv_1200x600_center_center.jpg",
@@ -159,10 +177,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Nuevos planes de estudio en la UNR: Ingeniería suma una materia de introducción a la matemática en primer año",
-        "link": "https://www.lacapital.com.ar/nuevos-planes-estudio-la-unr-ingenieria-suma-una-materia-introduccion-la-matematica-primer-ano-n10296825.html",
-        "image": "https://media.lacapital.com.ar/p/ed0ce6483fa77f1e08f25da4d6087085/adjuntos/203/imagenes/103/584/0103584961/1200x675/smart/facutlad-ingenieria-unr1.jpg",
-        "summary": "Se incluirá en los programas de Ingeniería Industrial y Agrimensura. Se dictará en el primer semestre para reforzar los conocimientos de la escuela secundaria",
+        "title": "Costa Norte tomó ritmo y el parque acuático se habilita la primera quincena de enero",
+        "link": "https://www.lacapital.com.ar/la-ciudad/costa-norte-tomo-ritmo-y-el-parque-acuatico-se-habilita-la-primera-quincena-enero-n10296873.html",
+        "image": "https://media.lacapital.com.ar/p/ae41a69a780f7f560082c0a40e8e805b/adjuntos/203/imagenes/103/585/0103585272/1200x675/smart/acuatico1.jpg",
+        "summary": "Más allá de las obras de adoquines y canteros, el conducto Piaggio y el Parque Acuático son las prioridades del municipio para el verano.",
         "pubDate": "2026-12-11T09:10:00+00:00",
         "approxTime": false
       },
@@ -177,10 +195,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Costa Norte tomó ritmo y el parque acuático se habilita la primera quincena de enero",
-        "link": "https://www.lacapital.com.ar/la-ciudad/costa-norte-tomo-ritmo-y-el-parque-acuatico-se-habilita-la-primera-quincena-enero-n10296873.html",
-        "image": "https://media.lacapital.com.ar/p/ae41a69a780f7f560082c0a40e8e805b/adjuntos/203/imagenes/103/585/0103585272/1200x675/smart/acuatico1.jpg",
-        "summary": "Más allá de las obras de adoquines y canteros, el conducto Piaggio y el Parque Acuático son las prioridades del municipio para el verano.",
+        "title": "Nuevos planes de estudio en la UNR: Ingeniería suma una materia de introducción a la matemática en primer año",
+        "link": "https://www.lacapital.com.ar/nuevos-planes-estudio-la-unr-ingenieria-suma-una-materia-introduccion-la-matematica-primer-ano-n10296825.html",
+        "image": "https://media.lacapital.com.ar/p/ed0ce6483fa77f1e08f25da4d6087085/adjuntos/203/imagenes/103/584/0103584961/1200x675/smart/facutlad-ingenieria-unr1.jpg",
+        "summary": "Se incluirá en los programas de Ingeniería Industrial y Agrimensura. Se dictará en el primer semestre para reforzar los conocimientos de la escuela secundaria",
         "pubDate": "2026-12-11T09:10:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8aa69cb4525501c0731c9714aa8d63bf/adjuntos/203/imagenes/103/585/0103585812/1200x675/smart/imageboya.jpg",
         "summary": "El programa de renovación, que se desarrollará de manera progresiva a lo largo de los próximos diez años, tiene como objetivo de mejorar las condiciones de navegación, la seguridad y la eficiencia operativa.",
         "pubDate": "2026-12-10T23:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "India: un tigre viejo y herido resultó ser más hábil que cientos de rastreadores",
-        "link": "https://www.lacapital.com.ar/informacion-general/india-un-tigre-viejo-y-herido-resulto-ser-mas-habil-que-cientos-rastreadores-n10296928.html",
-        "image": "https://media.lacapital.com.ar/p/79eb5065e4d19edad863ff23cb6f4bb6/adjuntos/203/imagenes/103/585/0103585779/2026-12-10-tigre-india.jpg",
-        "summary": "Escapó de un centro de rescate y lleva seis días esquivando a los frustrados grupos que intentan capturarlo. Las redes sociales se llenaron de memes",
-        "pubDate": "2026-12-10T23:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "River, sin contratiempos y con grandes posibilidades de que Ponzio repita el equipo",
-        "link": "https://www.lacapital.com.ar/ovacion/river-contratiempos-y-grandes-posibilidades-que-ponzio-repita-el-equipo-n10296924.html",
-        "image": "https://media.lacapital.com.ar/p/386d91f2db03c3a21e9919d8f20cb3b9/adjuntos/203/imagenes/103/585/0103585726/riv-correa-2349.jpg",
-        "summary": "Con el sostén de la goleada frente a Independiente, el DT de River no siente la necesidad de tocar algo. Vera sería opción desde el banco",
-        "pubDate": "2026-12-10T22:39:00+00:00",
         "approxTime": false
       }
     ]
