@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:01:08.854233+00:00",
+  "generatedAt": "2026-12-11T09:30:57.616327+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,60 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El invento que salió de un taller de Sunchales y cambió la forma de cosechar en el mundo",
+        "link": "https://www.lacapital.com.ar/agro/el-invento-que-salio-un-taller-sunchales-y-cambio-la-forma-cosechar-el-mundo-n10296400.html",
+        "image": "https://media.lacapital.com.ar/p/fca5ea2095d51e981ff486e4c7f47dc4/adjuntos/203/imagenes/103/585/0103585276/1200x675/871x540:891x560/cosechadora-rotania-wpv_1200x600_center_center.jpg",
+        "summary": "Los hermanos Rotania pasaron de reparar máquinas a construir una cosechadora que cortaba, trillaba y embolsaba sin caballos ni tractores. Su prototipo original sigue en Sunchales",
+        "pubDate": "2026-12-11T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Tricampeón de la AFA: Argentino es amo y señor en el fútbol playa",
+        "link": "https://www.lacapital.com.ar/ovacion/tricampeon-la-afa-argentino-es-amo-y-senor-el-futbol-playa-n10296901.html",
+        "image": "https://media.lacapital.com.ar/p/5528d6ceaf9ff69dabc90e9468b4fbc8/adjuntos/203/imagenes/103/585/0103585477/1200x675/smart/image-2026-12-10t181302190.png",
+        "summary": "Argentino cerró una temporada extraordinaria, logró el séptimo puesto en la Copa Libertadores y volvió a ser el mejor en la máxima categoría",
+        "pubDate": "2026-12-11T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Nuevos planes de estudio en la UNR: Ingeniería suma una materia de introducción a la matemática en primer año",
+        "link": "https://www.lacapital.com.ar/nuevos-planes-estudio-la-unr-ingenieria-suma-una-materia-introduccion-la-matematica-primer-ano-n10296825.html",
+        "image": "https://media.lacapital.com.ar/p/ed0ce6483fa77f1e08f25da4d6087085/adjuntos/203/imagenes/103/584/0103584961/1200x675/smart/facutlad-ingenieria-unr1.jpg",
+        "summary": "Se incluirá en los programas de Ingeniería Industrial y Agrimensura. Se dictará en el primer semestre para reforzar los conocimientos de la escuela secundaria",
+        "pubDate": "2026-12-11T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Rosario presentó la canasta navideña \"más económica del país\" para pasar las fiestas en familia",
+        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-presento-la-canasta-navidena-mas-economica-del-pais-pasar-las-fiestas-familia-n10296639.html",
+        "image": "https://media.lacapital.com.ar/p/0ddb9ea60674ba5f063393a0f795b98b/adjuntos/203/imagenes/103/582/0103582378/1200x675/smart/canasta-navidena.jpg",
+        "summary": "Contiene cinco productos y cuesta 7.990 pesos. Estará disponible en 72 comercios de Rosario y alrededores, entre grandes, medianos y pequeños comercios",
+        "pubDate": "2026-12-11T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Costa Norte tomó ritmo y el parque acuático se habilita la primera quincena de enero",
+        "link": "https://www.lacapital.com.ar/la-ciudad/costa-norte-tomo-ritmo-y-el-parque-acuatico-se-habilita-la-primera-quincena-enero-n10296873.html",
+        "image": "https://media.lacapital.com.ar/p/ae41a69a780f7f560082c0a40e8e805b/adjuntos/203/imagenes/103/585/0103585272/1200x675/smart/acuatico1.jpg",
+        "summary": "Más allá de las obras de adoquines y canteros, el conducto Piaggio y el Parque Acuático son las prioridades del municipio para el verano.",
+        "pubDate": "2026-12-11T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Central y un partido a todo o nada frente a River, todo un clásico en los últimos años",
+        "link": "https://www.lacapital.com.ar/ovacion/central-y-un-partido-todo-o-nada-frente-river-todo-un-clasico-los-ultimos-anos-n10296676.html",
+        "image": "https://media.lacapital.com.ar/p/91b1d3214e7e53aa5ad57160e298b249/adjuntos/203/imagenes/103/582/0103582690/crucelv.jpg",
+        "summary": "El del sábado será el cuarto cruce eliminatorio entre el Canalla y el Millonario, con la particularidad de que habrá un título en juego, como en 2023",
+        "pubDate": "2026-12-11T09:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "13 de diciembre - Día del Oftalmólogo",
         "link": "https://www.lacapital.com.ar/especiales1/13-diciembre-dia-del-oftalmologo-n10296795.html",
         "image": "https://media.lacapital.com.ar/p/2cca52069734726c06397dad776f2adc/adjuntos/203/imagenes/103/584/0103584277/1200x675/smart/f1bb37ca-ac89-41bd-95cd-c97e40e1213a.jpg",
@@ -218,60 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/386d91f2db03c3a21e9919d8f20cb3b9/adjuntos/203/imagenes/103/585/0103585726/riv-correa-2349.jpg",
         "summary": "Con el sostén de la goleada frente a Independiente, el DT de River no siente la necesidad de tocar algo. Vera sería opción desde el banco",
         "pubDate": "2026-12-10T22:39:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Qué comer en verano: recetas fáciles para cocinar sin morir de calor en el intento",
-        "link": "https://www.lacapital.com.ar/informacion-general/que-comer-verano-recetas-faciles-cocinar-morir-calor-el-intento-n10296918.html",
-        "image": "https://media.lacapital.com.ar/p/142abc1830463ea9e002c7ebce9fd260/adjuntos/203/imagenes/103/585/0103585653/1200x675/smart/image-12.png",
-        "summary": "Ideas de platos rápidos y sabrosos para preparar en la estación más calurosa del año y mantener al cuerpo bien alimentado",
-        "pubDate": "2026-12-10T22:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Vóley de playa: los hermanos Capogrosso debutaron con una ajustada derrota",
-        "link": "https://www.lacapital.com.ar/ovacion/voley-playa-los-hermanos-capogrosso-debutaron-una-ajustada-derrota-n10296911.html",
-        "image": "https://media.lacapital.com.ar/p/eb7ffffa1e4d3d71c5869e0e7ca3eff7/adjuntos/203/imagenes/103/585/0103585663/image-79.png",
-        "summary": "Los rosarinos Tomás y Nicolás perdieron en tres sets en el Beach Elite de Itapema, que reúne a los mejores del mundo. Todavía tienen chances seguir compitiendo",
-        "pubDate": "2026-12-10T22:09:41+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Freno a las apuestas online: el proyecto de Seisas para sacar de la cancha a la ludopatía",
-        "link": "https://www.lacapital.com.ar/politica/freno-las-apuestas-online-el-proyecto-seisas-sacar-la-cancha-la-ludopatia-n10296920.html",
-        "image": "https://media.lacapital.com.ar/p/92b911aed3eac81b59f34e8c5f6df66f/adjuntos/203/imagenes/103/585/0103585651/1200x675/smart/image-67.jpg",
-        "summary": "El legislador presentó un proyecto para que Santa Fe adhiera a la ley nacional contra la ludopatía juvenil",
-        "pubDate": "2026-12-10T22:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tres mediocampistas de Newell's entre los jóvenes que más jugaron en Sudamérica",
-        "link": "https://www.lacapital.com.ar/ovacion/tres-mediocampistas-newells-los-jovenes-que-mas-jugaron-sudamerica-n10296893.html",
-        "image": "https://media.lacapital.com.ar/p/9f897eb5b3ccfc0f48e88e522b632650/adjuntos/203/imagenes/103/585/0103585440/1200x675/smart/image-78.png",
-        "summary": "Gómez Mattar quedó primero, Guch tercero y Regiardo sexto, en un informe del Observatorio del Deporte de Suiza sobre los más chicos con más de mil minutos de juego",
-        "pubDate": "2026-12-10T22:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cómo habilitar el servicio de audiolibros de Spotify en Argentina",
-        "link": "https://www.lacapital.com.ar/informacion-general/como-habilitar-el-servicio-audiolibros-spotify-argentina-n10296890.html",
-        "image": "https://media.lacapital.com.ar/p/5d7de1fdd86d9ca4dff55fcaa556abe9/adjuntos/203/imagenes/102/469/0102469231/2025-06-12-spotifyjpg.jpg",
-        "summary": "Este complemento, que permite escuchar la lectura de más de 30.000 libros en español, se abona de forma adicional al plan de Spotify y ofrece 15 horas de reproducción mensual",
-        "pubDate": "2026-12-10T21:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Con tres pedidos de perpetua, comenzó el juicio por un crimen en Empalme Graneros ordenado desde la cárcel",
-        "link": "https://www.lacapital.com.ar/policiales/con-tres-pedidos-perpetua-comenzo-el-juicio-un-crimen-empalme-graneros-ordenado-la-carcel-n10296874.html",
-        "image": "https://media.lacapital.com.ar/p/96efc117701895f8ba8a8faa29c88a9c/adjuntos/203/imagenes/100/332/0100332361/1200x675/smart/imagejpg.jpg",
-        "summary": "Alejandro Orona fue acribillado en enero de 2023 cuando fue en un taxi a cobrar el dinero de un préstamo. Según la pesquisa, el ataque fue ordenado desde la cárcel de Piñero por el jefe de la banda de Los Salteños",
-        "pubDate": "2026-12-10T21:57:00+00:00",
         "approxTime": false
       }
     ]
