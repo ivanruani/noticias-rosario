@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:30:51.719834+00:00",
+  "generatedAt": "2026-12-12T16:01:16.706113+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Amenazó a su madre con un cuchillo y su hermanastro le dio un escopetazo para defenderla",
+        "link": "https://www.lacapital.com.ar/policiales/amenazo-su-madre-un-cuchillo-y-su-hermanastro-le-dio-un-escopetazo-defenderla-n10297193.html",
+        "image": "https://media.lacapital.com.ar/p/489b22c9c00ce9cb32238459616de988/adjuntos/203/imagenes/103/588/0103588463/1200x675/smart/pelea-hermanastros-1212-2.jpg",
+        "summary": "El hombre baleado fue derivado al Heca y quedó fuera de peligro, aunque con una lesión en la rodillas. La madre inició acciones legales contra el herido",
+        "pubDate": "2026-12-12T15:51:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Este martes no habrá recolección de residuos en Rosario: ¿por qué?",
+        "link": "https://www.lacapital.com.ar/la-ciudad/este-martes-no-habra-recoleccion-residuos-rosario-por-que-n10297196.html",
+        "image": "https://media.lacapital.com.ar/p/9988ee168e47cf7a0a1de0725f394df1/adjuntos/203/imagenes/100/198/0100198841/1200x675/smart/recoleccion-residuosjpg.jpg",
+        "summary": "El próximo 15 de diciembre, los choferes de los camiones de basura celebrarán su día. Solicitaron no sacar desechos para evitar desborde de los contenedores",
+        "pubDate": "2026-12-12T15:32:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Jeremías Ledesma, el ex-River que reivindica a Central: \"No es normal jugar tantas finales\"",
         "link": "https://www.lacapital.com.ar/ovacion/jeremias-ledesma-el-ex-river-que-reivindica-central-no-es-normal-jugar-tantas-finales-n10297177.html",
         "image": "https://media.lacapital.com.ar/p/d0a672c11c245bfb43df67bf78dd7eb1/adjuntos/203/imagenes/103/588/0103588265/jeremias-ledesma.jpg",
@@ -179,9 +197,9 @@
         "source": "La Capital",
         "title": "Las piletas del parque Alem y La Florida abrieron la temporada: precios y abonos para 2027",
         "link": "https://www.lacapital.com.ar/la-ciudad/las-piletas-del-parque-alem-y-la-florida-abrieron-la-temporada-precios-y-abonos-2027-n10297168.html",
-        "image": "https://media.lacapital.com.ar/p/7c291a1fa91452e5b792bf373695a9ef/adjuntos/203/imagenes/103/588/0103588145/calor-piletas-parque-alem.png",
+        "image": "https://media.lacapital.com.ar/p/5b91642bc597fcc43c8cd8340f1bc3d7/adjuntos/203/imagenes/103/588/0103588516/piletas-parque-alem-2.jpeg",
         "summary": "La Municipalidad fijó una tarifa diaria de $5.500 y otras promociones para disfrutar del verano en la zona norte de Rosario",
-        "pubDate": "2026-12-12T13:24:26+00:00",
+        "pubDate": "2026-12-12T13:24:00+00:00",
         "approxTime": false
       },
       {
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/6ab94580904efb216bed8cc18845f47d/adjuntos/203/imagenes/103/587/0103587493/imagen-nota.jpg",
         "summary": "La revista Condé Nast Traveller incluyó 27 lugares en su selección anual para el próximo año. Entre ellos, ocho territorios de distintos continentes",
         "pubDate": "2026-12-12T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cuadros gastrointestinales y resfríos, protagonistas de las guardias médicas en diciembre",
-        "link": "https://www.lacapital.com.ar/la-ciudad/cuadros-gastrointestinales-y-resfrios-protagonistas-las-guardias-medicas-diciembre-n10296522.html",
-        "image": "https://media.lacapital.com.ar/p/f182be106782e783ae95033da7f9eac4/adjuntos/203/imagenes/103/581/0103581849/1200x675/smart/panza-dolor-gastrointestinal.jpg",
-        "summary": "Cuáles son las virosis que aparecen en esta temporada. Cómo afectan el calor y los cambios de clima. Qué pasa con los chicos",
-        "pubDate": "2026-12-12T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "¿Mesa adentro o mesa afuera? El Niño condiciona los festejos de Navidad y Año Nuevo",
-        "link": "https://www.lacapital.com.ar/la-ciudad/mesa-adentro-o-mesa-afuera-el-nino-condiciona-los-festejos-navidad-y-ano-nuevo-n10297070.html",
-        "image": "https://media.lacapital.com.ar/p/c8dee8f9bda78458c4012dc353d779e8/adjuntos/203/imagenes/103/587/0103587650/1200x675/smart/82937774jpegthumb.jpg",
-        "summary": "Dos especialistas indicaron que, por ahora, no se prevén lluvias durante las celebraciones, aunque hay modelos meteorológicos que invitan diagramar los encuentros bajo techo",
-        "pubDate": "2026-12-12T09:30:00+00:00",
         "approxTime": false
       }
     ]
