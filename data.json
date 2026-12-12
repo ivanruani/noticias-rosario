@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:30:54.565758+00:00",
+  "generatedAt": "2026-12-12T10:01:07.665208+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,11 +141,65 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "Por otro día de gloria: Central va a la caza de otra estrella que le dé más brillo a su historia",
-        "link": "https://www.lacapital.com.ar/ovacion/por-otro-dia-gloria-central-va-la-caza-otra-estrella-que-le-mas-brillo-su-historia-n10296792.html",
-        "image": "https://media.lacapital.com.ar/p/8d3b55c21a0c93e7ff58370ba143d2bb/adjuntos/203/imagenes/103/587/0103587883/1200x675/smart/rc-anu-777777-3262.jpg",
-        "summary": "El Canalla se enfrenta a River en La Plata en el partido más importante del torneo Clausura, el que le puede dar su segundo título en el año",
-        "pubDate": "2026-12-12T09:15:00+00:00",
+        "title": "Cuánto cuesta alquilar una carpa en la Costa Atlántica durante el verano 2027",
+        "link": "https://www.lacapital.com.ar/turismo/cuanto-cuesta-alquilar-una-carpa-la-costa-atlantica-el-verano-2027-n10297108.html",
+        "image": "https://media.lacapital.com.ar/p/16233e682faefb26f2211a07100f7302/adjuntos/203/imagenes/103/587/0103587515/carpas.jpg",
+        "summary": "Los precios parten de los $75.000 por día y pueden superar los $5 millones por un contrato de verano completo",
+        "pubDate": "2026-12-12T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Ocho destinos poco conocidos para descubrir en 2027",
+        "link": "https://www.lacapital.com.ar/turismo/ocho-destinos-poco-conocidos-descubrir-2027-n10297109.html",
+        "image": "https://media.lacapital.com.ar/p/6ab94580904efb216bed8cc18845f47d/adjuntos/203/imagenes/103/587/0103587493/imagen-nota.jpg",
+        "summary": "La revista Condé Nast Traveller incluyó 27 lugares en su selección anual para el próximo año. Entre ellos, ocho territorios de distintos continentes",
+        "pubDate": "2026-12-12T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cinco consejos para viajar mejor en vuelos largos",
+        "link": "https://www.lacapital.com.ar/turismo/cinco-consejos-viajar-mejor-vuelos-largos-n10297104.html",
+        "image": "https://media.lacapital.com.ar/p/127ab7174c154a0ea867be8ae8451ec6/adjuntos/203/imagenes/103/587/0103587560/imagen-nota.jpg",
+        "summary": "Aunque el riesgo de complicaciones es bajo para la mayoría de los pasajeros, algunos sencillos hábitos ayudan a hacer más cómodo el trayecto",
+        "pubDate": "2026-12-12T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El Bolsón por la Ruta 40: un viaje entre paisajes de montaña que invita a bajar el ritmo",
+        "link": "https://www.lacapital.com.ar/turismo/el-bolson-la-ruta-40-un-viaje-paisajes-montana-que-invita-bajar-el-ritmo-n10297107.html",
+        "image": "https://media.lacapital.com.ar/p/1c0ddb6ec9c8bd8d1c8fb3311994092e/adjuntos/203/imagenes/103/587/0103587457/1200x675/smart/imagen-nota.jpg",
+        "summary": "Lagos, bosques, valles y montañas acompañan el recorrido hacia uno de los destinos más atractivos de la Comarca Andina. La ruta es parte de la experiencia",
+        "pubDate": "2026-12-12T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cuadros gastrointestinales y resfríos, protagonistas de las guardias médicas en diciembre",
+        "link": "https://www.lacapital.com.ar/la-ciudad/cuadros-gastrointestinales-y-resfrios-protagonistas-las-guardias-medicas-diciembre-n10296522.html",
+        "image": "https://media.lacapital.com.ar/p/f182be106782e783ae95033da7f9eac4/adjuntos/203/imagenes/103/581/0103581849/1200x675/smart/panza-dolor-gastrointestinal.jpg",
+        "summary": "Cuáles son las virosis que aparecen en esta temporada. Cómo afectan el calor y los cambios de clima. Qué pasa con los chicos",
+        "pubDate": "2026-12-12T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Menos tasas y tope a la TGI: las claves del presupuesto 2027 que aprobó el Concejo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/menos-tasas-y-tope-la-tgi-las-claves-del-presupuesto-2027-que-aprobo-el-concejo-n10297118.html",
+        "image": "https://media.lacapital.com.ar/p/74bdb9febf88878516a2fa1598bbd3b8/adjuntos/203/imagenes/103/587/0103587673/1200x675/smart/cmr_4143-730x340.jpg",
+        "summary": "La Intendencia logró el apoyo de todos los bloques del Palacio Vasallo, excepto Ciudad Futura. Se eliminan 60 tributos",
+        "pubDate": "2026-12-12T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "¿Mesa adentro o mesa afuera? El Niño condiciona los festejos de Navidad y Año Nuevo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/mesa-adentro-o-mesa-afuera-el-nino-condiciona-los-festejos-navidad-y-ano-nuevo-n10297070.html",
+        "image": "https://media.lacapital.com.ar/p/c8dee8f9bda78458c4012dc353d779e8/adjuntos/203/imagenes/103/587/0103587650/1200x675/smart/82937774jpegthumb.jpg",
+        "summary": "Dos especialistas indicaron que, por ahora, no se prevén lluvias durante las celebraciones, aunque hay modelos meteorológicos que invitan diagramar los encuentros bajo techo",
+        "pubDate": "2026-12-12T09:30:00+00:00",
         "approxTime": false
       },
       {
@@ -168,6 +222,24 @@
       },
       {
         "source": "La Capital",
+        "title": "Por otro día de gloria: Central va a la caza de otra estrella que le dé más brillo a su historia",
+        "link": "https://www.lacapital.com.ar/ovacion/por-otro-dia-gloria-central-va-la-caza-otra-estrella-que-le-mas-brillo-su-historia-n10296792.html",
+        "image": "https://media.lacapital.com.ar/p/8d3b55c21a0c93e7ff58370ba143d2bb/adjuntos/203/imagenes/103/587/0103587883/1200x675/smart/rc-anu-777777-3262.jpg",
+        "summary": "El Canalla se enfrenta a River en La Plata en el partido más importante del torneo Clausura, el que le puede dar su segundo título en el año",
+        "pubDate": "2026-12-12T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Green Eat desembarcó en Pichincha",
+        "link": "https://www.lacapital.com.ar/es-social/green-eat-desembarco-pichincha-n10296576.html",
+        "image": "https://media.lacapital.com.ar/p/bc699af2bb60b95a23fa0569c92d4bc6/adjuntos/203/imagenes/103/581/0103581452/1200x675/smart/green-eat-1.jpg",
+        "summary": "La Capital",
+        "pubDate": "2026-12-12T03:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Aehgar celebró fin de año con un cocktail",
         "link": "https://www.lacapital.com.ar/es-social/aehgar-celebro-fin-ano-un-cocktail-n10296861.html",
         "image": "https://media.lacapital.com.ar/p/a94e22da91f4ad116deb6b10ed8571d4/adjuntos/203/imagenes/103/585/0103585086/1200x675/smart/01.jpg",
@@ -186,27 +258,9 @@
       },
       {
         "source": "La Capital",
-        "title": "El Foro Regional Rosario reunió al empresariado y referentes de la comunidad en su cena anual 2026",
-        "link": "https://www.lacapital.com.ar/es-social/el-foro-regional-rosario-reunio-al-empresariado-y-referentes-la-comunidad-su-cena-anual-2026-n10296561.html",
-        "image": "https://media.lacapital.com.ar/p/97b9a6367411e78a776dac46d4d19217/adjuntos/203/imagenes/103/581/0103581390/1200x675/smart/20-cena-foro-regional-rosario-01-12-26.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-12T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Green Eat desembarcó en Pichincha",
-        "link": "https://www.lacapital.com.ar/es-social/green-eat-desembarco-pichincha-n10296576.html",
-        "image": "https://media.lacapital.com.ar/p/bc699af2bb60b95a23fa0569c92d4bc6/adjuntos/203/imagenes/103/581/0103581452/1200x675/smart/green-eat-1.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-12T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Merienda con Papá Noel en Alto Rosario",
-        "link": "https://www.lacapital.com.ar/es-social/merienda-papa-noel-alto-rosario-n10296569.html",
-        "image": "https://media.lacapital.com.ar/p/027f8113a52c117fd97436214c7e2025/adjuntos/203/imagenes/103/581/0103581413/1200x675/smart/meriendaconpapanoel-8.jpg",
+        "title": "Giselle cerró la temporada del Teatro El Círculo",
+        "link": "https://www.lacapital.com.ar/es-social/giselle-cerro-la-temporada-del-teatro-el-circulo-n10296575.html",
+        "image": "https://media.lacapital.com.ar/p/6dc845fb178081a5e0b417503eaa04e6/adjuntos/203/imagenes/103/581/0103581447/1200x675/smart/elcirculo-2.jpg",
         "summary": "La Capital",
         "pubDate": "2026-12-12T03:00:00+00:00",
         "approxTime": false
@@ -218,60 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/5f444d1c2ecd2ae1dab392880d55d5be/adjuntos/203/imagenes/103/581/0103581435/1200x675/smart/whatsapp-image-2026-12-07-at-073435.jpeg",
         "summary": "La Capital",
         "pubDate": "2026-12-12T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Giselle cerró la temporada del Teatro El Círculo",
-        "link": "https://www.lacapital.com.ar/es-social/giselle-cerro-la-temporada-del-teatro-el-circulo-n10296575.html",
-        "image": "https://media.lacapital.com.ar/p/6dc845fb178081a5e0b417503eaa04e6/adjuntos/203/imagenes/103/581/0103581447/1200x675/smart/elcirculo-2.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-12T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El tiempo en Rosario: sábado con nubes y calor, pero sin lluvias",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-sabado-nubes-y-calor-pero-lluvias-n10297152.html",
-        "image": "https://media.lacapital.com.ar/p/9e65bdf743743e45f40389b1a9af2532/adjuntos/203/imagenes/029/521/0029521477/1200x675/smart/atiempojueves11jpg.jpg",
-        "summary": "La temperatura volverá a tocar los 30 grados y la humedad se va a mantener alta, por lo que la sensación térmica podría superar esa marca",
-        "pubDate": "2026-12-12T02:02:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Las frases de Central antes de River: \"Vamos a dejar la vida\" y \"están todos disponibles para jugar\"",
-        "link": "https://www.lacapital.com.ar/ovacion/las-frases-central-antes-river-vamos-dejar-la-vida-y-estan-todos-disponibles-jugar-n10297142.html",
-        "image": "https://media.lacapital.com.ar/p/0fbb4de0353165ee351bc4cbacf98d02/adjuntos/203/imagenes/103/587/0103587869/juegan.jpg",
-        "summary": "La Liga organizó una conferencia conjunta entre Central y River, en la víspera de la final del sábado por el título del Clausura. No estuvo Almirón, pero sobró ilusión",
-        "pubDate": "2026-12-11T23:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El DT de Central no participó de la conferencia previa a la final por un contratiempo en el avión",
-        "link": "https://www.lacapital.com.ar/ovacion/el-dt-central-no-participo-la-conferencia-previa-la-final-un-contratiempo-el-avion-n10297135.html",
-        "image": "https://media.lacapital.com.ar/p/2fc3f09959a9748d5f3f15262780bbbb/adjuntos/203/imagenes/103/587/0103587755/liga.jpg",
-        "summary": "La Liga Profesional organizó una rueda de prensa conjunta entre el Canalla y River, en la víspera de la final del sábado por el título del Clausura",
-        "pubDate": "2026-12-11T23:11:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's: el acuerdo con Frank Kudelka empieza a estar cada vez más lejos",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-el-acuerdo-frank-kudelka-empieza-estar-cada-vez-mas-lejos-n10297141.html",
-        "image": "https://media.lacapital.com.ar/p/457db0563f31a044c001224c6c969a17/adjuntos/203/imagenes/103/587/0103587799/nob-kud-234-00144.jpg",
-        "summary": "De guiños optimistas iniciales a versiones cruzadas en otro sentido. La continuidad del técnico en Newell's asoma cada vez más complicada",
-        "pubDate": "2026-12-11T23:01:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Narcomenudeo: vuelve a caer \"el Negro Walter\" tras denuncias y allanamientos en Pérez",
-        "link": "https://www.lacapital.com.ar/policiales/narcomenudeo-vuelve-caer-el-negro-walter-denuncias-y-allanamientos-perez-n10297083.html",
-        "image": "https://media.lacapital.com.ar/p/ecaca295594ec78c22ec11d3938b1aa6/adjuntos/203/imagenes/103/587/0103587417/1200x675/smart/whatsapp-image-2026-12-11-at-140129.jpeg",
-        "summary": "Tiene antecedentes por narcotráfico y ya había sido condenado por la Justicia federal. Es uno de los siete detenidos en el marco de una investigación provincial",
-        "pubDate": "2026-12-11T22:24:00+00:00",
         "approxTime": false
       }
     ]
