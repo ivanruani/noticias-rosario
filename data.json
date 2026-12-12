@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T23:01:10.876064+00:00",
+  "generatedAt": "2026-12-12T23:30:59.772238+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Central y River empatan en La Plata y Werner se empieza a convertir en figura: se define el campeón del Torneo Clausura",
+        "title": "El VAR anuló el gol de Copetti por una posición adelantada muy polémica: se define el campeón del Torneo Clausura",
         "link": "https://www.rosario3.com/deportes/rosario-central-alimenta-su-sueno-y-va-por-otra-estrella-enfrenta-a-river-en-la-plata-y-se-define-el-titulo-del-torneo-clausura-20261211-0052.html",
         "image": "https://www.rosario3.com/__export/1797114660091/sites/rosario3/img/2026/12/12/di_maria_vs_river.jpg_1825222445.jpg",
         "summary": "El equipo de Jorge Almirón llega con algunos jugadores al límite de sus posibilidades físicas, pero con el ánimo bien alto tras eliminar a Boca en el Gigante. Por su parte, River viene de una goleada histórica ante Independiente y con un rendimiento en crecimiento. Dirige Yael…",
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Se renovó el alerta amarillo por tormentas y seguirá vigente casi todo el domingo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/se-renovo-el-alerta-amarillo-tormentas-y-seguira-vigente-casi-todo-el-domingo-n10297250.html",
+        "image": "https://media.lacapital.com.ar/p/a85ba93063f42ba2762aa04355429a2f/adjuntos/203/imagenes/102/838/0102838387/1200x675/smart/tormenta-lluvia-rosario.png",
+        "summary": "La temperatura máxima tendrá un leve descenso en una jornada marcada por la inestabilidad, con acumulados que podrían llegar a los 70 milímetros",
+        "pubDate": "2026-12-12T23:03:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Un primer tiempo con River más punzante, Central contestando poco y Werner figura",
         "link": "https://www.lacapital.com.ar/ovacion/un-primer-tiempo-river-mas-punzante-central-contestando-poco-y-werner-figura-n10297239.html",
         "image": "https://media.lacapital.com.ar/p/daaeaf52b095ddf04c74f7a1602e0b84/adjuntos/203/imagenes/103/589/0103589281/1200x675/smart/image-2.jpg",
@@ -159,9 +168,9 @@
       },
       {
         "source": "La Capital",
-        "title": "En vivo: Central empata al final del primer tiempo, con una gran actuación de Werner",
-        "link": "https://www.lacapital.com.ar/ovacion/en-vivo-central-empata-al-final-del-primer-tiempo-una-gran-actuacion-werner-n10297216.html",
-        "image": "https://media.lacapital.com.ar/p/7cc3d881d0dace721ed3dfe788ff9a11/adjuntos/203/imagenes/103/589/0103589210/1200x675/smart/image-2026-12-12t192247214.png",
+        "title": "En vivo: Copetti la metió de cabeza, pero se anuló por posición adelantada",
+        "link": "https://www.lacapital.com.ar/ovacion/en-vivo-copetti-la-metio-cabeza-pero-se-anulo-posicion-adelantada-n10297216.html",
+        "image": "https://media.lacapital.com.ar/p/53eb3d9fbae0bf20e085f05d328e5015/adjuntos/203/imagenes/103/589/0103589282/1200x675/smart/image-2026-12-12t194035045.png",
         "summary": "El país futbolero, pendiente de la gran definición del torneo Clausura, donde Central va por otra estrella y River por el pase además a la Copa Libertadores",
         "pubDate": "2026-12-12T21:31:00+00:00",
         "approxTime": false
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1be6e237f53df9f1ce57bdf851a52052/adjuntos/203/imagenes/103/588/0103588333/estad.jpg",
         "summary": "Un recorrido por las adyacencias del estadio, donde los hinchas canallas comenzaron a marcar presencias desde la mañana",
         "pubDate": "2026-12-12T14:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Se complicó el sábado en Rosario: lanzaron un alerta amarillo por tormentas fuertes",
-        "link": "https://www.lacapital.com.ar/la-ciudad/se-complico-el-sabado-rosario-lanzaron-un-alerta-amarillo-tormentas-fuertes-n10297172.html",
-        "image": "https://media.lacapital.com.ar/p/122f3dd5c1088c16010b3c1c8ec895be/adjuntos/203/imagenes/103/418/0103418819/lluvia-tormenta-bici-pronostico-clima.jpg",
-        "summary": "El Servicio Meteorológico Nacional actualizó un aviso oficial sobre lluvias y ocasional caída de granizo que incluye a toda la provincia de Santa Fe",
-        "pubDate": "2026-12-12T13:56:00+00:00",
         "approxTime": false
       }
     ]
