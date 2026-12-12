@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:01:16.706113+00:00",
+  "generatedAt": "2026-12-12T16:30:58.300363+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "María Becerra despide el año en el Autódromo de Rosario con un megashow",
+        "link": "https://www.lacapital.com.ar/zoom/maria-becerra-despide-el-ano-el-autodromo-rosario-un-megashow-n10297199.html",
+        "image": "https://media.lacapital.com.ar/p/838871c0cead2743950193c09b98343d/adjuntos/203/imagenes/103/588/0103588585/maria-becerra.jpg",
+        "summary": "El \"Quimera Tour 360\" llegó a la ciudad de la mano de la arquitecta local Corinne Merolla, elegida por la Nena de Argentina como directora artística",
+        "pubDate": "2026-12-12T16:23:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Amenazó a su madre con un cuchillo y su hermanastro le dio un escopetazo para defenderla",
         "link": "https://www.lacapital.com.ar/policiales/amenazo-su-madre-un-cuchillo-y-su-hermanastro-le-dio-un-escopetazo-defenderla-n10297193.html",
         "image": "https://media.lacapital.com.ar/p/489b22c9c00ce9cb32238459616de988/adjuntos/203/imagenes/103/588/0103588463/1200x675/smart/pelea-hermanastros-1212-2.jpg",
@@ -262,15 +271,6 @@
         "link": "https://www.lacapital.com.ar/turismo/cuanto-cuesta-alquilar-una-carpa-la-costa-atlantica-el-verano-2027-n10297108.html",
         "image": "https://media.lacapital.com.ar/p/16233e682faefb26f2211a07100f7302/adjuntos/203/imagenes/103/587/0103587515/carpas.jpg",
         "summary": "Los precios parten de los $75.000 por día y pueden superar los $5 millones por un contrato de verano completo",
-        "pubDate": "2026-12-12T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ocho destinos poco conocidos para descubrir en 2027",
-        "link": "https://www.lacapital.com.ar/turismo/ocho-destinos-poco-conocidos-descubrir-2027-n10297109.html",
-        "image": "https://media.lacapital.com.ar/p/6ab94580904efb216bed8cc18845f47d/adjuntos/203/imagenes/103/587/0103587493/imagen-nota.jpg",
-        "summary": "La revista Condé Nast Traveller incluyó 27 lugares en su selección anual para el próximo año. Entre ellos, ocho territorios de distintos continentes",
         "pubDate": "2026-12-12T10:00:00+00:00",
         "approxTime": false
       }
