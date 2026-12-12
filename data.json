@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:01:03.244461+00:00",
+  "generatedAt": "2026-12-12T02:30:52.392859+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: sábado con nubes y calor, pero sin lluvias",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-sabado-nubes-y-calor-pero-lluvias-n10297152.html",
+        "image": "https://media.lacapital.com.ar/p/9e65bdf743743e45f40389b1a9af2532/adjuntos/203/imagenes/029/521/0029521477/1200x675/smart/atiempojueves11jpg.jpg",
+        "summary": "La temperatura volverá a tocar los 30 grados y la humedad se va a mantener alta, por lo que la sensación térmica podría superar esa marca",
+        "pubDate": "2026-12-12T02:02:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Las frases de Central antes de River: \"Vamos a dejar la vida\" y \"están todos disponibles para jugar\"",
         "link": "https://www.lacapital.com.ar/ovacion/las-frases-central-antes-river-vamos-dejar-la-vida-y-estan-todos-disponibles-jugar-n10297142.html",
         "image": "https://media.lacapital.com.ar/p/0fbb4de0353165ee351bc4cbacf98d02/adjuntos/203/imagenes/103/587/0103587869/juegan.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/a0993712d3057ed4aeac344cfaf2371b/adjuntos/203/imagenes/103/587/0103587414/1200x675/smart/arroyoseco-playamansa-2.jpeg",
         "summary": "Con una inversión provincial de $135 millones, se recuperaron y consolidaron 2,5 kilómetros de camino que mejoran la conectividad de los barrios ribereños",
         "pubDate": "2026-12-11T18:58:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los Menores: tras ser detenida en un exclusivo condominio, quedó presa la novia de un pesado",
-        "link": "https://www.lacapital.com.ar/policiales/los-menores-ser-detenida-un-exclusivo-condominio-quedo-presa-la-novia-un-pesado-n10297071.html",
-        "image": "https://media.lacapital.com.ar/p/950eb6446252c9ae2824601f020c9852/adjuntos/203/imagenes/102/066/0102066485/1200x675/smart/menoresjpg.jpg",
-        "summary": "Valentina Fachini, pareja de Ezequiel \"Menor\" Dilascio, preso por homicidio y como organizador de Los Menores, fue acusada por venta de drogas",
-        "pubDate": "2026-12-11T18:28:00+00:00",
         "approxTime": false
       }
     ]
