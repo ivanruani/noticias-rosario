@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:01:05.187598+00:00",
+  "generatedAt": "2026-12-12T19:31:06.352845+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Se estrenó la serie sobre el streaming del Conicet: imágenes inéditas de un ambiente inexplorado",
+        "link": "https://www.lacapital.com.ar/zoom/se-estreno-la-serie-el-streaming-del-conicet-imagenes-ineditas-un-ambiente-inexplorado-n10297132.html",
+        "image": "https://media.lacapital.com.ar/p/b6aab690494cce99142e61840c7c56df/adjuntos/203/imagenes/103/587/0103587887/1200x675/smart/streaming-conicet.jpg",
+        "summary": "En ocho capítulos, \"Vida Submarina\" sigue de cerca a parte de los científicos que integraron la expedición que marcó un antes y un después en la comunicación de la ciencia",
+        "pubDate": "2026-12-12T19:18:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Entradera en Acebal, con detenidos en Villa Gobernador Gálvez y más de 5 millones de pesos secuestrados",
         "link": "https://www.lacapital.com.ar/policiales/entradera-acebal-detenidos-villa-gobernador-galvez-y-mas-5-millones-pesos-secuestrados-n10297205.html",
         "image": "https://media.lacapital.com.ar/p/f2daddaeed15e5f1d36170145d105f6c/adjuntos/203/imagenes/103/588/0103588725/1200x675/smart/detenidos-entradera-acebal-1212-1.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/7e9dd18af396b28facfd2190bf590a64/adjuntos/203/imagenes/103/587/0103587195/1200x675/smart/image-2026-12-11t152033825.jpg",
         "summary": "Después de una larga trayectoria con artistas internacionales, debutó en Argentina como directora artística del “Quimera Tour” de Becerra, con una imponente puesta 360º",
         "pubDate": "2026-12-12T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cinco consejos para viajar mejor en vuelos largos",
-        "link": "https://www.lacapital.com.ar/turismo/cinco-consejos-viajar-mejor-vuelos-largos-n10297104.html",
-        "image": "https://media.lacapital.com.ar/p/127ab7174c154a0ea867be8ae8451ec6/adjuntos/203/imagenes/103/587/0103587560/imagen-nota.jpg",
-        "summary": "Aunque el riesgo de complicaciones es bajo para la mayoría de los pasajeros, algunos sencillos hábitos ayudan a hacer más cómodo el trayecto",
-        "pubDate": "2026-12-12T10:00:00+00:00",
         "approxTime": false
       }
     ]
