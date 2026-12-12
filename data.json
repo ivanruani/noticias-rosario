@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:30:56.562151+00:00",
+  "generatedAt": "2026-12-12T00:01:02.402515+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Las frases de Central antes de River: \"Vamos a dejar la vida\" y \"están todos disponibles para jugar\"",
+        "link": "https://www.lacapital.com.ar/ovacion/las-frases-central-antes-river-vamos-dejar-la-vida-y-estan-todos-disponibles-jugar-n10297142.html",
+        "image": "https://media.lacapital.com.ar/p/0fbb4de0353165ee351bc4cbacf98d02/adjuntos/203/imagenes/103/587/0103587869/juegan.jpg",
+        "summary": "La Liga organizó una conferencia conjunta entre Central y River, en la víspera de la final del sábado por el título del Clausura. No estuvo Almirón, pero sobró ilusión",
+        "pubDate": "2026-12-11T23:57:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El DT de Central no participó de la conferencia previa a la final por un contratiempo en el avión",
         "link": "https://www.lacapital.com.ar/ovacion/el-dt-central-no-participo-la-conferencia-previa-la-final-un-contratiempo-el-avion-n10297135.html",
         "image": "https://media.lacapital.com.ar/p/2fc3f09959a9748d5f3f15262780bbbb/adjuntos/203/imagenes/103/587/0103587755/liga.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/950eb6446252c9ae2824601f020c9852/adjuntos/203/imagenes/102/066/0102066485/1200x675/smart/menoresjpg.jpg",
         "summary": "Valentina Fachini, pareja de Ezequiel \"Menor\" Dilascio, preso por homicidio y como organizador de Los Menores, fue acusada por venta de drogas",
         "pubDate": "2026-12-11T18:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Hospital Vilela ampliará su unidad de trasplante pediátrico y duplicará su capacidad",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-hospital-vilela-ampliara-su-unidad-trasplante-pediatrico-y-duplicara-su-capacidad-n10297009.html",
-        "image": "https://media.lacapital.com.ar/p/79ebe0dadf1b258e477dcbbaab5e6e11/adjuntos/203/imagenes/029/474/0029474011/1200x675/smart/vilelajpg.jpg",
-        "summary": "La ampliación permitirá atender a más chicos con enfermedades hematológicas y reducir derivaciones a otros centros. La inversión superará los $1.000 millones",
-        "pubDate": "2026-12-11T18:18:00+00:00",
         "approxTime": false
       }
     ]
