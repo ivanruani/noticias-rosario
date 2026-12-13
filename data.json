@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:01:10.316475+00:00",
+  "generatedAt": "2026-12-13T03:31:03.725779+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Un campeón que elevó su vara al final y acompaña a Central en la Copa Libertadores",
+        "link": "https://www.lacapital.com.ar/ovacion/un-campeon-que-elevo-su-vara-al-final-y-acompana-central-la-copa-libertadores-n10297269.html",
+        "image": "https://media.lacapital.com.ar/p/a4eb301abd4b148c703c3ce582991636/adjuntos/203/imagenes/103/589/0103589496/1200x675/smart/image-10.jpg",
+        "summary": "Leonardo Ponzio tomó el mando de River luego del mal paso de Coudet y su interinato finalizó con el título y la continuidad",
+        "pubDate": "2026-12-13T03:09:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Vicente Pizarro: \"Peleamos hasta el final y nos vamos con la frente en alto\"",
         "link": "https://www.lacapital.com.ar/ovacion/vicente-pizarro-peleamos-el-final-y-nos-vamos-la-frente-alto-n10297268.html",
         "image": "https://media.lacapital.com.ar/p/7a60cd6ce7ddd4bf9004cde4d5b1d4a3/adjuntos/203/imagenes/103/589/0103589494/1200x675/smart/image-2026-12-12t233029262.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/bf896dc623e032908a62346e6e5a3887/adjuntos/203/imagenes/103/589/0103589322/1200x675/smart/image-2026-12-12t215529153.png",
         "summary": "El conjunto de Jorge Almirón llevó la definición por el título a los penales, tras igualar 0 a 0 en los 90' y en el alargue. Pero desde los doce pasos estuvo menos fino que River",
         "pubDate": "2026-12-12T21:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Confirmado Central, con la vuelta de los centrales titulares y el ingreso de Cantizano",
-        "link": "https://www.lacapital.com.ar/ovacion/confirmado-central-la-vuelta-los-centrales-titulares-y-el-ingreso-cantizano-n10297194.html",
-        "image": "https://media.lacapital.com.ar/p/b93609c1a46c61efa439c6fbf22d859a/adjuntos/203/imagenes/103/588/0103588424/almironmb.jpeg",
-        "summary": "El DT canalla recuperó a Ignacio y Ovando en la zaga central, mientras que esta vez Jaminton Campaz se queda afuera",
-        "pubDate": "2026-12-12T21:29:00+00:00",
         "approxTime": false
       }
     ]
