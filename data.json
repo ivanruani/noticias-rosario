@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T17:30:58.517182+00:00",
+  "generatedAt": "2026-12-13T18:01:09.827204+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Run Run: el tren urbano se fue marzo, golpe a golpe entre accionistas por Inalpa, y el gran dilema del caso Herrera",
+        "title": "Run Run: el tren urbano se fue a marzo, golpe a golpe entre accionistas por Inalpa, y el gran dilema del caso Herrera",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/run-run-el-tren-urbano-se-fue-marzo-golpe-a-golpe-entre-accionistas-por-inalpa-y-el-gran-dilema-del-caso-herrera-20261213-0004.html",
         "image": "https://www.rosario3.com/__export/1753983674064/sites/rosario3/img/2023/01/24/dolar.png_982625323.png",
-        "summary": "Además: las promesas de Terraz no se cumplen, se vienen acuerdos en los casos de las estafas de Lux y Arcamone, debate por la cantidad de casas que se venden en barrios cerrados top de Funes, a puro debate en el “Cub de Derecho”, con el apoyo de AMR se lanzó “la Médica Valores”…",
+        "summary": "Además: las promesas de Terraz no se cumplen, se vienen acuerdos en los casos de las estafas de Lux y Arcamone, debate por la cantidad de casas que se venden en barrios cerrados top de Funes, a puro debate en el “Cub de Derecho”, el banco Une Santa Fe va a las casacas de Central…",
         "pubDate": "2026-12-13T12:00:00+00:00",
         "approxTime": true
       },
@@ -58,10 +58,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "El 60% de las empresas de la región ya explora o experimenta con IA según un relevamiento de la Provincia",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/el-60-de-las-empresas-de-la-region-ya-explora-o-experimenta-con-ia-segun-un-relevamiento-de-la-provincia-20261213-0012.html",
-        "image": "https://www.rosario3.com/__export/1797172174024/sites/rosario3/img/2026/12/13/empresa_ia_1_version1797172173576.jpg_54252875.jpg",
-        "summary": "El dato se desprende de un informe elaborado por el Observatorio Regional del Impacto de las Nuevas Tecnologías en el Trabajo que fue presentado por el Ministerio de Trabajo, Empleo y Seguridad Social. En el mismo, se relevaron 2.552 respuestas empresariales",
+        "title": "El clima en Rosario: sigue el alerta amarillo y naranja para este domingo",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-domingo-inestable-con-alerta-amarillo-por-tormentas-rafagas-y-calor-20261213-0001.html",
+        "image": "https://www.rosario3.com/__export/1797160336230/sites/rosario3/img/2026/12/13/nublado_version1797160335744.jpg_1559198253.jpg",
+        "summary": "El Servicio Meteorológico Nacional emitió un nuevo aviso meteorológico para la tarde de la jornada. Se advierte sobre la probabilidad de abundantes precipitaciones en cortos períodos, granizo y actividad eléctrica. Cómo empieza la semana",
         "pubDate": "2026-12-13T11:54:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Señalizaron nuevos espacios de memoria en el cementerio La Piedad",
+        "link": "https://www.lacapital.com.ar/la-ciudad/senalizaron-nuevos-espacios-memoria-el-cementerio-la-piedad-n10297318.html",
+        "image": "https://media.lacapital.com.ar/p/1c827a80f44fb2e5daaa50fd5738432a/adjuntos/203/imagenes/103/589/0103589777/1200x675/smart/image-50.jpg",
+        "summary": "La intervención se llevó adelante este viernes, Día Internacional de los Derechos Humanos, y comprendió los solares 58, 73, 74 y 75 de la necrópolis",
+        "pubDate": "2026-12-13T17:51:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Seis de cada diez empresas de la región ya exploran o experimentan con inteligencia artificial",
@@ -262,15 +271,6 @@
         "link": "https://www.lacapital.com.ar/la-ciudad/las-carreras-ciencia-politica-y-relaciones-internacionales-van-nuevos-planes-estudios-n10296624.html",
         "image": "https://media.lacapital.com.ar/p/cad8d707c9f35e2e019549f9813d79a2/adjuntos/203/imagenes/102/555/0102555201/1200x675/smart/facultad-ciencia-politica-unr-rosario.jpg",
         "summary": "Los programas comenzarán a implementarse desde el año próximo en la UNR. Las licenciaturas tendrán una duración de cuatro años y prácticas finales obligatorias",
-        "pubDate": "2026-12-13T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "¿Hay negocio para una Noche de los Telos en Rosario?",
-        "link": "https://www.lacapital.com.ar/negocios/hay-negocio-una-noche-los-telos-rosario-n10297038.html",
-        "image": "https://media.lacapital.com.ar/p/054c9896abf5b6576eaad995035366fc/adjuntos/203/imagenes/103/587/0103587018/ciervo-blanco-foto-1.jpg",
-        "summary": "Tras la experiencia realizada en Buenos Aires, donde se ofrecieron habitaciones con descuentos, el sector analizó la posibilidad de replicar la iniciativa",
         "pubDate": "2026-12-13T09:30:00+00:00",
         "approxTime": false
       }
