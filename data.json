@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:00:59.866296+00:00",
+  "generatedAt": "2026-12-13T19:30:53.858116+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Un hombre murió y un nene está grave tras un siniestro vial en Fray Luis Beltrán",
+        "link": "https://www.lacapital.com.ar/un-hombre-murio-y-un-nene-esta-grave-un-siniestro-vial-fray-luis-beltran-n10297333.html",
+        "image": "https://media.lacapital.com.ar/p/21908ba2009f40ad259a763db7e24ad1/adjuntos/203/imagenes/103/589/0103589898/1200x675/smart/image-51.jpg",
+        "summary": "La víctima fatal viajaba en un Fiat 128 junto a un chico que permanece internado en estado crítico. Otros dos menores y una mujer resultaron heridos",
+        "pubDate": "2026-12-13T19:12:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Señalizaron nuevos espacios de memoria en el cementerio La Piedad",
         "link": "https://www.lacapital.com.ar/la-ciudad/senalizaron-nuevos-espacios-memoria-el-cementerio-la-piedad-n10297318.html",
         "image": "https://media.lacapital.com.ar/p/1c827a80f44fb2e5daaa50fd5738432a/adjuntos/203/imagenes/103/589/0103589777/1200x675/smart/image-50.jpg",
@@ -262,15 +271,6 @@
         "link": "https://www.lacapital.com.ar/la-ciudad/puerto-norte-se-consolida-como-nuevo-polo-oficinas-corporativas-rosario-n10294397.html",
         "image": "https://media.lacapital.com.ar/p/f982b8d67890f41d7926875c42002348/adjuntos/203/imagenes/103/569/0103569984/1200x675/smart/82903320.jpeg",
         "summary": "La zona concentra edificios de categoría Triple A con una ocupación cercana al 90% y atrae a empresas de tecnología, agro, finanzas y servicios. El fenómeno empieza a extenderse hacia Pichincha y el resto de Refinería",
-        "pubDate": "2026-12-13T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Las carreras de Ciencia Política y Relaciones Internacionales van por nuevos planes de estudios",
-        "link": "https://www.lacapital.com.ar/la-ciudad/las-carreras-ciencia-politica-y-relaciones-internacionales-van-nuevos-planes-estudios-n10296624.html",
-        "image": "https://media.lacapital.com.ar/p/cad8d707c9f35e2e019549f9813d79a2/adjuntos/203/imagenes/102/555/0102555201/1200x675/smart/facultad-ciencia-politica-unr-rosario.jpg",
-        "summary": "Los programas comenzarán a implementarse desde el año próximo en la UNR. Las licenciaturas tendrán una duración de cuatro años y prácticas finales obligatorias",
         "pubDate": "2026-12-13T09:30:00+00:00",
         "approxTime": false
       }
