@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-13T11:30:57.251612+00:00",
+  "generatedAt": "2026-12-13T12:01:06.509905+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Arrancó la temporada de candidaturas: Pullaro, García, Blanco y Monteverde dieron el paso al frente",
+        "link": "https://www.rosario3.com/opinion/arranco-la-temporada-de-candidaturas-pullaro-garcia-blanco-y-monteverde-dieron-el-paso-al-frente-20261212-0021.html",
+        "image": "https://www.rosario3.com/__export/1797115259365/sites/rosario3/img/2026/12/12/pullaro_acto_1.jpg_982625323.jpg",
+        "summary": "Las primeras definiciones electorales de cara a 2027 abren el debate sobre la conveniencia de una interna provincial en Unidos y la estrategia de la coalición para retener Rosario. Los movimientos del peronismo y el antecedente de Neuquén, ¿una señal de cómo podría jugar la Casa…",
+        "pubDate": "2026-12-12T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Gadi Eisenkot y el desafío de construir un nuevo liderazgo en Israel",
+        "link": "https://www.rosario3.com/politica/gadi-eisenkot-y-el-desafio-de-construir-un-nuevo-liderazgo-en-israel-20261212-0003.html",
+        "image": "https://www.rosario3.com/__export/1797163081997/sites/rosario3/img/2026/12/13/41fc34334f2052536a1196df8a11addfb37bd5cfw_version1797163081443.jpg_506286608.jpg",
+        "summary": "Después de casi dos décadas de protagonismo de Netanyahu, Israel inicia una nueva etapa política. Pero desplazar a un dirigente que logró organizar el sistema a su alrededor es mucho más sencillo que construir una alternativa capaz de reemplazarlo",
+        "pubDate": "2026-12-12T11:59:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Ricardo Gil Lavedra: “No podemos banalizar la violencia dentro de la actividad política”",
         "link": "https://www.rosario3.com/politica/ricardo-gil-lavedra-no-podemos-banalizar-la-violencia-dentro-de-la-actividad-politica-20261210-0039.html",
         "image": "https://www.rosario3.com/__export/1796935890538/sites/rosario3/img/2026/12/10/gil_lavedra_home.jpg_982625323.jpg",
         "summary": "Así se manifestó el constitucionalista y ex integrante del tribunal que juzgó a las Juntas Militares, en una semana donde se difundió un video simulando un secuestro y también se atacó la sede del PJ local. El ex magistrado fue reconocido con el título Honoris Causa por la UNR…",
-        "pubDate": "2026-12-10T12:00:00+00:00",
+        "pubDate": "2026-12-10T11:58:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Central cayó en la final: River lo venció por penales y es el campeón del Torneo Clausura",
-        "link": "https://www.rosario3.com/deportes/rosario-central-alimenta-su-sueno-y-va-por-otra-estrella-enfrenta-a-river-en-la-plata-y-se-define-el-titulo-del-torneo-clausura-20261211-0052.html",
-        "image": "https://www.rosario3.com/__export/1797126855660/sites/rosario3/img/2026/12/12/central_river_final_-1-.jpg_506286608.jpg",
-        "summary": "Los 120 minutos terminaron sin goles, a pesar de los dos gritos que anuló el VAR, uno para cada lado. El equipo de Ponzio termina el año de la mejor manera tras el último penal de Almada. Para el Canalla erraron Campaz y Copetti",
-        "pubDate": "2026-12-11T11:59:00+00:00",
+        "title": "Una torre de 80 metros, la vuelta de Berlín y un polo logístico: Rosario cierra el año con inversiones que esperan permiso | Ecos365",
+        "link": "https://www.rosario3.com/ecos365/noticias/una-torre-de-80-metros-la-vuelta-de-berlin-y-un-polo-logistico-rosario-cierra-el-ano-con-inversiones-que-esperan-permiso-20261213-0001.html",
+        "image": "https://www.rosario3.com/__export/1792185844952/sites/rosario3/img/2026/10/16/construccion.jpg_856875845.jpg",
+        "summary": "El Concejo tratará en su última semana un paquete de desarrollos, además de cambios en cocheras, vivienda única y cafeterías. Santa Clara. Impuestos y finanzas la semana financiera deja preguntas",
+        "pubDate": "2026-12-13T11:57:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Otra vez muy cerca de una consagración con pocos días de diferencia, pero sin reproches",
-        "link": "https://www.rosario3.com/opinion/otra-vez-muy-cerca-de-una-consagracion-con-pocos-dias-de-diferencia-pero-sin-reproches-20261212-0027.html",
-        "image": "https://www.rosario3.com/__export/1797127556687/sites/rosario3/img/2026/12/12/central_subcampeon_clausura.jpg_506286608.jpg",
-        "summary": "Central le peleó a River hasta el final cada centímetro del impresentable potrero de La Plata",
-        "pubDate": "2026-12-12T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Seguimiento individual canalla: Axel Werner fue la gran figura que sostuvo al equipo hasta los penales",
-        "link": "https://www.rosario3.com/deportes/seguimiento-individual-canalla-axel-werner-fue-la-gran-figura-que-sostuvo-al-equipo-hasta-los-penales-20261212-0024.html",
-        "image": "https://www.rosario3.com/__export/1797117208796/sites/rosario3/img/2026/12/12/seguimiento_rc.jpg_928314581.jpg",
-        "summary": "El rendimiento de los futbolistas auriazules en la gran final del Torneo Clausura ante River que se disputó en La Plata",
-        "pubDate": "2026-12-12T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Milei aseguró que será reelecto en 2027 y dijo que la “mesa política” definirá su fórmula presidencial",
-        "link": "https://www.rosario3.com/informaciongeneral/milei-aseguro-que-sera-reelecto-en-2027-y-dijo-que-la-mesa-politica-definira-su-formula-presidencial-20261212-0023.html",
-        "image": "https://www.rosario3.com/__export/1797115824296/sites/rosario3/img/2026/12/12/milei.jpg_2106848869.jpg",
-        "summary": "En la previa de la final del Abierto Argentino de Polo en Palermo, el presidente volvió a manifestarse convencido de que su gestión será revalidada en las elecciones del próximo año. También proyectó un rebote económico y una menor inflación tras el impacto de la guerra en Medio…",
-        "pubDate": "2026-12-12T11:56:00+00:00",
+        "title": "El clima en Rosario: domingo inestable, con alerta amarillo por tormentas, ráfagas y calor",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-domingo-inestable-con-alerta-amarillo-por-tormentas-rafagas-y-calor-20261213-0001.html",
+        "image": "https://www.rosario3.com/__export/1797160336230/sites/rosario3/img/2026/12/13/nublado_version1797160335744.jpg_1192065467.jpg",
+        "summary": "El Servicio Meteorológico Nacional emitió el aviso meteorológico para la mañana y tarde de la jornada. Se advierte sobre la probabilidad de abundantes precipitaciones en cortos períodos, granizo y actividad eléctrica. Cómo empieza la semana",
+        "pubDate": "2026-12-13T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -58,10 +58,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Funes: buscan esclarecer qué le pasó a un hombre que está en coma tras ser encontrado en la calle con un golpe en la cabeza",
-        "link": "https://www.rosario3.com/policiales/funes-buscan-esclarecer-que-le-paso-a-un-hombre-que-esta-en-coma-tras-ser-encontrado-en-la-calle-con-un-golpe-en-la-cabeza-20261212-0014.html",
-        "image": "https://www.rosario3.com/__export/1797094631188/sites/rosario3/img/2026/12/12/mario_aranda.jpg_672794304.jpg",
-        "summary": "Mario Aranda, conocido como 'Tucu', permanece internado en estado crítico en el Hospital Centenario, con un grave traumatismo de cráneo. Lo encontraron desvanecido durante la madrugada del sábado 5 de diciembre, después de que asistiera a un festival en el Paseo de la Estación…",
+        "title": "Otra vez muy cerca de una consagración con pocos días de diferencia, pero sin reproches",
+        "link": "https://www.rosario3.com/opinion/otra-vez-muy-cerca-de-una-consagracion-con-pocos-dias-de-diferencia-pero-sin-reproches-20261212-0027.html",
+        "image": "https://www.rosario3.com/__export/1797127556687/sites/rosario3/img/2026/12/12/central_subcampeon_clausura.jpg_506286608.jpg",
+        "summary": "Central le peleó a River hasta el final cada centímetro del impresentable potrero de La Plata",
         "pubDate": "2026-12-12T11:54:00+00:00",
         "approxTime": true
       },
@@ -76,29 +76,38 @@
       },
       {
         "source": "Rosario3",
-        "title": "Arena y pozos: el pésimo estado de la cancha en La Plata condicionó a Central y River en la final",
-        "link": "https://www.rosario3.com/deportes/el-pesimo-estado-del-campo-de-juego-en-la-plata-un-condicionante-para-central-y-river-en-la-final-20261212-0022.html",
-        "image": "https://www.rosario3.com/__export/1797115550144/sites/rosario3/img/2026/12/12/final_estado_del_campo.jpg_506286608.jpg",
-        "summary": "El césped del Estadio Único de La Plata presenta sectores deteriorados, desniveles y zonas cubiertas de arena. Pese a los trabajos contrarreloj para recuperarlo, el césped no llegó en óptimas condiciones al partido que definine al campeón del Clausura",
+        "title": "Seguimiento individual canalla: Axel Werner fue la gran figura que sostuvo al equipo hasta los penales",
+        "link": "https://www.rosario3.com/deportes/seguimiento-individual-canalla-axel-werner-fue-la-gran-figura-que-sostuvo-al-equipo-hasta-los-penales-20261212-0024.html",
+        "image": "https://www.rosario3.com/__export/1797117208796/sites/rosario3/img/2026/12/12/seguimiento_rc.jpg_928314581.jpg",
+        "summary": "El rendimiento de los futbolistas auriazules en la gran final del Torneo Clausura ante River que se disputó en La Plata",
         "pubDate": "2026-12-12T11:52:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La Previa del Run Run: comercios pagan más de EPE que de alquiler, banco Une va a la casacas de Central y NOB y 80 casas se venden en Kentucky",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-previa-del-run-run-comercios-pagan-mas-de-epe-que-de-alquiler-banco-une-va-a-la-casacas-de-central-y-nob-y-80-casas-se-venden-en-kentucky-20261212-0002.html",
-        "image": "https://www.rosario3.com/__export/1789167090572/sites/rosario3/img/2026/09/11/marianoportada_jpg.jpeg_506286608.jpeg",
-        "summary": "El podcast con el anticipo de las novedades económicas y corporativas que se publicarán en la tradicional columna de los domingos en Rosario3",
-        "pubDate": "2026-12-12T11:51:00+00:00",
+        "title": "Ferias rosarinas y navideñas: cuáles funcionan este domingo y cómo sigue el calendario esta semana",
+        "link": "https://www.rosario3.com/informaciongeneral/ferias-rosarinas-y-navidenas-cuales-funcionan-este-domingo-y-como-sigue-el-calendario-esta-semana-20261213-0003.html",
+        "image": "https://www.rosario3.com/__export/1797162018594/sites/rosario3/img/2026/12/13/ferias_rosario.jpg_54252072.jpg",
+        "summary": "Con más de 100 ferias, la iniciativa municipal sumó al cronograma habitual la oferta de productos navideños y regalos con puestos en distintos puntos de la ciudad",
+        "pubDate": "2026-12-13T11:51:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Los precios de la carne se mantuvieron estables durante noviembre en Rosario, aunque hubo una fuerte suba interanual",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/los-precios-de-la-carne-se-mantuvieron-estables-durante-noviembre-en-rosario-aunque-hubo-una-fuerte-suba-interanual-20261212-0015.html",
-        "image": "https://www.rosario3.com/__export/1797099627343/sites/rosario3/img/2026/07/20/consumodecarne-1-jpg-760710429_-1-.jpg_1221028662.jpg",
-        "summary": "El costo promedio de la carne vacuna no registró cambios frente a octubre, pero acumula una suba de 19,1% en el año y un 46,8% interanual, con bajas en cortes como la picada común y subas mensuales en el pollo fresco (1,2%) y el pechito de cerdo, según un informe del Instituto…",
-        "pubDate": "2026-12-12T11:50:00+00:00",
+        "title": "Central cayó en la final: River lo venció por penales y es el campeón del Torneo Clausura",
+        "link": "https://www.rosario3.com/deportes/rosario-central-alimenta-su-sueno-y-va-por-otra-estrella-enfrenta-a-river-en-la-plata-y-se-define-el-titulo-del-torneo-clausura-20261211-0052.html",
+        "image": "https://www.rosario3.com/__export/1797126855660/sites/rosario3/img/2026/12/12/central_river_final_-1-.jpg_506286608.jpg",
+        "summary": "Los 120 minutos terminaron sin goles, a pesar de los dos gritos que anuló el VAR, uno para cada lado. El equipo de Ponzio termina el año de la mejor manera tras el último penal de Almada. Para el Canalla erraron Campaz y Copetti",
+        "pubDate": "2026-12-11T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Las polémicas en Central-River: los goles anulados a Copetti y Almada en la final",
+        "link": "https://www.rosario3.com/deportes/la-gran-polemica-en-central-river-le-anularon-un-gol-a-copetti-por-un-supuesto-roce-previo-en-ovando-20261212-0025.html",
+        "image": "https://www.rosario3.com/__export/1797118475769/sites/rosario3/img/2026/12/12/polemica_ovando.jpg_506286608.jpg",
+        "summary": "Los dos gritos fueron invalidados tras revisiones del VAR que determinaron que hubo posiciones adelantadas en ambas jugadas",
+        "pubDate": "2026-12-12T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,33 +116,24 @@
         "link": "https://www.rosario3.com/deportes/mundial-de-rugby-2035-world-rugby-inspecciono-el-estadio-de-rosario-central-y-crece-la-ilusion-en-la-ciudad-20261212-0018.html",
         "image": "https://www.rosario3.com/__export/1797107310669/sites/rosario3/img/2026/12/12/rugby1.jpg_2106848869.jpg",
         "summary": "Una comitiva integrada por autoridades de World Rugby, la UAR, Sudamérica Rugby y referentes locales recorrió el renovado Gigante de Arroyito, propuesto como sede de la candidatura conjunta con Chile, Uruguay y Brasil. El escenario geopolítico tras la postulación de Inglaterra…",
-        "pubDate": "2026-12-12T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Tras pasar horas varados en Ecuador por fallas técnicas, 18 argentinos deportados por el ICE retomaron su regreso al país",
-        "link": "https://www.rosario3.com/informaciongeneral/tras-pasar-horas-varados-en-ecuador-por-fallas-tecnicas-18-argentinos-deportados-por-el-ice-retomaron-su-regreso-al-pais-20261212-0016.html",
-        "image": "https://www.rosario3.com/__export/1797104577968/sites/rosario3/img/2026/12/12/ice.jpg_2106848869.jpg",
-        "summary": "Un vuelo chárter operado por Global X que partió desde Luisiana debió realizar una escala forzada en Guayaquil y generó horas de angustia entre las familias, ante el temor de que los pasajeros fueran devueltos a Estados Unidos. El grupo viajaba hacia Santiago de Chile para…",
         "pubDate": "2026-12-12T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Milei desplazó a Jorge Faurie como embajador argentino en Chile en medio de la tensión diplomática",
-        "link": "https://www.rosario3.com/informaciongeneral/milei-desplazo-a-jorge-faurie-como-embajador-argentino-en-chile-en-medio-de-la-tension-diplomatica-20261212-0010.html",
-        "image": "https://www.rosario3.com/__export/1797087039092/sites/rosario3/img/2026/12/12/disen-o_sin_ti-tulo_-72-.png_928314581.png",
-        "summary": "El canciller Pablo Quirno le comunicó al diplomático que debía regresar al país por decisión del Presidente. La salida se conoció en medio de las diferencias entre Argentina y Chile por el viaje de un buque carguero hacia las islas Malvinas",
+        "title": "Los precios de la carne se mantuvieron estables durante noviembre en Rosario, aunque hubo una fuerte suba interanual",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/los-precios-de-la-carne-se-mantuvieron-estables-durante-noviembre-en-rosario-aunque-hubo-una-fuerte-suba-interanual-20261212-0015.html",
+        "image": "https://www.rosario3.com/__export/1797099627343/sites/rosario3/img/2026/07/20/consumodecarne-1-jpg-760710429_-1-.jpg_1221028662.jpg",
+        "summary": "El costo promedio de la carne vacuna no registró cambios frente a octubre, pero acumula una suba de 19,1% en el año y un 46,8% interanual, con bajas en cortes como la picada común y subas mensuales en el pollo fresco (1,2%) y el pechito de cerdo, según un informe del Instituto…",
         "pubDate": "2026-12-12T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El SMN lanzó un alerta amarillo para Rosario y la región por las condiciones del tiempo",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-sabado-despejado-calor-por-la-tarde-y-posibles-tormentas-hacia-la-noche-20261212-0001.html",
-        "image": "https://www.rosario3.com/__export/1797074974464/sites/rosario3/img/2026/11/12/calor.jpg_1768679258.jpg",
-        "summary": "El aviso fue emitido a media mañana y rige para la tarde de este sábado. La jornada comenzó con cielo despejado, pero se espera un aumento de la inestabilidad hacia las próximas horas",
+        "title": "Milei aseguró que será reelecto en 2027 y dijo que la “mesa política” definirá su fórmula presidencial",
+        "link": "https://www.rosario3.com/informaciongeneral/milei-aseguro-que-sera-reelecto-en-2027-y-dijo-que-la-mesa-politica-definira-su-formula-presidencial-20261212-0023.html",
+        "image": "https://www.rosario3.com/__export/1797115824296/sites/rosario3/img/2026/12/12/milei.jpg_2106848869.jpg",
+        "summary": "En la previa de la final del Abierto Argentino de Polo en Palermo, el presidente volvió a manifestarse convencido de que su gestión será revalidada en las elecciones del próximo año. También proyectó un rebote económico y una menor inflación tras el impacto de la guerra en Medio…",
         "pubDate": "2026-12-12T11:46:00+00:00",
         "approxTime": true
       }
