@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:01:07.343373+00:00",
+  "generatedAt": "2026-12-13T13:14:47.985407+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Casa Arijón y una renovación histórica: cómo es el proyecto que transforma el espacio cultural de zona sur",
+        "link": "https://www.lacapital.com.ar/la-ciudad/casa-arijon-y-una-renovacion-historica-como-es-el-proyecto-que-transforma-el-espacio-cultural-zona-sur-n10297286.html",
+        "image": "https://media.lacapital.com.ar/p/8112d9853d895f3967ac0f37a200c16b/adjuntos/203/imagenes/103/589/0103589565/1200x675/smart/casa-arijon-1.jpg",
+        "summary": "Se restaurará la antigua casona, patrimonio del barrio Saladillo. Se presentaron 16 ofertas para ejecutar la obra presupuestada en $6.720 millones",
+        "pubDate": "2026-12-13T12:58:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Planazo de domingo en La Fluvial: entrada libre, food trucks y shows en el cierre de Expo Sabores",
         "link": "https://www.lacapital.com.ar/planazo-domingo-la-fluvial-entrada-libre-food-trucks-y-shows-el-cierre-expo-sabores-n10297280.html",
         "image": "https://media.lacapital.com.ar/p/df90b0d42650a9b05589cb6707154385/adjuntos/203/imagenes/103/589/0103589513/1200x675/smart/sabores2.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f67fd8a15dc751d5c56294c09f7e846a/adjuntos/203/imagenes/103/589/0103589204/1200x675/smart/timthumb-75.jpg",
         "summary": "Con la participación del intendente Pablo Javkin, los egresados expusieron los proyectos creados para empresas e instituciones locales y recibieron sus certificaciones",
         "pubDate": "2026-12-13T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "En Newell's, comienza el operativo para poder conservar a Mazzantti",
-        "link": "https://www.lacapital.com.ar/ovacion/en-newells-comienza-el-operativo-poder-conservar-mazzantti-n10297248.html",
-        "image": "https://media.lacapital.com.ar/p/fa495dec402417709b43c96934b8849a/adjuntos/203/imagenes/103/589/0103589293/nob-mazz-82588086.jpg",
-        "summary": "Para Newell's, serán claves las elecciones en Independiente que se desarrollarán hoy y las intenciones que lleve adelante el nuevo presidente",
-        "pubDate": "2026-12-13T09:15:00+00:00",
         "approxTime": false
       }
     ]
