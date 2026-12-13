@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:30:55.311881+00:00",
+  "generatedAt": "2026-12-13T21:01:03.386660+00:00",
   "sites": {
     "rosario3": [
       {
@@ -112,20 +112,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Una torre de 80 metros, la vuelta de Berlín y un polo logístico: Rosario cierra el año con inversiones que esperan permiso | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/una-torre-de-80-metros-la-vuelta-de-berlin-y-un-polo-logistico-rosario-cierra-el-ano-con-inversiones-que-esperan-permiso-20261213-0001.html",
-        "image": "https://www.rosario3.com/__export/1792185844952/sites/rosario3/img/2026/10/16/construccion.jpg_856875845.jpg",
-        "summary": "El Concejo tratará en su última semana un paquete de desarrollos, además de cambios en cocheras, vivienda única y cafeterías. Santa Clara. Impuestos y finanzas la semana financiera deja preguntas",
-        "pubDate": "2026-12-13T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Un piloto brasileño se arrojó de su auto en movimiento por un principio de incendio en plena carrera",
         "link": "https://www.rosario3.com/deportes/un-piloto-brasileno-se-arrojo-de-su-auto-en-movimiento-por-un-principio-de-incendio-en-plena-carrera-20261213-0028.html",
         "image": "https://www.rosario3.com/__export/1797192016828/sites/rosario3/img/2026/12/13/teixeira.jpg_928314580.jpg",
         "summary": "El episodio tuvo como protagonista a Keka Teixeira durante la prueba Endurance que cerró la temporada 2026 del Turismo Nacional de Brasil, en San Pablo. El corredor logró ponerse a resguardo sin heridas al ingresar a la calle de boxes mientras los equipos de rescate sofocaban…",
-        "pubDate": "2026-12-13T11:47:00+00:00",
+        "pubDate": "2026-12-13T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -134,11 +125,38 @@
         "link": "https://www.rosario3.com/ocio/profanaron-la-tumba-de-el-noba-cuando-llegue-y-vi-el-cajon-de-mi-hijo-tirado-en-el-piso-me-volvi-a-morir-20261213-0026.html",
         "image": "https://www.rosario3.com/__export/1797186728023/sites/rosario3/img/2026/12/13/el_noba.jpg_1768679257.jpg",
         "summary": "La madre del cantante denunció que al llegar al cementerio se encontró con una escena de terror, ya que los restos del joven estaban a 150 metros de su nicho. La mujer contó que hizo la denuncia correspondiente y pidió las cámaras de seguridad de lugar",
+        "pubDate": "2026-12-13T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Banco Nación va por la hazaña: enfrenta a Barracas Central en busca de la clasificación a la Copa Libertadores de futsal",
+        "link": "https://www.rosario3.com/deportes/banco-nacion-va-por-la-hazana-enfrenta-a-barracas-central-en-busca-de-la-clasificacion-a-la-copa-libertadores-de-futsal-20261213-0027.html",
+        "image": "https://www.rosario3.com/__export/1797187812321/sites/rosario3/img/2026/12/13/banco-barracas.jpg_928314580.jpg",
+        "summary": "Tras la ajustada caída por 3 a 2 en el Estadio Cubierto Claudio Newell, el conjunto rosarino visita este domingo desde las 18 al último campeón de Primera División en Villa Modelo. Los dirigidos por Danilo Grazziani necesitan revertir la serie para meterse en la definición por…",
         "pubDate": "2026-12-13T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Central-River, la trastienda de la final: cancha con piso flotante, candado roto e ingreso caótico",
+        "link": "https://www.lacapital.com.ar/ovacion/central-river-la-trastienda-la-final-cancha-piso-flotante-candado-roto-e-ingreso-caotico-n10297344.html",
+        "image": "https://media.lacapital.com.ar/p/b0cfcf1bf14fdbf20c8c2f37936ad2d8/adjuntos/203/imagenes/103/589/0103589941/1rc.jpg",
+        "summary": "Central y River definieron el título del Clausura y hubo varios detalles organizativos que deberán mejorar para el futuro, dentro y fuera de la cancha",
+        "pubDate": "2026-12-13T20:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Consecuencias de la tormenta: más de 70 reclamos de los vecinos por arbolado y ramas caídas",
+        "link": "https://www.lacapital.com.ar/consecuencias-la-tormenta-mas-70-reclamos-los-vecinos-arbolado-y-ramas-caidas-n10297349.html",
+        "image": "https://media.lacapital.com.ar/p/5877b8f069f0425bb9ebdac43733ba5d/adjuntos/203/imagenes/103/589/0103589927/1200x675/smart/arbolado.jpg",
+        "summary": "Tras el fenómeno que afectó a la ciudad durante la madrugada de este domingo se recibieron casi 280 incidencias El SMN mantiene vigente el alerta amarillo",
+        "pubDate": "2026-12-13T20:29:42+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Santa Fe canceló un nuevo pago de deuda por u$s 32 millones",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/56ff085f1a44325cd0efe4dec1c7be5f/adjuntos/203/imagenes/103/584/0103584500/1200x675/smart/el-test-arginina-detectar-deficit-hormona-crecimiento-ya-se-hace-rosario.jpg",
         "summary": "El Sanatorio de Niños incorporó el estudio, que hasta hace poco obligaba a derivar a los chicos a otras localidades. Cuándo consultar si un hijo no crece como se espera",
         "pubDate": "2026-12-13T11:22:29+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ultraprocesados en la infancia: pequeños cambios para mejorar la alimentación de los chicos",
-        "link": "https://www.lacapital.com.ar/salud/ultraprocesados-la-infancia-pequenos-cambios-mejorar-la-alimentacion-los-chicos-n10296800.html",
-        "image": "https://media.lacapital.com.ar/p/2c0992ccc1039edd8b4ec8018f2f5061/adjuntos/203/imagenes/103/584/0103584338/1200x675/smart/ultraprocesados-la-infancia-pequenos-cambios-mejorar-la-alimentacion-los-chicos.jpg",
-        "summary": "La especialista en nutrición Laura Ferrari, de Grupo Gamma, advierte que el problema no es solo lo que los chicos comen sino lo que dejan de comer, y propone seis medidas para el día a día",
-        "pubDate": "2026-12-13T11:21:36+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Javier Kelman en Más Cerca: El dolor, la salud mental y la muerte de su hermano",
-        "link": "https://www.lacapital.com.ar/la-capital/javier-kelman-mas-cerca-el-dolor-la-salud-mental-y-la-muerte-su-hermano-n10296316.html",
-        "image": "https://media.lacapital.com.ar/p/92185bc5046a6fe62d3414cce286baa8/adjuntos/203/imagenes/103/577/0103577959/1200x675/smart/imagen-l.jpg",
-        "summary": "El psicólogo dialogó con Florencia O'Keeffe sobre la prevención del suicidio y cómo se transitan las pérdidas. La importancia de buscar ayuda profesional",
-        "pubDate": "2026-12-13T11:20:23+00:00",
         "approxTime": false
       }
     ]
