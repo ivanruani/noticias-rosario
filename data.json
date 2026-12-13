@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:01:04.863283+00:00",
+  "generatedAt": "2026-12-13T02:30:57.925059+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Otra vez muy cerca de una consagración con pocos días de diferencia, pero sin reproches",
+        "link": "https://www.rosario3.com/opinion/otra-vez-muy-cerca-de-una-consagracion-con-pocos-dias-de-diferencia-pero-sin-reproches-20261212-0027.html",
+        "image": "https://www.rosario3.com/__export/1797127556687/sites/rosario3/img/2026/12/12/central_subcampeon_clausura.jpg_506286608.jpg",
+        "summary": "Central le peleó a River hasta el final cada centímetro del impresentable potrero de La Plata",
+        "pubDate": "2026-12-12T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Seguimiento individual canalla: Axel Werner fue la gran figura que sostuvo al equipo hasta los penales",
         "link": "https://www.rosario3.com/deportes/seguimiento-individual-canalla-axel-werner-fue-la-gran-figura-que-sostuvo-al-equipo-hasta-los-penales-20261212-0024.html",
         "image": "https://www.rosario3.com/__export/1797117208796/sites/rosario3/img/2026/12/12/seguimiento_rc.jpg_928314581.jpg",
         "summary": "El rendimiento de los futbolistas auriazules en la gran final del Torneo Clausura ante River que se disputó en La Plata",
-        "pubDate": "2026-12-12T11:59:00+00:00",
+        "pubDate": "2026-12-12T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/deportes/la-gran-polemica-en-central-river-le-anularon-un-gol-a-copetti-por-un-supuesto-roce-previo-en-ovando-20261212-0025.html",
         "image": "https://www.rosario3.com/__export/1797118475769/sites/rosario3/img/2026/12/12/polemica_ovando.jpg_506286608.jpg",
         "summary": "Los dos gritos fueron invalidados tras revisiones del VAR que determinaron que hubo posiciones adelantadas en ambas jugadas",
-        "pubDate": "2026-12-12T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Beltrán fue el héroe de River y dejó a Central sin el título en los penales: así fue la definición en La Plata",
-        "link": "https://www.rosario3.com/deportes/beltran-fue-el-heroe-de-river-y-dejo-a-central-sin-el-titulo-en-los-penales-asi-fue-la-definicion-en-la-plata-20261212-0026.html",
-        "image": "https://www.rosario3.com/__export/1797125034568/sites/rosario3/img/2026/12/12/beltran_arquero_river.jpg_506286608.jpg",
-        "summary": "El Canalla cayó 4-2 en la definición desde los doce pasos en la final del Clausura. El arquero de River le atajó los remates a Jáminton Campaz y Enzo Copetti, mientras que Axel Werner también tuvo su intervención al contener el disparo de Rafael Santos Borré",
         "pubDate": "2026-12-12T11:57:00+00:00",
         "approxTime": true
       },
@@ -67,10 +67,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Central pintó de auriazul la previa de la gran final del Torneo Clausura ante River en La Plata",
-        "link": "https://www.rosario3.com/deportes/central-pinto-de-auriazul-la-previa-de-la-gran-final-del-torneo-clausura-ante-river-en-la-plata-20261212-0017.html",
-        "image": "https://www.rosario3.com/__export/1797110441836/sites/rosario3/img/2026/12/12/central_final.jpg_506286608.jpg",
-        "summary": "Bombos, redoblantes y banderas. Los hinchas de Rosario Central empezaron a vivir la final desde temprano. A la vera de la ruta, en las cercanías del Estadio Único de La Plata, se armó el encuentro de una jornada especial",
+        "title": "Beltrán fue el héroe de River y dejó a Central sin el título en los penales: así fue la definición en La Plata",
+        "link": "https://www.rosario3.com/deportes/beltran-fue-el-heroe-de-river-y-dejo-a-central-sin-el-titulo-en-los-penales-asi-fue-la-definicion-en-la-plata-20261212-0026.html",
+        "image": "https://www.rosario3.com/__export/1797125034568/sites/rosario3/img/2026/12/12/beltran_arquero_river.jpg_506286608.jpg",
+        "summary": "El Canalla cayó 4-2 en la definición desde los doce pasos en la final del Clausura. El arquero de River le atajó los remates a Jáminton Campaz y Enzo Copetti, mientras que Axel Werner también tuvo su intervención al contener el disparo de Rafael Santos Borré",
         "pubDate": "2026-12-12T11:53:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "De aquel Almirón a este: un técnico que, aun sin el título, camina con la frente alta",
+        "link": "https://www.lacapital.com.ar/ovacion/de-aquel-almiron-este-un-tecnico-que-aun-el-titulo-camina-la-frente-alta-n10297262.html",
+        "image": "https://media.lacapital.com.ar/p/6811842dfb9c9e26541e171611e0b6d4/adjuntos/203/imagenes/103/589/0103589490/1200x675/smart/image-9.jpg",
+        "summary": "El técnico que no la pasó bien en sus inicios logró un título y otros dos se le escaparon. Le cabe el reconocimiento",
+        "pubDate": "2026-12-13T02:09:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Cuando la derrota no es fracaso: Central perdió y cerró el 2026 con un título",
+        "link": "https://www.lacapital.com.ar/ovacion/cuando-la-derrota-no-es-fracaso-central-perdio-y-cerro-el-2026-un-titulo-n10297221.html",
+        "image": "https://media.lacapital.com.ar/p/eb175efeaf66c0200482aac20b988e91/adjuntos/203/imagenes/103/589/0103589466/1200x675/smart/image-3.jpg",
+        "summary": "El Canalla jugó un partido dramático y perdió por penales con River, con sus figuras afuera en el tiempo extra. Un año intenso y cerca de más gloria",
+        "pubDate": "2026-12-13T02:02:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Pymes locales reclaman políticas para aliviar la crisis del sector",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/596d1351baeb86df76f19abd282105c0/adjuntos/203/imagenes/103/588/0103588981/1200x675/smart/image.png",
         "summary": "Los simpatizantes canallas le pusieron mucho color a la previa de la definición del torneo Clausura ante el Millonario",
         "pubDate": "2026-12-12T19:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Se estrenó la serie sobre el streaming del Conicet: imágenes inéditas de un ambiente inexplorado",
-        "link": "https://www.lacapital.com.ar/zoom/se-estreno-la-serie-el-streaming-del-conicet-imagenes-ineditas-un-ambiente-inexplorado-n10297132.html",
-        "image": "https://media.lacapital.com.ar/p/b6aab690494cce99142e61840c7c56df/adjuntos/203/imagenes/103/587/0103587887/1200x675/smart/streaming-conicet.jpg",
-        "summary": "En ocho capítulos, \"Vida Submarina\" sigue de cerca a parte de los científicos que integraron la expedición que marcó un antes y un después en la comunicación de la ciencia",
-        "pubDate": "2026-12-12T19:18:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Entradera en Acebal, con detenidos en Villa Gobernador Gálvez y más de 5 millones de pesos secuestrados",
-        "link": "https://www.lacapital.com.ar/policiales/entradera-acebal-detenidos-villa-gobernador-galvez-y-mas-5-millones-pesos-secuestrados-n10297205.html",
-        "image": "https://media.lacapital.com.ar/p/f2daddaeed15e5f1d36170145d105f6c/adjuntos/203/imagenes/103/588/0103588725/1200x675/smart/detenidos-entradera-acebal-1212-1.jpg",
-        "summary": "Tres personas robaron una casa y la Policía capturó a dos hombres en la vecina localidad. La suegra de uno de ellos permitió el hallazgo de más de 4 millones de pesos",
-        "pubDate": "2026-12-12T18:25:00+00:00",
         "approxTime": false
       }
     ]
