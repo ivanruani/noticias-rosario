@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:31:10.273013+00:00",
+  "generatedAt": "2026-12-14T18:01:08.826349+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Rechazaron la libertad del exjefe de fiscales Patricio Serjal, condenado por corrupción",
+        "link": "https://www.rosario3.com/policiales/rechazaron-la-libertad-del-exjefe-de-fiscales-patricio-serjal-condenado-por-corrupcion-20261214-0033.html",
+        "image": "https://www.rosario3.com/__export/1797270154972/sites/rosario3/img/2025/11/07/patricio_serjal_condena_1.jpg_1321341558.jpg",
+        "summary": "La resolución fue tomada este lunes por la jueza de Ejecución Penal Luciana Prunotto tras un pedido de su defensa. El extitular de la Fiscalía recibió 9 años de cárcel en un juicio que culminó en noviembre de 2025",
+        "pubDate": "2026-12-14T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Rafael Gutiérrez no descarta una candidatura política y analizó la situación del país: \"Me preocupa la calidad institucional\"",
         "link": "https://www.rosario3.com/politica/rafael-gutierrez-no-descarta-una-candidatura-politica-y-analizo-la-situacion-del-pais-me-preocupa-la-calidad-institucional-20261214-0029.html",
         "image": "https://www.rosario3.com/__export/1797266970588/sites/rosario3/img/2026/12/14/gutierrez.jpg_1835726382.jpg",
         "summary": "En el estudio de De 12 a 14, la máxima exfigura de los Tribunales santafesinos repasó sus más de cinco décadas de labor en los estrados y dejó abierta la puerta a un eventual armado electoral. “Vengo de una familia justicialista”, remarcó, y se expresó preocupado por la calidad…",
-        "pubDate": "2026-12-14T11:59:00+00:00",
+        "pubDate": "2026-12-14T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/policiales/acusaron-a-una-parte-de-los-menores-por-traer-cocaina-en-aviones-y-por-lavado-narco-20261214-0021.html",
         "image": "https://www.rosario3.com/__export/1797261292914/sites/rosario3/img/2026/05/15/cocaxna_villa_eloisa.jpeg_672794304.jpeg",
         "summary": "Lisandro “Limón” Contreras, sindicado alto mando de la banda narco, fue imputado junto a su actual pareja, su ex, y otros integrantes de la estructura que opera en distintos puntos de Rosario. Con otro preso, Luis Lobos, quien estuvo fuertemente relacionado con Los Monos, fueron…",
-        "pubDate": "2026-12-14T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Claves para entender la ley de Inviolabilidad de la Propiedad Privada y su impacto en Rosario y Santa Fe",
-        "link": "https://www.rosario3.com/informaciongeneral/claves-para-entender-la-ley-de-inviolabilidad-de-la-propiedad-privada-y-su-impacto-en-rosario-y-santa-fe-20261214-0015.html",
-        "image": "https://www.rosario3.com/__export/1797260472668/sites/rosario3/img/2026/10/22/desalojo.jpg_928314581.jpg",
-        "summary": "La Ley 27.831, publicada este lunes en el Boletín Oficial, introduce reformas en materia de expropiaciones, contratos de locación, escrituración social y digitalización registral. En la provincia, la restitución de la Ley de Tierras Rurales y las nuevas reglas para inquilinos y…",
         "pubDate": "2026-12-14T11:57:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,69 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Novedades en el transporte: la línea 102 144 suma una nueva bandera y la 113 amplía su recorrido",
+        "link": "https://www.lacapital.com.ar/la-ciudad/novedades-el-transporte-la-linea-102-144-suma-una-nueva-bandera-y-la-113-amplia-su-recorrido-n10297531.html",
+        "image": "https://media.lacapital.com.ar/p/91edbd06adca2e92e86b9ccc18d72e2a/adjuntos/203/imagenes/102/367/0102367665/1200x675/smart/colectivos-transporte-rosariojpg.jpg",
+        "summary": "Los cambios comenzarán este miércoles 16 de diciembre. La nueva bandera Verde conectará el norte con Ciudad Universitaria y la línea 113 llegará al CMD Norte",
+        "pubDate": "2026-12-14T17:58:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El periodismo debería estar en la agenda del G20",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-periodismo-deberia-estar-la-agenda-del-g20-n10297527.html",
+        "image": "https://media.lacapital.com.ar/p/0d7cfea06f35ac8f685306a66fbd3e47/adjuntos/203/imagenes/103/591/0103591854/1200x675/smart/trump-milei-1.png",
+        "summary": "La Capital",
+        "pubDate": "2026-12-14T17:40:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Avanzan las políticas de soluciones habitacionales en el departamento San Martín",
+        "link": "https://www.lacapital.com.ar/la-region/avanzan-las-politicas-soluciones-habitacionales-el-departamento-san-martin-n10297526.html",
+        "image": "https://media.lacapital.com.ar/p/ed31b1b3ead00956050060dfc2ac9227/adjuntos/203/imagenes/103/591/0103591863/1200x675/smart/landeta-viviendas.jpeg",
+        "summary": "Tras la entrega de viviendas en la localidad de Landeta, el senador Esteban Motta destacó que continúan las gestiones para facilitar nuevos planes habitacionales",
+        "pubDate": "2026-12-14T17:38:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Renault lanzó el nuevo Kwid: el 0km más accesible con diseño renovado y mayor eficiencia",
+        "link": "https://www.lacapital.com.ar/motores/renault-lanzo-el-nuevo-kwid-el-0km-mas-accesible-diseno-renovado-y-mayor-eficiencia-n10297516.html",
+        "image": "https://media.lacapital.com.ar/p/0cba35f897a3dc2daaf664b7d1762254/adjuntos/203/imagenes/103/591/0103591858/1200x675/smart/nuevo-renault-kwid-actualizado.jpg",
+        "summary": "El vehículo urbano más accesible del mercado evolucionó y llegó a los concesionarios de Circular y Centro en Rosario, con más tecnología y novedades",
+        "pubDate": "2026-12-14T17:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Clasificación al Mundial de Clubes 2029: cómo está Central en el ranking",
+        "link": "https://www.lacapital.com.ar/ovacion/clasificacion-al-mundial-clubes-2029-como-esta-central-el-ranking-n10297514.html",
+        "image": "https://media.lacapital.com.ar/p/d4443dc4face367be51e256f1f8b7377/adjuntos/203/imagenes/103/591/0103591851/1200x675/smart/image-2026-12-14t134456452.png",
+        "summary": "El Canalla suma 23 puntos tras su participación en la Libertadores 2026 y sigue en carrera por uno de los cupos sudamericanos. Varios equipos que lo superan no jugarán en 2027",
+        "pubDate": "2026-12-14T17:36:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Encontraron a Valeria, la joven de Villa Gobernador Gálvez que era buscada desde hacía dos meses",
+        "link": "https://www.lacapital.com.ar/la-ciudad/encontraron-valeria-la-joven-villa-gobernador-galvez-que-era-buscada-dos-meses-n10297517.html",
+        "image": "https://media.lacapital.com.ar/p/f1e7a8bcd52142fe6d94c61f6ac65a01/adjuntos/203/imagenes/103/569/0103569554/valeria-avalos.png",
+        "summary": "La familia de Valeria la buscaba desde el 13 de octubre, cuando tuvo su último contacto, y este domingo llegó el tan ansiado llamado",
+        "pubDate": "2026-12-14T17:34:48+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Mastercard y Grupo Petersen anuncian una alianza para acelerar la transformación digital",
+        "link": "https://www.lacapital.com.ar/informacion-general/mastercard-y-grupo-petersen-anuncian-una-alianza-acelerar-la-transformacion-digital-n10297524.html",
+        "image": "https://media.lacapital.com.ar/p/9cdfdb5dcc81fa568c76e817fcc3fd3b/adjuntos/203/imagenes/103/591/0103591862/1200x675/smart/mastercard.jpg",
+        "summary": "El acuerdo representa un nuevo hito para la banca privada argentina y fortalece la colaboración entre ambas compañías para impulsar la innovación, la digitalización y la inclusión financiera en el país",
+        "pubDate": "2026-12-14T17:33:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Farolitos convoca a la prensa antes de celebrar 25 años con un recital en su barrio",
         "link": "https://www.lacapital.com.ar/novedades/farolitos-convoca-la-prensa-antes-celebrar-25-anos-un-recital-su-barrio-n10297520.html",
         "image": "https://media.lacapital.com.ar/p/b28c5be4041f297711c74f30cb2b0b68/adjuntos/203/imagenes/103/591/0103591857/1200x675/smart/aqnsaqho8lklrgslystwceojza8gg3qg2ijpztgsz1i_nrhz2zzmutcfuurk_tel5wivaeeb_po1cignt9oabra-wjbbqzrwakntzjmtlnbp_7smsaebaruohrw04avga_ovtklimo_ql_kdhnzewbi.jpg",
@@ -209,69 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/bce86ffa519f63d7ede06931bbaf4866/adjuntos/203/imagenes/103/591/0103591840/1200x675/smart/recortada.jpg",
         "summary": "Más de 140 personas participaron del cierre de año de Fundación-D en el Cultural Fontanarrosa, marcando el fin de un 2026 con personería jurídica y más de 4.000 asistentes en su Degustación de IAs.",
         "pubDate": "2026-12-14T16:16:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cines llenos: qué es el \"DunesDay\" y por qué se espera que rompa récords de taquilla",
-        "link": "https://www.lacapital.com.ar/zoom/cines-llenos-que-es-el-dunesday-y-que-se-espera-que-rompa-records-taquilla-n10297507.html",
-        "image": "https://media.lacapital.com.ar/p/194927af8b0221e82f0d2827e7bce83f/adjuntos/203/imagenes/103/591/0103591811/1200x675/smart/image-2026-12-14t134241840.jpg",
-        "summary": "El estreno simultáneo de “Avengers: Doomsday” y “Duna: Parte Tres” anticipa asistencias masivas a las salas de todo el mundo",
-        "pubDate": "2026-12-14T16:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Una mujer pelea por su vida en el Heca tras ser baleada en Puente Gallego",
-        "link": "https://www.lacapital.com.ar/policiales/una-mujer-pelea-su-vida-el-heca-ser-baleada-puente-gallego-n10297510.html",
-        "image": "https://media.lacapital.com.ar/p/84725f67735a26c50cfeb450739caead/adjuntos/203/imagenes/100/133/0100133390/1200x675/smart/heca-heridos-servicio-penitenciariojpg.jpg",
-        "summary": "La víctima, identificada como Ludmila, tenía una herida de bala en el pecho y otra en el brazo izquierdo. Está internada con asistencia mecánica respiratoria",
-        "pubDate": "2026-12-14T16:14:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Acusan por narcotráfico a Los Menores: piden captura internacional de su líder Matías Gazzani",
-        "link": "https://www.lacapital.com.ar/policiales/acusan-narcotrafico-los-menores-piden-captura-internacional-su-lider-matias-gazzani-n10297502.html",
-        "image": "https://media.lacapital.com.ar/p/6970b3dd43ba398dfcedb5cba1439c4d/adjuntos/203/imagenes/102/566/0102566976/1200x675/smart/matias-gazzani.jpg",
-        "summary": "Los investigadores creen que está fuera del país y detectaron que otros miembros de la banda se refieren a él como \"la suegra, la patrona o la vieja\"",
-        "pubDate": "2026-12-14T16:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ansés otorga hasta $400 mil a un grupo de beneficiarios: quiénes pueden acceder",
-        "link": "https://www.lacapital.com.ar/informacion-general/anses-otorga-400-mil-un-grupo-beneficiarios-quienes-pueden-acceder-n10297503.html",
-        "image": "https://media.lacapital.com.ar/p/61d97d991c6842ef297efe7abce73101/adjuntos/203/imagenes/102/663/0102663686/1200x675/smart/anses.png",
-        "summary": "Esta ayuda económica está destinada a un grupo particular. Los montos del bono en diciembre varían entre $203.200 y $406.400.",
-        "pubDate": "2026-12-14T16:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Navidad en Rosario: los juguetes tienen precios estables pero las ventas tardan en llegar",
-        "link": "https://www.lacapital.com.ar/la-ciudad/navidad-rosario-los-juguetes-tienen-precios-estables-pero-las-ventas-tardan-llegar-n10297492.html",
-        "image": "https://media.lacapital.com.ar/p/23aefa84e150842c031a685e2d5671d0/adjuntos/203/imagenes/100/916/0100916910/1200x675/smart/juguetesjpg.jpg",
-        "summary": "Desde la cámara que agrupa a vendedores esperan un repunte de ventas pocos días antes de Navidad. Advierten que la industria nacional \"está muy golpeada\"",
-        "pubDate": "2026-12-14T15:59:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Joan Cwaik y CRIA cerraron el año en la Bolsa de Comercio",
-        "link": "https://www.lacapital.com.ar/novedades/joan-cwaik-y-cria-cerraron-el-ano-la-bolsa-comercio-n10297501.html",
-        "image": "https://media.lacapital.com.ar/p/e3dea99e69b7bc32db708c8ca45308b7/adjuntos/203/imagenes/103/591/0103591809/1200x675/smart/recortada.jpg",
-        "summary": "Que dejó la IA en las empresas en 2026 y qué les va a pedir en 2027",
-        "pubDate": "2026-12-14T15:49:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El musical familiar \"Navidad, en busca del regalo perdido\" llega a Rosario",
-        "link": "https://www.lacapital.com.ar/zoom/el-musical-familiar-navidad-busca-del-regalo-perdido-llega-rosario-n10297471.html",
-        "image": "https://media.lacapital.com.ar/p/497fa2b349b4cf91335ee4ea15b75f7e/adjuntos/203/imagenes/103/591/0103591557/1200x675/smart/image-2026-12-14t120408498.jpg",
-        "summary": "Ideado y protagonizado por Ana Vitrano, se podrá ver los días viernes 18 y sábado 19 en el Teatro Astengo",
-        "pubDate": "2026-12-14T15:09:00+00:00",
         "approxTime": false
       }
     ]
