@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:01:04.976046+00:00",
+  "generatedAt": "2026-12-14T01:30:53.644947+00:00",
   "sites": {
     "rosario3": [
       {
@@ -130,15 +130,24 @@
       },
       {
         "source": "Rosario3",
-        "title": "Mar y río: Negre recibe al chef de Lo de Tata (MDQ) en la última edición del año de Constelaciones",
-        "link": "https://www.rosario3.com/informaciongeneral/mar-y-rio-negre-recibe-al-chef-de-lo-de-tata-mdq-en-la-ultima-edicion-del-ano-de-constelaciones-20261213-0029.html",
-        "image": "https://www.rosario3.com/__export/1797195911222/sites/rosario3/img/2026/12/13/constalaciones.jpg_2106848869.jpg",
-        "summary": "El restaurante rosarino, liderado por Fernando Santarelli y con Diego Tapia al frente de la cocina, presenta la edición #10 de Constelaciones, su ciclo de encuentros gastronómicos que reúne cocineros de distintos territorios alrededor de una misma mesa. Para cerrar el año, Negre…",
-        "pubDate": "2026-12-13T11:46:00+00:00",
+        "title": "Colón y Deportivo Madryn empataron 1 a 1 en Santa Fe y la final quedó abierta",
+        "link": "https://www.rosario3.com/deportes/colon-de-santa-fe-y-deportivo-madryn-definiran-el-segundo-ascenso-a-primera-como-y-cuando-se-juega-la-final-20261207-0023.html",
+        "image": "https://www.rosario3.com/__export/1797210372732/sites/rosario3/img/2026/12/13/colon1.jpg_701007704.jpg",
+        "summary": "El Sabalero se puso en ventaja con un gol de Alan Bonansea sobre el cierre del primer tiempo, pero Julián Cosi igualó para el Aurinegro en el complemento. El segundo ascenso a la Liga Profesional 2027 se definirá el próximo sábado 19 en Puerto Madryn",
+        "pubDate": "2026-12-07T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Luciano Nakis derrotó a Gaudio y será el presidente de Independiente",
+        "link": "https://www.lacapital.com.ar/ovacion/luciano-nakis-derroto-gaudio-y-sera-el-presidente-independiente-n10297386.html",
+        "image": "https://media.lacapital.com.ar/p/7634272d487ccddcdc7d9061c40edaad/adjuntos/203/imagenes/103/590/0103590504/2026-12-13-independiente-nakis.jpg",
+        "summary": "Aunque aún no había números oficiales, prácticamente duplicaba los votos del segundo",
+        "pubDate": "2026-12-14T01:12:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Cipolletti volvió a la Primera Nacional tras 25 años, con el capitán surgido en Newell's",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/3d939b08c743fcac7115cc1437493800/adjuntos/203/imagenes/103/590/0103590208/2026-12-13-nombero-rio-cuarto.jpg",
         "summary": "El intenso temporal provocó numerosos daños materiales pero no se reportaran heridos de gravedad",
         "pubDate": "2026-12-13T22:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un rosarino de 19 años creó una aplicación en 90 minutos y llegó a la final de una competencia internacional",
-        "link": "https://www.lacapital.com.ar/la-ciudad/un-rosarino-19-anos-creo-una-aplicacion-90-minutos-y-llego-la-final-una-competencia-internacional-n10297322.html",
-        "image": "https://media.lacapital.com.ar/p/6739497ac5ca90332a29c0f935a5b47e/adjuntos/203/imagenes/103/590/0103590016/1200x675/smart/image-52.jpg",
-        "summary": "Se trata de Felipe Ciccioli, un joven estudiante de psicología que no es programador pero su proyecto quedó entre 42 seleccionados para competir en la final global",
-        "pubDate": "2026-12-13T21:43:00+00:00",
         "approxTime": false
       }
     ]
