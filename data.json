@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-14T19:01:11.301603+00:00",
+  "generatedAt": "2026-12-14T19:31:04.702630+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Cómo están los tres obreros que recibieron una descarga eléctrica durante una perforación en el microcentro",
+        "link": "https://www.rosario3.com/informaciongeneral/como-estan-los-tres-obreros-que-recibieron-una-descarga-electrica-durante-una-perforacion-en-el-microcentro-20261214-0039.html",
+        "image": "https://www.rosario3.com/__export/1797274254132/sites/rosario3/img/2026/12/14/whatsapp_image_2026-12-14_at_10_47_21_version1797274236472.jpeg_1096344066.jpeg",
+        "summary": "Los trabajadores sufrieron quemaduras de distinta consideración al golpear accidentalmente un cable de media tensión de la EPE mientras hacían un pozo para colocar una caja de Aguas Santafesinas. Uno presenta lesiones faciales y evalúan complicaciones en la vista",
+        "pubDate": "2026-12-14T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Efecto Neuquén en Santa Fe: con qué cartas negocian Karina Milei y Pullaro el tablero electoral de 2027",
         "link": "https://www.rosario3.com/politica/efecto-neuquen-en-santa-fe-con-que-cartas-negocian-karina-milei-y-pullaro-el-tablero-electoral-de-2027-20261214-0026.html",
         "image": "https://www.rosario3.com/__export/1797266945716/sites/rosario3/img/2026/12/14/pullarokarina_-1-.jpg_982625323.jpg",
         "summary": "La secretaria general de la Presidencia mostró en la provincia patagónica que está dispuesta a sacrificar las aspiraciones de los dirigentes distritales si sirve para empujar la reelección de su hermano. El mandatario santafesino, por cómo se perfila el calendario electoral, no…",
-        "pubDate": "2026-12-14T12:00:00+00:00",
+        "pubDate": "2026-12-14T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Un nuevo recorrido de colectivos conectará el extremo norte de Rosario con la Siberia",
+        "link": "https://www.rosario3.com/informaciongeneral/un-nuevo-recorrido-de-colectivos-conectara-el-extremo-norte-de-rosario-con-la-siberia-20261214-0038.html",
+        "image": "https://www.rosario3.com/__export/1770758806242/sites/rosario3/img/2023/08/06/colectivo_lluvia.jpg_290682873.jpg",
+        "summary": "Esta semana comenzará a funcionar la bandera Verde de la línea 102 144, que unirá el Parque Habitacional Ibarlucea con la Ciudad Universitaria, pasando por el CMD Norte. Además, se ampliará el itinerario de la 113",
+        "pubDate": "2026-12-14T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,24 +35,6 @@
         "link": "https://www.rosario3.com/policiales/rechazaron-la-libertad-del-exjefe-de-fiscales-patricio-serjal-condenado-por-corrupcion-20261214-0033.html",
         "image": "https://www.rosario3.com/__export/1797270154972/sites/rosario3/img/2025/11/07/patricio_serjal_condena_1.jpg_1321341558.jpg",
         "summary": "La resolución fue tomada este lunes por la jueza de Ejecución Penal Luciana Prunotto tras un pedido de su defensa. El extitular de la Fiscalía recibió 9 años de cárcel en un juicio que culminó en noviembre de 2025",
-        "pubDate": "2026-12-14T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Rafael Gutiérrez no descarta una candidatura política y analizó la situación del país: \"Me preocupa la calidad institucional\"",
-        "link": "https://www.rosario3.com/politica/rafael-gutierrez-no-descarta-una-candidatura-politica-y-analizo-la-situacion-del-pais-me-preocupa-la-calidad-institucional-20261214-0029.html",
-        "image": "https://www.rosario3.com/__export/1797266970588/sites/rosario3/img/2026/12/14/gutierrez.jpg_1835726382.jpg",
-        "summary": "En el estudio de De 12 a 14, la máxima exfigura de los Tribunales santafesinos repasó sus más de cinco décadas de labor en los estrados y dejó abierta la puerta a un eventual armado electoral. “Vengo de una familia justicialista”, remarcó, y se expresó preocupado por la calidad…",
-        "pubDate": "2026-12-14T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Acusaron a una parte de Los Menores por traer cocaína en aviones y por lavado narco",
-        "link": "https://www.rosario3.com/policiales/acusaron-a-una-parte-de-los-menores-por-traer-cocaina-en-aviones-y-por-lavado-narco-20261214-0021.html",
-        "image": "https://www.rosario3.com/__export/1797261292914/sites/rosario3/img/2026/05/15/cocaxna_villa_eloisa.jpeg_672794304.jpeg",
-        "summary": "Lisandro “Limón” Contreras, sindicado alto mando de la banda narco, fue imputado junto a su actual pareja, su ex, y otros integrantes de la estructura que opera en distintos puntos de Rosario. Con otro preso, Luis Lobos, quien estuvo fuertemente relacionado con Los Monos, fueron…",
         "pubDate": "2026-12-14T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,20 +49,38 @@
       },
       {
         "source": "Rosario3",
-        "title": "Por ahora sin acuerdo con Kudelka, Newell’s empieza a mirar alternativas",
-        "link": "https://www.rosario3.com/deportes/por-ahora-sin-acuerdo-con-kudelka-newells-empieza-a-mirar-alternativas-20261214-0032.html",
-        "image": "https://www.rosario3.com/__export/1785467533525/sites/rosario3/img/2026/07/31/kudelka_dice.jpg_928314580.jpg",
-        "summary": "La continuidad del entrenador rojinegro todavía no está resuelta y las negociaciones quedaron trabadas por diferencias económicas. Mientras se esperan novedades para las próximas horas, el nombre del Toto Berizzo comenzó a sonar como una posible opción para el banco leproso",
+        "title": "Rafael Gutiérrez no descarta una candidatura política y analizó la situación del país: \"Me preocupa la calidad institucional\"",
+        "link": "https://www.rosario3.com/politica/rafael-gutierrez-no-descarta-una-candidatura-politica-y-analizo-la-situacion-del-pais-me-preocupa-la-calidad-institucional-20261214-0029.html",
+        "image": "https://www.rosario3.com/__export/1797266970588/sites/rosario3/img/2026/12/14/gutierrez.jpg_1835726382.jpg",
+        "summary": "En el estudio de De 12 a 14, la máxima exfigura de los Tribunales santafesinos repasó sus más de cinco décadas de labor en los estrados y dejó abierta la puerta a un eventual armado electoral. “Vengo de una familia justicialista”, remarcó, y se expresó preocupado por la calidad…",
         "pubDate": "2026-12-14T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Perdió el control y volcó en la autopista Rosario-Buenos Aires: la conductora fue trasladada en ambulancia",
-        "link": "https://www.rosario3.com/informaciongeneral/perdio-el-control-y-volco-en-la-autopista-rosario-buenos-aires-la-conductora-fue-trasladada-en-ambulancia-20261214-0022.html",
-        "image": "https://www.rosario3.com/__export/1797262713670/sites/rosario3/img/2026/12/14/choque_autopista.jpg_506286608.jpg",
-        "summary": "El siniestro vial se produjo este lunes al mediodía a la altura del arroyo Saladillo en la mano con sentido a Rosario. El utilitario despistó en solitario y terminó sobre el cantero divisor. Personal del Sies atendió en el lugar a la mujer que manejaba, que se encuentra fuera de…",
+        "title": "Acusaron a una parte de Los Menores por traer cocaína en aviones y por lavado narco",
+        "link": "https://www.rosario3.com/policiales/acusaron-a-una-parte-de-los-menores-por-traer-cocaina-en-aviones-y-por-lavado-narco-20261214-0021.html",
+        "image": "https://www.rosario3.com/__export/1797261292914/sites/rosario3/img/2026/05/15/cocaxna_villa_eloisa.jpeg_672794304.jpeg",
+        "summary": "Lisandro “Limón” Contreras, sindicado alto mando de la banda narco, fue imputado junto a su actual pareja, su ex, y otros integrantes de la estructura que opera en distintos puntos de Rosario. Con otro preso, Luis Lobos, quien estuvo fuertemente relacionado con Los Monos, fueron…",
         "pubDate": "2026-12-14T11:54:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Stefano Di Carlo habló tras el título de River, chicaneó a Boca y opinó sobre el gesto de Di María",
+        "link": "https://www.rosario3.com/deportes/stefano-di-carlo-hablo-tras-el-titulo-de-river-chicaneo-a-boca-y-opino-sobre-el-gesto-de-di-maria-20261214-0043.html",
+        "image": "https://www.rosario3.com/__export/1797275720598/sites/rosario3/img/2026/12/14/di_carlo.png_786111822.png",
+        "summary": "Tras la consagración del Millonario en La Plata, el presidente repasó el año futbolístico, habló sobre los objetivos para 2027, respaldó la continuidad de Leonardo Ponzio y se refirió al desplante de Ángel Di María durante la premiación",
+        "pubDate": "2026-12-14T11:53:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Por ahora sin acuerdo con Kudelka, Newell’s empieza a mirar alternativas",
+        "link": "https://www.rosario3.com/deportes/por-ahora-sin-acuerdo-con-kudelka-newells-empieza-a-mirar-alternativas-20261214-0032.html",
+        "image": "https://www.rosario3.com/__export/1785467533525/sites/rosario3/img/2026/07/31/kudelka_dice.jpg_928314580.jpg",
+        "summary": "La continuidad del entrenador rojinegro todavía no está resuelta y las negociaciones quedaron trabadas por diferencias económicas. Mientras se esperan novedades para las próximas horas, el nombre del Toto Berizzo comenzó a sonar como una posible opción para el banco leproso",
+        "pubDate": "2026-12-14T11:52:00+00:00",
         "approxTime": true
       },
       {
@@ -71,7 +89,7 @@
         "link": "https://www.rosario3.com/deportes/las-leonas-cerraron-el-ano-con-puntaje-perfecto-en-la-fih-pro-league-y-despidieron-a-dos-historicas-20261214-0027.html",
         "image": "https://www.rosario3.com/__export/1797265122291/sites/rosario3/img/2026/12/14/las_leonas.jpg_506286608.jpg",
         "summary": "El seleccionado argentino femenino de hockey venció 1-0 a Gran Bretaña en Córdoba y completó una primera ventana de la FIH Pro League ideal, con cuatro triunfos en cuatro partidos. Además, María Paula Ortiz y Victoria Sauze disputaron su último encuentro con la camiseta nacional…",
-        "pubDate": "2026-12-14T11:53:00+00:00",
+        "pubDate": "2026-12-14T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -80,7 +98,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/locales-vacios-en-el-centro-de-rosario-subio-al-91-y-alcanzo-su-mayor-nivel-en-cinco-anos-20261214-0009.html",
         "image": "https://www.rosario3.com/__export/1787672821163/sites/rosario3/img/2021/04/08/localescerradospeatonal8.jpg_566798741.jpg",
         "summary": "El relevamiento de diciembre de 2026 de la Federación Gremial del Comercio e Industria de Rosario detectó 368 locales vacíos sobre 4.032 relevados y marcó una reversión en la tendencia de ocupación del área central",
-        "pubDate": "2026-12-14T11:52:00+00:00",
+        "pubDate": "2026-12-14T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -89,7 +107,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/sin-recoleccion-de-residuos-en-rosario-este-martes-como-funcionara-el-servicio-20261214-0024.html",
         "image": "https://www.rosario3.com/__export/1765155886122/sites/rosario3/img/2021/12/31/recoleccion_de_residuos.jpg_786111824.jpg",
         "summary": "Por celebrarse el Día del Camionero, no habrá recolección domiciliaria durante toda la jornada este 15 de diciembre. Desde el municipio piden sacar las bolsas este lunes antes de las 18 y esperar hasta el miércoles 16, cuando se normalizará la actividad",
-        "pubDate": "2026-12-14T11:51:00+00:00",
+        "pubDate": "2026-12-14T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Perdió el control y volcó en la autopista Rosario-Buenos Aires: la conductora fue trasladada en ambulancia",
+        "link": "https://www.rosario3.com/informaciongeneral/perdio-el-control-y-volco-en-la-autopista-rosario-buenos-aires-la-conductora-fue-trasladada-en-ambulancia-20261214-0022.html",
+        "image": "https://www.rosario3.com/__export/1797262713670/sites/rosario3/img/2026/12/14/choque_autopista.jpg_506286608.jpg",
+        "summary": "El siniestro vial se produjo este lunes al mediodía a la altura del arroyo Saladillo en la mano con sentido a Rosario. El utilitario despistó en solitario y terminó sobre el cantero divisor. Personal del Sies atendió en el lugar a la mujer que manejaba, que se encuentra fuera de…",
+        "pubDate": "2026-12-14T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/claves-para-entender-la-ley-de-inviolabilidad-de-la-propiedad-privada-y-su-impacto-en-rosario-y-santa-fe-20261214-0015.html",
         "image": "https://www.rosario3.com/__export/1797260472668/sites/rosario3/img/2026/10/22/desalojo.jpg_928314581.jpg",
         "summary": "La Ley 27.831, publicada este lunes en el Boletín Oficial, introduce reformas en materia de expropiaciones, contratos de locación, escrituración social y digitalización registral. En la provincia, la restitución de la Ley de Tierras Rurales y las nuevas reglas para inquilinos y…",
-        "pubDate": "2026-12-14T11:50:00+00:00",
+        "pubDate": "2026-12-14T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -107,38 +134,20 @@
         "link": "https://www.rosario3.com/informaciongeneral/tres-obreros-heridos-cuando-realizaban-una-perforacion-en-el-centro-20261214-0016.html",
         "image": "https://www.rosario3.com/__export/1797256642358/sites/rosario3/img/2026/12/14/trabajadores_heridos_en_el_microcentro.jpg_982625323.jpg",
         "summary": "Tres hombres que trabajaban en Rioja al 900 sufrieron lesiones cuando realizaban una excavación. Hubo una explosión y recibieron una descarga. Ninguno corre peligro de vida",
-        "pubDate": "2026-12-14T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Gobierno argentino dispuso la inscripción de seis organizaciones en el registro antiterrorista",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-argentino-dispuso-la-inscripcion-de-seis-organizaciones-en-el-registro-antiterrorista-20261214-0006.html",
-        "image": "https://www.rosario3.com/__export/1797248017516/sites/rosario3/img/2026/12/14/monteoliva_version1797248017058.jpg_1073143217.jpg",
-        "summary": "A través de la Resolución Conjunta 6 2026 publicada este lunes en el Boletín Oficial se incorporan dos cárteles mexicanos, la Mara Salvatrucha, dos organizaciones colombianas y la rama sudanesa de la Hermandad Musulmana. La medida llevas las firmas de la ministra de Seguridad…",
-        "pubDate": "2026-12-14T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Ferias rosarinas y navideñas: cómo sigue el calendario esta semana",
-        "link": "https://www.rosario3.com/informaciongeneral/ferias-rosarinas-y-navidenas-cuales-funcionan-este-domingo-y-como-sigue-el-calendario-esta-semana-20261213-0003.html",
-        "image": "https://www.rosario3.com/__export/1797162018594/sites/rosario3/img/2026/12/13/ferias_rosario.jpg_54252072.jpg",
-        "summary": "Con más de 100 ferias, la iniciativa municipal sumó al cronograma habitual la oferta de productos navideños y regalos con puestos en distintos puntos de la ciudad",
-        "pubDate": "2026-12-13T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Mastercard y Grupo Petersen anuncian una alianza para acelerar la transformación digital",
-        "link": "https://www.rosario3.com/informaciongeneral/mastercard-y-grupo-petersen-anuncian-una-alianza-para-acelerar-la-transformacion-digital-20261214-0035.html",
-        "image": "https://www.rosario3.com/__export/1797272825710/sites/rosario3/img/2026/12/14/petersen_y_mastercard.jpg_1321341559.jpg",
-        "summary": "El acuerdo representa un nuevo hito para la banca privada argentina y fortalece la colaboración entre ambas compañías para impulsar la innovación, la digitalización y la inclusión financiera en el país",
         "pubDate": "2026-12-14T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Caputo y Bessent se reúnen en la cumbre del G20 con los vencimientos de 2027 en la mira",
+        "link": "https://www.lacapital.com.ar/economia/caputo-y-bessent-se-reunen-la-cumbre-del-g20-los-vencimientos-2027-la-mira-n10297541.html",
+        "image": "https://media.lacapital.com.ar/p/430e238cc9e30099e3f0441fbbce0c78/adjuntos/203/imagenes/102/728/0102728392/1200x675/smart/caputo-besset-tesoro2.jpg",
+        "summary": "En medio de las dudas sobre el programa financiero de 2027, los operadores esperan definiciones sobre el respaldo de Washington y una eventual recompra de deuda",
+        "pubDate": "2026-12-14T19:09:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Farolitos convoca a la prensa antes de celebrar 25 años con un recital en su barrio",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/58c915cdf31361e53dfd0fd7a5532848/adjuntos/203/imagenes/103/163/0103163522/1200x675/smart/el-dia12.jpeg",
         "summary": "La ordenanza vigente limita la venta y el uso de petardos, foguetas y morteros de alto impacto sonoro, y permite los productos de efectos visuales y los de bajo efecto sonoro",
         "pubDate": "2026-12-14T17:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Anmat prohibió un desinfectante de superficies por falta de registros",
-        "link": "https://www.lacapital.com.ar/informacion-general/anmat-prohibio-un-desinfectante-superficies-falta-registros-n10297511.html",
-        "image": "https://media.lacapital.com.ar/p/8000493fac91907a426c0ff2f03443dc/adjuntos/203/imagenes/103/591/0103591841/1200x675/smart/image-17.png",
-        "summary": "El producto se comercializaba sin contar con las habilitaciones y registros correspondientes. La medida alcanza a todos los lotes",
-        "pubDate": "2026-12-14T16:30:00+00:00",
         "approxTime": false
       }
     ]
