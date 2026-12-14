@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:01:04.636939+00:00",
+  "generatedAt": "2026-12-14T02:30:54.806303+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: lunes con muchas nubes y algunas chances de lluvias",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-lunes-muchas-nubes-y-algunas-chances-lluvias-n10297392.html",
+        "image": "https://media.lacapital.com.ar/p/3f13aee2051c6b79f40a7dd4d8dbe06f/adjuntos/203/imagenes/103/590/0103590595/2026-12-13-clima-by_vbenedetto-78816533.jpg",
+        "summary": "La temperatura máxima estaría en aumento paulatino para llegar a 32º el jueves",
+        "pubDate": "2026-12-14T01:59:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Luciano Nakis derrotó a Gaudio y será el presidente de Independiente",
         "link": "https://www.lacapital.com.ar/ovacion/luciano-nakis-derroto-gaudio-y-sera-el-presidente-independiente-n10297386.html",
         "image": "https://media.lacapital.com.ar/p/7634272d487ccddcdc7d9061c40edaad/adjuntos/203/imagenes/103/590/0103590504/2026-12-13-independiente-nakis.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4ffd165fedde5683b8da4432c36f89e9/adjuntos/203/imagenes/103/590/0103590281/2026-12-13-policia-federal.jpg",
         "summary": "Agentes federales encontraron la mujer y la nena, que eran buscadas desde el pasado lunes",
         "pubDate": "2026-12-13T22:26:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "En Río Cuarto hubo vientos de más de 100 kilómetros por hora",
-        "link": "https://www.lacapital.com.ar/informacion-general/en-rio-cuarto-hubo-vientos-mas-100-kilometros-hora-n10297366.html",
-        "image": "https://media.lacapital.com.ar/p/3d939b08c743fcac7115cc1437493800/adjuntos/203/imagenes/103/590/0103590208/2026-12-13-nombero-rio-cuarto.jpg",
-        "summary": "El intenso temporal provocó numerosos daños materiales pero no se reportaran heridos de gravedad",
-        "pubDate": "2026-12-13T22:07:00+00:00",
         "approxTime": false
       }
     ]
