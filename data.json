@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:30:56.964790+00:00",
+  "generatedAt": "2026-12-14T23:01:11.149667+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Guiño de Lula: invitó a Cristina Kirchner a su asunción en Brasilia",
+        "link": "https://www.lacapital.com.ar/politica/guino-lula-invito-cristina-kirchner-su-asuncion-brasilia-n10297584.html",
+        "image": "https://media.lacapital.com.ar/p/abf9437b1245f8bf240ca5951fed84d7/adjuntos/203/imagenes/103/592/0103592312/2026-12-14-lula-cristina-kirchner.jpg",
+        "summary": "La expresidenta argentina, con prisión domiciliaria, no asistirá y sí participará del acto, el próximo 5 de enero, Máximo Kirchner",
+        "pubDate": "2026-12-14T22:51:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Fashion Sunset cerró el año con una fiesta en Rosario",
+        "link": "https://www.lacapital.com.ar/novedades/fashion-sunset-cerro-el-ano-una-fiesta-rosario-n10297576.html",
+        "image": "https://media.lacapital.com.ar/p/c5bed6915e440edf1d3a67f2ca467093/adjuntos/203/imagenes/103/592/0103592248/1200x675/smart/whatsapp-image-2026-12-14-at-20925-pm.jpeg",
+        "summary": "Con Pampita, Leo Saleh, Karina Jelinek y Barby Franco",
+        "pubDate": "2026-12-14T22:22:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El dólar blue volvió a $1.700 y el riesgo país trepó a 973 puntos",
         "link": "https://www.lacapital.com.ar/economia/el-dolar-blue-volvio-1700-y-el-riesgo-pais-trepo-973-puntos-n10297571.html",
         "image": "https://media.lacapital.com.ar/p/2afb28b4eb30841004ce769f830fc34c/adjuntos/203/imagenes/102/312/0102312029/1200x675/1195x964:1215x984/dolar-09jpg.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0d7cfea06f35ac8f685306a66fbd3e47/adjuntos/203/imagenes/103/591/0103591854/1200x675/smart/trump-milei-1.png",
         "summary": "La Capital",
         "pubDate": "2026-12-14T17:40:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Avanzan las políticas de soluciones habitacionales en el departamento San Martín",
-        "link": "https://www.lacapital.com.ar/la-region/avanzan-las-politicas-soluciones-habitacionales-el-departamento-san-martin-n10297526.html",
-        "image": "https://media.lacapital.com.ar/p/ed31b1b3ead00956050060dfc2ac9227/adjuntos/203/imagenes/103/591/0103591863/1200x675/smart/landeta-viviendas.jpeg",
-        "summary": "Tras la entrega de viviendas en la localidad de Landeta, el senador Esteban Motta destacó que continúan las gestiones para facilitar nuevos planes habitacionales",
-        "pubDate": "2026-12-14T17:38:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Renault lanzó el nuevo Kwid: el 0km más accesible con diseño renovado y mayor eficiencia",
-        "link": "https://www.lacapital.com.ar/motores/renault-lanzo-el-nuevo-kwid-el-0km-mas-accesible-diseno-renovado-y-mayor-eficiencia-n10297516.html",
-        "image": "https://media.lacapital.com.ar/p/0cba35f897a3dc2daaf664b7d1762254/adjuntos/203/imagenes/103/591/0103591858/1200x675/smart/nuevo-renault-kwid-actualizado.jpg",
-        "summary": "El vehículo urbano más accesible del mercado evolucionó y llegó a los concesionarios de Circular y Centro en Rosario, con más tecnología y novedades",
-        "pubDate": "2026-12-14T17:37:00+00:00",
         "approxTime": false
       }
     ]
