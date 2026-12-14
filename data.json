@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:30:54.377730+00:00",
+  "generatedAt": "2026-12-14T01:01:04.976046+00:00",
   "sites": {
     "rosario3": [
       {
@@ -67,20 +67,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Santa Teresita: una avioneta acrobática se estrelló y se incendió durante una exhibición",
-        "link": "https://www.rosario3.com/informaciongeneral/santa-teresita-una-avioneta-acrobatica-se-estrello-y-se-incendio-durante-una-exhibicion-20261213-0032.html",
-        "image": "https://www.rosario3.com/__export/1797199387078/sites/rosario3/img/2026/12/13/image_-42-.jpg_928314582.jpg",
-        "summary": "Ocurrió este domingo en el aeroclub de esa ciudad bonaerense, sobre la ruta 11. El piloto, de 53 años y oriundo de Mar del Plata, logró salir por sus propios medios y fue trasladado al hospital de manera preventiva",
-        "pubDate": "2026-12-13T11:53:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Ricardo Gil Lavedra: “No podemos banalizar la violencia dentro de la actividad política”",
         "link": "https://www.rosario3.com/politica/ricardo-gil-lavedra-no-podemos-banalizar-la-violencia-dentro-de-la-actividad-politica-20261210-0039.html",
         "image": "https://www.rosario3.com/__export/1796935890538/sites/rosario3/img/2026/12/10/gil_lavedra_home.jpg_982625323.jpg",
         "summary": "Así se manifestó el constitucionalista y ex integrante del tribunal que juzgó a las Juntas Militares, en una semana donde se difundió un video simulando un secuestro y también se atacó la sede del PJ local. El ex magistrado fue reconocido con el título Honoris Causa por la UNR…",
-        "pubDate": "2026-12-10T11:52:00+00:00",
+        "pubDate": "2026-12-10T11:53:00+00:00",
         "approxTime": true
       },
       {
@@ -89,6 +80,15 @@
         "link": "https://www.rosario3.com/politica/entre-expectativas-por-una-reunion-con-trump-y-la-tension-con-el-reino-unido-milei-viaja-a-la-cumbre-del-g20-20261213-0005.html",
         "image": "https://www.rosario3.com/__export/1797164193444/sites/rosario3/img/2026/12/13/milei-2026-12-04-140116-6b12f2aea3028_version1797164193031.jpg_1388665709.jpg",
         "summary": "El presidente argentino arribó este domingo a Miami para participar de la reunión de mandatarios que se desarrollará entre lunes y martes",
+        "pubDate": "2026-12-13T11:52:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Santa Teresita: una avioneta acrobática se estrelló y se incendió durante una exhibición",
+        "link": "https://www.rosario3.com/informaciongeneral/santa-teresita-una-avioneta-acrobatica-se-estrello-y-se-incendio-durante-una-exhibicion-20261213-0032.html",
+        "image": "https://www.rosario3.com/__export/1797199387078/sites/rosario3/img/2026/12/13/image_-42-.jpg_928314582.jpg",
+        "summary": "Ocurrió este domingo en el aeroclub de esa ciudad bonaerense, sobre la ruta 11. El piloto, de 53 años y oriundo de Mar del Plata, logró salir por sus propios medios y fue trasladado al hospital de manera preventiva",
         "pubDate": "2026-12-13T11:51:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Cipolletti volvió a la Primera Nacional tras 25 años, con el capitán surgido en Newell's",
+        "link": "https://www.lacapital.com.ar/ovacion/cipolletti-volvio-la-primera-nacional-25-anos-el-capitan-surgido-newells-n10297383.html",
+        "image": "https://media.lacapital.com.ar/p/7df9b0a72900c6e16f7ab41997614317/adjuntos/203/imagenes/103/590/0103590443/1200x675/smart/image-17.jpg",
+        "summary": "Los rionegrinos celebraron con todo la vuelta a la segunda categorías del fútbol argentino y lo hicieron con la guía de un jugador de cepa leprosa",
+        "pubDate": "2026-12-14T00:41:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Quini 6: con todo vacante, un solo santafesino ganó en el Siempre Sale",
+        "link": "https://www.lacapital.com.ar/informacion-general/quini-6-todo-vacante-un-solo-santafesino-gano-el-siempre-sale-n10297382.html",
+        "image": "https://media.lacapital.com.ar/p/27debb540dd397942df6aafb378a60b1/adjuntos/203/imagenes/103/590/0103590432/2026-12-13-quini-6.jpg",
+        "summary": "Comparte el premio con otros 25 apostadores que acertaron cinco números. El próximo sorteo pone $7.500 millones en juego",
+        "pubDate": "2026-12-14T00:35:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Un posteo de Ángel Di María renueva la ilusión para la temporada 2027",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/6739497ac5ca90332a29c0f935a5b47e/adjuntos/203/imagenes/103/590/0103590016/1200x675/smart/image-52.jpg",
         "summary": "Se trata de Felipe Ciccioli, un joven estudiante de psicología que no es programador pero su proyecto quedó entre 42 seleccionados para competir en la final global",
         "pubDate": "2026-12-13T21:43:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Con presencia de Central, todos los argentinos clasificados a la Libertadores y la Sudamericana",
-        "link": "https://www.lacapital.com.ar/ovacion/con-presencia-central-todos-los-argentinos-clasificados-la-libertadores-y-la-sudamericana-n10297355.html",
-        "image": "https://media.lacapital.com.ar/p/d6b3ae7c8f7521247ff0964eb5bc483b/adjuntos/203/imagenes/103/590/0103590095/equipossss.jpg",
-        "summary": "Seis clubes argentinos, entre ellos Central, accedieron de manera directa a la fase de grupos de la Libertadores 2027 y uno jugará el repechaje",
-        "pubDate": "2026-12-13T21:42:11+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tres películas nuevas para conocer en Netflix",
-        "link": "https://www.lacapital.com.ar/zoom/tres-peliculas-nuevas-conocer-netflix-n10297120.html",
-        "image": "https://media.lacapital.com.ar/p/fdc333b0133af68b789cb6a7eace9597/adjuntos/203/imagenes/103/587/0103587621/1200x675/smart/image-16.png",
-        "summary": "Historias de comedia, drama y romance desembarcaron con expectativa en la plataforma. Cuáles son las imperdibles",
-        "pubDate": "2026-12-13T21:18:00+00:00",
         "approxTime": false
       }
     ]
