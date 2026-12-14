@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:01:17.179882+00:00",
+  "generatedAt": "2026-12-14T20:31:01.335012+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Básquet de la Rosarina: Náutico se quedó con el último título de las formativas masculinas",
+        "link": "https://www.lacapital.com.ar/ovacion/basquet-la-rosarina-nautico-se-quedo-el-ultimo-titulo-las-formativas-masculinas-n10297557.html",
+        "image": "https://media.lacapital.com.ar/p/049e187b39002235ec34fdd490547cd8/adjuntos/203/imagenes/103/592/0103592063/bbnautico.jpg",
+        "summary": "En el cuadrangular de Cadetes (U15), organizado por Gimnasia y Esgrima, el conjunto de la ribera se hizo fuerte y ganó sus tres presentaciones",
+        "pubDate": "2026-12-14T20:19:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Nonpalidece y Os Paralamas do Sucesso tocarán juntos en Rosario",
+        "link": "https://www.lacapital.com.ar/zoom/nonpalidece-y-os-paralamas-do-sucesso-tocaran-juntos-rosario-n10297559.html",
+        "image": "https://media.lacapital.com.ar/p/e15113085a918faf3e63ccb93173ccfc/adjuntos/203/imagenes/103/592/0103592075/1200x675/smart/nonpalidece.png",
+        "summary": "Las dos bandas compartirán escenario el 25 de marzo en Metropolitano. Las entradas saldrán a la venta este martes",
+        "pubDate": "2026-12-14T20:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Incertidumbre entre los comerciantes de la Rambla Catalunya por el futuro de sus puestos de trabajo",
         "link": "https://www.lacapital.com.ar/la-ciudad/incertidumbre-los-comerciantes-la-rambla-catalunya-el-futuro-sus-puestos-trabajo-n10297548.html",
         "image": "https://media.lacapital.com.ar/p/a9fcb07e45be3d01efc1ae10b2fbc429/adjuntos/203/imagenes/103/592/0103592029/1200x675/smart/mates-juarez-1412-1.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0d44453809c1cf4d24826b706b75eceb/adjuntos/203/imagenes/103/293/0103293135/kudelka.jpeg",
         "summary": "A la situación del proyecto futbolístico para la temporada 2027, se le suma la definición sobre el futuro del futsal y la cena anual de los Rojinegros",
         "pubDate": "2026-12-14T17:23:29+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Milei quedó cerca de Trump en la foto del G20 y busca un nuevo respaldo de Estados Unidos",
-        "link": "https://www.lacapital.com.ar/politica/milei-quedo-cerca-trump-la-foto-del-g20-y-busca-un-nuevo-respaldo-estados-unidos-n10297518.html",
-        "image": "https://media.lacapital.com.ar/p/0d7cfea06f35ac8f685306a66fbd3e47/adjuntos/203/imagenes/103/591/0103591854/1200x675/smart/trump-milei-1.png",
-        "summary": "Estuvo ubicado detrás del presidente norteamericano, en la segunda fila. La reunión clave de Luis Caputo y el titular del Tesoro, Scott Bessent",
-        "pubDate": "2026-12-14T17:19:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "River mira el mercado de pases y apunta a un ex-Central como posible refuerzo",
-        "link": "https://www.lacapital.com.ar/ovacion/river-mira-el-mercado-pases-y-apunta-un-ex-central-como-posible-refuerzo-n10297504.html",
-        "image": "https://media.lacapital.com.ar/p/dc45684612837db1d00afa915105b751/adjuntos/203/imagenes/103/591/0103591808/1200x675/smart/leonardo-ponzio-river-campeon.jpg",
-        "summary": "El Millonario se coronó campeón del torneo Clausura y empezó la planificación del 2027, con la Libertadores en la mira y un exdelantero del Canalla en su radar",
-        "pubDate": "2026-12-14T17:18:00+00:00",
         "approxTime": false
       }
     ]
