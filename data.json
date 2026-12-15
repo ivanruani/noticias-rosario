@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:01:15.585640+00:00",
+  "generatedAt": "2026-12-15T11:31:04.245995+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Dengue: dos casos importados en Rosario obligan a alertar a los viajeros",
+        "link": "https://www.lacapital.com.ar/la-ciudad/dengue-dos-casos-importados-rosario-obligan-alertar-los-viajeros-n10297428.html",
+        "image": "https://media.lacapital.com.ar/p/5250daa28917c6565fb5b9698aac06f7/adjuntos/203/imagenes/103/592/0103592701/1200x675/smart/mosquitos-picaduras.jpg",
+        "summary": "Se confirmaron los primeros positivos de la temporada. De dónde venían las personas contagiadas. Cómo actuó el área de Salud para evitar la propagación",
+        "pubDate": "2026-12-15T11:24:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Trágico choque en la autopista Rosario-Santa Fe: murió un motociclista",
         "link": "https://www.lacapital.com.ar/la-ciudad/tragico-choque-la-autopista-rosario-santa-fe-murio-un-motociclista-n10297614.html",
         "image": "https://media.lacapital.com.ar/p/a97819ac5803431f9935f682d75ca9cd/adjuntos/203/imagenes/103/592/0103592678/1200x675/smart/motociclista-muerto.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/381d14f349d1a825e41064c5476b073a/adjuntos/203/imagenes/024/249/0024249603/1200x675/smart/21_lc_71134942__16-08-2018__100x630jpg.jpg",
         "summary": "El líder de Camioneros fustigó la decisión del triunvirato de la CGT. La medida se realizará el 21 de diciembre.",
         "pubDate": "2026-12-15T01:54:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Periodistas y académicos convocan a un acto en defensa de la libertad de prensa",
-        "link": "https://www.lacapital.com.ar/politica/periodistas-y-academicos-convocan-un-acto-defensa-la-libertad-prensa-n10297592.html",
-        "image": "https://media.lacapital.com.ar/p/1e885a6585d9e59c648cbde905e473e6/adjuntos/203/imagenes/103/592/0103592394/1200x675/smart/82955681jpegthumb.jpg",
-        "summary": "El documento expresa la preocupación por las agresiones \"especialmente provenientes del presidente de la República\"",
-        "pubDate": "2026-12-15T01:53:00+00:00",
         "approxTime": false
       }
     ]
