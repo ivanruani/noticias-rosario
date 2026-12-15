@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:01:05.441849+00:00",
+  "generatedAt": "2026-12-15T13:31:05.566770+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Comenzó el juicio por el crimen de Marcelo Molina: hay tres acusados y la Fiscalía pide prisión perpetua",
+        "link": "https://www.rosario3.com/policiales/comienza-el-juicio-por-el-caso-marcelo-molina-con-tres-acusados-y-pedido-de-perpetua-20261214-0059.html",
+        "image": "https://www.rosario3.com/__export/1797340638920/sites/rosario3/img/2026/12/15/marcelo-molina-2-alan-monzon.jpg_928314580.jpg",
+        "summary": "El debate oral y público tiene a Romina Coronel, su hija Cintia y Jonathan Kiefer en el banquillo. Se prevén cuatro audiencias con más de 30 testimonios ante los tribunales, en una causa investigada por la fiscal Carla Ranciari. Los allegados de la víctima vivieron meses de…",
+        "pubDate": "2026-12-14T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Caputo se reúne con Scott Bessent en el G20 en medio de tensiones financieras y a la espera de un desembolso del FMI",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/caputo-se-reunira-con-scott-bessent-en-el-g20-en-medio-de-tensiones-financieras-y-a-la-espera-de-un-desembolso-del-fmi-20261214-0053.html",
         "image": "https://www.rosario3.com/__export/1797281932493/sites/rosario3/img/2026/12/14/caputo.jpg_982625323.jpg",
         "summary": "El ministro de Economía buscará revalidar el respaldo de Washington en Miami mientras el riesgo país supera los 950 puntos básicos, el Directorio del Fondo evalúa un desembolso de USD 900 millones y se reabren dudas sobre el margen político de la Casa Blanca de cara a 2027",
-        "pubDate": "2026-12-14T11:59:00+00:00",
+        "pubDate": "2026-12-14T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/deportes/tras-la-caida-de-central-en-la-final-gonzalo-belloso-brindara-una-conferencia-de-prensa-a-modo-de-balance-de-ano-20261215-0024.html",
         "image": "https://www.rosario3.com/__export/1796141428112/sites/rosario3/img/2026/12/01/belooso-1.jpg_928314580.jpg",
         "summary": "El presidente canalla hablará este martes al mediodía luego de un 2026 con varios objetivos cumplidos, un título y una nueva clasificación a la Copa Libertadores. La continuidad de Jorge Almirón, las obras en el Gigante de Arroyito y el proyecto deportivo para 2027 serán algunos…",
-        "pubDate": "2026-12-15T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Manejaba a toda velocidad, drogado y sin habilitación en la misma coupé abandonada de hace unos meses con una peluca adentro",
-        "link": "https://www.rosario3.com/informaciongeneral/manejaba-a-toda-velocidad-drogado-y-sin-habilitacion-en-la-misma-coupe-abandonada-de-hace-unos-meses-con-una-peluca-adentro-20261215-0025.html",
-        "image": "https://www.rosario3.com/__export/1797338429474/sites/rosario3/img/2026/12/15/coupe_deportiva_conductor_drogado.jpg_928314580.jpg",
-        "summary": "Un vecino de Funes perdió su coche deportivoa en la zona noroeste rosarina por manejar bajo los efectos de la cocaína y a gran velocidad. El Peugeot Rcz 1.6 es el mismo vehículo que en febrero fue hallado en Río de Janeiro y Godoy con las llaves puestas y el accesorio capilar…",
         "pubDate": "2026-12-15T11:57:00+00:00",
         "approxTime": true
       },
@@ -85,11 +85,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Ferias rosarinas y navideñas: cómo sigue el calendario esta semana",
-        "link": "https://www.rosario3.com/informaciongeneral/ferias-rosarinas-y-navidenas-cuales-funcionan-este-domingo-y-como-sigue-el-calendario-esta-semana-20261213-0003.html",
-        "image": "https://www.rosario3.com/__export/1797162018594/sites/rosario3/img/2026/12/13/ferias_rosario.jpg_54252072.jpg",
-        "summary": "Con más de 100 ferias, la iniciativa municipal sumó al cronograma habitual la oferta de productos navideños y regalos con puestos en distintos puntos de la ciudad",
-        "pubDate": "2026-12-13T11:51:00+00:00",
+        "title": "Murió Ramiro, el nene de 10 años que había sido baleado en la cabeza mientras jugaba a la pelota en San Fernando",
+        "link": "https://www.rosario3.com/informaciongeneral/murio-ramiro-el-nene-de-10-anos-que-habia-sido-baleado-en-la-cabeza-mientras-jugaba-a-la-pelota-en-san-fernando-20261215-0028.html",
+        "image": "https://www.rosario3.com/__export/1797339907796/sites/rosario3/img/2026/12/15/ramiro_-1-.jpg_506286608.jpg",
+        "summary": "Ramiro Josué Sosa permanecía internado en grave estado en un hospital de San Fernando, en la provincia de Buenos Aires. Los médicos habían confirmado que presentaba criterios clínicos compatibles con muerte encefálica. Por el ataque, buscan a tres sospechosos de 15, 16 y 18 años",
+        "pubDate": "2026-12-15T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -103,20 +103,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Comienza el juicio por el caso Marcelo Molina con tres acusados y pedido de perpetua",
-        "link": "https://www.rosario3.com/policiales/comienza-el-juicio-por-el-caso-marcelo-molina-con-tres-acusados-y-pedido-de-perpetua-20261214-0059.html",
-        "image": "https://www.rosario3.com/__export/1797292072150/sites/rosario3/img/2026/12/14/marcelomolina.jpg_982625323.jpg",
-        "summary": "El debate oral y público tiene a Romina Coronel, su hija Cintia y Jonathan Kiefer en el banquillo. Se prevén cuatro audiencias con más de 30 testimonios ante los tribunales, en una causa investigada por la fiscal Carla Ranciari. Los allegados de la víctima vivieron meses de…",
-        "pubDate": "2026-12-14T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Los Menores, entre las avionetas, el narcomenudeo, el lavado y la protección policial: \"Matías tiene una banda de policías que trabaja para él\"",
         "link": "https://www.rosario3.com/policiales/los-menores-entre-las-avionetas-el-narcomenudeo-el-lavado-y-la-proteccion-policial-matias-tiene-una-banda-de-policias-que-trabaja-para-el-20261214-0057.html",
         "image": "https://www.rosario3.com/__export/1797289352688/sites/rosario3/img/2026/03/26/grafiti_los_menores.jpg_928314580.jpg",
         "summary": "En el fuero federal expusieron la diversificación de los negocios criminales del prófugo Matías Gazzani, sus sociedades con otros actores del narcotráfico local y las persistentes sospechas sobre la cobertura que efectivos policiales corruptos brindarían a su organización",
-        "pubDate": "2026-12-14T11:48:00+00:00",
+        "pubDate": "2026-12-14T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +116,56 @@
         "link": "https://www.rosario3.com/ocio/la-ultima-mesaza-de-mirtha-legrand-a-poco-de-cumplir-100-anos-todo-lo-que-se-sabe-de-su-gran-regreso-a-la-television-20261215-0010.html",
         "image": "https://www.rosario3.com/__export/1788877261520/sites/rosario3/img/2026/09/08/mirtha_legrand_version1788866983585_jpg_1756841869.jpg_1221028662.jpg",
         "summary": "Después de atravesar un año difícil, marcado por las internaciones y una prolongada recuperación, la diva volverá a su histórica mesa rodeada de sus afectos. Los preparativos para una noche especial y los interrogantes sobre su futuro televisivo",
-        "pubDate": "2026-12-15T11:47:00+00:00",
+        "pubDate": "2026-12-15T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "“Avengers: Doomsday” llega a los cines de Rosario: el giro en el multiverso, personajes clave y qué mirar en la previa",
-        "link": "https://www.rosario3.com/ocio/avengers-doomsday-llega-a-los-cines-de-rosario-el-giro-en-el-multiverso-personajes-clave-y-que-mirar-en-la-previa-20261215-0022.html",
-        "image": "https://www.rosario3.com/__export/1797337334019/sites/rosario3/img/2026/12/15/avengers_1.jpg_54252853.jpg",
-        "summary": "La cinta dirigida por los hermanos Anthony y Joe Russo podrá verse en carácter de preestreno este miércoles en salas de la ciudad. La trama cruza los deseos del criminal Victor von Doom (Robert Downey Jr.) con el “fantástico” Reed Richard (Pedro Pascal) en una lucha por el poder…",
+        "title": "Ferias rosarinas y navideñas: cómo sigue el calendario esta semana",
+        "link": "https://www.rosario3.com/informaciongeneral/ferias-rosarinas-y-navidenas-cuales-funcionan-este-domingo-y-como-sigue-el-calendario-esta-semana-20261213-0003.html",
+        "image": "https://www.rosario3.com/__export/1797162018594/sites/rosario3/img/2026/12/13/ferias_rosario.jpg_54252072.jpg",
+        "summary": "Con más de 100 ferias, la iniciativa municipal sumó al cronograma habitual la oferta de productos navideños y regalos con puestos en distintos puntos de la ciudad",
+        "pubDate": "2026-12-13T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La virgen de la tosquera fue incluida en la competencia al Premio Goya a la mejor película iberoamericana",
+        "link": "https://www.rosario3.com/ocio/la-virgen-de-la-tosquera-fue-incluida-en-la-competencia-al-premio-goya-a-la-mejor-pelicula-iberoamericana-20261215-0027.html",
+        "image": "https://www.rosario3.com/__export/1797339887426/sites/rosario3/img/2026/12/15/virgen_tosquera.jpg_54252853.jpg",
+        "summary": "Este martes, se anunció que el film argentino que dirige Laura Casabé, fue seleccionada por la Academia de Cine en España para integrar la competencia. La cinta española La bola negra batió un récord al recibir 20 nominaciones",
         "pubDate": "2026-12-15T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Femicidio de Ailén Oggero: aumentó la recompensa y difundieron un nuevo video",
+        "link": "https://www.lacapital.com.ar/policiales/femicidio-ailen-oggero-aumento-la-recompensa-y-difundieron-un-nuevo-video-n10297631.html",
+        "image": "https://media.lacapital.com.ar/p/e112f07e96a3738404bfdc4e26ebab28/adjuntos/203/imagenes/103/593/0103593011/ailen-oggerojpg.jpg",
+        "summary": "La Fiscalía Regional de Rosario pidió colaboración para identificar al hombre que ingresó a la casa de la mujer en Prusia al 6700",
+        "pubDate": "2026-12-15T13:23:15+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El sentido pedido de disculpas de Campaz a los hinchas de Central tras errar su penal ante River",
+        "link": "https://www.lacapital.com.ar/ovacion/el-sentido-pedido-disculpas-campaz-los-hinchas-central-errar-su-penal-river-n10297616.html",
+        "image": "https://media.lacapital.com.ar/p/a257807789506d6b8577d6f12f233c79/adjuntos/203/imagenes/103/593/0103593190/campaz.png",
+        "summary": "El colombiano expresó su tristeza luego de no poder convertir su remate desde los 12 pasos en la derrota ante el Millonario por la final del torneo Clausura",
+        "pubDate": "2026-12-15T12:42:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La respuesta del presidente de River sobre el no saludo de Ángel Di María",
+        "link": "https://www.lacapital.com.ar/ovacion/la-respuesta-del-presidente-river-el-no-saludo-angel-di-maria-n10297611.html",
+        "image": "https://media.lacapital.com.ar/p/b065c90c2c115844aaad2be7f7c15da8/adjuntos/203/imagenes/103/592/0103592839/1200x675/smart/image-7.jpg",
+        "summary": "\"No me di cuenta si él no se dio cuenta\", sostuvo Stefano Di Carlo sobre la polémica que se generó por el saludo que no tuvo del capitán Canalla",
+        "pubDate": "2026-12-15T12:41:59+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Múltiple infractor: narcolemia positiva, inhabilitación para manejar y falta de documento del auto",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/97043e39ad40d480e99b2bcb6578a85c/adjuntos/203/imagenes/103/592/0103592028/1200x675/smart/nenina-barjpg.jpg",
         "summary": "La Florida tendrá su propio evento este jueves, con la avenida Eudoro Carrasco peatonalizada, cocina en vivo, food trucks, feria de emprendedores y bandas. La iniciativa surgió de los propios comerciantes, que buscan darle movimiento a la zona",
         "pubDate": "2026-12-15T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Facultad de Bioquímica tendrá una farmacia simulada única en el país",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-facultad-bioquimica-tendra-una-farmacia-simulada-unica-el-pais-n10297533.html",
-        "image": "https://media.lacapital.com.ar/p/1e3cb94aa60082b51b3a0619045694c0/adjuntos/203/imagenes/103/591/0103591914/1200x675/smart/farmacia-simulada-2.jpg",
-        "summary": "La UNR y el Colegio de Farmacéuticos de Santa Fe inaugurarán este martes un espacio pedagógico que recrea las condiciones reales de una farmacia",
-        "pubDate": "2026-12-15T09:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La siembra de girasol entró en la recta final y el Usda ajustó la cosecha argentina",
-        "link": "https://www.lacapital.com.ar/agro/la-siembra-girasol-entro-la-recta-final-y-el-usda-ajusto-la-cosecha-argentina-n10297324.html",
-        "image": "https://media.lacapital.com.ar/p/cf59d9431dc8486392680545656b1c9a/adjuntos/203/imagenes/028/439/0028439543/1200x675/smart/201-8477768jpg.jpg",
-        "summary": "La implantación cubrió el 97,2% de las 3,1 millones de hectáreas previstas. En el centro-norte de Santa Fe, los lotes ya transitaban etapas que iban desde botón floral hasta llenado de grano",
-        "pubDate": "2026-12-15T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La continuidad de Kudelka en Newell's, frenada por diferencias en el proyecto futbolístico",
-        "link": "https://www.lacapital.com.ar/ovacion/la-continuidad-kudelka-newells-frenada-diferencias-el-proyecto-futbolistico-n10297579.html",
-        "image": "https://media.lacapital.com.ar/p/aabe99e0808ab547cd39fce311ceb388/adjuntos/203/imagenes/103/592/0103592256/1200x675/smart/image-81.png",
-        "summary": "Desde el entorno del entrenador deslizan que la traba pasa por el pedido de jerarquizar el plantel y por el manejo del mercado de pases",
-        "pubDate": "2026-12-15T09:10:00+00:00",
         "approxTime": false
       }
     ]
