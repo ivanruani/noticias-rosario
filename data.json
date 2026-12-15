@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:30:55.911494+00:00",
+  "generatedAt": "2026-12-15T01:01:20.361440+00:00",
   "sites": {
     "rosario3": [
       {
@@ -49,10 +49,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Caputo se reunirá con Scott Bessent en el G20 en medio de tensiones financieras y a la espera de un desembolso del FMI",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/caputo-se-reunira-con-scott-bessent-en-el-g20-en-medio-de-tensiones-financieras-y-a-la-espera-de-un-desembolso-del-fmi-20261214-0053.html",
-        "image": "https://www.rosario3.com/__export/1797281932493/sites/rosario3/img/2026/12/14/caputo.jpg_982625323.jpg",
-        "summary": "El ministro de Economía buscará revalidar el respaldo de Washington en Miami mientras el riesgo país supera los 950 puntos básicos, el Directorio del Fondo evalúa un desembolso de USD 900 millones y se reabren dudas sobre el margen político de la Casa Blanca de cara a 2027",
+        "title": "OpenAI presentó Skydive, una interfaz que permite controlar la computadora en tiempo real mediante voz",
+        "link": "https://www.rosario3.com/tecnologia/openai-presento-skydive-una-interfaz-que-permite-controlar-la-computadora-en-tiempo-real-mediante-voz-20261214-0055.html",
+        "image": "https://www.rosario3.com/__export/1797288817390/sites/rosario3/img/2026/12/14/skydive.jpg_982625323.jpg",
+        "summary": "La compañía desarrolladora de ChatGPT anunció un nuevo mecanismo que le permite a usuarios de macOS operar su computadora “a la velocidad del pensamiento”, a través de un flujo de video en vivo que la inteligencia artificial usa para cumplir las tareas asignadas",
         "pubDate": "2026-12-14T11:55:00+00:00",
         "approxTime": true
       },
@@ -67,19 +67,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Stefano Di Carlo habló tras el título de River, chicaneó a Boca y opinó sobre el gesto de Di María",
-        "link": "https://www.rosario3.com/deportes/stefano-di-carlo-hablo-tras-el-titulo-de-river-chicaneo-a-boca-y-opino-sobre-el-gesto-de-di-maria-20261214-0043.html",
-        "image": "https://www.rosario3.com/__export/1797275720598/sites/rosario3/img/2026/12/14/di_carlo.png_786111822.png",
-        "summary": "Tras la consagración del Millonario en La Plata, el presidente repasó el año futbolístico, habló sobre los objetivos para 2027, respaldó la continuidad de Leonardo Ponzio y se refirió al desplante de Ángel Di María durante la premiación",
+        "title": "Argentina y Estados Unidos firmaron un acuerdo de cooperación tecnológica con foco en energía, IA y exploración espacial",
+        "link": "https://www.rosario3.com/informaciongeneral/argentina-y-estados-unidos-firmaron-un-acuerdo-de-cooperacion-tecnologica-con-foco-en-energia-ia-y-exploracion-espacial-20261214-0060.html",
+        "image": "https://www.rosario3.com/__export/1797293685678/sites/rosario3/img/2026/12/14/acuerdo.jpg_982625323.jpg",
+        "summary": "El entendimiento se anunció en el marco de la cumbre del G20 con la participación del presidente Javier Milei en Estados Unidos y busca impulsar inversiones, aunque sin fijar montos ni obligaciones legales vinculantes",
         "pubDate": "2026-12-14T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Por ahora sin acuerdo con Kudelka, Newell’s empieza a mirar alternativas",
-        "link": "https://www.rosario3.com/deportes/por-ahora-sin-acuerdo-con-kudelka-newells-empieza-a-mirar-alternativas-20261214-0032.html",
-        "image": "https://www.rosario3.com/__export/1785467533525/sites/rosario3/img/2026/07/31/kudelka_dice.jpg_928314580.jpg",
-        "summary": "La continuidad del entrenador rojinegro todavía no está resuelta y las negociaciones quedaron trabadas por diferencias económicas. Mientras se esperan novedades para las próximas horas, el nombre del Toto Berizzo comenzó a sonar como una posible opción para el banco leproso",
+        "title": "Caputo se reunirá con Scott Bessent en el G20 en medio de tensiones financieras y a la espera de un desembolso del FMI",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/caputo-se-reunira-con-scott-bessent-en-el-g20-en-medio-de-tensiones-financieras-y-a-la-espera-de-un-desembolso-del-fmi-20261214-0053.html",
+        "image": "https://www.rosario3.com/__export/1797281932493/sites/rosario3/img/2026/12/14/caputo.jpg_982625323.jpg",
+        "summary": "El ministro de Economía buscará revalidar el respaldo de Washington en Miami mientras el riesgo país supera los 950 puntos básicos, el Directorio del Fondo evalúa un desembolso de USD 900 millones y se reabren dudas sobre el margen político de la Casa Blanca de cara a 2027",
         "pubDate": "2026-12-14T11:52:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,33 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "G20: Milei pidió liberar las regulaciones y correr al Estado del medio",
+        "link": "https://www.lacapital.com.ar/politica/g20-milei-pidio-liberar-las-regulaciones-y-correr-al-estado-del-medio-n10297578.html",
+        "image": "https://media.lacapital.com.ar/p/2f400b6a8e03176fdf83a600f8f50d1f/adjuntos/203/imagenes/102/038/0102038876/1200x675/smart/javier-milei-g20jpg.jpg",
+        "summary": "En su exposición ante los principales mandatarios del mundo, el presidente sostuvo que las regulaciones económicas condenan a las sociedades a la pobreza",
+        "pubDate": "2026-12-15T00:51:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Un viejo rencor y un ataque certero: van a juicio dos acusados de un crimen a tiros en barrio Alvear",
+        "link": "https://www.lacapital.com.ar/policiales/un-viejo-rencor-y-un-ataque-certero-van-juicio-dos-acusados-un-crimen-tiros-barrio-alvear-n10297594.html",
+        "image": "https://media.lacapital.com.ar/p/5611032c6ae8823dd30bb7e9a5c77bf9/adjuntos/203/imagenes/103/429/0103429041/1200x675/smart/c.jpg",
+        "summary": "Afrontan un pedido de 18 años de prisión por la ejecución de Matías Fernández, condenado cuando era menor por balear una sede fiscal. Un amigo de la víctima también fue herido",
+        "pubDate": "2026-12-15T00:43:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El gobierno argentino declaró terroristas a Comando Vermelho y otros grupos criminales",
+        "link": "https://www.lacapital.com.ar/politica/el-gobierno-argentino-declaro-terroristas-comando-vermelho-y-otros-grupos-criminales-n10297593.html",
+        "image": "https://media.lacapital.com.ar/p/645d5d39999b9e2288a0163acb8b5eef/adjuntos/203/imagenes/103/592/0103592461/2026-12-14-comando-vermelho.jpg",
+        "summary": "También incluyeron cárteles de México, Colombia, El Salvador y Sudán, en un nuevo gesto de alineamiento de Milei con Estados Unidos",
+        "pubDate": "2026-12-15T00:33:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Europa cambiará los billetes de euro, que tendrán imágenes de pájaros",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/430e238cc9e30099e3f0441fbbce0c78/adjuntos/203/imagenes/102/728/0102728392/1200x675/smart/caputo-besset-tesoro2.jpg",
         "summary": "En medio de las dudas sobre el programa financiero de 2027, los operadores esperan definiciones sobre el respaldo de Washington y una eventual recompra de deuda",
         "pubDate": "2026-12-14T19:09:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Farolitos convoca a la prensa antes de celebrar 25 años con un recital en su barrio",
-        "link": "https://www.lacapital.com.ar/novedades/farolitos-convoca-la-prensa-antes-celebrar-25-anos-un-recital-su-barrio-n10297520.html",
-        "image": "https://media.lacapital.com.ar/p/b28c5be4041f297711c74f30cb2b0b68/adjuntos/203/imagenes/103/591/0103591857/1200x675/smart/aqnsaqho8lklrgslystwceojza8gg3qg2ijpztgsz1i_nrhz2zzmutcfuurk_tel5wivaeeb_po1cignt9oabra-wjbbqzrwakntzjmtlnbp_7smsaebaruohrw04avga_ovtklimo_ql_kdhnzewbi.jpg",
-        "summary": "La banda rosarina Farolitos realizará el miércoles 16 de diciembre un evento exclusivo para medios con set acústico, emplazamiento de escultura y conferencia de prensa, a partir de las 18.30",
-        "pubDate": "2026-12-14T18:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Netflix apuesta por el suspenso con un thriller español con Mario Casas y Blanca Suárez",
-        "link": "https://www.lacapital.com.ar/zoom/netflix-apuesta-el-suspenso-un-thriller-espanol-mario-casas-y-blanca-suarez-n10297532.html",
-        "image": "https://media.lacapital.com.ar/p/155838f309ed6fa7d0feabe422c1a2f5/adjuntos/203/imagenes/103/591/0103591888/1200x675/smart/image-18.png",
-        "summary": "Dirigido por Oriol Paulo, el film promete una historia de tensión atractiva e intrigante. Todos los detalles en esta nota",
-        "pubDate": "2026-12-14T18:12:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Novedades en el transporte: la línea 102 144 suma una nueva bandera y la 113 amplía su recorrido",
-        "link": "https://www.lacapital.com.ar/la-ciudad/novedades-el-transporte-la-linea-102-144-suma-una-nueva-bandera-y-la-113-amplia-su-recorrido-n10297531.html",
-        "image": "https://media.lacapital.com.ar/p/91edbd06adca2e92e86b9ccc18d72e2a/adjuntos/203/imagenes/102/367/0102367665/1200x675/smart/colectivos-transporte-rosariojpg.jpg",
-        "summary": "Los cambios comenzarán este miércoles 16 de diciembre. La nueva bandera Verde conectará el norte con Ciudad Universitaria y la línea 113 llegará al CMD Norte",
-        "pubDate": "2026-12-14T17:58:00+00:00",
         "approxTime": false
       }
     ]
