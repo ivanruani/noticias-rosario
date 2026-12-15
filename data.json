@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-15T20:31:06.091865+00:00",
+  "generatedAt": "2026-12-15T21:01:13.318066+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "La Favorita tiene nuevos dueños: quién compró el emblemático edificio de Córdoba y Sarmiento",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-favorita-tiene-nuevos-duenos-quien-compro-el-emblematico-edificio-de-cordoba-y-sarmiento-20261215-0074.html",
+        "image": "https://www.rosario3.com/__export/1797367405834/sites/rosario3/img/2026/12/15/la-favorita--4--jpg-674994428_-1-.jpg_1825222445.jpg",
+        "summary": "La cadena uruguaya Indian, perteneciente al grupo Chic Parisien, adquirió la propiedad y proyecta instalar una tienda departamental multimarcas",
+        "pubDate": "2026-12-15T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Un camión volcó bajo el puente La Virginia y un taxi lo chocó: trasladaron a una mujer en helicóptero",
         "link": "https://www.rosario3.com/informaciongeneral/un-camion-choco-el-puente-la-virginia-y-volco-sobre-un-taxi-trasladaron-a-una-mujer-en-helicoptero-20261215-0066.html",
         "image": "https://www.rosario3.com/__export/1797363394979/sites/rosario3/img/2026/12/15/puente_ferroviario.jpeg_1825222445.jpeg",
         "summary": "Un camión que transportaba un contenedor quedó atascado por la altura en el cruce ferroviario de Pérez y volcó sobre la calzada, donde fue embestido por un taxi. La pasajera del coche de alquiler sufrió politraumatismos y fue derivada de urgencia al Heca. Las imágenes",
-        "pubDate": "2026-12-15T12:00:00+00:00",
+        "pubDate": "2026-12-15T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-inflacion-de-noviembre-fue-del-15-y-acumulo-un-283-en-lo-que-va-del-ano-20261215-0067.html",
         "image": "https://www.rosario3.com/__export/1781729039466/sites/rosario3/img/2026/06/17/inflacixn_compras_canasta_bxsica-3646.jpg_1825222445.jpg",
         "summary": "El Índice de Precios al Consumidor registró una desaceleración respecto de octubre, cuando había sido del 2,2% y alcanzó una variación interanual del 31,9%. Vivienda y servicios públicos encabezaron los aumentos, mientras que Alimentos y bebidas tuvo la menor suba mensual",
-        "pubDate": "2026-12-15T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Postergaron 48 horas el paro en aeropuertos hasta fin de año: qué se sabe de Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/postergaron-48-horas-el-paro-en-aeropuertos-hasta-fin-de-ano-que-se-sabe-de-rosario-20261215-0063.html",
-        "image": "https://www.rosario3.com/__export/1797361219806/sites/rosario3/img/2026/08/07/aeropuerto.jpg_928314581.jpg",
-        "summary": "La medida de fuerza de ATE en la Anac, prevista para este martes, arrancará finalmente el jueves 17 y se extenderá hasta el 31 de diciembre. Definen qué vuelos se verán afectados",
         "pubDate": "2026-12-15T11:58:00+00:00",
         "approxTime": true
       },
@@ -58,10 +58,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "La Municipalidad busca 40 mil millones en la Bolsa para pavimento definitivo en los barrios",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-municipalidad-busca-40-mil-millones-en-la-bolsa-para-pavimento-definitivo-en-los-barrios-20261215-0069.html",
-        "image": "https://www.rosario3.com/__export/1766528945830/sites/rosario3/img/2025/12/23/obras_pavimentacion.jpeg_928314580.jpeg",
-        "summary": "El viernes realizará una nueva incursión en el mercado de capitales para financiar obra pública, por ejemplo en el entorno de la Villa Olímpica",
+        "title": "Postergaron 48 horas el paro en aeropuertos hasta fin de año: qué se sabe de Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/postergaron-48-horas-el-paro-en-aeropuertos-hasta-fin-de-ano-que-se-sabe-de-rosario-20261215-0063.html",
+        "image": "https://www.rosario3.com/__export/1797361219806/sites/rosario3/img/2026/08/07/aeropuerto.jpg_928314581.jpg",
+        "summary": "La medida de fuerza de ATE en la Anac, prevista para este martes, arrancará finalmente el jueves 17 y se extenderá hasta el 31 de diciembre. Definen qué vuelos se verán afectados",
         "pubDate": "2026-12-15T11:54:00+00:00",
         "approxTime": true
       },
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "La Municipalidad busca 40 mil millones en la Bolsa para pavimento definitivo en los barrios",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-municipalidad-busca-40-mil-millones-en-la-bolsa-para-pavimento-definitivo-en-los-barrios-20261215-0069.html",
+        "image": "https://www.rosario3.com/__export/1766528945830/sites/rosario3/img/2025/12/23/obras_pavimentacion.jpeg_928314580.jpeg",
+        "summary": "El viernes realizará una nueva incursión en el mercado de capitales para financiar obra pública, por ejemplo en el entorno de la Villa Olímpica",
+        "pubDate": "2026-12-15T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "La Corte Suprema reconoció a los mejores promedios de abogacía de la provincia: ¿cuáles fueron?",
         "link": "https://www.rosario3.com/informaciongeneral/la-corte-suprema-reconocio-a-los-mejores-promedios-de-abogacia-de-la-provincia-cuales-fueron-20261215-0062.html",
         "image": "https://www.rosario3.com/__export/1797361016311/sites/rosario3/img/2026/12/15/premios.jpg_982625323.jpg",
         "summary": "El diploma y la medalla de honor fueron entregados por las autoridades del Poder Judicial y los representantes de las Casas de Estudios",
-        "pubDate": "2026-12-15T11:49:00+00:00",
+        "pubDate": "2026-12-15T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/enfermedades-no-listadas-el-principal-reclamo-que-alimentan-los-juicios-laborales-en-rosario-20261215-0061.html",
         "image": "https://www.rosario3.com/__export/1797365702549/sites/rosario3/img/2026/12/15/expedientes.png_786111822.png",
         "summary": "Los rechazos de las ART a las denuncias laborales por lumbalgias y tendinitis pasaron de 91 en 2019 a 8.164 en 2025. Es 4,8 veces Córdoba, donde se mantienen estables en torno a 1.500 por año desde hace 5 años",
-        "pubDate": "2026-12-15T11:48:00+00:00",
+        "pubDate": "2026-12-15T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,29 @@
         "link": "https://www.rosario3.com/informaciongeneral/sigue-el-operativo-en-las-flores-para-rescatar-al-mono-titi-colocaron-una-jaula-con-bananas-20261215-0049.html",
         "image": "https://www.rosario3.com/__export/1797350460840/sites/rosario3/img/2026/12/15/mono.jpg_775608559.jpg",
         "summary": "Luego de varias horas de búsqueda entre cables y árboles del sur de Rosario, un efectivo policial logró atrapar al pequeño animal sobre el techo de una vivienda. Evaluarán su estado de salud y definirán su traslado a un espacio seguro",
-        "pubDate": "2026-12-15T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El gobierno de Santa Fe confirmó la fecha de pago del aguinaldo para trabajadores estatales y jubilados",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-de-santa-fe-confirmo-la-fecha-de-pago-del-aguinaldo-para-trabajadores-estatales-y-jubilados-20261215-0044.html",
-        "image": "https://www.rosario3.com/__export/1796406425110/sites/rosario3/img/2026/05/13/aguinaldo.jpg_1768679257.jpg",
-        "summary": "Este jueves 17 de diciembre, la totalidad de los trabajadores estatales activos y pasivos tendrá depositada la segunda cuota del Sueldo Anual Complementario",
         "pubDate": "2026-12-15T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Un futbolista rosarino fue elegido por la Liga Profesional como el mejor jugador del Clausura",
+        "link": "https://www.lacapital.com.ar/ovacion/un-futbolista-rosarino-fue-elegido-la-liga-profesional-como-el-mejor-jugador-del-clausura-n10297762.html",
+        "image": "https://media.lacapital.com.ar/p/ac7d85f0b995878e30394e5ac4ba64be/adjuntos/203/imagenes/103/589/0103589443/1200x675/smart/image-2.jpg",
+        "summary": "El organismo detacó los goles (9), gambetas exitosas y asistencias que dio el futbolista durante el torneo",
+        "pubDate": "2026-12-15T20:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "¿Quién protege a Los Menores?: \"Destinarían 10 mil dólares mensuales a brigadas policiales\"",
+        "link": "https://www.lacapital.com.ar/policiales/quien-protege-los-menores-destinarian-10-mil-dolares-mensuales-brigadas-policiales-n10297736.html",
+        "image": "https://media.lacapital.com.ar/p/c6fc70fd9247d90965f6325f012caf9d/adjuntos/203/imagenes/102/553/0102553382/80763515jpg.jpeg",
+        "summary": "Lo indica un informe de inteligencia expuesto en la Justicia federal en la última audiencia, entre otros indicios que van más allá del único policía detenido",
+        "pubDate": "2026-12-15T20:30:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "La Libertad Avanza va por el cierre del Centro de Estudios Che Guevara",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4adf36757028b3cd768a8040f9205202/adjuntos/203/imagenes/103/593/0103593981/1200x675/smart/alianza-lima-luis-advincula.jpg",
         "summary": "Luis Advíncula se consagró en la Liga 1 con Alianza Lima, que venció por penales a Univesitario. Además, Héctor Fértoli anotó un tanto para la U en la vuelta",
         "pubDate": "2026-12-15T18:09:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Más de 27 millones para escuelas de Roldán que se destinarán a compra de equipos de informática y obras",
-        "link": "https://www.lacapital.com.ar/la-region/mas-27-millones-escuelas-roldan-que-se-destinaran-compra-equipos-informatica-y-obras-n10297706.html",
-        "image": "https://media.lacapital.com.ar/p/6bbf8c7ccff80b6a9e4b835dbd4eaaac/adjuntos/203/imagenes/103/593/0103593906/1200x675/smart/roldan-entregafani-2.jpeg",
-        "summary": "Los Fani serán destinados para las escuelas N° 730 y N° 731 y fueron otorgados a través del Ministerio de Educación del gobierno de Santa Fe",
-        "pubDate": "2026-12-15T18:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Compras navideñas: definieron hasta qué hora trabajarán los comercios de Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/compras-navidenas-definieron-que-hora-trabajaran-los-comercios-rosario-n10297707.html",
-        "image": "https://media.lacapital.com.ar/p/be844e588a3ad66439ed2257e5959fa9/adjuntos/203/imagenes/019/348/0019348036/1200x675/smart/super01jpeg.jpeg",
-        "summary": "Las principales cámaras de empresarios y supermercados pactaron con el gremio de los trabajadores finalizar la jornada promediando la tarde",
-        "pubDate": "2026-12-15T18:05:00+00:00",
         "approxTime": false
       }
     ]
