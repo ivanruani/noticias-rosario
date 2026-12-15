@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:42:53.317732+00:00",
+  "generatedAt": "2026-12-15T17:01:06.136505+00:00",
   "sites": {
     "rosario3": [
       {
@@ -130,15 +130,24 @@
       },
       {
         "source": "Rosario3",
-        "title": "Modificaron el horario de la final del Trofeo de Campeones que jugarán River y Belgrano el próximo sábado",
-        "link": "https://www.rosario3.com/deportes/modificaron-el-horario-de-la-final-del-trofeo-de-campeones-que-jugaran-river-y-belgrano-el-proximo-sabado-20261215-0048.html",
-        "image": "https://www.rosario3.com/__export/1797348828746/sites/rosario3/img/2026/12/15/trofeo-de-campoenes.jpg_928314580.jpg",
-        "summary": "Las autoridades de AFA y Liga Profesional informaron la modificación del comienzo del partido que se jugará en el estadio Mario Alberto Kempes",
+        "title": "Lionel Messi fue elegido por tercer año consecutivo como el MVP de la MLS",
+        "link": "https://www.rosario3.com/deportes/lionel-messi-fue-elegido-por-tercer-ano-consecutivo-como-el-mvp-de-la-mls-20261215-0055.html",
+        "image": "https://www.rosario3.com/__export/1797353700221/sites/rosario3/img/2026/12/15/messi-mvp.jpg_928314580.jpg",
+        "summary": "El rosarino se impuso con el 80 por ciento de los votos en una temporada en la que también consiguió el Botín de Oro al marcar 26 goles",
         "pubDate": "2026-12-15T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "La aclaración de AFA sobre el gol anulado a Central en la final del Clausura",
+        "link": "https://www.lacapital.com.ar/ovacion/la-aclaracion-afa-el-gol-anulado-central-la-final-del-clausura-n10297686.html",
+        "image": "https://media.lacapital.com.ar/p/26eabaa215d0360fdd71a01509bc3821/adjuntos/203/imagenes/103/593/0103593794/1200x675/smart/gol-anulado-copetti.png",
+        "summary": "Luego de la polémica que generó el tanto no convalidado a Enzo Copetti por fuera de juego, la Liga Profesional emitió un comunicado aclarando el fallo arbitral",
+        "pubDate": "2026-12-15T16:42:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Un futbolista de Newell's podría interrumpir su contrato de cara a 2027",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/a257807789506d6b8577d6f12f233c79/adjuntos/203/imagenes/103/593/0103593190/campaz.png",
         "summary": "El colombiano expresó su tristeza luego de no poder convertir su remate desde los 12 pasos en la derrota ante el Millonario por la final del torneo Clausura",
         "pubDate": "2026-12-15T12:42:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La respuesta del presidente de River sobre el no saludo de Ángel Di María",
-        "link": "https://www.lacapital.com.ar/ovacion/la-respuesta-del-presidente-river-el-no-saludo-angel-di-maria-n10297611.html",
-        "image": "https://media.lacapital.com.ar/p/b065c90c2c115844aaad2be7f7c15da8/adjuntos/203/imagenes/103/592/0103592839/1200x675/smart/image-7.jpg",
-        "summary": "\"No me di cuenta si él no se dio cuenta\", sostuvo Stefano Di Carlo sobre la polémica que se generó por el saludo que no tuvo del capitán Canalla",
-        "pubDate": "2026-12-15T12:41:59+00:00",
         "approxTime": false
       }
     ]
