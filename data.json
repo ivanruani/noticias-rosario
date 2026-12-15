@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:30:54.184446+00:00",
+  "generatedAt": "2026-12-15T00:01:05.699592+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Europa cambiará los billetes de euro, que tendrán imágenes de pájaros",
+        "link": "https://www.lacapital.com.ar/europa-cambiara-los-billetes-euro-que-tendran-imagenes-pajaros-n10297588.html",
+        "image": "https://media.lacapital.com.ar/p/7ecf8be06e5a3bd1ddb4832e3c074fcc/adjuntos/203/imagenes/103/592/0103592384/2026-12-14-euro-billetes-82954853.jpg",
+        "summary": "El Banco Central Europeo presentó el nuevo diseño. Los nuevos billetes empezarían a circular en 2030 y los viejos seguirán siendo de curso legal",
+        "pubDate": "2026-12-14T23:38:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Guiño de Lula: invitó a Cristina Kirchner a su asunción en Brasilia",
         "link": "https://www.lacapital.com.ar/politica/guino-lula-invito-cristina-kirchner-su-asuncion-brasilia-n10297584.html",
         "image": "https://media.lacapital.com.ar/p/abf9437b1245f8bf240ca5951fed84d7/adjuntos/203/imagenes/103/592/0103592312/2026-12-14-lula-cristina-kirchner.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/91edbd06adca2e92e86b9ccc18d72e2a/adjuntos/203/imagenes/102/367/0102367665/1200x675/smart/colectivos-transporte-rosariojpg.jpg",
         "summary": "Los cambios comenzarán este miércoles 16 de diciembre. La nueva bandera Verde conectará el norte con Ciudad Universitaria y la línea 113 llegará al CMD Norte",
         "pubDate": "2026-12-14T17:58:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El periodismo debería estar en la agenda del G20",
-        "link": "https://www.lacapital.com.ar/informacion-general/el-periodismo-deberia-estar-la-agenda-del-g20-n10297527.html",
-        "image": "https://media.lacapital.com.ar/p/0d7cfea06f35ac8f685306a66fbd3e47/adjuntos/203/imagenes/103/591/0103591854/1200x675/smart/trump-milei-1.png",
-        "summary": "La Capital",
-        "pubDate": "2026-12-14T17:40:00+00:00",
         "approxTime": false
       }
     ]
