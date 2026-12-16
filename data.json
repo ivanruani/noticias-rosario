@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:30:59.039281+00:00",
+  "generatedAt": "2026-12-16T13:01:07.414900+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,42 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Un botellazo y una puñalada en el cuello: internaron a una muchacha herida en zona oeste",
+        "link": "https://www.lacapital.com.ar/policiales/un-botellazo-y-una-punalada-el-cuello-internaron-una-muchacha-herida-zona-oeste-n10297829.html",
+        "image": "https://media.lacapital.com.ar/p/d20966274ff96ef04b77e20eb961a552/adjuntos/203/imagenes/103/594/0103594954/hospital-centenario.jpg",
+        "summary": "Brenda H. quedó inconsciente tras una pelea nocturna con otras mujeres. Entre las personas demoradas hay tres menores de edad",
+        "pubDate": "2026-12-16T12:53:07+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El electrodoméstico que consume hasta cuatro veces más electricidad que un lavarropas",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-electrodomestico-que-consume-cuatro-veces-mas-electricidad-que-un-lavarropas-n10297775.html",
+        "image": "https://media.lacapital.com.ar/p/9bb4ed7329e232b9700015b3c7f23d8b/adjuntos/203/imagenes/103/594/0103594327/1200x675/smart/image-22.png",
+        "summary": "A pesar de su alto gasto energético, el aparato está presente en la casa de los argentinos. Advertencias y recomendaciones a la hora de utilizarlo",
+        "pubDate": "2026-12-16T12:44:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Mundial 2030: Sudamérica podría tener hasta ocho selecciones clasificadas",
+        "link": "https://www.lacapital.com.ar/ovacion/mundial-2030-sudamerica-podria-tener-ocho-selecciones-clasificadas-n10297827.html",
+        "image": "https://media.lacapital.com.ar/p/19bed58d72e2109dc57c2045fc17e256/adjuntos/203/imagenes/103/594/0103594941/1200x675/smart/copa-del-mundo.png",
+        "summary": "La FIFA aprobó tres plazas directas adicionales y dos por repechaje para la Conmebol. Argentina, Uruguay y Paraguay ya tienen su lugar asegurado como anfitriones",
+        "pubDate": "2026-12-16T12:35:43+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Rescate en Puerto Norte: cayó por la barranca al río y fue salvado por Bomberos y Prefectura",
+        "link": "https://www.lacapital.com.ar/rescate-puerto-norte-cayo-la-barranca-al-rio-y-fue-salvado-bomberos-y-prefectura-n10297839.html",
+        "image": "https://media.lacapital.com.ar/p/4f233914702fb9cf4b21869ea8ac39a5/adjuntos/203/imagenes/103/594/0103594940/1200x675/smart/rescate-puerto-norte.png",
+        "summary": "El incidente sucedió en la madrugada de este miércoles. Las tareas de rescate demandaron una hora y media",
+        "pubDate": "2026-12-16T12:29:32+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Indian compró el histórico edificio de La Favorita: todo lo que se sabe hasta ahora",
         "link": "https://www.lacapital.com.ar/la-ciudad/indian-compro-el-historico-edificio-la-favorita-todo-lo-que-se-sabe-ahora-n10297831.html",
         "image": "https://media.lacapital.com.ar/p/2bc153c3ac6068a24548c8de4da6b1b1/adjuntos/203/imagenes/100/608/0100608058/1200x675/smart/la-favoritajpg.jpg",
@@ -215,7 +251,7 @@
         "source": "La Capital",
         "title": "Murió la joven baleada en zona norte: investigan el caso como presunto femicidio",
         "link": "https://www.lacapital.com.ar/policiales/murio-la-joven-baleada-zona-norte-investigan-el-caso-como-presunto-femicidio-n10297824.html",
-        "image": "https://media.lacapital.com.ar/p/e6627d3fd3525a15c9c598656e4e07fd/adjuntos/203/imagenes/100/036/0100036253/1200x675/smart/guardia-del-hecajpg.jpg",
+        "image": "https://media.lacapital.com.ar/p/51b92085dad91de111b670a15beb3cf2/adjuntos/203/imagenes/103/595/0103595059/1200x675/smart/femicidio-zona-norte.jpg",
         "summary": "Lucía Milagros Fagunde tenía 23 años. Falleció anoche en el Heca tras recibir un balazo en la cabeza. Su novio está detenido como sospechoso",
         "pubDate": "2026-12-16T10:49:00+00:00",
         "approxTime": false
@@ -236,42 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/13e9ecc3dde65858280ec012cd638f5d/adjuntos/203/imagenes/102/684/0102684125/2025-09-17-lula-milei-mercosur.jpg",
         "summary": "La agroindustria argentina enfrenta un desafío crucial para mantener el acceso preferencial a Brasil sin descuidar la inserción en mercados externos. El análisis de la Fundación Inai sobre el futuro del Mercosur",
         "pubDate": "2026-12-16T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La agroindustria, la minería y la energía impulsan un superávit récord de más de u$s8.000 millones",
-        "link": "https://www.lacapital.com.ar/agro/la-agroindustria-la-mineria-y-la-energia-impulsan-un-superavit-record-mas-us8000-millones-n10297746.html",
-        "image": "https://media.lacapital.com.ar/p/0ebe1e02c33bef0b7ddbbed263746527/adjuntos/203/imagenes/103/247/0103247121/1200x675/smart/puertos-cerealeras.jpg",
-        "summary": "La agroindustria, la minería y la energía sumaron u$s53.420 millones netos entre enero y octubre, impulsando la cuenta corriente cambiaria a su mejor desempeño desde 2010",
-        "pubDate": "2026-12-16T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rosarinos por el mundo: el futbolista que juega en Suiza y trabaja de cocinero en Italia",
-        "link": "https://www.lacapital.com.ar/rosarinos-el-mundo/rosarinos-el-mundo-el-futbolista-que-juega-suiza-y-trabaja-cocinero-italia-n10297766.html",
-        "image": "https://media.lacapital.com.ar/p/bb1efb1f4cd714f4ed7b233e31892869/adjuntos/203/imagenes/103/594/0103594259/1200x675/smart/nicolas-boccaccini-2.jpeg",
-        "summary": "El rosarino Nicolás Boccaccini, de 28 años, es un trotamundos del fútbol: jugó en las inferiores de Newell's, Central, Ferro y Colón, en Central Córdoba y hace siete años que juega en el ascenso en Italia y Suiza,. Y ahora también trabaja como subchef en un hotel del lago di Como",
-        "pubDate": "2026-12-16T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Zona norte: una chica fue baleada en la cabeza y arrestaron a su novio",
-        "link": "https://www.lacapital.com.ar/policiales/zona-norte-una-chica-fue-baleada-la-cabeza-y-arrestaron-su-novio-n10297808.html",
-        "image": "https://media.lacapital.com.ar/p/b33154ce2589a378b15fa6a52fec31a0/adjuntos/203/imagenes/103/594/0103594680/policiales-by_mbustamante-010.jpg",
-        "summary": "La víctima tiene 23 años y, según trascendió, su pareja afirmó que intentó quitarse la vida",
-        "pubDate": "2026-12-16T02:55:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El tiempo en Rosario: miércoles con más calor a la espera de lluvias",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-mas-calor-la-espera-lluvias-n10297807.html",
-        "image": "https://media.lacapital.com.ar/p/55e32c67b716e5e7a2b37710aa29defa/adjuntos/203/imagenes/103/594/0103594657/2026-12-15-clima-by-vbenedetto-80591037.jpg",
-        "summary": "El jueves podría terminar con tormentas y el viernes arrancaría con tormentas fuertes",
-        "pubDate": "2026-12-16T02:28:00+00:00",
         "approxTime": false
       }
     ]
