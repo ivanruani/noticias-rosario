@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:30:54.839171+00:00",
+  "generatedAt": "2026-12-16T10:01:12.412690+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Noize, el club de vinilo que editó a Dillom y busca democratizar el formato",
+        "link": "https://www.lacapital.com.ar/zoom/noize-el-club-vinilo-que-edito-dillom-y-busca-democratizar-el-formato-n10297712.html",
+        "image": "https://media.lacapital.com.ar/p/9b3ca0748cbb27a490e3755692604963/adjuntos/203/imagenes/103/594/0103594707/image-2026-12-15t153125241.jpg",
+        "summary": "Después de más de una década en Brasil, el proyecto desembarcó en Argentina con el objetivo de reactivar la escucha activa de música",
+        "pubDate": "2026-12-16T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La agroindustria en alerta por el futuro del Mercosur",
         "link": "https://www.lacapital.com.ar/agro/la-agroindustria-alerta-el-futuro-del-mercosur-n10297739.html",
         "image": "https://media.lacapital.com.ar/p/13e9ecc3dde65858280ec012cd638f5d/adjuntos/203/imagenes/102/684/0102684125/2025-09-17-lula-milei-mercosur.jpg",
@@ -161,7 +170,7 @@
         "source": "La Capital",
         "title": "Rosarinos por el mundo: el futbolista que juega en Suiza y trabaja de cocinero en Italia",
         "link": "https://www.lacapital.com.ar/rosarinos-el-mundo/rosarinos-el-mundo-el-futbolista-que-juega-suiza-y-trabaja-cocinero-italia-n10297766.html",
-        "image": "https://media.lacapital.com.ar/p/ba6603fdee88d482cf5b5f1528983ab6/adjuntos/203/imagenes/103/594/0103594252/1200x675/smart/nicolas-boccaccini-1.jpg",
+        "image": "https://media.lacapital.com.ar/p/bb1efb1f4cd714f4ed7b233e31892869/adjuntos/203/imagenes/103/594/0103594259/1200x675/smart/nicolas-boccaccini-2.jpeg",
         "summary": "El rosarino Nicolás Boccaccini, de 28 años, es un trotamundos del fútbol: jugó en las inferiores de Newell's, Central, Ferro y Colón, en Central Córdoba y hace siete años que juega en el ascenso en Italia y Suiza,. Y ahora también trabaja como subchef en un hotel del lago di Como",
         "pubDate": "2026-12-16T09:10:00+00:00",
         "approxTime": false
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/67b62855c7ad41e0d35d06cc636685ac/adjuntos/203/imagenes/103/594/0103594180/1200x675/smart/came-diab-bulrrich.jpeg",
         "summary": "La agenda empresaria de Came incluye cambios en las ventas con tarjeta, alivio tributario y un régimen para refinanciar pasivos",
         "pubDate": "2026-12-15T23:27:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El gobernador de extrema derecha alemán prohibirá el lenguaje inclusivo",
-        "link": "https://www.lacapital.com.ar/el-mundo/el-gobernador-extrema-derecha-aleman-prohibira-el-lenguaje-inclusivo-n10297790.html",
-        "image": "https://media.lacapital.com.ar/p/7b4556c0435a1e3db80b554e08b98f15/adjuntos/203/imagenes/103/594/0103594412/2026-12-15-gobernador-alemania-derecha.jpg",
-        "summary": "Ulrich Siegmund, de AfD, también prometió crear una oficina para alentar a los migrantes a abandonar el país",
-        "pubDate": "2026-12-15T23:21:00+00:00",
         "approxTime": false
       }
     ]
