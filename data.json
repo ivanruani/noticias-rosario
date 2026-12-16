@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:31:01.829080+00:00",
+  "generatedAt": "2026-12-16T18:53:07.299121+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Ayuda escolar de Ansés: cómo es el trámite para cobrarla en diciembre",
+        "link": "https://www.lacapital.com.ar/informacion-general/ayuda-escolar-anses-como-es-el-tramite-cobrarla-diciembre-n10297916.html",
+        "image": "https://media.lacapital.com.ar/p/61d97d991c6842ef297efe7abce73101/adjuntos/203/imagenes/102/663/0102663686/1200x675/smart/anses.png",
+        "summary": "La prestación busca acompañar a las familias con hijos en etapa escolar a solventar los gastos del ciclo lectivo. El paso a paso para poder cobrarla",
+        "pubDate": "2026-12-16T18:38:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Anmat prohibió tres productos para tratar la caída del cabello",
+        "link": "https://www.lacapital.com.ar/informacion-general/anmat-prohibio-tres-productos-tratar-la-caida-del-cabello-n10297883.html",
+        "image": "https://media.lacapital.com.ar/p/b505bc963be3b7ea813bfd67cf256d94/adjuntos/203/imagenes/102/943/0102943562/1200x675/smart/producto-cabello.png",
+        "summary": "Ninguno de los tratamientos capilares contaba con autorización sanitaria. La prohibición alcanza a todos sus lotes",
+        "pubDate": "2026-12-16T18:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La nueva Hilux de Toyota llegó a Sakura, que anunció un nuevo predio en Rosario",
         "link": "https://www.lacapital.com.ar/motores/la-nueva-hilux-toyota-llego-sakura-que-anuncio-un-nuevo-predio-rosario-n10297903.html",
         "image": "https://media.lacapital.com.ar/p/a711d45dc51d178a42b04a1c94cbd917/adjuntos/203/imagenes/103/595/0103595686/1200x675/smart/toyota-hilux-sakura.jpeg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4d368271795dcefbd47af294db68c345/adjuntos/203/imagenes/103/595/0103595296/1200x675/smart/image-9.jpg",
         "summary": "Con una buena cantidad de estrellas e ídolos Leprosos, los hinchas de Newell's vivieron una noche vestida de rojo y negro",
         "pubDate": "2026-12-16T14:57:09+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Marc Cucurella reveló qué le dijo Messi en la final del Mundial 2026 y por qué pidió su expulsión",
-        "link": "https://www.lacapital.com.ar/ovacion/marc-cucurella-revelo-que-le-dijo-messi-la-final-del-mundial-2026-y-que-pidio-su-expulsion-n10297858.html",
-        "image": "https://media.lacapital.com.ar/p/d9c11baa1f9f6caee2ee8a0f6882a03f/adjuntos/203/imagenes/103/595/0103595201/1200x675/smart/marc-cucurella.png",
-        "summary": "El defensor español recordó el tenso cruce con el capitán argentino, explicó qué le dijo durante la discusión y reconoció que temió recibir una tarjeta roja",
-        "pubDate": "2026-12-16T14:54:38+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Santa Fe se quedó con una silla clave en el control de la Hidrovía",
-        "link": "https://www.lacapital.com.ar/politica/santa-fe-se-quedo-una-silla-clave-el-control-la-hidrovia-n10297877.html",
-        "image": "https://media.lacapital.com.ar/p/364cafb08ba2301ef04751e0c36e7336/adjuntos/203/imagenes/103/595/0103595343/1200x675/smart/hidrovia-consejo-2.jpeg",
-        "summary": "Mónica Alvarado fue elegida para representar a las provincias ribereñas en el Consejo de Control de la Vía Navegable Troncal. Las gestiones por los puertos de Santa Fe y Villa Ocampo",
-        "pubDate": "2026-12-16T14:42:46+00:00",
         "approxTime": false
       }
     ]
