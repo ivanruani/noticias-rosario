@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:30:52.413534+00:00",
+  "generatedAt": "2026-12-16T23:01:05.850627+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La Fifa confirmó que 48 equipos participarán del Mundial 2030",
+        "link": "https://www.lacapital.com.ar/ovacion/la-fifa-confirmo-que-48-equipos-participaran-del-mundial-2030-n10298004.html",
+        "image": "https://media.lacapital.com.ar/p/3a229ce8e482015b2cde5c0e1b8625e2/adjuntos/203/imagenes/103/596/0103596480/2026-12-16-fifa-infantino.jpg",
+        "summary": "Desestimó la idea de un torneo de 64 selecciones. Los coanfitriones España, Portugal, Marruecos, Argentina, Paraguay y Uruguay ya están clasificados",
+        "pubDate": "2026-12-16T22:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "En los últimos tres años renunció el 15 % de la planta docente de la Facultad de Veterinarias",
         "link": "https://www.lacapital.com.ar/la-ciudad/en-los-ultimos-tres-anos-renuncio-el-15-la-planta-docente-la-facultad-veterinarias-n10297915.html",
         "image": "https://media.lacapital.com.ar/p/572053717938b8efcea251cacd9984af/adjuntos/203/imagenes/101/585/0101585122/1200x675/smart/el-evento-se-desarrollo-el-anfiteatro-la-facultad-veterinarias.jpg",
@@ -226,7 +235,7 @@
         "link": "https://www.lacapital.com.ar/policiales/femicidio-barrio-industrial-que-se-sabe-ahora-del-asesinato-lucia-fagunde-n10297951.html",
         "image": "https://media.lacapital.com.ar/p/c2ddc76770ca909b30fe7da3ac68f0e3/adjuntos/203/imagenes/103/595/0103595919/1200x675/smart/961510197_2331637047682649_4208428445177539597_n.jpg",
         "summary": "El novio de la víctima, detenido como sospechoso del crimen, dijo que se le escapó el disparo pero los familiares de la joven cuestionan esa versión",
-        "pubDate": "2026-12-16T19:40:42+00:00",
+        "pubDate": "2026-12-16T19:40:00+00:00",
         "approxTime": false
       },
       {
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/acdcfa17722095419ae768de5836b6bd/adjuntos/203/imagenes/103/595/0103595713/1200x675/smart/erbetta-corte.jpeg",
         "summary": "El máximo tribunal de Santa Fe se reunió con senadores y diputados para repasar la agenda de temas que demanda que se aprueben para el servicio de Justicia",
         "pubDate": "2026-12-16T19:06:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Santa Fe tuvo la inflación mensual más baja del año, pero los servicios presionaron los bolsillos",
-        "link": "https://www.lacapital.com.ar/economia/santa-fe-tuvo-la-inflacion-mensual-mas-baja-del-ano-pero-los-servicios-presionaron-los-bolsillos-n10297918.html",
-        "image": "https://media.lacapital.com.ar/p/c2642c5ba9a11bae12e17d0be5263fc0/adjuntos/203/imagenes/023/062/0023062178/1200x675/smart/7616490jpgthumbjpg.jpg",
-        "summary": "Los precios subieron un 1,5 % en noviembre y un 31,5 % frente a un año atrás. Vivienda y servicios básicos avanzó un 47,5 % interanual",
-        "pubDate": "2026-12-16T18:47:00+00:00",
         "approxTime": false
       }
     ]
