@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:31:02.528275+00:00",
+  "generatedAt": "2026-12-16T00:01:02.255194+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Protestas de fin de año: ATE anunció un paro nacional el próximo  21 de diciembre",
+        "link": "https://www.lacapital.com.ar/economia/protestas-fin-ano-ate-anuncio-un-paro-nacional-el-proximo-21-diciembre-n10297791.html",
+        "image": "https://media.lacapital.com.ar/p/6df3988c1201093963b45b117a85b355/adjuntos/203/imagenes/101/289/0101289705/1200x675/smart/rodolfo-aguiarjpg.jpg",
+        "summary": "El mismo día en que la CGT convocó a un cese parcial de actividades, el gremio del sector público llevará adelante una huelga de 24 hs.",
+        "pubDate": "2026-12-15T23:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Con el consumo en baja, Came pidió a Bullrich medidas para reactivar a las pymes",
+        "link": "https://www.lacapital.com.ar/economia/con-el-consumo-baja-came-pidio-bullrich-medidas-reactivar-las-pymes-n10297761.html",
+        "image": "https://media.lacapital.com.ar/p/67b62855c7ad41e0d35d06cc636685ac/adjuntos/203/imagenes/103/594/0103594180/1200x675/smart/came-diab-bulrrich.jpeg",
+        "summary": "La agenda empresaria de Came incluye cambios en las ventas con tarjeta, alivio tributario y un régimen para refinanciar pasivos",
+        "pubDate": "2026-12-15T23:27:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El gobernador de extrema derecha alemán prohibirá el lenguaje inclusivo",
         "link": "https://www.lacapital.com.ar/el-mundo/el-gobernador-extrema-derecha-aleman-prohibira-el-lenguaje-inclusivo-n10297790.html",
         "image": "https://media.lacapital.com.ar/p/7b4556c0435a1e3db80b554e08b98f15/adjuntos/203/imagenes/103/594/0103594412/2026-12-15-gobernador-alemania-derecha.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/16d00ba6d5d1ca9b3c4b4fb47a3e412f/adjuntos/203/imagenes/103/539/0103539228/1200x675/smart/mariana-fabbiani.jpg",
         "summary": "La conductora compartió un video en sus redes sociales, llevó tranquilidad sobre la recuperación de Mariano Chihade y dio detalles sobre sus proyectos en 2027",
         "pubDate": "2026-12-15T19:46:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Perderlo todo por los desmontes: El Niño y la deforestación aislan a dos comunidades guaraníes en Misiones",
-        "link": "https://www.lacapital.com.ar/informacion-general/perderlo-todo-los-desmontes-el-nino-y-la-deforestacion-aislan-dos-comunidades-guaranies-misiones-n10297246.html",
-        "image": "https://media.lacapital.com.ar/p/d675392add707715b0f294b8d1ded5db/adjuntos/203/imagenes/103/589/0103589311/1200x675/smart/cacique-santiago-ramos-puente-quemado-tomas-cuesta-greenpeace.jpg",
-        "summary": "La ganadería y el avance de especies exóticas plantadas para producción forestal ocasionan pérdida de alimentos y medicinas, y contribuyen con las inundaciones",
-        "pubDate": "2026-12-15T19:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Del mar a la selva: cómo trabaja Greenpeace para colaborar con comunidades que enfrentan la deforestación",
-        "link": "https://www.lacapital.com.ar/informacion-general/del-mar-la-selva-como-trabaja-greenpeace-colaborar-comunidades-que-enfrentan-la-deforestacion-n10297260.html",
-        "image": "https://media.lacapital.com.ar/p/3f37517e513d4da559cf0eadd51c6144/adjuntos/203/imagenes/103/593/0103593826/1200x675/smart/equipo-greenpeace-terreno-10-martin-katz-greenpeace.jpg",
-        "summary": "La Capital acompañó a una delegación que fue a llevar equipos especiales a dos comunidades de pueblos originarios en Misiones que sufren inundaciones reiteradas por los desmontes",
-        "pubDate": "2026-12-15T19:20:00+00:00",
         "approxTime": false
       }
     ]
