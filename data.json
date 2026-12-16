@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-16T01:30:54.828737+00:00",
+  "generatedAt": "2026-12-16T02:01:04.503712+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Jugueterías de Rosario mantienen una expectativa moderada para la Navidad: “No son las grandes ventas que estábamos esperando”",
+        "link": "https://www.rosario3.com/informaciongeneral/jugueterias-de-rosario-mantienen-una-expectativa-moderada-para-la-navidad-no-son-las-grandes-ventas-que-estabamos-esperando-20261215-0080.html",
+        "image": "https://www.rosario3.com/__export/1797377030987/sites/rosario3/img/2026/12/15/jugueterxas.jpg_982625323.jpg",
+        "summary": "A diez días de Navidad, el presidente de la Cámara del Juguete de Rosario Diego Cuenca señaló que las ventas todavía no repuntan y que la mitad del público suele comprar en los últimos tres días. También destacó que los aumentos interanuales se contuvieron, ayudando a brindar…",
+        "pubDate": "2026-12-15T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Luego de sorprender al barrio Las Flores y de ser rescatado, el monito tití fue trasladado a Mundo Aparte",
         "link": "https://www.rosario3.com/informaciongeneral/luego-de-sorprender-al-barrio-las-flores-y-de-ser-rescatado-el-monito-titi-fue-trasladado-a-mundo-aparte-20261215-0083.html",
         "image": "https://www.rosario3.com/__export/1797379105248/sites/rosario3/img/2026/12/15/monito.jpg_928314581.jpg",
         "summary": "El pequeño primate fue capturado después de un operativo que se extendió durante varias horas y generó expectativa entre los vecinos. Ahora permanecerá bajo cuidado de la ONG rosarina, mientras el Ministerio de Ambiente define su destino",
-        "pubDate": "2026-12-15T12:00:00+00:00",
+        "pubDate": "2026-12-15T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/balearon-a-una-joven-de-23-anos-en-la-cabeza-y-arrestaron-a-su-pareja-20261215-0087.html",
         "image": "https://www.rosario3.com/__export/1797381955637/sites/rosario3/img/2026/12/15/heca_noche.jpg_1825222445.jpg",
         "summary": "La víctima permanece internada en grave estado en el Heca. El hecho ocurrió en una vivienda de Carrasco al 2000, donde la Policía secuestró una pistola calibre 9 milímetros y una vaina servida",
-        "pubDate": "2026-12-15T11:59:00+00:00",
+        "pubDate": "2026-12-15T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,7 +35,7 @@
         "link": "https://www.rosario3.com/deportes/kudelka-llamo-a-conferencia-de-prensa-y-crece-la-tension-en-newells-negociaciones-estancadas-y-un-desenlace-inminente-20261215-0086.html",
         "image": "https://www.rosario3.com/__export/1797381332456/sites/rosario3/img/2026/04/22/kudelka_1.jpg_421298248.jpg",
         "summary": "Mientras se desarrolla la cena anual del club, a la que asistieron figuras y el presidente Ignacio Boero, el entrenador llamó un diálogo con la prensa “ante las diversas y dispares informaciones” que se expresaron sobre el futuro del DT que puso al equipo leproso en zona de…",
-        "pubDate": "2026-12-15T11:58:00+00:00",
+        "pubDate": "2026-12-15T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,7 +44,7 @@
         "link": "https://www.rosario3.com/policiales/el-banco-municipal-entrego-a-la-fiscalia-datos-de-mas-de-17.000-operaciones-en-la-investigacion-sobre-los-menores-20261215-0081.html",
         "image": "https://www.rosario3.com/__export/1797375761017/sites/rosario3/img/2026/12/15/banco_municipal.jpg_1825222445.jpg",
         "summary": "La entidad afirmó que respondió en tiempo y forma al requerimiento del Ministerio Público Fiscal y puso a disposición toda la documentación solicitada",
-        "pubDate": "2026-12-15T11:57:00+00:00",
+        "pubDate": "2026-12-15T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -44,7 +53,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-favorita-tiene-nuevos-duenos-quien-compro-el-emblematico-edificio-de-cordoba-y-sarmiento-20261215-0074.html",
         "image": "https://www.rosario3.com/__export/1797367405834/sites/rosario3/img/2026/12/15/la-favorita--4--jpg-674994428_-1-.jpg_1825222445.jpg",
         "summary": "La cadena uruguaya Indian, perteneciente al grupo Chic Parisien, adquirió la propiedad y proyecta instalar una tienda departamental multimarcas",
-        "pubDate": "2026-12-15T11:56:00+00:00",
+        "pubDate": "2026-12-15T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-fmi-aprobo-la-revision-del-acuerdo-con-argentina-y-habilito-un-desembolso-de-us-900-millones-20261215-0084.html",
         "image": "https://www.rosario3.com/__export/1797378843812/sites/rosario3/img/2026/12/15/fmi.jpg_1825222445.jpg",
         "summary": "Los fondos se sumarán a las reservas del Tesoro y contribuirán a afrontar los vencimientos de deuda de enero, que ascienden a unos US$ 4.370 millones. El organismo también concedió una dispensa por el incumplimiento de la meta de superávit fiscal primario de junio",
-        "pubDate": "2026-12-15T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La inflación de noviembre fue del 1,5% y acumuló un 28,3% en lo que va del año",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-inflacion-de-noviembre-fue-del-15-y-acumulo-un-283-en-lo-que-va-del-ano-20261215-0067.html",
-        "image": "https://www.rosario3.com/__export/1781729039466/sites/rosario3/img/2026/06/17/inflacixn_compras_canasta_bxsica-3646.jpg_1825222445.jpg",
-        "summary": "El Índice de Precios al Consumidor registró una desaceleración respecto de octubre, cuando había sido del 2,2% y alcanzó una variación interanual del 31,9%. Vivienda y servicios públicos encabezaron los aumentos, mientras que Alimentos y bebidas tuvo la menor suba mensual",
         "pubDate": "2026-12-15T11:54:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "La inflación de noviembre fue del 1,5% y acumuló un 28,3% en lo que va del año",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-inflacion-de-noviembre-fue-del-15-y-acumulo-un-283-en-lo-que-va-del-ano-20261215-0067.html",
+        "image": "https://www.rosario3.com/__export/1781729039466/sites/rosario3/img/2026/06/17/inflacixn_compras_canasta_bxsica-3646.jpg_1825222445.jpg",
+        "summary": "El Índice de Precios al Consumidor registró una desaceleración respecto de octubre, cuando había sido del 2,2% y alcanzó una variación interanual del 31,9%. Vivienda y servicios públicos encabezaron los aumentos, mientras que Alimentos y bebidas tuvo la menor suba mensual",
+        "pubDate": "2026-12-15T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "La nafta aumentó casi el doble que el petróleo internacional durante el gobierno de Milei: qué dice el informe",
         "link": "https://www.rosario3.com/informaciongeneral/la-nafta-aumento-casi-el-doble-que-el-petroleo-internacional-durante-el-gobierno-de-milei-que-dice-el-informe-20261215-0076.html",
         "image": "https://www.rosario3.com/__export/1797367480201/sites/rosario3/img/2026/09/25/nafta-ypf-6ab6396d75677_-1-_1.jpg_1768680118.jpg",
         "summary": "Un relevamiento del Centro de Economía Política Argentina (CEPA) reveló que la nafta Súper acumuló una suba del 59,3% entre enero de 2023 y octubre de 2026, mientras que el barril Brent aumentó un 29,6%. Los factores que explican la diferencia entre el precio internacional y lo…",
-        "pubDate": "2026-12-15T11:50:00+00:00",
+        "pubDate": "2026-12-15T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,15 +116,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/solo-el-42-de-los-argentinos-se-considera-feliz-y-los-jovenes-son-los-mas-afectados-20261215-0068.html",
         "image": "https://www.rosario3.com/__export/1797364186456/sites/rosario3/img/2026/12/15/arg.png_786111822.png",
         "summary": "Un relevamiento de la Universidad Siglo 21 detectó un aumento del malestar emocional, el nerviosismo y el agotamiento laboral. Además, el indicador general acumula tres años de retroceso y alcanzó su registro más bajo desde 2018",
-        "pubDate": "2026-12-15T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Denuncian el maltrato a un cachorro de puma en un campo bonaerense y reclaman endurecer la Ley de Fauna",
-        "link": "https://www.rosario3.com/informaciongeneral/denuncian-el-maltrato-a-un-cachorro-de-puma-en-un-campo-bonaerense-y-reclaman-endurecer-la-ley-de-fauna-20261215-0085.html",
-        "image": "https://www.rosario3.com/__export/1797379281078/sites/rosario3/img/2026/12/15/puma.jpg_982625323.jpg",
-        "summary": "La difusión de un video que muestra a un trabajador rural levantando por la cola y revoleando a un cachorro de puma que intentaba huir motivó una denuncia en redes de una fundación protectora de animales y un nuevo reclamo para modificar la ley de fauna silvestre y endurecer las…",
         "pubDate": "2026-12-15T11:48:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Según la ONU, hubo 297 muertos en un ataque del gobierno de Haití a pandillas",
+        "link": "https://www.lacapital.com.ar/el-mundo/segun-la-onu-hubo-297-muertos-un-ataque-del-gobierno-haiti-pandillas-n10297803.html",
+        "image": "https://media.lacapital.com.ar/p/f82d8bfc75fbe96535b6b60a3a87aa55/adjuntos/203/imagenes/103/594/0103594593/2026-12-15-haiti.jpg",
+        "summary": "El alto comisionado de la ONU pidió una investigación rápida e independiente sobre presuntas violaciones de derechos humanos",
+        "pubDate": "2026-12-16T01:50:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Un exmisionero estadounidense abusó de 30 nenes en Haití",
+        "link": "https://www.lacapital.com.ar/informacion-general/un-exmisionero-estadounidense-abuso-30-nenes-haiti-n10297802.html",
+        "image": "https://media.lacapital.com.ar/p/5c6ed4e5bac2371ee23ba2f4a54fd7cd/adjuntos/203/imagenes/103/594/0103594570/2026-12-15-misionero-abuso-haiti.jpg",
+        "summary": "Fue condenado a más de tres décadas de prisión. Ya había cumplido una condena por abusar sexualmente de otras víctimas en Ohio",
+        "pubDate": "2026-12-16T01:27:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Colapinto homenajeó al monito fallecido: \"Duermo con la remera de Punch\"",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/2c0947af52b82327cb3da1b80824f39e/adjuntos/203/imagenes/102/331/0102331306/1200x675/smart/soja-1jpg.jpg",
         "summary": "La implantación de soja está por delante del ritmo del año pasado. Las operaciones con precio fijado siguen por debajo del promedio de las últimas campañas",
         "pubDate": "2026-12-15T21:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un futbolista rosarino fue elegido por la Liga Profesional como el mejor jugador del Clausura",
-        "link": "https://www.lacapital.com.ar/ovacion/un-futbolista-rosarino-fue-elegido-la-liga-profesional-como-el-mejor-jugador-del-clausura-n10297762.html",
-        "image": "https://media.lacapital.com.ar/p/ac7d85f0b995878e30394e5ac4ba64be/adjuntos/203/imagenes/103/589/0103589443/1200x675/smart/image-2.jpg",
-        "summary": "El organismo detacó los goles (9), gambetas exitosas y asistencias que dio el futbolista durante el torneo",
-        "pubDate": "2026-12-15T20:37:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "¿Quién protege a Los Menores?: \"Destinarían 10 mil dólares mensuales a brigadas policiales\"",
-        "link": "https://www.lacapital.com.ar/policiales/quien-protege-los-menores-destinarian-10-mil-dolares-mensuales-brigadas-policiales-n10297736.html",
-        "image": "https://media.lacapital.com.ar/p/c6fc70fd9247d90965f6325f012caf9d/adjuntos/203/imagenes/102/553/0102553382/80763515jpg.jpeg",
-        "summary": "Lo indica un informe de inteligencia expuesto en la Justicia federal en la última audiencia, entre otros indicios que van más allá del único policía detenido",
-        "pubDate": "2026-12-15T20:30:00+00:00",
         "approxTime": false
       }
     ]
