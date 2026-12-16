@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:30:54.923048+00:00",
+  "generatedAt": "2026-12-16T03:01:21.278853+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: miércoles con más calor a la espera de lluvias",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-mas-calor-la-espera-lluvias-n10297807.html",
+        "image": "https://media.lacapital.com.ar/p/55e32c67b716e5e7a2b37710aa29defa/adjuntos/203/imagenes/103/594/0103594657/2026-12-15-clima-by-vbenedetto-80591037.jpg",
+        "summary": "El jueves podría terminar con tormentas y el viernes arrancaría con tormentas fuertes",
+        "pubDate": "2026-12-16T02:28:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Bomba en Newell's: Kudelka no sigue como DT y suena Berizzo para reemplazarlo",
         "link": "https://www.lacapital.com.ar/ovacion/bomba-newells-kudelka-no-sigue-como-dt-y-suena-berizzo-reemplazarlo-n10297805.html",
         "image": "https://media.lacapital.com.ar/p/bff38d13caa3e6e93a23f5eb850ad1db/adjuntos/203/imagenes/103/594/0103594615/2026-12-15-kudelka-ny_mbustamante-82900146.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c928a21bde6962b21c08d2ba1f41b94c/adjuntos/203/imagenes/103/594/0103594341/nob-ber-76643051.jpg",
         "summary": "En medio de múltiples versiones cruzadas en Newell's, todo indica que la negociación con el técnico se complicó más de la cuenta",
         "pubDate": "2026-12-15T22:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Milei eligió a un empresario como embajador en Chile en reemplazo de Faurie",
-        "link": "https://www.lacapital.com.ar/politica/milei-eligio-un-empresario-como-embajador-chile-reemplazo-faurie-n10297731.html",
-        "image": "https://media.lacapital.com.ar/p/088c9171083c66ce1abf9f0ef1906307/adjuntos/203/imagenes/103/594/0103594085/1200x675/smart/jorge-oreilly.jpg",
-        "summary": "El cambio se produce en medio de las tensiones por Malvinas. Se trata de Jorge O’Reilly, ligado al sector inmobiliario",
-        "pubDate": "2026-12-15T21:30:00+00:00",
         "approxTime": false
       }
     ]
