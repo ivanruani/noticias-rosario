@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:01:05.850627+00:00",
+  "generatedAt": "2026-12-16T23:30:57.589092+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Condenaron a 20 años a un hombre que planeaba decapitar al rey Carlos III",
+        "link": "https://www.lacapital.com.ar/informacion-general/condenaron-20-anos-un-hombre-que-planeaba-decapitar-al-rey-carlos-iii-n10298012.html",
+        "image": "https://media.lacapital.com.ar/p/410c8d2356b7885efe96d695e89e3982/adjuntos/203/imagenes/103/596/0103596622/2026-12-16-rey-carlos.jpg",
+        "summary": "También quería matar los príncipes William y Harry y sus esposas, e izar una bandera islámica en el Palacio de Buckingham",
+        "pubDate": "2026-12-16T23:08:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La Fifa confirmó que 48 equipos participarán del Mundial 2030",
         "link": "https://www.lacapital.com.ar/ovacion/la-fifa-confirmo-que-48-equipos-participaran-del-mundial-2030-n10298004.html",
         "image": "https://media.lacapital.com.ar/p/3a229ce8e482015b2cde5c0e1b8625e2/adjuntos/203/imagenes/103/596/0103596480/2026-12-16-fifa-infantino.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/31ab378570346d8dcfead2492767cf17/adjuntos/203/imagenes/103/595/0103595890/1200x675/smart/grallopez-castraciones-1.jpeg",
         "summary": "Presentaron el balance anual del quirófano móvil de General López que realiza esterilizaciones de perros y gatos en distintas localidades del sur provincial",
         "pubDate": "2026-12-16T19:12:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Qué proyectos le pidió la Corte Suprema a legisladores que traten en 2027",
-        "link": "https://www.lacapital.com.ar/politica/que-proyectos-le-pidio-la-corte-suprema-legisladores-que-traten-2027-n10297921.html",
-        "image": "https://media.lacapital.com.ar/p/acdcfa17722095419ae768de5836b6bd/adjuntos/203/imagenes/103/595/0103595713/1200x675/smart/erbetta-corte.jpeg",
-        "summary": "El máximo tribunal de Santa Fe se reunió con senadores y diputados para repasar la agenda de temas que demanda que se aprueben para el servicio de Justicia",
-        "pubDate": "2026-12-16T19:06:00+00:00",
         "approxTime": false
       }
     ]
