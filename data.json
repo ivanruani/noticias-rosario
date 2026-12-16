@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:31:02.297354+00:00",
+  "generatedAt": "2026-12-16T17:01:08.957755+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La despedida de Kudelka de Newell's: \"Me hubiese gustado seguir, pero ya estaban buscando técnico\"",
+        "link": "https://www.lacapital.com.ar/ovacion/la-despedida-kudelka-newells-me-hubiese-gustado-seguir-pero-ya-estaban-buscando-tecnico-n10297884.html",
+        "image": "https://media.lacapital.com.ar/p/3e6720681a92c51b56ef61049246cb16/adjuntos/203/imagenes/103/595/0103595653/1200x675/smart/fdk.jpg",
+        "summary": "El ahora exDT de la Lepra detalló los motivos de su salida del club del parque Independencia. \"No tengo rencores\", aseguró",
+        "pubDate": "2026-12-16T16:43:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Registran el nivel más alto de locales vacíos en centros comerciales barriales de Rosario en seis años",
         "link": "https://www.lacapital.com.ar/la-ciudad/registran-el-nivel-mas-alto-locales-vacios-centros-comerciales-barriales-rosario-seis-anos-n10297898.html",
         "image": "https://media.lacapital.com.ar/p/e59f461371b9a41b9b0c3fabcef8ef1f/adjuntos/203/imagenes/023/992/0023992216/1200x675/smart/196428_local_comercial_enalquiler_090814jpg.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9a90a425044da3a55d28ad9c79fff891/adjuntos/203/imagenes/103/335/0103335913/1200x675/smart/indian.jpg",
         "summary": "Tras desembarcar en Portal y preparar un local en peatonal Córdoba, Indian concretó la compra del histórico edificio de Sarmiento y Córdoba. Quiénes son y qué impronta le quieren dar a sus locales",
         "pubDate": "2026-12-16T13:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "¿Qué hacer con las mascotas al irse de vacaciones?",
-        "link": "https://www.lacapital.com.ar/turismo/que-hacer-las-mascotas-al-irse-vacaciones-n10297554.html",
-        "image": "https://media.lacapital.com.ar/p/4d8a6b477f8f78921dde59cf04c1e8c8/adjuntos/203/imagenes/103/592/0103592052/1200x675/smart/image.png",
-        "summary": "A la hora de viajar, muchas veces no se puede sumar a la mascota. Una lista de recomendaciones para organizar una estadía bien cuidada",
-        "pubDate": "2026-12-16T13:09:00+00:00",
         "approxTime": false
       }
     ]
