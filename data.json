@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-16T20:01:10.340501+00:00",
+  "generatedAt": "2026-12-16T20:31:06.488125+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Diputados aprobó la reforma electoral de Milei: no habrá PASO en las presidenciales de 2027",
+        "link": "https://www.rosario3.com/politica/diputados-aprobo-la-reforma-electoral-de-milei-no-habra-paso-en-las-presidenciales-de-2027-20261216-0053.html",
+        "image": "https://www.rosario3.com/__export/1797452777823/sites/rosario3/img/2026/12/16/diputadps.jpg_1825222445.jpg",
+        "summary": "La iniciativa obtuvo 139 votos afirmativos, 113 negativos y una abstención. Además de suspender las primarias para los comicios del año próximo, la reforma incorpora cambios en el régimen de candidaturas, el financiamiento electoral y los debates presidenciales",
+        "pubDate": "2026-12-16T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Prohibición de cuidacoches: ya son cinco las ciudades que lo aplican en Santa Fe",
         "link": "https://www.rosario3.com/informaciongeneral/prohibicion-de-cuidacoches-ya-son-cinco-las-ciudades-que-lo-aplican-en-santa-fe-20261216-0038.html",
         "image": "https://www.rosario3.com/__export/1783021652143/sites/rosario3/img/2026/07/02/cuidacoches.jpg_1825222445.jpg",
         "summary": "Además de Rosario y Santa Fe, hay convenio policial en San Lorenzo, Santo Tomé y Rafaela en adhesión a la nueva ley provincial. Qué puede hacer la fuerza ante denuncias al 911",
-        "pubDate": "2026-12-16T12:00:00+00:00",
+        "pubDate": "2026-12-16T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/entro-en-vigencia-la-ley-joaquin-que-establece-nuevas-medidas-de-seguridad-para-clubes-escuelas-y-plazas-20261216-0044.html",
         "image": "https://www.rosario3.com/__export/1797448159406/sites/rosario3/img/2026/12/16/arco_futbol_ley_joaquin.png_786111822.png",
         "summary": "La normativa 27.832 fue promulgada tras la muerte de Joaquín Stefano Gatto, el niño de 12 años que falleció al ser golpeado por un arco de fútbol durante un campamento en Neuquén. La disposición alcanza a instituciones públicas y privadas, exige condiciones adecuadas de…",
-        "pubDate": "2026-12-16T11:59:00+00:00",
+        "pubDate": "2026-12-16T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/politica/el-oficialismo-rechazo-investigar-las-denuncias-de-corrupcion-en-el-pami-contexto-en-el-que-murio-un-funcionario-20261216-0037.html",
         "image": "https://www.rosario3.com/__export/1797443046997/sites/rosario3/img/2026/12/16/paulon.jpg_928314581.jpg",
         "summary": "El diputado por Santa Fe Esteban Paulón pidió crear una comisión investigadora, pero los bloques de LLA, el PRO y la UCR lo rechazaron. Es tras el supuesto suicidio de Maximiliano Kruger, jefe libertario del Pami en Santa Cruz, y los escándalos de coimas",
-        "pubDate": "2026-12-16T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Dos nenas resultaron heridas tras un choque entre una moto y un utilitario en el centro rosarino",
-        "link": "https://www.rosario3.com/informaciongeneral/dos-nenas-resultaron-heridas-tras-un-choque-entre-una-moto-y-un-utilitario-en-el-centro-rosarino-20261216-0030.html",
-        "image": "https://www.rosario3.com/__export/1797434659919/sites/rosario3/img/2026/12/16/accidente_16_de_dic.jpg_884113636.jpg",
-        "summary": "Las dos niñas se encuentran fuera de peligro. El tránsito está cortado en la zona de Rioja y Pueyrredón",
         "pubDate": "2026-12-16T11:57:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Diputados aprobó y convirtió en ley la reforma electoral que suspende las Paso en 2027",
+        "link": "https://www.lacapital.com.ar/politica/diputados-aprobo-y-convirtio-ley-la-reforma-electoral-que-suspende-las-paso-2027-n10297969.html",
+        "image": "https://media.lacapital.com.ar/p/a3a72a7ecea73fb46d78b060a19e9b32/adjuntos/203/imagenes/103/596/0103596052/1200x675/smart/pao.jpg",
+        "summary": "La iniciativa del oficialismo fue sancionada por 139 votos a favor y 113 en contra",
+        "pubDate": "2026-12-16T20:22:25+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Docentes y no docentes de la UNR paran este jueves mientras el Senado debate el Presupuesto 2027",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0ba560984b2d8cedfa39c164e6082ea4/adjuntos/203/imagenes/103/595/0103595690/1200x675/smart/image-2026-12-16t141436732.png",
         "summary": "En una ceremonia en la Embajada de España, la conductora confirmó que hará un programa especial antes de retirarse",
         "pubDate": "2026-12-16T17:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Adepa festejó su cena de fin de año con referentes de la industria periodística",
-        "link": "https://www.lacapital.com.ar/informacion-general/adepa-festejo-su-cena-fin-ano-referentes-la-industria-periodistica-n10297913.html",
-        "image": "https://media.lacapital.com.ar/p/8aae3b0cfc931b57f266af5dbcc1753a/adjuntos/203/imagenes/103/595/0103595691/1200x675/smart/099a6503.jpg",
-        "summary": "En su 64º aniversario, la Asociación de Entidades Periodísticas Argentinas invitó a realzar el valor del diálogo y el intercambio de ideas libre y plural, tras un año marcado por la visita del Papa León XIV y su encíclica Magnifica Humanitas",
-        "pubDate": "2026-12-16T17:12:00+00:00",
         "approxTime": false
       }
     ]
