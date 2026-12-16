@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:01:07.434673+00:00",
+  "generatedAt": "2026-12-16T01:30:54.828737+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,10 +13,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "La Favorita tiene nuevos dueños: quién compró el emblemático edificio de Córdoba y Sarmiento",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-favorita-tiene-nuevos-duenos-quien-compro-el-emblematico-edificio-de-cordoba-y-sarmiento-20261215-0074.html",
-        "image": "https://www.rosario3.com/__export/1797367405834/sites/rosario3/img/2026/12/15/la-favorita--4--jpg-674994428_-1-.jpg_1825222445.jpg",
-        "summary": "La cadena uruguaya Indian, perteneciente al grupo Chic Parisien, adquirió la propiedad y proyecta instalar una tienda departamental multimarcas",
+        "title": "Balearon a una joven de 23 años en la cabeza y arrestaron a su pareja",
+        "link": "https://www.rosario3.com/policiales/balearon-a-una-joven-de-23-anos-en-la-cabeza-y-arrestaron-a-su-pareja-20261215-0087.html",
+        "image": "https://www.rosario3.com/__export/1797381955637/sites/rosario3/img/2026/12/15/heca_noche.jpg_1825222445.jpg",
+        "summary": "La víctima permanece internada en grave estado en el Heca. El hecho ocurrió en una vivienda de Carrasco al 2000, donde la Policía secuestró una pistola calibre 9 milímetros y una vaina servida",
         "pubDate": "2026-12-15T11:59:00+00:00",
         "approxTime": true
       },
@@ -40,11 +40,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "La Favorita tiene nuevos dueños: quién compró el emblemático edificio de Córdoba y Sarmiento",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-favorita-tiene-nuevos-duenos-quien-compro-el-emblematico-edificio-de-cordoba-y-sarmiento-20261215-0074.html",
+        "image": "https://www.rosario3.com/__export/1797367405834/sites/rosario3/img/2026/12/15/la-favorita--4--jpg-674994428_-1-.jpg_1825222445.jpg",
+        "summary": "La cadena uruguaya Indian, perteneciente al grupo Chic Parisien, adquirió la propiedad y proyecta instalar una tienda departamental multimarcas",
+        "pubDate": "2026-12-15T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El FMI aprobó la revisión del acuerdo con Argentina y habilitó un desembolso de US$ 900 millones",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-fmi-aprobo-la-revision-del-acuerdo-con-argentina-y-habilito-un-desembolso-de-us-900-millones-20261215-0084.html",
         "image": "https://www.rosario3.com/__export/1797378843812/sites/rosario3/img/2026/12/15/fmi.jpg_1825222445.jpg",
         "summary": "Los fondos se sumarán a las reservas del Tesoro y contribuirán a afrontar los vencimientos de deuda de enero, que ascienden a unos US$ 4.370 millones. El organismo también concedió una dispensa por el incumplimiento de la meta de superávit fiscal primario de junio",
-        "pubDate": "2026-12-15T11:56:00+00:00",
+        "pubDate": "2026-12-15T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-inflacion-de-noviembre-fue-del-15-y-acumulo-un-283-en-lo-que-va-del-ano-20261215-0067.html",
         "image": "https://www.rosario3.com/__export/1781729039466/sites/rosario3/img/2026/06/17/inflacixn_compras_canasta_bxsica-3646.jpg_1825222445.jpg",
         "summary": "El Índice de Precios al Consumidor registró una desaceleración respecto de octubre, cuando había sido del 2,2% y alcanzó una variación interanual del 31,9%. Vivienda y servicios públicos encabezaron los aumentos, mientras que Alimentos y bebidas tuvo la menor suba mensual",
-        "pubDate": "2026-12-15T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Un camión volcó bajo el puente La Virginia y un taxi lo chocó: trasladaron a una mujer en helicóptero",
-        "link": "https://www.rosario3.com/informaciongeneral/un-camion-choco-el-puente-la-virginia-y-volco-sobre-un-taxi-trasladaron-a-una-mujer-en-helicoptero-20261215-0066.html",
-        "image": "https://www.rosario3.com/__export/1797363394979/sites/rosario3/img/2026/12/15/puente_ferroviario.jpeg_1825222445.jpeg",
-        "summary": "Un camión que transportaba un contenedor quedó atascado por la altura en el cruce ferroviario de Pérez y volcó sobre la calzada, donde fue embestido por un taxi. La pasajera del coche de alquiler sufrió politraumatismos y fue derivada de urgencia al Heca. Las imágenes",
         "pubDate": "2026-12-15T11:54:00+00:00",
         "approxTime": true
       },
@@ -85,20 +85,29 @@
       },
       {
         "source": "Rosario3",
-        "title": "Copa Davis: Argentina volverá a jugar en Neuquén ante Eslovaquia, pero habrá un cambio importante en la sede",
-        "link": "https://www.rosario3.com/deportes/copa-davis-argentina-volvera-a-jugar-en-neuquen-ante-eslovaquia-pero-habra-un-cambio-importante-en-la-sede-20261215-0079.html",
-        "image": "https://www.rosario3.com/__export/1797370932735/sites/rosario3/img/2026/12/15/ruca_che_davis.jpg_1166171275.jpg",
-        "summary": "El equipo nacional disputará la primera ronda de los Qualifiers 2027 en el estadio Ruca Che, entre el 5 y el 7 de febrero. A diferencia de la serie anterior frente a Turquía, esta vez jugará sobre polvo de ladrillo y bajo techo",
+        "title": "Un camión volcó bajo el puente La Virginia y un taxi lo chocó: trasladaron a una mujer en helicóptero",
+        "link": "https://www.rosario3.com/informaciongeneral/un-camion-choco-el-puente-la-virginia-y-volco-sobre-un-taxi-trasladaron-a-una-mujer-en-helicoptero-20261215-0066.html",
+        "image": "https://www.rosario3.com/__export/1797363394979/sites/rosario3/img/2026/12/15/puente_ferroviario.jpeg_1825222445.jpeg",
+        "summary": "Un camión que transportaba un contenedor quedó atascado por la altura en el cruce ferroviario de Pérez y volcó sobre la calzada, donde fue embestido por un taxi. La pasajera del coche de alquiler sufrió politraumatismos y fue derivada de urgencia al Heca. Las imágenes",
         "pubDate": "2026-12-15T11:51:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Imputaron a banda de microtráfico de Tío Rolo y La Lagunita liderada por “Tatita”, un preso de Piñero",
-        "link": "https://www.rosario3.com/policiales/imputaron-a-banda-de-microtrafico-de-tio-rolo-y-la-lagunita-liderada-por-tatita-un-preso-de-pinero-20261215-0052.html",
-        "image": "https://www.rosario3.com/__export/1796220775412/sites/rosario3/img/2026/12/02/pdi_allanamiento_casablanca_1.jpg_1010838667.jpg",
-        "summary": "La presunta estructura fue llevada a audiencia este martes por los fiscales Diego Giro y Brenda Debiasi. Opera al menos desde agosto de 2024 bajo las órdenes del recluso que está alojado en el pabellón 3 de esa cárcel, quien delegó la administración de los búnkeres y la droga en…",
+        "title": "La nafta aumentó casi el doble que el petróleo internacional durante el gobierno de Milei: qué dice el informe",
+        "link": "https://www.rosario3.com/informaciongeneral/la-nafta-aumento-casi-el-doble-que-el-petroleo-internacional-durante-el-gobierno-de-milei-que-dice-el-informe-20261215-0076.html",
+        "image": "https://www.rosario3.com/__export/1797367480201/sites/rosario3/img/2026/09/25/nafta-ypf-6ab6396d75677_-1-_1.jpg_1768680118.jpg",
+        "summary": "Un relevamiento del Centro de Economía Política Argentina (CEPA) reveló que la nafta Súper acumuló una suba del 59,3% entre enero de 2023 y octubre de 2026, mientras que el barril Brent aumentó un 29,6%. Los factores que explican la diferencia entre el precio internacional y lo…",
         "pubDate": "2026-12-15T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Solo el 42% de los argentinos se considera feliz y los jóvenes son los más afectados",
+        "link": "https://www.rosario3.com/informaciongeneral/solo-el-42-de-los-argentinos-se-considera-feliz-y-los-jovenes-son-los-mas-afectados-20261215-0068.html",
+        "image": "https://www.rosario3.com/__export/1797364186456/sites/rosario3/img/2026/12/15/arg.png_786111822.png",
+        "summary": "Un relevamiento de la Universidad Siglo 21 detectó un aumento del malestar emocional, el nerviosismo y el agotamiento laboral. Además, el indicador general acumula tres años de retroceso y alcanzó su registro más bajo desde 2018",
+        "pubDate": "2026-12-15T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,15 +116,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/denuncian-el-maltrato-a-un-cachorro-de-puma-en-un-campo-bonaerense-y-reclaman-endurecer-la-ley-de-fauna-20261215-0085.html",
         "image": "https://www.rosario3.com/__export/1797379281078/sites/rosario3/img/2026/12/15/puma.jpg_982625323.jpg",
         "summary": "La difusión de un video que muestra a un trabajador rural levantando por la cola y revoleando a un cachorro de puma que intentaba huir motivó una denuncia en redes de una fundación protectora de animales y un nuevo reclamo para modificar la ley de fauna silvestre y endurecer las…",
-        "pubDate": "2026-12-15T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Detuvieron a cuatro personas en dos operativos y secuestraron un vehículo presuntamente utilizado en un ataque a tiros",
-        "link": "https://www.rosario3.com/policiales/detuvieron-a-cuatro-personas-en-dos-operativos-y-secuestraron-un-vehiculo-presuntamente-utilizado-en-un-ataque-a-tiros-20261215-0065.html",
-        "image": "https://www.rosario3.com/__export/1797362631958/sites/rosario3/img/2026/12/15/auto.jpg_982625323.jpg",
-        "summary": "Tras un aviso al 911 que permitió ubicar un Fiat Punto rojo, la policía incautó un revólver calibre 22 largo en Centeno al 500 y halló el auto en Rouillón y Seguí en el marco de una investigación por el ataque a tiros contra una joven de 26 años perpetrado el domingo al mediodía…",
         "pubDate": "2026-12-15T11:48:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Colapinto homenajeó al monito fallecido: \"Duermo con la remera de Punch\"",
+        "link": "https://www.lacapital.com.ar/ovacion/colapinto-homenajeo-al-monito-fallecido-duermo-la-remera-punch-n10297801.html",
+        "image": "https://media.lacapital.com.ar/p/a6db7df159cf6c6660d627aa146d67f3/adjuntos/203/imagenes/103/594/0103594547/2026-12-15-colapinto-punch.jpg",
+        "summary": "El piloto de Alpine fue un gran fanático del mono que se hizo viral y dijo que está muy triste por su muerte",
+        "pubDate": "2026-12-16T01:07:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "La cumbre entre Caputo y Bessent evitó una nueva suba del riesgo país",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c6fc70fd9247d90965f6325f012caf9d/adjuntos/203/imagenes/102/553/0102553382/80763515jpg.jpeg",
         "summary": "Lo indica un informe de inteligencia expuesto en la Justicia federal en la última audiencia, entre otros indicios que van más allá del único policía detenido",
         "pubDate": "2026-12-15T20:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Libertad Avanza va por el cierre del Centro de Estudios Che Guevara",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-libertad-avanza-va-el-cierre-del-centro-estudios-che-guevara-n10297741.html",
-        "image": "https://media.lacapital.com.ar/p/887b1314cbcb728f3d5cc17e7438e862/adjuntos/203/imagenes/101/706/0101706193/1200x675/smart/ciclo-che-guevarajpg.jpg",
-        "summary": "Desde el bloque libertario en el Concejo afirmaron que \"Rosario no puede reivindicar en sus espacios públicos a un asesino\". Expectativas para saber si Unidos se sumará a la propuesta",
-        "pubDate": "2026-12-15T20:15:00+00:00",
         "approxTime": false
       }
     ]
