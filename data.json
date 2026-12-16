@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:01:21.278853+00:00",
+  "generatedAt": "2026-12-16T03:31:01.613626+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Arroyito: una chica fue baleada en la cabeza y arrestaron a su novio",
+        "link": "https://www.lacapital.com.ar/policiales/arroyito-una-chica-fue-baleada-la-cabeza-y-arrestaron-su-novio-n10297808.html",
+        "image": "https://media.lacapital.com.ar/p/b33154ce2589a378b15fa6a52fec31a0/adjuntos/203/imagenes/103/594/0103594680/policiales-by_mbustamante-010.jpg",
+        "summary": "La víctima tiene 23 años y, según trascendió, su pareja afirmó que intentó quitarse la vida",
+        "pubDate": "2026-12-16T02:55:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: miércoles con más calor a la espera de lluvias",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-miercoles-mas-calor-la-espera-lluvias-n10297807.html",
         "image": "https://media.lacapital.com.ar/p/55e32c67b716e5e7a2b37710aa29defa/adjuntos/203/imagenes/103/594/0103594657/2026-12-15-clima-by-vbenedetto-80591037.jpg",
@@ -262,15 +271,6 @@
         "link": "https://www.lacapital.com.ar/politica/milei-rechazo-regular-la-inteligencia-artificial-para-innovar-hay-que-ser-libres-n10297782.html",
         "image": "https://media.lacapital.com.ar/p/c70efd5ece13914982d66034eafd5ef2/adjuntos/203/imagenes/103/594/0103594330/1200x675/smart/milei-g20-ia.jpg",
         "summary": "El presidente defendió la innovación ante los líderes mundiales en la cumbre del G20. El primer mandatario rechazó los temores al desempleo generalizado",
-        "pubDate": "2026-12-15T22:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's: la continuidad de Kudelka está muy cerca de naufragar y en el horizonte asoma Berizzo",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-la-continuidad-kudelka-esta-muy-cerca-naufragar-y-el-horizonte-asoma-berizzo-n10297785.html",
-        "image": "https://media.lacapital.com.ar/p/c928a21bde6962b21c08d2ba1f41b94c/adjuntos/203/imagenes/103/594/0103594341/nob-ber-76643051.jpg",
-        "summary": "En medio de múltiples versiones cruzadas en Newell's, todo indica que la negociación con el técnico se complicó más de la cuenta",
         "pubDate": "2026-12-15T22:28:00+00:00",
         "approxTime": false
       }
