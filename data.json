@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:01:07.414900+00:00",
+  "generatedAt": "2026-12-16T13:30:59.422161+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,33 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Estados Unidos aprobó un análisis de sangre que busca detectar más de 100 tipos de cáncer",
+        "link": "https://www.lacapital.com.ar/informacion-general/estados-unidos-aprobo-un-analisis-sangre-que-busca-detectar-mas-100-tipos-cancer-n10297855.html",
+        "image": "https://media.lacapital.com.ar/p/2ac21b9db2f2f97d2f09d4af89785da7/adjuntos/203/imagenes/103/595/0103595151/1200x675/smart/test-cancer.png",
+        "summary": "El test Galleri fue autorizado para adultos mayores de 50 años. Aunque promete ampliar la detección temprana, aún no se demostró que reduzca la mortalidad",
+        "pubDate": "2026-12-16T13:23:49+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Indian pisa fuerte en Rosario: abrió en el Portal, desembarca en la peatonal y compró La Favorita",
+        "link": "https://www.lacapital.com.ar/la-ciudad/indian-pisa-fuerte-rosario-abrio-el-portal-desembarca-la-peatonal-y-compro-la-favorita-n10297837.html",
+        "image": "https://media.lacapital.com.ar/p/9a90a425044da3a55d28ad9c79fff891/adjuntos/203/imagenes/103/335/0103335913/1200x675/smart/indian.jpg",
+        "summary": "Tras desembarcar en Portal y preparar un local en peatonal Córdoba, Indian concretó la compra del histórico edificio de Sarmiento y Córdoba. Quiénes son y qué impronta le quieren dar a sus locales",
+        "pubDate": "2026-12-16T13:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "¿Qué hacer con las mascotas al irse de vacaciones?",
+        "link": "https://www.lacapital.com.ar/turismo/que-hacer-las-mascotas-al-irse-vacaciones-n10297554.html",
+        "image": "https://media.lacapital.com.ar/p/4d8a6b477f8f78921dde59cf04c1e8c8/adjuntos/203/imagenes/103/592/0103592052/1200x675/smart/image.png",
+        "summary": "A la hora de viajar, muchas veces no se puede sumar a la mascota. Una lista de recomendaciones para organizar una estadía bien cuidada",
+        "pubDate": "2026-12-16T13:09:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Un botellazo y una puñalada en el cuello: internaron a una muchacha herida en zona oeste",
         "link": "https://www.lacapital.com.ar/policiales/un-botellazo-y-una-punalada-el-cuello-internaron-una-muchacha-herida-zona-oeste-n10297829.html",
         "image": "https://media.lacapital.com.ar/p/d20966274ff96ef04b77e20eb961a552/adjuntos/203/imagenes/103/594/0103594954/hospital-centenario.jpg",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/e9b9969feb03ee604bff7dbc190ca10d/adjuntos/203/imagenes/103/585/0103585238/1200x675/smart/la-replica-del-mclaren-formula-1-llegara-al-monumento-la-bandera-del-17-al-20-diciembre.jpg",
         "summary": "Del 17 al 20 de diciembre Rosario será la última parada del Tour Nación de Mastercard y Banco Nación. Con compras en Alto Rosario Shopping, los clientes podrán canjear gorras, botellas y paraguas del equipo",
         "pubDate": "2026-12-16T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Murió la joven baleada en zona norte: investigan el caso como presunto femicidio",
-        "link": "https://www.lacapital.com.ar/policiales/murio-la-joven-baleada-zona-norte-investigan-el-caso-como-presunto-femicidio-n10297824.html",
-        "image": "https://media.lacapital.com.ar/p/51b92085dad91de111b670a15beb3cf2/adjuntos/203/imagenes/103/595/0103595059/1200x675/smart/femicidio-zona-norte.jpg",
-        "summary": "Lucía Milagros Fagunde tenía 23 años. Falleció anoche en el Heca tras recibir un balazo en la cabeza. Su novio está detenido como sospechoso",
-        "pubDate": "2026-12-16T10:49:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Noize, el club de vinilo que editó a Dillom y busca democratizar el formato",
-        "link": "https://www.lacapital.com.ar/zoom/noize-el-club-vinilo-que-edito-dillom-y-busca-democratizar-el-formato-n10297712.html",
-        "image": "https://media.lacapital.com.ar/p/9b3ca0748cbb27a490e3755692604963/adjuntos/203/imagenes/103/594/0103594707/image-2026-12-15t153125241.jpg",
-        "summary": "Después de más de una década en Brasil, el proyecto desembarcó en Argentina con el objetivo de reactivar la escucha activa de música",
-        "pubDate": "2026-12-16T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La agroindustria en alerta por el futuro del Mercosur",
-        "link": "https://www.lacapital.com.ar/agro/la-agroindustria-alerta-el-futuro-del-mercosur-n10297739.html",
-        "image": "https://media.lacapital.com.ar/p/13e9ecc3dde65858280ec012cd638f5d/adjuntos/203/imagenes/102/684/0102684125/2025-09-17-lula-milei-mercosur.jpg",
-        "summary": "La agroindustria argentina enfrenta un desafío crucial para mantener el acceso preferencial a Brasil sin descuidar la inserción en mercados externos. El análisis de la Fundación Inai sobre el futuro del Mercosur",
-        "pubDate": "2026-12-16T09:15:00+00:00",
         "approxTime": false
       }
     ]
