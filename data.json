@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:53:07.299121+00:00",
+  "generatedAt": "2026-12-16T19:01:06.708435+00:00",
   "sites": {
     "rosario3": [
       {
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Detuvieron a un estudiante acusado de hackear más de 1.400 cuentas y robar fotos íntimas de mujeres para intercambiarlas en foros internacionales",
+        "link": "https://www.rosario3.com/informaciongeneral/detuvieron-a-un-estudiante-acusado-de-hackear-mas-de-1.400-cuentas-y-robar-fotos-intimas-de-mujeres-para-intercambiarlas-en-foros-internacionales-20261216-0040.html",
+        "image": "https://www.rosario3.com/__export/1797445481312/sites/rosario3/img/2026/12/16/hacker.png_786111822.png",
+        "summary": "El joven, de 22 años y alumno de Ingeniería en Sistemas de la UTN Córdoba, permanece con prisión preventiva en el penal de Bouwer. La investigación contabilizó más de 100.000 intentos de acceso a cuentas de distintas instituciones educativas y determinó que más del 90% de las…",
+        "pubDate": "2026-12-16T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Mirtha Legrand anunció su retiro de la televisión: \"No voy a seguir trabajando, estoy muy mayor\"",
         "link": "https://www.rosario3.com/ocio/mirtha-legrand-anuncio-su-retiro-de-la-television-no-voy-a-seguir-trabajando-estoy-muy-mayor-20261216-0036.html",
         "image": "https://www.rosario3.com/__export/1797442016439/sites/rosario3/img/2026/12/16/mirtha.jpg_982625323.jpg",
         "summary": "Desde la Embajada de España, donde fue condecorada con la Cruz de Oficial de la Orden de Isabel la Católica, la diva communicó el fin de su carrera. La semana próxima será su despedida",
-        "pubDate": "2026-12-16T11:49:00+00:00",
+        "pubDate": "2026-12-16T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-reina-maxima-debio-viajar-de-urgencia-a-la-argentina-que-paso-20261216-0033.html",
         "image": "https://www.rosario3.com/__export/1797436764358/sites/rosario3/img/2026/12/16/maxima.jpg_1711904296.jpg",
         "summary": "La monarca de los Países Bajos suspendió su agenda oficial y regresó de imprevisto al país por un problema con su madre, María del Carmen Cerruti, de 82 años",
-        "pubDate": "2026-12-16T11:48:00+00:00",
+        "pubDate": "2026-12-16T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,20 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/efecto-scott-bessent-el-riesgo-pais-baja-fuerte-y-se-ubica-por-debajo-de-los-900-puntos-20261216-0032.html",
         "image": "https://www.rosario3.com/__export/1797436488383/sites/rosario3/img/2026/12/16/tio_scott_1.jpg_928314581.jpg",
         "summary": "Tras el encuentro entre el ministro Caputo con el secretario del Tesoro estadounidense, los bonos argentinos en dólares recuperan valor y eso impacta en el índice que elabora el J.P. Morgan",
-        "pubDate": "2026-12-16T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Una cerealera restauró el histórico Palacio Censi, que vuelve a brillar en la esquina de Entre Ríos y Santa Fe",
-        "link": "https://www.rosario3.com/informaciongeneral/una-cerealera-restauro-el-historico-palacio-censi-que-vuelve-a-brillar-en-la-esquina-de-entre-rios-y-santa-fe-20261216-0025.html",
-        "image": "https://www.rosario3.com/__export/1797442901303/sites/rosario3/img/2026/12/16/nota_mariano.png_786111822.png",
-        "summary": "La recuperación del edificio céntrico demandó cinco años de obra. Se preservó su arquitectura original y se incorporaron espacios contemporáneos, tecnología y criterios de sustentabilidad para las nuevas oficinas",
         "pubDate": "2026-12-16T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Santa Fe tuvo la inflación mensual más baja del año, pero los servicios presionaron los bolsillos",
+        "link": "https://www.lacapital.com.ar/economia/santa-fe-tuvo-la-inflacion-mensual-mas-baja-del-ano-pero-los-servicios-presionaron-los-bolsillos-n10297918.html",
+        "image": "https://media.lacapital.com.ar/p/c2642c5ba9a11bae12e17d0be5263fc0/adjuntos/203/imagenes/023/062/0023062178/1200x675/smart/7616490jpgthumbjpg.jpg",
+        "summary": "Los precios subieron un 1,5 % en noviembre y un 31,5 % frente a un año atrás. Vivienda y servicios básicos avanzó un 47,5 % interanual",
+        "pubDate": "2026-12-16T18:47:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Ayuda escolar de Ansés: cómo es el trámite para cobrarla en diciembre",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1bf3d12fefdd9da152029744838e1eb6/adjuntos/203/imagenes/103/190/0103190062/1200x675/smart/la-favorita-16-lv.jpg",
         "summary": "El secretario de Desarrollo Económico y Empleo, Leandro Lopérgolo, dijo que la venta al grupo uruguayo Chic Parisien \"le va a venir muy bien al centro\"",
         "pubDate": "2026-12-16T15:11:28+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's vivió su cena anual con la presencia de varios exjugadores Leprosos",
-        "link": "https://www.lacapital.com.ar/newells-vivio-su-cena-anual-la-presencia-varios-exjugadores-leprosos-n10297850.html",
-        "image": "https://media.lacapital.com.ar/p/4d368271795dcefbd47af294db68c345/adjuntos/203/imagenes/103/595/0103595296/1200x675/smart/image-9.jpg",
-        "summary": "Con una buena cantidad de estrellas e ídolos Leprosos, los hinchas de Newell's vivieron una noche vestida de rojo y negro",
-        "pubDate": "2026-12-16T14:57:09+00:00",
         "approxTime": false
       }
     ]
