@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:01:09.347979+00:00",
+  "generatedAt": "2026-12-17T22:31:01.211138+00:00",
   "sites": {
     "rosario3": [
       {
@@ -49,19 +49,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "La inflación mayorista fue del 0% en noviembre y marcó el registro más bajo de la gestión Milei",
-        "link": "https://www.rosario3.com/informaciongeneral/la-inflacion-mayorista-fue-del-0-en-noviembre-y-marco-el-registro-mas-bajo-de-la-gestion-milei-20261217-0069.html",
-        "image": "https://www.rosario3.com/__export/1797539810133/sites/rosario3/img/2026/12/17/inflacion0.jpg_928314580.jpg",
-        "summary": "El índice de precios internos al por mayor no registró variaciones respecto de octubre, según informó el Indec. En la comparación interanual, acumuló un incremento del 27,7%",
+        "title": "La Provincia dispuso asueto administrativo para el 24 y 31 de diciembre",
+        "link": "https://www.rosario3.com/informaciongeneral/la-provincia-dispuso-asueto-administrativo-para-el-24-y-31-de-diciembre-20261217-0075.html",
+        "image": "https://www.rosario3.com/__export/1797545431102/sites/rosario3/img/2026/12/17/asueto.jpg_1825222445.jpg",
+        "summary": "La medida alcanza al personal de la Administración Pública Provincial y establece que deberán garantizarse los servicios esenciales. Se suma al asueto que ya había dispuesto la Municipalidad de Rosario, mientras se espera una definición del Gobierno nacional",
         "pubDate": "2026-12-17T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Milei sorprendió a Pedro Rosemblat y lo invitó a entrevistarlo en la Casa Rosada",
-        "link": "https://www.rosario3.com/politica/milei-sorprendio-a-pedro-rosemblat-y-lo-invito-a-entrevistarlo-en-la-casa-rosada-20261217-0053.html",
-        "image": "https://www.rosario3.com/__export/1797530348060/sites/rosario3/img/2026/12/17/retratos_divididos_de_milei_y_rosemblat.png_374587788.png",
-        "summary": "El presidente tomó el desafío que le hicieron desde el streaming de Gelatina. Sería su primera nota con un periodista opositor. Cómo reaccionó el marido de Lali Espósito",
+        "title": "La inflación mayorista fue del 0% en noviembre y marcó el registro más bajo de la gestión Milei",
+        "link": "https://www.rosario3.com/informaciongeneral/la-inflacion-mayorista-fue-del-0-en-noviembre-y-marco-el-registro-mas-bajo-de-la-gestion-milei-20261217-0069.html",
+        "image": "https://www.rosario3.com/__export/1797539810133/sites/rosario3/img/2026/12/17/inflacion0.jpg_928314580.jpg",
+        "summary": "El índice de precios internos al por mayor no registró variaciones respecto de octubre, según informó el Indec. En la comparación interanual, acumuló un incremento del 27,7%",
         "pubDate": "2026-12-17T11:54:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Santa Fe decretó asueto administrativo para el 24 y el 31 de diciembre",
+        "link": "https://www.lacapital.com.ar/informacion-general/santa-fe-decreto-asueto-administrativo-el-24-y-el-31-diciembre-n10298195.html",
+        "image": "https://media.lacapital.com.ar/p/618bee6a1e6603d9bd634144e86a544b/adjuntos/203/imagenes/103/598/0103598275/casa-gris.jpg",
+        "summary": "El gobierno provincial dispuso que el personal de la administración pública no trabaje durante las dos jornadas previas a Navidad y Año Nuevo",
+        "pubDate": "2026-12-17T22:17:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Animales y crecida del río Paraná: el desafío de cuidar crías para devolverlas a la naturaleza",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/2bb8eb2d276ffde0e81491fe8ba64224/adjuntos/203/imagenes/102/444/0102444141/1200x675/smart/image-2025-06-02t210608708png.png",
         "summary": "La dupla Favio Orsi-Sergio Gómez volverá a dirigir a Platense, con el que ganaron el título del Apertura de ese año",
         "pubDate": "2026-12-17T18:46:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Senado debate el presupuesto 2027 con un aumento de fondos para las universidades",
-        "link": "https://www.lacapital.com.ar/el-senado-debate-el-presupuesto-2027-un-aumento-fondos-las-universidades-n10298132.html",
-        "image": "https://media.lacapital.com.ar/p/5f44179afa3fc9404f79fbeef182a8e0/adjuntos/203/imagenes/103/597/0103597821/1200x675/smart/image-69.jpg",
-        "summary": "La Cámara alta inició su primera sesión extraordinaria del año alta con una agenda que incluye además el Súper Rigi y la ley Hojarasca",
-        "pubDate": "2026-12-17T18:21:00+00:00",
         "approxTime": false
       }
     ]
