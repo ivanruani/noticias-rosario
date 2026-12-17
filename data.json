@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:01:11.058494+00:00",
+  "generatedAt": "2026-12-17T00:30:58.251018+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,11 +22,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Alerta por tormentas fuertes para este jueves y viernes en Rosario y la región",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-fuertes-para-este-jueves-y-viernes-en-rosario-y-la-region-20261216-0064.html",
+        "image": "https://www.rosario3.com/__export/1797461722645/sites/rosario3/img/2026/12/16/tormenta.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico anticipa lluvias intensas, ráfagas, actividad eléctrica y posible caída de granizo, con precipitaciones acumuladas de entre 30 y 60 milímetros. La mejora llegaría el viernes por la tarde, aunque la inestabilidad regresaría la semana próxima",
+        "pubDate": "2026-12-16T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Juicio por un intento de travesticidio y una brutal paliza en un súper chino: piden 19 años de prisión para el acusado",
         "link": "https://www.rosario3.com/policiales/juicio-por-un-intento-de-travesticidio-y-una-brutal-paliza-en-un-super-chino-piden-19-anos-de-prision-para-el-acusado-20261216-0065.html",
         "image": "https://www.rosario3.com/__export/1797462187276/sites/rosario3/img/2023/09/07/ladron_superchino.jpg_928314581.jpg",
         "summary": "Matías Alejandro Vázquez es juzgado por dos hechos cometidos en Rosario entre agosto y noviembre de 2023. Primero golpeó salvajemente al dueño de un supermercado de barrio La Florida para robarle y, después de recuperar la libertad, atacó con una cuchilla de carnicero a…",
-        "pubDate": "2026-12-16T11:58:00+00:00",
+        "pubDate": "2026-12-16T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,16 +44,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/docentes-y-no-docentes-de-la-unr-van-al-paro-este-jueves-mientras-el-senado-debate-el-presupuesto-2027-20261216-0056.html",
         "image": "https://www.rosario3.com/__export/1797456116038/sites/rosario3/img/2026/12/16/humanidade.jpg_1825222445.jpg",
         "summary": "La medida de fuerza afectará las actividades en las facultades y escuelas medias de Rosario, con mantenimiento de guardias mínimas. Los gremios reclaman mayor financiamiento para las universidades nacionales, recomposición salarial y el cumplimiento de la Ley de Financiamiento…",
-        "pubDate": "2026-12-16T11:57:00+00:00",
+        "pubDate": "2026-12-16T11:56:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La economía argentina cayó 1,3% en el tercer trimestre y profundizó la contracción respecto del período anterior",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-economia-argentina-cayo-13-en-el-tercer-trimestre-y-profundizo-la-contraccion-respecto-del-periodo-anterior-20261216-0051.html",
-        "image": "https://www.rosario3.com/__export/1797452424197/sites/rosario3/img/2026/12/16/pbiargentina.jpg_982625323.jpg",
-        "summary": "Con una caída interanual y un retroceso desestacionalizado del 1,6% frente al segundo trimestre, el nivel de actividad registró un balance negativo durante el tercer trimestre del año, golpeado por la baja de la inversión y el arrastre de rubros clave pese a los avances…",
-        "pubDate": "2026-12-16T11:56:00+00:00",
+        "title": "Causa ANDIS: Casación rechazó las quejas de las defensas y dejó a Diego Spagnuolo a un paso del juicio oral",
+        "link": "https://www.rosario3.com/informaciongeneral/causa-andis-casacion-rechazo-las-quejas-de-las-defensas-y-dejo-a-diego-spagnuolo-a-un-paso-del-juicio-oral-20261216-0066.html",
+        "image": "https://www.rosario3.com/__export/1797464866147/sites/rosario3/img/2026/12/16/spagnuolo.jpg_982625323.jpg",
+        "summary": "Con embargos millonarios vigentes y la discusión por los audios filtrados aún abierta en instrucción, el expediente por presuntos sobreprecios en compras para personas con discapacidad regresa al juzgado para definir los pasos a seguir",
+        "pubDate": "2026-12-16T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/entro-en-vigencia-la-ley-joaquin-que-establece-nuevas-medidas-de-seguridad-para-clubes-escuelas-y-plazas-20261216-0044.html",
         "image": "https://www.rosario3.com/__export/1797448159406/sites/rosario3/img/2026/12/16/arco_futbol_ley_joaquin.png_786111822.png",
         "summary": "La normativa 27.832 fue promulgada tras la muerte de Joaquín Stefano Gatto, el niño de 12 años que falleció al ser golpeado por un arco de fútbol durante un campamento en Neuquén. La disposición alcanza a instituciones públicas y privadas, exige condiciones adecuadas de…",
-        "pubDate": "2026-12-16T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Prohibición de cuidacoches: ya son cinco las ciudades que lo aplican en Santa Fe",
-        "link": "https://www.rosario3.com/informaciongeneral/prohibicion-de-cuidacoches-ya-son-cinco-las-ciudades-que-lo-aplican-en-santa-fe-20261216-0038.html",
-        "image": "https://www.rosario3.com/__export/1783021652143/sites/rosario3/img/2026/07/02/cuidacoches.jpg_1825222445.jpg",
-        "summary": "Además de Rosario y Santa Fe, hay convenio policial en San Lorenzo, Santo Tomé y Rafaela en adhesión a la nueva ley provincial. Qué puede hacer la fuerza ante denuncias al 911",
         "pubDate": "2026-12-16T11:54:00+00:00",
         "approxTime": true
       },
@@ -94,29 +94,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Femicidio en barrio Industrial: el tío de la víctima contó que el agresor dijo que se le había “escapado” el tiro",
-        "link": "https://www.rosario3.com/policiales/femicidio-en-barrio-industrial-el-tio-de-la-victima-conto-que-el-agresor-dijo-que-se-le-habia-escapado-el-tiro-20261216-0019.html",
-        "image": "https://www.rosario3.com/__export/1797427660993/sites/rosario3/img/2026/12/16/femicidio_carrasco_2000.jpg_1010838702.jpg",
-        "summary": "El familiar de Lucía Fagunde afirmó que el presunto femicida Alberto Manuel B. –que está detenido– le disparó a su sobrina en la parte trasera del cráneo y agregó que después “se quería ir a cambiarse de ropa”. Pide ayuda económica para poder velarla",
-        "pubDate": "2026-12-16T11:50:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Reajuste de jubilaciones: cómo hacer el reclamo judicial tras el nuevo fallo en Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/reajuste-de-jubilaciones-como-hacer-el-reclamo-judicial-tras-el-nuevo-fallo-en-rosario-20261216-0054.html",
-        "image": "https://www.rosario3.com/__export/1759773895515/sites/rosario3/img/2025/09/16/estafa_jubilados.jpg_786111822.jpg",
-        "summary": "A partir de lo dispuesto por la Cámara Federal local sobre la movilidad entre 2021 y 2024, una abogada previsional explica a quiénes apunta el reclamo, qué ocurre si se cambió de domicilio y cómo se cobran las diferencias",
-        "pubDate": "2026-12-16T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Bombazo: la China Suárez confirmó que está embarazada y espera su primer hijo con Mauro Icardi",
         "link": "https://www.rosario3.com/ocio/bombazo-la-china-suarez-confirmo-que-esta-embarazada-y-espera-su-primer-hijo-con-mauro-icardi-20261216-0057.html",
         "image": "https://www.rosario3.com/__export/1797457195411/sites/rosario3/img/2026/12/16/china_y_mauro_embarazados.jpg_928314581.jpg",
         "summary": "La actriz anunció la noticia a través de sus redes sociales con una serie de fotos en blanco y negro junto al futbolista. 'De tanto soñarnos, terminamos soñándote y deseándote mucho. Te esperamos felices', escribió",
-        "pubDate": "2026-12-16T11:48:00+00:00",
+        "pubDate": "2026-12-16T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -125,6 +107,24 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-uba-respaldo-al-investigador-de-la-uca-agustin-salvia-tras-los-cuestionamientos-de-javier-milei-por-los-datos-de-pobreza-20261216-0049.html",
         "image": "https://www.rosario3.com/__export/1797451775526/sites/rosario3/img/2026/12/16/uba_agustin_salvia.png_1151237246.png",
         "summary": "A través de una resolución del Consejo Superior, la universidad expresó su solidaridad con el director del Observatorio de la Deuda Social Argentina y defendió la libertad académica y la independencia científica. El conflicto se originó tras la difusión de un informe que estimó…",
+        "pubDate": "2026-12-16T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La economía argentina cayó 1,3% en el tercer trimestre y profundizó la contracción respecto del período anterior",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-economia-argentina-cayo-13-en-el-tercer-trimestre-y-profundizo-la-contraccion-respecto-del-periodo-anterior-20261216-0051.html",
+        "image": "https://www.rosario3.com/__export/1797452424197/sites/rosario3/img/2026/12/16/pbiargentina.jpg_982625323.jpg",
+        "summary": "Con una caída interanual y un retroceso desestacionalizado del 1,6% frente al segundo trimestre, el nivel de actividad registró un balance negativo durante el tercer trimestre del año, golpeado por la baja de la inversión y el arrastre de rubros clave pese a los avances…",
+        "pubDate": "2026-12-16T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Prohibición de cuidacoches: ya son cinco las ciudades que lo aplican en Santa Fe",
+        "link": "https://www.rosario3.com/informaciongeneral/prohibicion-de-cuidacoches-ya-son-cinco-las-ciudades-que-lo-aplican-en-santa-fe-20261216-0038.html",
+        "image": "https://www.rosario3.com/__export/1783021652143/sites/rosario3/img/2026/07/02/cuidacoches.jpg_1825222445.jpg",
+        "summary": "Además de Rosario y Santa Fe, hay convenio policial en San Lorenzo, Santo Tomé y Rafaela en adhesión a la nueva ley provincial. Qué puede hacer la fuerza ante denuncias al 911",
         "pubDate": "2026-12-16T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Una herramienta digital conectará a taxistas y usuarios de Rosario en tiempo real",
+        "link": "https://www.lacapital.com.ar/la-ciudad/una-herramienta-digital-conectara-taxistas-y-usuarios-rosario-tiempo-real-n10297735.html",
+        "image": "https://media.lacapital.com.ar/p/4f028364a2948806c15919cf7152cca6/adjuntos/203/imagenes/101/999/0101999205/1200x675/smart/app-taxisjpg.jpg",
+        "summary": "El desarrollo digital permitirá optimizar demanda, combustible y seguridad para taxistas y usuarios rosarinos sin necesidad de descargar una app",
+        "pubDate": "2026-12-17T00:22:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Condenas por abuso sexual contra una pareja en Puerto San Martín",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0c64e55525b79dcc30a529705e615cc9/adjuntos/203/imagenes/103/595/0103595858/1200x675/smart/vacunacion-ovinos2.jpeg",
         "summary": "El operativo comenzó el 30 de noviembre en la comuna chilena de Futaleufú, cerca de la frontera con la Argentina. El programa se proyecta a cinco años y combina vacunación, identificación de animales y vigilancia epidemiológica",
         "pubDate": "2026-12-16T21:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La China Suárez y Mauro Icardi anunciaron la llegada de su primer hijo juntos",
-        "link": "https://www.lacapital.com.ar/zoom/la-china-suarez-y-mauro-icardi-anunciaron-la-llegada-su-primer-hijo-juntos-n10297986.html",
-        "image": "https://media.lacapital.com.ar/p/39a2a733b926d4c872a29b4655555482/adjuntos/203/imagenes/103/596/0103596204/1200x675/smart/image-68.jpg",
-        "summary": "La actriz y el futbolista confirmaron la noticia con una tierna publicación en sus redes sociales: \"Te esperamos felices\"",
-        "pubDate": "2026-12-16T21:08:00+00:00",
         "approxTime": false
       }
     ]
