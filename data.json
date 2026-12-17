@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:30:57.627673+00:00",
+  "generatedAt": "2026-12-17T10:01:23.604592+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,11 +141,47 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Transporte: proponen un relevamiento sobre las condiciones laborales de las colectiveras en Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/transporte-proponen-un-relevamiento-las-condiciones-laborales-las-colectiveras-rosario-n10296625.html",
+        "image": "https://media.lacapital.com.ar/p/7455830c22195af8c4e45cb095d8f880/adjuntos/203/imagenes/103/582/0103582296/1200x675/smart/82923815-2.jpeg",
+        "summary": "Un proyecto en el Concejo solicita que se haga una consulta anónima para detectar posibles situaciones problemáticas para las mujeres que manejan coches del TUP",
+        "pubDate": "2026-12-17T09:40:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Buscan modernizar el registro de mascotas para fortalecer la tenencia responsable",
+        "link": "https://www.lacapital.com.ar/la-ciudad/buscan-modernizar-el-registro-mascotas-fortalecer-la-tenencia-responsable-n10297934.html",
+        "image": "https://media.lacapital.com.ar/p/99402d06cd66ab62a475c76eb69aeb7b/adjuntos/203/imagenes/103/299/0103299722/1200x675/smart/perro-frio-clima-mascota-paseo-nublado.jpg",
+        "summary": "Un proyecto en el Concejo propone incorporar la identificación electrónica obligatoria por microchip y vincularla con los datos de sus dueños. También crea una historia clínica electrónica unificada y apunta a facilitar la identificación de perros y gatos extraviados",
+        "pubDate": "2026-12-17T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Caída de ventas y aumento de costos de servicios, un combo que afecta a los paseos comerciales barriales",
         "link": "https://www.lacapital.com.ar/la-ciudad/caida-ventas-y-aumento-costos-servicios-un-combo-que-afecta-los-paseos-comerciales-barriales-n10297957.html",
         "image": "https://media.lacapital.com.ar/p/33738a3a38a14b1619f38f8893f12924/adjuntos/203/imagenes/103/596/0103596492/1200x675/smart/82961100jpegthumb.jpg",
         "summary": "Los locales vacíos alcanzaron su nivel más alto en los últimos seis años, según el relevamiento llevado a cabo por corredores inmobiliarios y la UNR",
         "pubDate": "2026-12-17T09:20:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Crónicas de campaña desde el lote: lluvias \"espectaculares\" para maíz, pero frenan trigo y soja de segunda",
+        "link": "https://www.lacapital.com.ar/agro/cronicas-campana-el-lote-lluvias-espectaculares-maiz-pero-frenan-trigo-y-soja-segunda-n10297972.html",
+        "image": "https://media.lacapital.com.ar/p/2650e4f4fc68909a911d2e2f78d3c9c0/adjuntos/203/imagenes/103/596/0103596076/1200x675/smart/lotes-maiz-las-parejas-diciembre-26.jpeg",
+        "summary": "Las últimas lluvias resultaron beneficiosas para el maíz, pero generaron demoras en la cosecha de trigo y la siembra de soja de segunda. Desde Las Parejas y Teodelina, asesores y productores Crea cuentan la foto de campaña de esta semana",
+        "pubDate": "2026-12-17T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Los salarios universitarios necesitan un aumento del 33% para recuperar su nivel de 2023",
+        "link": "https://www.lacapital.com.ar/economia/los-salarios-universitarios-necesitan-un-aumento-del-33-recuperar-su-nivel-2023-n10297964.html",
+        "image": "https://media.lacapital.com.ar/p/88df2009df12c5ad4d4e964cdab405db/adjuntos/203/imagenes/101/935/0101935317/2024-10-07-marcha-universitaria-by_lvincenti-80568459jpg.jpg",
+        "summary": "En el Conicet, la recomposición salarial necesaria llega al 68,1%. El Grupo EPC proyecta que la masa salarial del sistema científico cerrará 2026 con una caída real del 32,7% en tres años",
+        "pubDate": "2026-12-17T09:15:00+00:00",
         "approxTime": false
       },
       {
@@ -163,24 +199,6 @@
         "link": "https://www.lacapital.com.ar/la-ciudad/cuales-son-las-plantas-medicinales-mas-utilizadas-los-rosarinos-n10297591.html",
         "image": "https://media.lacapital.com.ar/p/9ccde017a5fb504800aa4b72694a0ed8/adjuntos/203/imagenes/103/592/0103592513/1200x675/smart/burito-planta-medicinal.jpg",
         "summary": "En la ciudad hay huertas comunitarias y centros de salud donde se cultivan. Se aprobó una ordenanza para darle más impulso al acceso de estos productos vegetales que pueden aliviar malestares",
-        "pubDate": "2026-12-17T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los salarios universitarios necesitan un aumento del 33% para recuperar su nivel de 2023",
-        "link": "https://www.lacapital.com.ar/economia/los-salarios-universitarios-necesitan-un-aumento-del-33-recuperar-su-nivel-2023-n10297964.html",
-        "image": "https://media.lacapital.com.ar/p/88df2009df12c5ad4d4e964cdab405db/adjuntos/203/imagenes/101/935/0101935317/2024-10-07-marcha-universitaria-by_lvincenti-80568459jpg.jpg",
-        "summary": "En el Conicet, la recomposición salarial necesaria llega al 68,1%. El Grupo EPC proyecta que la masa salarial del sistema científico cerrará 2026 con una caída real del 32,7% en tres años",
-        "pubDate": "2026-12-17T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Crónicas de campaña desde el lote: lluvias \"espectaculares\" para maíz, pero frenan trigo y soja de segunda",
-        "link": "https://www.lacapital.com.ar/agro/cronicas-campana-el-lote-lluvias-espectaculares-maiz-pero-frenan-trigo-y-soja-segunda-n10297972.html",
-        "image": "https://media.lacapital.com.ar/p/2650e4f4fc68909a911d2e2f78d3c9c0/adjuntos/203/imagenes/103/596/0103596076/1200x675/smart/lotes-maiz-las-parejas-diciembre-26.jpeg",
-        "summary": "Las últimas lluvias resultaron beneficiosas para el maíz, pero generaron demoras en la cosecha de trigo y la siembra de soja de segunda. Desde Las Parejas y Teodelina, asesores y productores Crea cuentan la foto de campaña de esta semana",
         "pubDate": "2026-12-17T09:15:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8940d10cd558a863d1bce4bb1c366f06/adjuntos/203/imagenes/101/284/0101284402/1200x675/smart/navidadjpg.jpg",
         "summary": "La jornada se realizará este sábado 19 de diciembre, de 10 a 20, con propuestas culturales, promociones comerciales y la presencia de Papá Noel",
         "pubDate": "2026-12-17T00:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Premios Oscar 2027: se conocieron las listas cortas y no hay nominación argentina",
-        "link": "https://www.lacapital.com.ar/zoom/premios-oscar-2027-se-conocieron-las-listas-cortas-y-no-hay-nominacion-argentina-n10297906.html",
-        "image": "https://media.lacapital.com.ar/p/9c78f035fd0b271bbb0208edff755d59/adjuntos/203/imagenes/103/595/0103595677/1200x675/smart/image-2026-12-16t140605737.jpg",
-        "summary": "La Academia de Hollywood anunció las preselecciones para la 99ª edición de los premios, que tendrá lugar el 14 de marzo",
-        "pubDate": "2026-12-17T00:26:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Una herramienta digital conectará a taxistas y usuarios de Rosario en tiempo real",
-        "link": "https://www.lacapital.com.ar/la-ciudad/una-herramienta-digital-conectara-taxistas-y-usuarios-rosario-tiempo-real-n10297735.html",
-        "image": "https://media.lacapital.com.ar/p/4f028364a2948806c15919cf7152cca6/adjuntos/203/imagenes/101/999/0101999205/1200x675/smart/app-taxisjpg.jpg",
-        "summary": "El desarrollo digital permitirá optimizar demanda, combustible y seguridad para taxistas y usuarios rosarinos sin necesidad de descargar una app",
-        "pubDate": "2026-12-17T00:22:00+00:00",
         "approxTime": false
       }
     ]
