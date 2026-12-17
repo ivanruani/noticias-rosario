@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:31:20.257858+00:00",
+  "generatedAt": "2026-12-17T12:01:13.320137+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Newell's confirmó que el futsal masculino seguirá compitiendo en AFA durante 2027",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-confirmo-que-el-futsal-masculino-seguira-compitiendo-afa-2027-n10298040.html",
+        "image": "https://media.lacapital.com.ar/p/83875523e4c9f14fc75a95ffe50fecd4/adjuntos/203/imagenes/103/596/0103596997/1200x675/smart/futsal-newells.png",
+        "summary": "Tras anunciar que dejaría los torneos nacionales por motivos económicos, el club dio marcha atrás luego de los reclamos de socios y referentes",
+        "pubDate": "2026-12-17T11:59:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Ladrones en bicicleta violentan la puerta y entran a robar en una concesionaria de Echesortu",
+        "link": "https://www.lacapital.com.ar/policiales/ladrones-bicicleta-violentan-la-puerta-y-entran-robar-una-concesionaria-echesortu-n10298043.html",
+        "image": "https://media.lacapital.com.ar/p/3fd39fc00fc1dbd48e300d3805f40236/adjuntos/203/imagenes/103/596/0103596996/1200x675/smart/escruche-agencia-motos.jpg",
+        "summary": "Sucedió este jueves poco después de las 5.30 en Mendoza al 4600. Solo se llevaron una computadora pero quedaron grabados por las cámaras",
+        "pubDate": "2026-12-17T11:32:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Diputados le dio sanción definitiva a la ley de biocombustibles con gran apoyo de Santa Fe",
         "link": "https://www.lacapital.com.ar/politica/diputados-le-dio-sancion-definitiva-la-ley-biocombustibles-gran-apoyo-santa-fe-n10298031.html",
         "image": "https://media.lacapital.com.ar/p/39b824086b75c67c3ef625bc5c00696d/adjuntos/203/imagenes/103/596/0103596944/sesion-diputados.jpeg",
@@ -195,19 +213,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Una nueva miniserie de Netflix reconstruye un misterioso homicidio que nunca se pudo resolver",
-        "link": "https://www.lacapital.com.ar/zoom/una-nueva-miniserie-netflix-reconstruye-un-misterioso-homicidio-que-nunca-se-pudo-resolver-n10297774.html",
-        "image": "https://media.lacapital.com.ar/p/427157f80af93f2a4dea3982c4fb8410/adjuntos/203/imagenes/103/594/0103594258/1200x675/smart/image-21.png",
-        "summary": "“El asesinato de JonBenét Ramsey” gira sobre un crimen perpretado en 1996: el homicidio de una niña de 6 años en Estados Unidos",
+        "title": "Cómo preparar frappuccino, el café frío y dulce ideal para el verano",
+        "link": "https://www.lacapital.com.ar/informacion-general/como-preparar-frappuccino-el-cafe-frio-y-dulce-ideal-el-verano-n10297978.html",
+        "image": "https://media.lacapital.com.ar/p/3e46501c13f35641d69ed8bd83e15892/adjuntos/203/imagenes/103/596/0103596172/1200x675/smart/image-26.png",
+        "summary": "Esta bebida dulce y cremosa es una de las más elegidas en temporadas de calor. Prepararla en casa es fácil y mucho más económico",
         "pubDate": "2026-12-17T10:46:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Cómo preparar frappuccino, el café frío y dulce ideal para el verano",
-        "link": "https://www.lacapital.com.ar/informacion-general/como-preparar-frappuccino-el-cafe-frio-y-dulce-ideal-el-verano-n10297978.html",
-        "image": "https://media.lacapital.com.ar/p/3e46501c13f35641d69ed8bd83e15892/adjuntos/203/imagenes/103/596/0103596172/1200x675/smart/image-26.png",
-        "summary": "Esta bebida dulce y cremosa es una de las más elegidas en temporadas de calor. Prepararla en casa es fácil y mucho más económico",
+        "title": "Una nueva miniserie de Netflix reconstruye un misterioso homicidio que nunca se pudo resolver",
+        "link": "https://www.lacapital.com.ar/zoom/una-nueva-miniserie-netflix-reconstruye-un-misterioso-homicidio-que-nunca-se-pudo-resolver-n10297774.html",
+        "image": "https://media.lacapital.com.ar/p/427157f80af93f2a4dea3982c4fb8410/adjuntos/203/imagenes/103/594/0103594258/1200x675/smart/image-21.png",
+        "summary": "“El asesinato de JonBenét Ramsey” gira sobre un crimen perpretado en 1996: el homicidio de una niña de 6 años en Estados Unidos",
         "pubDate": "2026-12-17T10:46:00+00:00",
         "approxTime": false
       },
@@ -240,8 +258,8 @@
       },
       {
         "source": "La Capital",
-        "title": "Caída de ventas y aumento de costos de servicios, un combo que afecta a los paseos comerciales barriales",
-        "link": "https://www.lacapital.com.ar/la-ciudad/caida-ventas-y-aumento-costos-servicios-un-combo-que-afecta-los-paseos-comerciales-barriales-n10297957.html",
+        "title": "Caída de ventas y aumento de costos de servicios afectan a los paseos comerciales barriales",
+        "link": "https://www.lacapital.com.ar/la-ciudad/caida-ventas-y-aumento-costos-servicios-afectan-los-paseos-comerciales-barriales-n10297957.html",
         "image": "https://media.lacapital.com.ar/p/33738a3a38a14b1619f38f8893f12924/adjuntos/203/imagenes/103/596/0103596492/1200x675/smart/82961100jpegthumb.jpg",
         "summary": "Los locales vacíos alcanzaron su nivel más alto en los últimos seis años, según el relevamiento llevado a cabo por corredores inmobiliarios y la UNR",
         "pubDate": "2026-12-17T09:20:00+00:00",
@@ -253,24 +271,6 @@
         "link": "https://www.lacapital.com.ar/la-ciudad/plantas-medicinales-rosario-tendra-un-programa-reforzar-la-produccion-y-acceso-n10297472.html",
         "image": "https://media.lacapital.com.ar/p/020ded176ae92724184e3f003c126d32/adjuntos/203/imagenes/103/591/0103591670/1200x675/smart/plantas-medicinales.jpg",
         "summary": "Cuáles son los usos más habituales de productos de origen vegetal en la salud. El rol de los saberes populares en las políticas sanitarias de la ciudad",
-        "pubDate": "2026-12-17T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cuáles son las plantas medicinales más utilizadas por los rosarinos",
-        "link": "https://www.lacapital.com.ar/la-ciudad/cuales-son-las-plantas-medicinales-mas-utilizadas-los-rosarinos-n10297591.html",
-        "image": "https://media.lacapital.com.ar/p/9ccde017a5fb504800aa4b72694a0ed8/adjuntos/203/imagenes/103/592/0103592513/1200x675/smart/burito-planta-medicinal.jpg",
-        "summary": "En la ciudad hay huertas comunitarias y centros de salud donde se cultivan. Se aprobó una ordenanza para darle más impulso al acceso de estos productos vegetales que pueden aliviar malestares",
-        "pubDate": "2026-12-17T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los salarios universitarios necesitan un aumento del 33% para recuperar su nivel de 2023",
-        "link": "https://www.lacapital.com.ar/economia/los-salarios-universitarios-necesitan-un-aumento-del-33-recuperar-su-nivel-2023-n10297964.html",
-        "image": "https://media.lacapital.com.ar/p/88df2009df12c5ad4d4e964cdab405db/adjuntos/203/imagenes/101/935/0101935317/2024-10-07-marcha-universitaria-by_lvincenti-80568459jpg.jpg",
-        "summary": "En el Conicet, la recomposición salarial necesaria llega al 68,1%. El Grupo EPC proyecta que la masa salarial del sistema científico cerrará 2026 con una caída real del 32,7% en tres años",
         "pubDate": "2026-12-17T09:15:00+00:00",
         "approxTime": false
       }
