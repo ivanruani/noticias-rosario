@@ -1,32 +1,23 @@
 {
-  "generatedAt": "2026-12-17T15:01:15.575878+00:00",
+  "generatedAt": "2026-12-17T15:31:02.519241+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "La policía suma “celulares robustos” para controlar los teléfonos robados",
+        "link": "https://www.rosario3.com/informaciongeneral/la-policia-suma-celulares-robustos-para-controlar-los-telefonos-robados-20261217-0028.html",
+        "image": "https://www.rosario3.com/__export/1793916563325/sites/rosario3/img/2026/11/05/celulares.jpg_1768679258.jpg",
+        "summary": "El secretario de Gestión Institucional del Ministerio de Justicia y Seguridad, Federico Angelini, contó que los uniformados dispondrán de unos dispositivos especiales para realizar los controles callejeros que permiten hacer el chequeo del Imei y del DNI más rápido e incluso a…",
+        "pubDate": "2026-12-17T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Erbetta sobre la Corte Suprema: \"Estamos dispuestos a ir a la Legislatura las veces que sean necesarias\"",
         "link": "https://www.rosario3.com/informaciongeneral/erbetta-sobre-la-corte-suprema-estamos-dispuestos-a-ir-a-la-legislatura-las-veces-que-sean-necesarias-20261217-0020.html",
         "image": "https://www.rosario3.com/__export/1797513724222/sites/rosario3/img/2026/12/17/daniel_erbetta-.jpg_928314581.jpg",
         "summary": "Luego del cónclave de los siete ministros del máximo tribunal santafesino con senadores y diputados, su titular remarcó la importancia de articular tareas en común para dejar atrás asperezas pasadas con el Poder Ejecutivo. Subrayó la predisposición del cuerpo para acudir a…",
-        "pubDate": "2026-12-17T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Terminal Timbúes compró otras 300 hectáreas para ampliar su futuro puerto y ahora va por un \"Super Rigi\"",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/terminal-timbues-compro-otras-300-hectareas-para-ampliar-su-futuro-puerto-y-ahora-va-por-un-super-rigi-20261217-0014.html",
-        "image": "https://www.rosario3.com/__export/1797510622990/sites/rosario3/img/2026/12/17/timbues.jpg_349985268.jpg",
-        "summary": "La empresa, que ya está construyendo un puerto multipropósito en el norte del Gran Rosario, ahora suma otro predio lindero y completa 2.400 metros de frente costero. La mira está en la cargas de la industria minera",
         "pubDate": "2026-12-17T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Diez detenidos con armas en allanamientos antidroga en Villa Centeno",
-        "link": "https://www.rosario3.com/policiales/diez-detenidos-con-armas-en-allanamientos-antidroga-en-villa-centeno-20261217-0021.html",
-        "image": "https://www.rosario3.com/__export/1797515331365/sites/rosario3/img/2026/12/17/allanamiento_bori_pdi_4.jpg_928314581.jpg",
-        "summary": "Los llevó a cabo la Brigada Operativa de Respuesta Inmediata de la Policía de Investigaciones por requerimiento de la fiscal Georgina Cherara. En esa zona, en las últimas semanas, se reportaron varios ataques a tiros",
-        "pubDate": "2026-12-17T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -35,6 +26,15 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-autorizo-la-destruccion-de-1.118-chalecos-antibalas-de-la-policia-santafesina-20261217-0018.html",
         "image": "https://www.rosario3.com/__export/1797511984207/sites/rosario3/img/2025/12/15/chaleco_santa_fe.jpg_506286608.jpg",
         "summary": "La medida fue aprobada por el Registro Nacional de Armas (Renar) y forma parte de un proceso que contempla la destrucción de 11.122 elementos de protección balística de la fuerza provincial. Cuatro chalecos quedaron excluidos de este último lote por observaciones registrales…",
+        "pubDate": "2026-12-17T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Terminal Timbúes compró otras 300 hectáreas para ampliar su futuro puerto y ahora va por un \"Super Rigi\"",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/terminal-timbues-compro-otras-300-hectareas-para-ampliar-su-futuro-puerto-y-ahora-va-por-un-super-rigi-20261217-0014.html",
+        "image": "https://www.rosario3.com/__export/1797510622990/sites/rosario3/img/2026/12/17/timbues.jpg_349985268.jpg",
+        "summary": "La empresa, que ya está construyendo un puerto multipropósito en el norte del Gran Rosario, ahora suma otro predio lindero y completa 2.400 metros de frente costero. La mira está en la cargas de la industria minera",
         "pubDate": "2026-12-17T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,19 +49,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Entre los balances personales y la mesa navideña, el impacto del fin de año en la salud mental y la importancia de poner límites",
-        "link": "https://www.rosario3.com/informaciongeneral/entre-los-balances-personales-y-la-mesa-navidena-el-impacto-del-fin-de-ano-en-la-salud-mental-y-la-importancia-de-poner-limites-20261217-0023.html",
-        "image": "https://www.rosario3.com/__export/1797515189567/sites/rosario3/img/2026/12/17/navidad1.jpg_928314581.jpg",
-        "summary": "La psiquiatra Agustina Genesio analizó las razones detrás de la sobrecarga emocional típica de diciembre. La especialista diferenció la demanda asistencial entre los efectores públicos y los consultorios privados, advirtió sobre la melancolía que afecta a los adultos mayores…",
+        "title": "La Anmat volvió a prohibir cosméticos de una firma sancionada que siguió vendiendo sus productos en redes con otra marca",
+        "link": "https://www.rosario3.com/informaciongeneral/la-anmat-volvio-a-prohibir-cosmeticos-de-una-firma-sancionada-que-siguio-vendiendo-sus-productos-en-redes-con-otra-marca-20261217-0024.html",
+        "image": "https://www.rosario3.com/__export/1797516863239/sites/rosario3/img/2026/12/17/azba_insumoycosmetica_1795804190_4039819997454051322_47910588113.jpg_928314581.jpg",
+        "summary": "El organismo identificó que Anza Química SAS aún comercializaba productos que habían sido prohibidos en marzo bajo el nombre Azba. La nueva disposición prohíbe el uso y la comercialización de todos los productos de ambas marcas, ordena retirarlos del mercado e instruye un…",
         "pubDate": "2026-12-17T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La Anmat volvió a prohibir cosméticos de una firma sancionada que siguió vendiendo sus productos en redes con otra marca",
-        "link": "https://www.rosario3.com/informaciongeneral/la-anmat-volvio-a-prohibir-cosmeticos-de-una-firma-sancionada-que-siguio-vendiendo-sus-productos-en-redes-con-otra-marca-20261217-0024.html",
-        "image": "https://www.rosario3.com/__export/1797516863239/sites/rosario3/img/2026/12/17/azba_insumoycosmetica_1795804190_4039819997454051322_47910588113.jpg_928314581.jpg",
-        "summary": "El organismo identificó que Anza Química SAS aún comercializaba productos que habían sido prohibidos en marzo bajo el nombre Azba. La nueva disposición prohíbe el uso y la comercialización de todos los productos de ambas marcas, ordena retirarlos del mercado e instruye un…",
+        "title": "Diez detenidos con armas en allanamientos antidroga en Villa Centeno",
+        "link": "https://www.rosario3.com/policiales/diez-detenidos-con-armas-en-allanamientos-antidroga-en-villa-centeno-20261217-0021.html",
+        "image": "https://www.rosario3.com/__export/1797515331365/sites/rosario3/img/2026/12/17/allanamiento_bori_pdi_4.jpg_928314581.jpg",
+        "summary": "Los llevó a cabo la Brigada Operativa de Respuesta Inmediata de la Policía de Investigaciones por requerimiento de la fiscal Georgina Cherara. En esa zona, en las últimas semanas, se reportaron varios ataques a tiros",
         "pubDate": "2026-12-17T11:54:00+00:00",
         "approxTime": true
       },
@@ -103,20 +103,29 @@
       },
       {
         "source": "Rosario3",
-        "title": "Pensiones por invalidez laboral suspendidas: dan 60 días corridos para presentar documentación y pedir la rehabilitación",
-        "link": "https://www.rosario3.com/informaciongeneral/pensiones-por-invalidez-laboral-suspendidas-dan-60-dias-corridos-para-presentar-documentacion-y-pedir-la-rehabilitacion-20261217-0019.html",
-        "image": "https://www.rosario3.com/__export/1797512938325/sites/rosario3/img/2025/10/24/image_-19-.png_1221028662.png",
-        "summary": "La secretaría Nacional de Discapacidad convocó a las personas cuyas prestaciones fueron suspendidas tras auditorías y revisiones. Durante ese plazo podrán actualizar sus datos, presentar documentación médica y solicitar la rehabilitación del beneficio. La falta de comparecencia…",
+        "title": "Un micro en el que viajaban argentinos chocó con un camión en Brasil: hay al menos dos muertos y varios heridos",
+        "link": "https://www.rosario3.com/informaciongeneral/un-micro-en-el-que-viajaban-argentinos-choco-con-un-camion-en-brasil-hay-al-menos-dos-muertos-y-varios-heridos-20261217-0030.html",
+        "image": "https://www.rosario3.com/__export/1797518614486/sites/rosario3/img/2026/12/17/choque-camboriu.jpg_928314580.jpg",
+        "summary": "El siniestro ocurrió este jueves a la madrugada en la carretera BR-386, en São José do Herval. En el colectivo viajaban 53 pasajeros con destino a Camboriú",
         "pubDate": "2026-12-17T11:49:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Para el arbolito: seis ferias navideñas este jueves, de norte a sur",
-        "link": "https://www.rosario3.com/informaciongeneral/ferias-rosarinas-y-navidenas-cuales-funcionan-este-domingo-y-como-sigue-el-calendario-esta-semana-20261213-0003.html",
-        "image": "https://www.rosario3.com/__export/1797162018594/sites/rosario3/img/2026/12/13/ferias_rosario.jpg_54252072.jpg",
-        "summary": "Con más de 100 ferias, la iniciativa municipal sumó al cronograma habitual la oferta de productos navideños y regalos con puestos en distintos puntos de la ciudad. Las ferias de hoy y el cronograma completo hasta la Nochebuena",
-        "pubDate": "2026-12-13T11:48:00+00:00",
+        "title": "Entre los balances personales y la mesa navideña, el impacto del fin de año en la salud mental y la importancia de poner límites",
+        "link": "https://www.rosario3.com/informaciongeneral/entre-los-balances-personales-y-la-mesa-navidena-el-impacto-del-fin-de-ano-en-la-salud-mental-y-la-importancia-de-poner-limites-20261217-0023.html",
+        "image": "https://www.rosario3.com/__export/1797515189567/sites/rosario3/img/2026/12/17/navidad1.jpg_928314581.jpg",
+        "summary": "La psiquiatra Agustina Genesio analizó las razones detrás de la sobrecarga emocional típica de diciembre. La especialista diferenció la demanda asistencial entre los efectores públicos y los consultorios privados, advirtió sobre la melancolía que afecta a los adultos mayores…",
+        "pubDate": "2026-12-17T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Pensiones por invalidez laboral suspendidas: dan 60 días corridos para presentar documentación y pedir la rehabilitación",
+        "link": "https://www.rosario3.com/informaciongeneral/pensiones-por-invalidez-laboral-suspendidas-dan-60-dias-corridos-para-presentar-documentacion-y-pedir-la-rehabilitacion-20261217-0019.html",
+        "image": "https://www.rosario3.com/__export/1797512938325/sites/rosario3/img/2025/10/24/image_-19-.png_1221028662.png",
+        "summary": "La secretaría Nacional de Discapacidad convocó a las personas cuyas prestaciones fueron suspendidas tras auditorías y revisiones. Durante ese plazo podrán actualizar sus datos, presentar documentación médica y solicitar la rehabilitación del beneficio. La falta de comparecencia…",
+        "pubDate": "2026-12-17T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,20 @@
         "link": "https://www.rosario3.com/ecos365/noticias/Nueva-ley-de-biocombustibles-mas-biodiesel-para-Santa-Fe-y-menos-cupo-pyme-20261217-0005.html",
         "image": "https://www.rosario3.com/__export/1797506244775/sites/rosario3/img/2026/12/17/biocombustibles_surtidor.jpeg_1026429256.jpeg",
         "summary": "Diputados convirtió en ley el régimen que sube el biodiésel al 10% del gasoil y abre el mercado interno a las grandes aceiteras, con un cupo pyme que se achica hasta desaparecer",
-        "pubDate": "2026-12-17T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Dos tanques llegan este jueves a los cines de Rosario para competir por la taquilla: Duna 3 y Avengers Doomsday",
-        "link": "https://www.rosario3.com/ocio/dos-tanques-llegan-este-jueves-a-los-cines-de-rosario-para-competir-por-la-taquilla-duna-3-y-avengers-doomsday-20261216-0055.html",
-        "image": "https://www.rosario3.com/__export/1797458197758/sites/rosario3/img/2026/12/16/estrenos.jpg_506286608.jpg",
-        "summary": "Las salas locales proyectan desde este jueves el cierre de la trilogía de ciencia ficción protagonizada por Paul Atreides y la película que abre la etapa final de los superhéroes de Marvel, dos de las producciones más esperadas del año",
-        "pubDate": "2026-12-16T11:46:00+00:00",
+        "pubDate": "2026-12-17T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Newell's acordó de palabra su primer refuerzo para el próximo campeonato",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-acordo-palabra-su-primer-refuerzo-el-proximo-campeonato-n10298067.html",
+        "image": "https://media.lacapital.com.ar/p/399375817fd1b1b52a4274aa630fab63/adjuntos/203/imagenes/102/498/0102498309/1200x675/smart/image-2025-06-26t155450223png.png",
+        "summary": "Tras la salida de Frank Kudelka, y a la espera de su reemplazante, la dirigencia aceleró y logró cerrar de palabra el regreso de un futbolista al Parque de la Independencia",
+        "pubDate": "2026-12-17T14:56:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Central anunció importantes reformas en el Gigante de Arroyito para la temporada 2027",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/533ab527c539766f32827ae6392eac5b/adjuntos/203/imagenes/103/595/0103595873/pesado-castro-2.jpeg",
         "summary": "Con casi un siglo de trayectoria y cuatro generaciones a cuestas, la compañía automotriz construyó una estrategia que tiene a la innovación como pilar. Sus referentes anticipan lo que viene: vehículos autónomos que llegarían a Rosario antes del 2030",
         "pubDate": "2026-12-17T13:07:56+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Se desprendió un remolque de una camioneta en plena calle y un nene terminó en el hospital",
-        "link": "https://www.lacapital.com.ar/la-ciudad/se-desprendio-un-remolque-una-camioneta-plena-calle-y-un-nene-termino-el-hospital-n10298044.html",
-        "image": "https://media.lacapital.com.ar/p/701cac0a0f28bec6ff5ee05845d50bf3/adjuntos/203/imagenes/103/597/0103597076/choque-mina-clavero-1700-1.jpeg",
-        "summary": "El niño de 11 años resultó lesionado, aunque se encontraba fuera de peligro. Demoraron al conductor que llevaba el tráiler",
-        "pubDate": "2026-12-17T12:14:00+00:00",
         "approxTime": false
       }
     ]
