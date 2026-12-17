@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-17T22:31:01.211138+00:00",
+  "generatedAt": "2026-12-17T23:01:08.051670+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "\"No es una absolución\": la jueza explicó la condena en libertad por el choque fatal en Pellegrini y España",
+        "link": "https://www.rosario3.com/policiales/no-es-una-absolucion-la-jueza-explico-la-condena-en-libertad-por-el-choque-fatal-en-pellegrini-y-espana-20261217-0072.html",
+        "image": "https://www.rosario3.com/__export/1797542527800/sites/rosario3/img/2023/03/26/siniestro_vial.jpeg_1825222445.jpeg",
+        "summary": "En un adelanto de los fundamentos, Paula Álvarez explicó por qué impuso tres años de prisión condicional al conductor que en marzo de 2023 cruzó en rojo y mató a un motociclista que también había atravesado el semáforo con luz roja",
+        "pubDate": "2026-12-17T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "El Senado provincial convirtió en ley el Presupuesto 2027 y el nuevo esquema impositivo de Santa Fe",
         "link": "https://www.rosario3.com/informaciongeneral/el-senado-provincial-convirtio-en-ley-el-presupuesto-2027-y-el-nuevo-esquema-impositivo-de-santa-fe-20261217-0071.html",
         "image": "https://www.rosario3.com/__export/1797542537076/sites/rosario3/img/2026/12/17/senado.jpg_1825222445.jpg",
         "summary": "El Presupuesto prevé gastos por $18,87 billones y una inversión de $2,45 billones en obra pública. La Ley Tributaria establece cambios en impuestos provinciales, descuentos para contribuyentes cumplidores y beneficios fiscales para empresas y sectores productivos",
-        "pubDate": "2026-12-17T12:00:00+00:00",
+        "pubDate": "2026-12-17T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/politica/cristina-kirchner-podra-recibir-visitas-sin-autorizacion-judicial-y-dejara-de-usar-la-tobillera-20261217-0064.html",
         "image": "https://www.rosario3.com/__export/1797536181056/sites/rosario3/img/2026/12/17/cfk.jpg_1825222445.jpg",
         "summary": "La Cámara Federal de Casación Penal hizo lugar al planteo de la defensa de la expresidenta y eliminó las restricciones que limitaban la cantidad, la duración y la frecuencia de las visitas. La condena de seis años de prisión domiciliaria se mantiene vigente",
-        "pubDate": "2026-12-17T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Condenaron a tres años de prisión condicional al conductor que cruzó en rojo y mató a un motociclista en España y Pellegrini",
-        "link": "https://www.rosario3.com/policiales/condenaron-a-tres-anos-de-prision-condicional-al-conductor-que-cruzo-en-rojo-y-mato-a-un-motociclista-en-espana-y-pellegrini-20261217-0058.html",
-        "image": "https://www.rosario3.com/__export/1797531660228/sites/rosario3/img/2026/12/17/imputado_tragedia_vial.jpg_982625323.jpg",
-        "summary": "El hecho ocurrió en marzo de 2023. El condenado circulaba a más de 60 kilómetros. No se probó que estuviera bajo los efectos de marihuana, tal como planteó la acusación. La jueza también lo inhabilitó para conducir por ocho años",
         "pubDate": "2026-12-17T11:58:00+00:00",
         "approxTime": true
       },
@@ -121,10 +121,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "\"Rosario te escucha\": cómo es la línea gratuita para personas mayores frente a la soledad",
-        "link": "https://www.rosario3.com/informaciongeneral/rosario-te-escucha-como-es-la-linea-gratuita-para-personas-mayores-frente-a-la-soledad-20261217-0040.html",
-        "image": "https://www.rosario3.com/__export/1797524144551/sites/rosario3/img/2026/12/17/rosario_te_escucha.jpeg_372077644.jpeg",
-        "summary": "El servicio telefónico funciona todos los días las 24 horas y ofrece contención y orientación personalizada, una herramienta clave en plena época de fiestas de fin de año. En la ciudad, unas 40 mil personas mayores viven solas",
+        "title": "Condenaron a tres años de prisión condicional al conductor que cruzó en rojo y mató a un motociclista en España y Pellegrini",
+        "link": "https://www.rosario3.com/policiales/condenaron-a-tres-anos-de-prision-condicional-al-conductor-que-cruzo-en-rojo-y-mato-a-un-motociclista-en-espana-y-pellegrini-20261217-0058.html",
+        "image": "https://www.rosario3.com/__export/1797531660228/sites/rosario3/img/2026/12/17/imputado_tragedia_vial.jpg_982625323.jpg",
+        "summary": "El hecho ocurrió en marzo de 2023. El condenado circulaba a más de 60 kilómetros. No se probó que estuviera bajo los efectos de marihuana, tal como planteó la acusación. La jueza también lo inhabilitó para conducir por ocho años",
         "pubDate": "2026-12-17T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Rosarina de Fútbol: aquí están, estos son, los campeones del femenino y masculino 2026",
+        "link": "https://www.lacapital.com.ar/ovacion/rosarina-futbol-aqui-estan-estos-son-los-campeones-del-femenino-y-masculino-2026-n10298113.html",
+        "image": "https://media.lacapital.com.ar/p/789992142cc69bd1d4635391289dcdd7/adjuntos/203/imagenes/103/598/0103598256/1200x675/smart/image-2026-12-17t183931493.png",
+        "summary": "La liga local entregó los trofeos a los clubes que se alzaron con los torneos en distintas categorías durante esta temporada. La Rosarina se vistió de fiesta",
+        "pubDate": "2026-12-17T22:48:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El Senado aprobó el presupuesto provincial 2027 y el esquema impositivo",
+        "link": "https://www.lacapital.com.ar/economia/el-senado-aprobo-el-presupuesto-provincial-2027-y-el-esquema-impositivo-n10298199.html",
+        "image": "https://media.lacapital.com.ar/p/42ed1e0592de20f635005b3cb466930a/adjuntos/203/imagenes/103/598/0103598339/2026-12-17-senado-santa-fe.jpg",
+        "summary": "Contempla recursos por $18,87 billones. Habrá $2,45 billones destinados a obras de infraestructura vial, educativa, sanitaria e hídrica",
+        "pubDate": "2026-12-17T22:45:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Santa Fe decretó asueto administrativo para el 24 y el 31 de diciembre",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/952da47d9f91b0c147899d9aa3d80111/adjuntos/203/imagenes/102/905/0102905442/1200x675/smart/inflacion9574.jpg",
         "summary": "Según datos del Ipec, la inflación acumulada hasta noviembre fue del 28,2 %, mientras que los incrementos salariales oscilaron entre el 31 % y el 44 %",
         "pubDate": "2026-12-17T18:57:45+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Licuado clásico de banana: tres variantes refrescantes para elevar su sabor",
-        "link": "https://www.lacapital.com.ar/informacion-general/licuado-clasico-banana-tres-variantes-refrescantes-elevar-su-sabor-n10298130.html",
-        "image": "https://media.lacapital.com.ar/p/d0352b7a612755621f6b5c4f78b4edf1/adjuntos/203/imagenes/103/597/0103597823/1200x675/smart/image-29.png",
-        "summary": "Los licuados de frutas son los mejores aliados de los días de verano. Como preparar una bebida refrescante, nutritiva y sabrosa",
-        "pubDate": "2026-12-17T18:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Fracasaron en Newell's y ahora vuelven al equipo donde fueron campeones en 2025",
-        "link": "https://www.lacapital.com.ar/ovacion/fracasaron-newells-y-ahora-vuelven-al-equipo-donde-fueron-campeones-2025-n10298143.html",
-        "image": "https://media.lacapital.com.ar/p/2bb8eb2d276ffde0e81491fe8ba64224/adjuntos/203/imagenes/102/444/0102444141/1200x675/smart/image-2025-06-02t210608708png.png",
-        "summary": "La dupla Favio Orsi-Sergio Gómez volverá a dirigir a Platense, con el que ganaron el título del Apertura de ese año",
-        "pubDate": "2026-12-17T18:46:00+00:00",
         "approxTime": false
       }
     ]
