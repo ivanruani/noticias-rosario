@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:31:12.676790+00:00",
+  "generatedAt": "2026-12-17T19:41:49.056763+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,10 +13,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Parque acuático, desde el aire: así avanzan las obras a orillas del río Paraná",
-        "link": "https://www.rosario3.com/informaciongeneral/parque-acuatico-desde-el-aire-asi-avanzan-las-obras-a-orillas-del-rio-parana-20261217-0051.html",
-        "image": "https://www.rosario3.com/__export/1797530206263/sites/rosario3/img/2026/12/17/pa.jpg_628315663.jpg",
-        "summary": "Los trabajos encargados por la Municipalidad en la costanera norte serán inaugurados a mediados de enero. Tendrán dos sectores conectados y un sector gastronómico. Las imágenes con el drone de El Tres",
+        "title": "Cristina Kirchner podrá recibir visitas sin autorización judicial y dejará de usar la tobillera",
+        "link": "https://www.rosario3.com/politica/cristina-kirchner-podra-recibir-visitas-sin-autorizacion-judicial-y-dejara-de-usar-la-tobillera-20261217-0064.html",
+        "image": "https://www.rosario3.com/__export/1797536181056/sites/rosario3/img/2026/12/17/cfk.jpg_1825222445.jpg",
+        "summary": "La Cámara Federal de Casación Penal hizo lugar al planteo de la defensa de la expresidenta y eliminó las restricciones que limitaban la cantidad, la duración y la frecuencia de las visitas. La condena de seis años de prisión domiciliaria se mantiene vigente",
         "pubDate": "2026-12-17T11:59:00+00:00",
         "approxTime": true
       },
@@ -40,10 +40,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Terminal Timbúes compró otras 300 hectáreas para ampliar su futuro puerto y ahora va por un \"Super Rigi\"",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/terminal-timbues-compro-otras-300-hectareas-para-ampliar-su-futuro-puerto-y-ahora-va-por-un-super-rigi-20261217-0014.html",
-        "image": "https://www.rosario3.com/__export/1797525513806/sites/rosario3/img/2026/12/17/terminal-timbues.jpg_928314580.jpg",
-        "summary": "La empresa, que ya está construyendo un puerto multipropósito en el norte del Gran Rosario, ahora suma otro predio lindero y completa 2.400 metros de frente costero. La mira está en la cargas de la industria minera",
+        "title": "Parque acuático, desde el aire: así avanzan las obras a orillas del río Paraná",
+        "link": "https://www.rosario3.com/informaciongeneral/parque-acuatico-desde-el-aire-asi-avanzan-las-obras-a-orillas-del-rio-parana-20261217-0051.html",
+        "image": "https://www.rosario3.com/__export/1797530206263/sites/rosario3/img/2026/12/17/pa.jpg_628315663.jpg",
+        "summary": "Los trabajos encargados por la Municipalidad en la costanera norte serán inaugurados a mediados de enero. Tendrán dos sectores conectados y un sector gastronómico. Las imágenes con el drone de El Tres",
         "pubDate": "2026-12-17T11:56:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "La Justicia ordenó sacarle la tobillera a Cristina Kirchner y flexibilizó el régimen de visitas",
+        "link": "https://www.lacapital.com.ar/politica/la-justicia-ordeno-sacarle-la-tobillera-cristina-kirchner-y-flexibilizo-el-regimen-visitas-n10298158.html",
+        "image": "https://media.lacapital.com.ar/p/d8b81ab7a301a96f966156414194b7fe/adjuntos/203/imagenes/103/417/0103417252/2026-09-21-cristina.jpg",
+        "summary": "La Cámara Federal de Casación Penal dejó sin efecto el uso del dispositivo electrónico para la expresidenta, condenada en la causa Vialidad",
+        "pubDate": "2026-12-17T19:30:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Mano a mano: Milei invitó a Pedro Rosemblat a entrevistarlo en vivo",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0bad8bc49ac5f6c4db7d54e8f8b1bd8b/adjuntos/203/imagenes/103/597/0103597778/inde.jpg",
         "summary": "Dio la vuelta olímpica en Colombia con la camiseta de Independiente Santa Fe. Puede pelear un puesto en el Canalla o salir cedido nuevamente",
         "pubDate": "2026-12-17T17:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Quién es el empresario e influencer que denunció a Newell's y peleará con Momo en Párense de Manos",
-        "link": "https://www.lacapital.com.ar/ovacion/quien-es-el-empresario-e-influencer-que-denuncio-newells-y-peleara-momo-parense-manos-n10298116.html",
-        "image": "https://media.lacapital.com.ar/p/09f24b9c2a2d72a800261d287501e122/adjuntos/203/imagenes/103/597/0103597679/1200x675/smart/mauro-stendel.png",
-        "summary": "Mauro Stendel había acusado al club rosarino de incumplir un acuerdo comercial de patrocinio por el amistoso ante Inter Miami disputado en febrero de 2024",
-        "pubDate": "2026-12-17T17:37:00+00:00",
         "approxTime": false
       }
     ]
