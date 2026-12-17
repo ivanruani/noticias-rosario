@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:31:04.652316+00:00",
+  "generatedAt": "2026-12-17T18:01:14.342378+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Milei sorprendió a Pedro Rosemblat y lo invitó a entrevistarlo en la Casa Rosada",
+        "link": "https://www.rosario3.com/politica/milei-sorprendio-a-pedro-rosemblat-y-lo-invito-a-entrevistarlo-en-la-casa-rosada-20261217-0053.html",
+        "image": "https://www.rosario3.com/__export/1797530348060/sites/rosario3/img/2026/12/17/retratos_divididos_de_milei_y_rosemblat.png_374587788.png",
+        "summary": "El presidente tomó el desafío que el periodista y esposo de Lali Espósito le hizo desde su streaming. Sería su primera nota con un periodista opositor",
+        "pubDate": "2026-12-17T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El paro de la CGT afectará a los bancos: cómo atenderán el lunes en Rosario",
         "link": "https://www.rosario3.com/informaciongeneral/el-paro-de-la-cgt-afectara-a-los-bancos-como-atenderan-el-lunes-en-rosario-20261217-0039.html",
         "image": "https://www.rosario3.com/__export/1797524480169/sites/rosario3/img/2022/04/27/la_bancaria_x1x.jpg_566798719.jpg",
         "summary": "La Asociación Bancaria adhirió a la medida convocada a nivel nacional y la atención al público se verá reducida en el inicio de la semana",
-        "pubDate": "2026-12-17T11:59:00+00:00",
+        "pubDate": "2026-12-17T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-ciencia-va-al-microcentro-de-rosario-la-bolsa-de-comercio--presento-su-hub-de-innovacion-20261217-0037.html",
         "image": "https://www.rosario3.com/__export/1797525581118/sites/rosario3/img/2026/12/17/hub-bolsa.jpg_928314580.jpg",
         "summary": "El nuevo espacio conectará a startups, empresas, universidades e inversores funcionará en el segundo piso del edificio histórico de la esquina de Corrientes y Córdoba. En el encuentro se difundieron dos relevamientos sobre la inversión AgriFoodTech en la Argentina y las startups…",
-        "pubDate": "2026-12-17T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El cielo en 2027: \"El disco solar va a sobresalir del lunar como anillo de fuego\"",
-        "link": "https://www.rosario3.com/informaciongeneral/el-cielo-en-2027-el-disco-solar-va-a-sobresalir-del-lunar-como-anillo-de-fuego-20261217-0033.html",
-        "image": "https://www.rosario3.com/__export/1797521478114/sites/rosario3/img/2026/12/17/eclipse.jpg_928314581.jpg",
-        "summary": "El director del Observatorio Astronómico funense, Adrián Arquiola, brindó precisiones sobre el fenómeno anular previsto para el 6 de febrero de 2027, que recorrerá la Patagonia y la Costa Atlántica argentina durante siete minutos. Además, repasó las tareas de investigación sobre…",
         "pubDate": "2026-12-17T11:57:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,42 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Se viene la \"Noche de peatonal\" para promover las ventas navideñas en Villa Gobernador Gálvez",
+        "link": "https://www.lacapital.com.ar/la-region/se-viene-la-noche-peatonal-promover-las-ventas-navidenas-villa-gobernador-galvez-n10298117.html",
+        "image": "https://media.lacapital.com.ar/p/a4a0804968517a24068e794ea4c2e83b/adjuntos/203/imagenes/103/597/0103597760/1200x675/smart/vgg-navidad.jpeg",
+        "summary": "Participarán más de 40 comercios con ofertas especiales por las fiestas, feria de artesanías y emprendedores, propuestas gastronómicas, actividades culturales y la visita de Papá Noel",
+        "pubDate": "2026-12-17T17:45:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Universidad del Gran Rosario abre inscripciones de formación laboral y proyecta nuevo taller para 2027",
+        "link": "https://www.lacapital.com.ar/la-region/la-universidad-del-gran-rosario-abre-inscripciones-formacion-laboral-y-proyecta-nuevo-taller-2027-n10298119.html",
+        "image": "https://media.lacapital.com.ar/p/1fc7f84327544b5f4b8e3cca4e6e4250/adjuntos/203/imagenes/103/597/0103597762/1200x675/smart/laboratorio-de-semilla-al-venado-tuerto-1-768x1024-1.jpeg",
+        "summary": "El año próximo la UGR ofrecerá una capacitación de electricidad en Venado Tuerto, ampliando oportunidades de inserción laboral para personas con discapacidad",
+        "pubDate": "2026-12-17T17:43:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El jugador que regresa a Central tras el préstamo y como campeón",
+        "link": "https://www.lacapital.com.ar/ovacion/el-jugador-que-regresa-central-el-prestamo-y-como-campeon-n10298118.html",
+        "image": "https://media.lacapital.com.ar/p/0bad8bc49ac5f6c4db7d54e8f8b1bd8b/adjuntos/203/imagenes/103/597/0103597778/inde.jpg",
+        "summary": "Dio la vuelta olímpica en Colombia con la camiseta de Independiente Santa Fe. Puede pelear un puesto en el Canalla o salir cedido nuevamente",
+        "pubDate": "2026-12-17T17:41:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Quién es el empresario e influencer que denunció a Newell's y peleará con Momo en Párense de Manos",
+        "link": "https://www.lacapital.com.ar/ovacion/quien-es-el-empresario-e-influencer-que-denuncio-newells-y-peleara-momo-parense-manos-n10298116.html",
+        "image": "https://media.lacapital.com.ar/p/09f24b9c2a2d72a800261d287501e122/adjuntos/203/imagenes/103/597/0103597679/1200x675/smart/mauro-stendel.png",
+        "summary": "Mauro Stendel había acusado al club rosarino de incumplir un acuerdo comercial de patrocinio por el amistoso ante Inter Miami disputado en febrero de 2024",
+        "pubDate": "2026-12-17T17:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Un diputado rompió una bandera de Gran Bretaña durante el debate por la Ley Malvinas",
         "link": "https://www.lacapital.com.ar/politica/un-diputado-rompio-una-bandera-gran-bretana-el-debate-la-ley-malvinas-n10298100.html",
         "image": "https://media.lacapital.com.ar/p/acc4f734da8c820b5a43b38bd27d44b1/adjuntos/203/imagenes/103/597/0103597630/1200x675/smart/aldo-leiva.png",
@@ -180,7 +216,7 @@
         "title": "Newell's acordó de palabra su primer refuerzo para el próximo campeonato",
         "link": "https://www.lacapital.com.ar/ovacion/newells-acordo-palabra-su-primer-refuerzo-el-proximo-campeonato-n10298067.html",
         "image": "https://media.lacapital.com.ar/p/399375817fd1b1b52a4274aa630fab63/adjuntos/203/imagenes/102/498/0102498309/1200x675/smart/image-2025-06-26t155450223png.png",
-        "summary": "Tras la salida de Frank Kudelka, y a la espera de su reemplazante, la dirigencia aceleró y logró cerrar de palabra el regreso de un futbolista al Parque de la Independencia",
+        "summary": "Tras la salida de Frank Kudelka, y a la espera de su reemplazante, la dirigencia aceleró y logró cerrar el regreso de un futbolista al Parque de la Independencia",
         "pubDate": "2026-12-17T14:56:00+00:00",
         "approxTime": false
       },
@@ -236,42 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d0222b4b6a11bd67deb07d7021c95bd4/adjuntos/203/imagenes/101/938/0101938943/1200x675/smart/diputadosssjpg.jpg",
         "summary": "Casi todos los legisladores santafesinos votaron a favor en general, pero con diferencias en capítulos clave. Qué se necesita para que se ponga en marcha",
         "pubDate": "2026-12-17T14:46:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Leda Bergonzi llega al teatro en Mar del Plata con un encuentro de oración",
-        "link": "https://www.lacapital.com.ar/la-ciudad/leda-bergonzi-llega-al-teatro-mar-del-plata-un-encuentro-oracion-n10298066.html",
-        "image": "https://media.lacapital.com.ar/p/c2de206bb6c6e97ba3f9f68833d0470d/adjuntos/203/imagenes/101/454/0101454611/1200x675/smart/leda-bergonzijpg.jpg",
-        "summary": "La sanlorencina que se atribuye dones de sanación sigue encabezando presentaciones fuera de Santa Fe. En enero llega a la cartelera marplatense en plena temporada de verano",
-        "pubDate": "2026-12-17T14:24:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El ex-Central que vuelve al fútbol tras contar sus problemas de ludopatía",
-        "link": "https://www.lacapital.com.ar/ovacion/el-ex-central-que-vuelve-al-futbol-contar-sus-problemas-ludopatia-n10298033.html",
-        "image": "https://media.lacapital.com.ar/p/9af0d990f36bdd4060b85ff997b6f58f/adjuntos/203/imagenes/103/597/0103597185/1200x675/smart/jonatan-gomez.jpg",
-        "summary": "Jonatan Gómez fue anunciado como refuerzo de Centro Sportivo Alagoano (Brasil), equipo en el que jugó en 2019. \"Un placer regresar al club más grande de Alagoas\", dijo el volante en un video",
-        "pubDate": "2026-12-17T14:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ley Malvinas: qué cambios establece el proyecto que aprobó Diputados",
-        "link": "https://www.lacapital.com.ar/politica/ley-malvinas-que-cambios-establece-el-proyecto-que-aprobo-diputados-n10298054.html",
-        "image": "https://media.lacapital.com.ar/p/ac7bdc028dc4a6943ecd1d2dd9c804bb/adjuntos/203/imagenes/103/597/0103597114/1200x675/smart/diputados.png",
-        "summary": "Con 138 votos a favor y 110 en contra, la iniciativa ahora deberá tratarse en el Senado. El texto modifica el régimen para empresas que operen sin autorización argentina",
-        "pubDate": "2026-12-17T14:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Se estrenó \"Avengers: Doomsday\": qué dicen las primeras críticas",
-        "link": "https://www.lacapital.com.ar/zoom/se-estreno-avengers-doomsday-que-dicen-las-primeras-criticas-n10298084.html",
-        "image": "https://media.lacapital.com.ar/p/75803c1902ed83bd350bf2e7904870e9/adjuntos/203/imagenes/103/550/0103550311/1200x675/smart/image-2026-11-24t132453772.jpg",
-        "summary": "La esperada película de Marvel llegó a los cines del mundo y generó reacciones diversas, dominada por cierta decepción",
-        "pubDate": "2026-12-17T14:12:00+00:00",
         "approxTime": false
       }
     ]
