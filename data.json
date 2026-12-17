@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:31:02.519241+00:00",
+  "generatedAt": "2026-12-17T16:01:11.295852+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,11 +22,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "El cielo en 2027: \"El disco solar va a sobresalir del lunar como anillo de fuego\"",
+        "link": "https://www.rosario3.com/informaciongeneral/el-cielo-en-2027-el-disco-solar-va-a-sobresalir-del-lunar-como-anillo-de-fuego-20261217-0033.html",
+        "image": "https://www.rosario3.com/__export/1797521478114/sites/rosario3/img/2026/12/17/eclipse.jpg_928314581.jpg",
+        "summary": "El director del Observatorio Astronómico funense, Adrián Arquiola, brindó precisiones sobre el fenómeno anular previsto para el 6 de febrero de 2027, que recorrerá la Patagonia y la Costa Atlántica argentina durante siete minutos. Además, repasó las tareas de investigación sobre…",
+        "pubDate": "2026-12-17T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El Gobierno autorizó la destrucción de 1.118 chalecos antibalas de la Policía santafesina",
         "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-autorizo-la-destruccion-de-1.118-chalecos-antibalas-de-la-policia-santafesina-20261217-0018.html",
         "image": "https://www.rosario3.com/__export/1797511984207/sites/rosario3/img/2025/12/15/chaleco_santa_fe.jpg_506286608.jpg",
         "summary": "La medida fue aprobada por el Registro Nacional de Armas (Renar) y forma parte de un proceso que contempla la destrucción de 11.122 elementos de protección balística de la fuerza provincial. Cuatro chalecos quedaron excluidos de este último lote por observaciones registrales…",
-        "pubDate": "2026-12-17T11:58:00+00:00",
+        "pubDate": "2026-12-17T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,15 +44,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/terminal-timbues-compro-otras-300-hectareas-para-ampliar-su-futuro-puerto-y-ahora-va-por-un-super-rigi-20261217-0014.html",
         "image": "https://www.rosario3.com/__export/1797510622990/sites/rosario3/img/2026/12/17/timbues.jpg_349985268.jpg",
         "summary": "La empresa, que ya está construyendo un puerto multipropósito en el norte del Gran Rosario, ahora suma otro predio lindero y completa 2.400 metros de frente costero. La mira está en la cargas de la industria minera",
-        "pubDate": "2026-12-17T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Aporte del Banco Municipal contra el lavado en Rosario: “Están identificados los circuitos, las personas y los negocios involucrados”",
-        "link": "https://www.rosario3.com/informaciongeneral/aporte-del-banco-municipal-contra-el-lavado-en-rosario-estan-identificados-los-circuitos-las-personas-y-los-negocios-involucrados-20261217-0010.html",
-        "image": "https://www.rosario3.com/__export/1797508712714/sites/rosario3/img/2026/12/17/bcomunicipal.jpg_928314581.jpg",
-        "summary": "El fiscal Juan Argibay Molina, integrante de la Procelac delegación local, detalló cómo operan las estructuras delictivas para atesorar fondos y obtener liquidez a través de préstamos pignoraticios. La entidad financiera local aportó más de 17 mil registros desde 2021 a la causa…",
         "pubDate": "2026-12-17T11:56:00+00:00",
         "approxTime": true
       },
@@ -67,29 +67,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Con cambios, el oficialismo logró media sanción a la ley Malvinas, que endurece penas a la explotación ilegal de recursos en las islas",
-        "link": "https://www.rosario3.com/informaciongeneral/con-cambios-el-oficialismo-logro-media-sancion-a-la-ley-malvinas-que-endurece-penas-a-la-explotacion-ilegal-de-recursos-en-las-islas-20261217-0011.html",
-        "image": "https://www.rosario3.com/__export/1797508987334/sites/rosario3/img/2026/12/17/ley_malvinas.jpg_928314580.jpg",
-        "summary": "El proyecto de Defensa de la Soberanía Nacional avanzó al Senado con 138 votos afirmativos tras concesiones a aliados y el rechazo de bloques opositores, que denunciaron concentración de poder en el Ejecutivo y cuestionaron el uso de la causa Malvinas",
-        "pubDate": "2026-12-17T11:53:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Diputados aprobó la reforma electoral de Milei: no habrá Paso en las presidenciales de 2027",
-        "link": "https://www.rosario3.com/politica/diputados-aprobo-la-reforma-electoral-de-milei-no-habra-paso-en-las-presidenciales-de-2027-20261216-0053.html",
-        "image": "https://www.rosario3.com/__export/1797452777823/sites/rosario3/img/2026/12/16/diputadps.jpg_1825222445.jpg",
-        "summary": "La iniciativa obtuvo 139 votos afirmativos, 113 negativos y una abstención. Además de suspender las primarias para los comicios del año próximo, la reforma incorpora cambios en el régimen de candidaturas, el financiamiento electoral y los debates presidenciales",
-        "pubDate": "2026-12-16T11:52:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Orgullo cartonero:  el oficio de sacar, a la fuerza, la basura de Rosario",
         "link": "https://www.rosario3.com/informaciongeneral/orgullo-cartonero--el-oficio-de-sacar-a-la-fuerza-la-basura-de-rosario-20261216-0018.html",
         "image": "https://www.rosario3.com/__export/1797429139707/sites/rosario3/img/2026/12/16/dsc04622_-1-.jpg_2106848869.jpg",
         "summary": "La crisis y el repunte del precio del cartón impulsaron la actividad en 2026, y el Centro de acopio municipal está saturado. De allí salen unas 30 toneladas semanales de cartón, con un consecuente impacto en la higiene urbana. “Son los verdaderos verdes”, realzan desde el lugar…",
-        "pubDate": "2026-12-16T11:51:00+00:00",
+        "pubDate": "2026-12-16T11:53:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Aporte del Banco Municipal contra el lavado en Rosario: “Están identificados los circuitos, las personas y los negocios involucrados”",
+        "link": "https://www.rosario3.com/informaciongeneral/aporte-del-banco-municipal-contra-el-lavado-en-rosario-estan-identificados-los-circuitos-las-personas-y-los-negocios-involucrados-20261217-0010.html",
+        "image": "https://www.rosario3.com/__export/1797521897171/sites/rosario3/img/2026/12/17/bmr1.jpg_928314581.jpg",
+        "summary": "El fiscal Juan Argibay Molina, integrante de la Procelac delegación local, detalló cómo operan las estructuras delictivas para atesorar fondos y obtener liquidez a través de préstamos pignoraticios. La entidad financiera local aportó más de 17 mil registros desde 2021 a la causa…",
+        "pubDate": "2026-12-17T11:52:00+00:00",
         "approxTime": true
       },
       {
@@ -98,16 +89,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-fuertes-para-este-jueves-y-viernes-en-rosario-y-la-region-20261216-0064.html",
         "image": "https://www.rosario3.com/__export/1797461722645/sites/rosario3/img/2026/12/16/tormenta.jpg_1825222445.jpg",
         "summary": "Para la tarde de hoy, el Servicio Meteorológico anticipa lluvias intensas, ráfagas, actividad eléctrica y posible caída de granizo, con precipitaciones acumuladas de entre 30 y 60 milímetros. La mejora llegaría el viernes por la tarde, aunque la inestabilidad podría regresar la…",
-        "pubDate": "2026-12-16T11:50:00+00:00",
+        "pubDate": "2026-12-16T11:51:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Un micro en el que viajaban argentinos chocó con un camión en Brasil: hay al menos dos muertos y varios heridos",
-        "link": "https://www.rosario3.com/informaciongeneral/un-micro-en-el-que-viajaban-argentinos-choco-con-un-camion-en-brasil-hay-al-menos-dos-muertos-y-varios-heridos-20261217-0030.html",
-        "image": "https://www.rosario3.com/__export/1797518614486/sites/rosario3/img/2026/12/17/choque-camboriu.jpg_928314580.jpg",
-        "summary": "El siniestro ocurrió este jueves a la madrugada en la carretera BR-386, en São José do Herval. En el colectivo viajaban 53 pasajeros con destino a Camboriú",
-        "pubDate": "2026-12-17T11:49:00+00:00",
+        "title": "Tras contar su drama por la ludopatía y denunciar extorsiones, Jonatan Gómez continuará su carrera en Brasil",
+        "link": "https://www.rosario3.com/deportes/tras-contar-su-drama-por-la-ludopatia-y-denunciar-extorsiones-jonatan-gomez-continuara-su-carrera-en-brasil-20261217-0031.html",
+        "image": "https://www.rosario3.com/__export/1787490979618/sites/rosario3/img/2026/08/23/jonatan_gomez.jpg_1825222445.jpg",
+        "summary": "El mediocampista ex Rosario Central jugará en Centro Sportivo Alagoano, que actualmente se encuentra en la Serie D",
+        "pubDate": "2026-12-17T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -116,16 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/entre-los-balances-personales-y-la-mesa-navidena-el-impacto-del-fin-de-ano-en-la-salud-mental-y-la-importancia-de-poner-limites-20261217-0023.html",
         "image": "https://www.rosario3.com/__export/1797515189567/sites/rosario3/img/2026/12/17/navidad1.jpg_928314581.jpg",
         "summary": "La psiquiatra Agustina Genesio analizó las razones detrás de la sobrecarga emocional típica de diciembre. La especialista diferenció la demanda asistencial entre los efectores públicos y los consultorios privados, advirtió sobre la melancolía que afecta a los adultos mayores…",
-        "pubDate": "2026-12-17T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Pensiones por invalidez laboral suspendidas: dan 60 días corridos para presentar documentación y pedir la rehabilitación",
-        "link": "https://www.rosario3.com/informaciongeneral/pensiones-por-invalidez-laboral-suspendidas-dan-60-dias-corridos-para-presentar-documentacion-y-pedir-la-rehabilitacion-20261217-0019.html",
-        "image": "https://www.rosario3.com/__export/1797512938325/sites/rosario3/img/2025/10/24/image_-19-.png_1221028662.png",
-        "summary": "La secretaría Nacional de Discapacidad convocó a las personas cuyas prestaciones fueron suspendidas tras auditorías y revisiones. Durante ese plazo podrán actualizar sus datos, presentar documentación médica y solicitar la rehabilitación del beneficio. La falta de comparecencia…",
-        "pubDate": "2026-12-17T11:47:00+00:00",
+        "pubDate": "2026-12-17T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -134,7 +116,25 @@
         "link": "https://www.rosario3.com/ecos365/noticias/Nueva-ley-de-biocombustibles-mas-biodiesel-para-Santa-Fe-y-menos-cupo-pyme-20261217-0005.html",
         "image": "https://www.rosario3.com/__export/1797506244775/sites/rosario3/img/2026/12/17/biocombustibles_surtidor.jpeg_1026429256.jpeg",
         "summary": "Diputados convirtió en ley el régimen que sube el biodiésel al 10% del gasoil y abre el mercado interno a las grandes aceiteras, con un cupo pyme que se achica hasta desaparecer",
-        "pubDate": "2026-12-17T11:46:00+00:00",
+        "pubDate": "2026-12-17T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Fito Páez cierra el año en Rosario con tres conciertos “para volar”",
+        "link": "https://www.rosario3.com/ocio/fito-paez-cierra-el-ano-en-rosario-con-tres-conciertos-para-volar-20261217-0022.html",
+        "image": "https://www.rosario3.com/__export/1797514589942/sites/rosario3/img/2026/12/17/fito_pxez.jpg_54252853.jpg",
+        "summary": "Este jueves, es el primero de los shows en el Anfiteatro, con el cantautor Pablo Comas en la apertura. El segundo y tercero serán este sábado y domingo. El músico rosarino compartió un video en redes sociales en el que anticipó sus planes para las tres fechas con localidades…",
+        "pubDate": "2026-12-17T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Dos tanques llegan este jueves a los cines de Rosario para competir por la taquilla: Duna 3 y Avengers Doomsday",
+        "link": "https://www.rosario3.com/ocio/dos-tanques-llegan-este-jueves-a-los-cines-de-rosario-para-competir-por-la-taquilla-duna-3-y-avengers-doomsday-20261216-0055.html",
+        "image": "https://www.rosario3.com/__export/1797458197758/sites/rosario3/img/2026/12/16/estrenos.jpg_506286608.jpg",
+        "summary": "Las salas locales proyectan desde este jueves el cierre de la trilogía de ciencia ficción protagonizada por Paul Atreides y la película que abre la etapa final de los superhéroes de Marvel, dos de las producciones más esperadas del año",
+        "pubDate": "2026-12-16T11:46:00+00:00",
         "approxTime": true
       }
     ],
