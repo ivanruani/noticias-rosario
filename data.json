@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:01:13.320137+00:00",
+  "generatedAt": "2026-12-17T12:31:02.621508+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Alerta por tormentas fuertes para este jueves y viernes en Rosario y la región",
-        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-fuertes-para-este-jueves-y-viernes-en-rosario-y-la-region-20261216-0064.html",
-        "image": "https://www.rosario3.com/__export/1797461722645/sites/rosario3/img/2026/12/16/tormenta.jpg_1825222445.jpg",
-        "summary": "Para la tarde de hoy, el Servicio Meteorológico anticipa lluvias intensas, ráfagas, actividad eléctrica y posible caída de granizo, con precipitaciones acumuladas de entre 30 y 60 milímetros. La mejora llegaría el viernes por la tarde, aunque la inestabilidad podría regresar la…",
-        "pubDate": "2026-12-16T11:59:00+00:00",
+        "title": "Con cambios, el oficialismo logró media sanción a la ley Malvinas, que endurece penas a la explotación ilegal de recursos en las islas",
+        "link": "https://www.rosario3.com/informaciongeneral/con-cambios-el-oficialismo-logro-media-sancion-a-la-ley-malvinas-que-endurece-penas-a-la-explotacion-ilegal-de-recursos-en-las-islas-20261217-0011.html",
+        "image": "https://www.rosario3.com/__export/1797508987334/sites/rosario3/img/2026/12/17/ley_malvinas.jpg_928314580.jpg",
+        "summary": "El proyecto de Defensa de la Soberanía Nacional avanzó al Senado con 138 votos afirmativos tras concesiones a aliados y el rechazo de bloques opositores, que denunciaron concentración de poder en el Ejecutivo y cuestionaron el uso de la causa Malvinas",
+        "pubDate": "2026-12-17T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Nueva ley de Biocombustibles: más biodiésel para Santa Fe y menos cupo pyme | Ecos365",
+        "link": "https://www.rosario3.com/ecos365/noticias/Nueva-ley-de-biocombustibles-mas-biodiesel-para-Santa-Fe-y-menos-cupo-pyme-20261217-0005.html",
+        "image": "https://www.rosario3.com/__export/1797506244775/sites/rosario3/img/2026/12/17/biocombustibles_surtidor.jpeg_1026429256.jpeg",
+        "summary": "Diputados convirtió en ley el régimen que sube el biodiésel al 10% del gasoil y abre el mercado interno a las grandes aceiteras, con un cupo pyme que se achica hasta desaparecer",
+        "pubDate": "2026-12-17T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/docentes-y-no-docentes-de-la-unr-van-al-paro-este-jueves-mientras-el-senado-debate-el-presupuesto-2027-20261216-0056.html",
         "image": "https://www.rosario3.com/__export/1797456116038/sites/rosario3/img/2026/12/16/humanidade.jpg_1825222445.jpg",
         "summary": "La medida de fuerza afecta las actividades en las facultades y escuelas medias de Rosario, con mantenimiento de guardias mínimas. Los gremios reclaman mayor financiamiento para las universidades nacionales, recomposición salarial y el cumplimiento de la Ley de Financiamiento…",
-        "pubDate": "2026-12-16T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Claves del día: el FMI alerta por el dólar, las fábricas se vuelven importadoras y Mindlin consigue US$1.585 millones | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-el-fmi-alerta-por-el-dolar-las-fabricas-se-vuelven-importadoras-y-mindlin-consigue-us1.585-millones-20261217-0001.html",
-        "image": "https://www.rosario3.com/__export/1797500818038/sites/rosario3/img/2026/08/14/dolares_fuertes.png_1166174886.png",
-        "summary": "Argentina se encarece y el FMI prende las alarmas. Mientras históricas fábricas descubren que importar puede ser mejor negocio que producir, Santa Fe pierde 5.600 empleos industriales y Mindlin consigue una montaña de dólares",
-        "pubDate": "2026-12-17T11:57:00+00:00",
+        "pubDate": "2026-12-16T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -94,11 +94,29 @@
       },
       {
         "source": "Rosario3",
+        "title": "Alerta por tormentas fuertes para este jueves y viernes en Rosario y la región",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-fuertes-para-este-jueves-y-viernes-en-rosario-y-la-region-20261216-0064.html",
+        "image": "https://www.rosario3.com/__export/1797461722645/sites/rosario3/img/2026/12/16/tormenta.jpg_1825222445.jpg",
+        "summary": "Para la tarde de hoy, el Servicio Meteorológico anticipa lluvias intensas, ráfagas, actividad eléctrica y posible caída de granizo, con precipitaciones acumuladas de entre 30 y 60 milímetros. La mejora llegaría el viernes por la tarde, aunque la inestabilidad podría regresar la…",
+        "pubDate": "2026-12-16T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Medallistas de los Juegos Suramericanos brindarán una exhibición gratuita de patín artístico en el Invencible Rosario",
         "link": "https://www.rosario3.com/deportes/medallistas-de-los-juegos-suramericanos-brindaran-una-exhibicion-gratuita-de-patin-artistico-en-el-invencible-rosario-20261217-0008.html",
         "image": "https://www.rosario3.com/__export/1797505855706/sites/rosario3/img/2026/12/17/patinadora_juegos_suramericanos.jpg_884113614.jpg",
         "summary": "Donato Mastroianni y Delfina Veljanovich se presentarán este jueves al mediodía en el recinto de avenida Dante Alighieri 2731 para revivir el espíritu de Santa Fe 2026",
-        "pubDate": "2026-12-17T11:50:00+00:00",
+        "pubDate": "2026-12-17T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Claves del día: el FMI alerta por el dólar, las fábricas se vuelven importadoras y Mindlin consigue US$1.585 millones | Ecos365",
+        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-el-fmi-alerta-por-el-dolar-las-fabricas-se-vuelven-importadoras-y-mindlin-consigue-us1.585-millones-20261217-0001.html",
+        "image": "https://www.rosario3.com/__export/1797500818038/sites/rosario3/img/2026/08/14/dolares_fuertes.png_1166174886.png",
+        "summary": "Argentina se encarece y el FMI prende las alarmas. Mientras históricas fábricas descubren que importar puede ser mejor negocio que producir, Santa Fe pierde 5.600 empleos industriales y Mindlin consigue una montaña de dólares",
+        "pubDate": "2026-12-17T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -107,16 +125,7 @@
         "link": "https://www.rosario3.com/policiales/tiron-de-orejas-imputaron-a-cuatro-adolescentes-de-totoras-por-golpear-en-patota-a-un-joven-a-la-salida-de-un-boliche-20261216-0062.html",
         "image": "https://www.rosario3.com/__export/1796690629721/sites/rosario3/img/2026/12/07/mirko.jpg_1119854327.jpg",
         "summary": "Tienen entre 16 y 18 años y la Fiscalía les reprochó el delito de lesiones leves y, a uno de ellos, hurto, por el robo del celular de la víctima. El episodio, registrado en videos que se viralizaron, dejó al descubierto una peligrosa pica entre los locales y otros jóvenes de San…",
-        "pubDate": "2026-12-16T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Vacaciones en Brasil: las claves legales para evitar detenciones e inconvenientes judiciales",
-        "link": "https://www.rosario3.com/informaciongeneral/vacaciones-en-brasil-las-claves-legales-para-evitar-detenciones-e-inconvenientes-judiciales-20261216-0068.html",
-        "image": "https://www.rosario3.com/__export/1797465133979/sites/rosario3/img/2026/12/16/agostina_paez.jpg_928314580.jpg",
-        "summary": "El letrado penalista Diego Elías repasó las consecuencias judiciales que afrontan los turistas argentinos en el país vecino a partir del caso de una mujer oriunda de Rosario que permaneció siete meses sin regresar tras un altercado en San Pablo. Desde 2023, la normativa…",
-        "pubDate": "2026-12-16T11:48:00+00:00",
+        "pubDate": "2026-12-16T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,29 @@
         "link": "https://www.rosario3.com/informaciongeneral/causa-andis-casacion-rechazo-las-quejas-de-las-defensas-y-dejo-a-diego-spagnuolo-a-un-paso-del-juicio-oral-20261216-0066.html",
         "image": "https://www.rosario3.com/__export/1797464866147/sites/rosario3/img/2026/12/16/spagnuolo.jpg_982625323.jpg",
         "summary": "Con embargos millonarios vigentes y la discusión por los audios filtrados aún abierta en instrucción, el expediente por presuntos sobreprecios en compras para personas con discapacidad regresa al juzgado para definir los pasos a seguir",
-        "pubDate": "2026-12-16T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Qué es el halo solar que sorprendió en el cielo de Rosario y qué anticipa para el tiempo",
-        "link": "https://www.rosario3.com/informaciongeneral/que-es-el-halo-solar-que-sorprendio-en-el-cielo-de-rosario-y-que-anticipa-para-el-tiempo-20261216-0060.html",
-        "image": "https://www.rosario3.com/__export/1797460404661/sites/rosario3/img/2026/12/16/halosolar.jpg_982625323.jpg",
-        "summary": "El especialista Facundo Azar explicó en El Tres el origen del círculo con tintes de arcoíris divisado en la atmósfera y cómo interactúa la radiación con las formaciones nubosas en altura. Asimismo, detalló que la presencia de aire frío en los niveles superiores suele preceder…",
         "pubDate": "2026-12-16T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Se desprendió un remolque de una camioneta en plena calle y un nene terminó en el hospital",
+        "link": "https://www.lacapital.com.ar/la-ciudad/se-desprendio-un-remolque-una-camioneta-plena-calle-y-un-nene-termino-el-hospital-n10298044.html",
+        "image": "https://media.lacapital.com.ar/p/701cac0a0f28bec6ff5ee05845d50bf3/adjuntos/203/imagenes/103/597/0103597076/choque-mina-clavero-1700-1.jpeg",
+        "summary": "El niño de 11 años resultó lesionado, aunque se encontraba fuera de peligro. Demoraron al conductor que llevaba el tráiler",
+        "pubDate": "2026-12-17T12:14:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Este viernes, vuelve el concierto \"Rosario canta la Navidad\" en el Monumento a la Bandera",
+        "link": "https://www.lacapital.com.ar/la-ciudad/este-viernes-vuelve-el-concierto-rosario-canta-la-navidad-el-monumento-la-bandera-n10298051.html",
+        "image": "https://media.lacapital.com.ar/p/254d35f2f87afb28eb7e492a179fb406/adjuntos/203/imagenes/103/597/0103597088/1200x675/smart/concierto-navidad.jpg",
+        "summary": "La puesta en escena prevé la participación de 100 artistas. Se interpretarán villancicos de todas partes del mundo. La entrada es libre y gratuita",
+        "pubDate": "2026-12-17T12:10:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Newell's confirmó que el futsal masculino seguirá compitiendo en AFA durante 2027",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/99402d06cd66ab62a475c76eb69aeb7b/adjuntos/203/imagenes/103/299/0103299722/1200x675/smart/perro-frio-clima-mascota-paseo-nublado.jpg",
         "summary": "Un proyecto en el Concejo propone incorporar la identificación electrónica obligatoria por microchip y vincularla con los datos de sus dueños. También crea una historia clínica electrónica unificada y apunta a facilitar la identificación de perros y gatos extraviados",
         "pubDate": "2026-12-17T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Caída de ventas y aumento de costos de servicios afectan a los paseos comerciales barriales",
-        "link": "https://www.lacapital.com.ar/la-ciudad/caida-ventas-y-aumento-costos-servicios-afectan-los-paseos-comerciales-barriales-n10297957.html",
-        "image": "https://media.lacapital.com.ar/p/33738a3a38a14b1619f38f8893f12924/adjuntos/203/imagenes/103/596/0103596492/1200x675/smart/82961100jpegthumb.jpg",
-        "summary": "Los locales vacíos alcanzaron su nivel más alto en los últimos seis años, según el relevamiento llevado a cabo por corredores inmobiliarios y la UNR",
-        "pubDate": "2026-12-17T09:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Plantas medicinales: Rosario tendrá un programa para reforzar la producción y acceso",
-        "link": "https://www.lacapital.com.ar/la-ciudad/plantas-medicinales-rosario-tendra-un-programa-reforzar-la-produccion-y-acceso-n10297472.html",
-        "image": "https://media.lacapital.com.ar/p/020ded176ae92724184e3f003c126d32/adjuntos/203/imagenes/103/591/0103591670/1200x675/smart/plantas-medicinales.jpg",
-        "summary": "Cuáles son los usos más habituales de productos de origen vegetal en la salud. El rol de los saberes populares en las políticas sanitarias de la ciudad",
-        "pubDate": "2026-12-17T09:15:00+00:00",
         "approxTime": false
       }
     ]
