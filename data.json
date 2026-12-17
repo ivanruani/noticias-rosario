@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:31:13.146192+00:00",
+  "generatedAt": "2026-12-17T19:01:10.107685+00:00",
   "sites": {
     "rosario3": [
       {
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Alerta por tormentas fuertes para este jueves y viernes en Rosario y la región",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-fuertes-para-este-jueves-y-viernes-en-rosario-y-la-region-20261216-0064.html",
+        "image": "https://www.rosario3.com/__export/1797461722645/sites/rosario3/img/2026/12/16/tormenta.jpg_1825222445.jpg",
+        "summary": "Desde la tarde, el Servicio Meteorológico anticipa lluvias que hacia la noche podrían volverse intensas y con ráfagas, actividad eléctrica y posible caída de granizo. La mejora llegaría el viernes por la tarde, aunque la inestabilidad podría regresar la semana próxima",
+        "pubDate": "2026-12-16T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Orgullo cartonero:  el oficio de sacar, a la fuerza, la basura de Rosario",
         "link": "https://www.rosario3.com/informaciongeneral/orgullo-cartonero--el-oficio-de-sacar-a-la-fuerza-la-basura-de-rosario-20261216-0018.html",
         "image": "https://www.rosario3.com/__export/1797429139707/sites/rosario3/img/2026/12/16/dsc04622_-1-.jpg_2106848869.jpg",
         "summary": "La crisis y el repunte del precio del cartón impulsaron la actividad en 2026, y el Centro de acopio municipal está saturado. De allí salen unas 30 toneladas semanales de cartón, con un consecuente impacto en la higiene urbana. “Son los verdaderos verdes”, realzan desde el lugar…",
-        "pubDate": "2026-12-16T11:50:00+00:00",
+        "pubDate": "2026-12-16T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/rosario-te-escucha-como-es-la-linea-gratuita-para-personas-mayores-frente-a-la-soledad-20261217-0040.html",
         "image": "https://www.rosario3.com/__export/1797524144551/sites/rosario3/img/2026/12/17/rosario_te_escucha.jpeg_372077644.jpeg",
         "summary": "El servicio telefónico funciona todos los días las 24 horas y ofrece contención y orientación personalizada, una herramienta clave en plena época de fiestas de fin de año. En la ciudad, unas 40 mil personas mayores viven solas",
-        "pubDate": "2026-12-17T11:49:00+00:00",
+        "pubDate": "2026-12-17T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,15 +125,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-ciencia-va-al-microcentro-de-rosario-la-bolsa-de-comercio--presento-su-hub-de-innovacion-20261217-0037.html",
         "image": "https://www.rosario3.com/__export/1797525581118/sites/rosario3/img/2026/12/17/hub-bolsa.jpg_928314580.jpg",
         "summary": "El nuevo espacio conectará a startups, empresas, universidades e inversores funcionará en el segundo piso del edificio histórico de la esquina de Corrientes y Córdoba. En el encuentro se difundieron dos relevamientos sobre la inversión AgriFoodTech en la Argentina y las startups…",
-        "pubDate": "2026-12-17T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Tras contar su drama por la ludopatía y denunciar extorsiones, Jonatan Gómez continuará su carrera en Brasil",
-        "link": "https://www.rosario3.com/deportes/tras-contar-su-drama-por-la-ludopatia-y-denunciar-extorsiones-jonatan-gomez-continuara-su-carrera-en-brasil-20261217-0031.html",
-        "image": "https://www.rosario3.com/__export/1787490979618/sites/rosario3/img/2026/08/23/jonatan_gomez.jpg_1825222445.jpg",
-        "summary": "El mediocampista ex Rosario Central jugará en Centro Sportivo Alagoano, que actualmente se encuentra en la Serie D",
         "pubDate": "2026-12-17T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Licuado clásico de banana: tres variantes refrescantes para elevar su sabor",
+        "link": "https://www.lacapital.com.ar/informacion-general/licuado-clasico-banana-tres-variantes-refrescantes-elevar-su-sabor-n10298130.html",
+        "image": "https://media.lacapital.com.ar/p/d0352b7a612755621f6b5c4f78b4edf1/adjuntos/203/imagenes/103/597/0103597823/1200x675/smart/image-29.png",
+        "summary": "Los licuados de frutas son los mejores aliados de los días de verano. Como preparar una bebida refrescante, nutritiva y sabrosa",
+        "pubDate": "2026-12-17T18:50:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Fracasaron en Newell's y ahora vuelven al equipo donde fueron campeones en 2025",
+        "link": "https://www.lacapital.com.ar/ovacion/fracasaron-newells-y-ahora-vuelven-al-equipo-donde-fueron-campeones-2025-n10298143.html",
+        "image": "https://media.lacapital.com.ar/p/2bb8eb2d276ffde0e81491fe8ba64224/adjuntos/203/imagenes/102/444/0102444141/1200x675/smart/image-2025-06-02t210608708png.png",
+        "summary": "La dupla Favio Orsi-Sergio Gómez volverá a dirigir a Platense, con el que ganaron el título del Apertura de ese año",
+        "pubDate": "2026-12-17T18:46:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El Senado debate el presupuesto 2027 con un aumento de fondos para las universidades",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/399375817fd1b1b52a4274aa630fab63/adjuntos/203/imagenes/102/498/0102498309/1200x675/smart/image-2025-06-26t155450223png.png",
         "summary": "Tras la salida de Frank Kudelka, y a la espera de su reemplazante, la dirigencia aceleró y logró cerrar el regreso de un futbolista al Parque de la Independencia",
         "pubDate": "2026-12-17T14:56:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central anunció importantes reformas en el Gigante de Arroyito para la temporada 2027",
-        "link": "https://www.lacapital.com.ar/ovacion/central-anuncio-importantes-reformas-el-gigante-arroyito-la-temporada-2027-n10298091.html",
-        "image": "https://media.lacapital.com.ar/p/4fc4a73caa026e3c8a245df32d02328d/adjuntos/203/imagenes/103/597/0103597628/1200x675/smart/reformas-gigante-arroyito-central.png",
-        "summary": "El Canalla informó que comenzaron las obras para la renovación del césped del estadio y la colocación de la escalera mecánica para la tercera bandeja",
-        "pubDate": "2026-12-17T14:54:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Mirtha Legrand se despide de la televisión: los momentos más icónicos de su carrera",
-        "link": "https://www.lacapital.com.ar/zoom/mirtha-legrand-se-despide-la-television-los-momentos-mas-iconicos-su-carrera-n10298077.html",
-        "image": "https://media.lacapital.com.ar/p/90ec0bf07062db466f66202a606837d1/adjuntos/203/imagenes/101/487/0101487214/1200x675/smart/mirtha-cinepng.png",
-        "summary": "Tras anunciar su retiro, La Chiqui se prepara para su último programa. Un repaso por algunas entrevistas, frases y situaciones incómodas",
-        "pubDate": "2026-12-17T14:53:00+00:00",
         "approxTime": false
       }
     ]
