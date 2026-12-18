@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:01:19.181313+00:00",
+  "generatedAt": "2026-12-18T02:30:55.446132+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: el viernes arranca con alerta amarillo y tendría una máxima de 30º",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-el-viernes-arranca-alerta-amarillo-y-tendria-una-maxima-30-n10298229.html",
+        "image": "https://media.lacapital.com.ar/p/fa2c3814dd8589a9dda891608f9b1e85/adjuntos/203/imagenes/103/598/0103598743/2026-12-17-clima-cmutti-llovizna.jpg",
+        "summary": "La temperatura subiría los días siguientes y recién habría un descenso el miércoles",
+        "pubDate": "2026-12-18T02:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Uber habilitado, cuidacoches y tope a la TGI: los logros de La Libertad Avanza en su primer año en el Concejo",
         "link": "https://www.lacapital.com.ar/la-ciudad/uber-habilitado-cuidacoches-y-tope-la-tgi-los-logros-la-libertad-avanza-su-primer-ano-el-concejo-n10298223.html",
         "image": "https://media.lacapital.com.ar/p/9ccb2e14371ad8005aa56ee76f79dc01/adjuntos/203/imagenes/103/598/0103598608/2026-12-17-aleart.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4b8a5a69fcfb89c16e99f01581043f7b/adjuntos/203/imagenes/103/598/0103598034/1200x675/762x442:782x462/planta-solar-afa-san-martin-las-escobas.jpeg",
         "summary": "Con la presencia del gobernador Pullaro, la cooperativa puso en marcha un nuevo parque de energía solar en su molino harinero de San Martín de las Escobas, que cumplió diez años",
         "pubDate": "2026-12-17T20:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central en el mercado de pases: Facundo Mallo interesa en Nacional de Montevideo",
-        "link": "https://www.lacapital.com.ar/ovacion/central-el-mercado-pases-facundo-mallo-interesa-nacional-montevideo-n10298160.html",
-        "image": "https://media.lacapital.com.ar/p/7e52231e6896cf630796474e9736956f/adjuntos/203/imagenes/103/598/0103598022/mallolv.jpg",
-        "summary": "El zaguero es pretendido por el club uruguayo, que debe afrontar la Fase 1 de la próxima Copa Libertadores. Tiene contrato con el Canalla hasta fines de 2027",
-        "pubDate": "2026-12-17T19:47:00+00:00",
         "approxTime": false
       }
     ]
