@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:01:11.327060+00:00",
+  "generatedAt": "2026-12-18T01:30:55.892017+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,20 +13,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "\"No es una absolución\": la jueza explicó la condena en libertad por el choque fatal en Pellegrini y España",
-        "link": "https://www.rosario3.com/policiales/no-es-una-absolucion-la-jueza-explico-la-condena-en-libertad-por-el-choque-fatal-en-pellegrini-y-espana-20261217-0072.html",
-        "image": "https://www.rosario3.com/__export/1797542527800/sites/rosario3/img/2023/03/26/siniestro_vial.jpeg_1825222445.jpeg",
-        "summary": "En un adelanto de los fundamentos, Paula Álvarez explicó por qué impuso tres años de prisión condicional al conductor que en marzo de 2023 cruzó en rojo y mató a un motociclista que también había atravesado el semáforo con luz roja",
+        "title": "Acusaron a la red de microtráfico que opera en Villa Banana, donde mataron a un policía federal",
+        "link": "https://www.rosario3.com/policiales/acusaron-a-la-red-de-microtrafico-que-opera-en-villa-banana-donde-mataron-a-un-policia-federal-20261217-0049.html",
+        "image": "https://www.rosario3.com/__export/1797529150030/sites/rosario3/img/2026/06/12/bananaok1.jpg_928314581.jpg",
+        "summary": "Quince personas, entre ellas integrantes del clan Muñoz y Saravia, fueron llevadas a audiencia por fiscales provinciales y federales por venta de droga en el cuadrante comprendido por 27 de Febrero, Felipe Moré, Rueda y Lima. En junio pasado allí asesinaron a tiros al suboficial…",
         "pubDate": "2026-12-17T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Senado nacional aprobó el Presupuesto 2027, que volverá a Diputados por los cambios",
-        "link": "https://www.rosario3.com/informaciongeneral/el-senado-nacional-aprobo-el-presupuesto-2027-que-volvera-a-diputados-por-los-cambios-20261217-0078.html",
-        "image": "https://www.rosario3.com/__export/1797554173002/sites/rosario3/img/2026/12/17/senado_2.jpg_1825222445.jpg",
-        "summary": "La iniciativa obtuvo 44 votos afirmativos, 25 negativos y una abstención. El acuerdo con las universidades modificó los fondos destinados al sector a $9,3 billones. La Cámara baja buscará sancionarlo el próximo martes",
-        "pubDate": "2026-12-17T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -35,6 +26,15 @@
         "link": "https://www.rosario3.com/ocio/fito-paez-cierra-el-ano-en-rosario-con-tres-conciertos-para-volar-20261217-0022.html",
         "image": "https://www.rosario3.com/__export/1797514589942/sites/rosario3/img/2026/12/17/fito_pxez.jpg_54252853.jpg",
         "summary": "La presentación de este jueves iba a ser la primera de una serie de tres conciertos con los que el músico rosarino tiene previsto cerrar el año en su ciudad. La decisión se tomó cuando una intensa actividad eléctrica se observaba en el cielo de Rosario y la región. Están…",
+        "pubDate": "2026-12-17T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "\"No es una absolución\": la jueza explicó la condena en libertad por el choque fatal en Pellegrini y España",
+        "link": "https://www.rosario3.com/policiales/no-es-una-absolucion-la-jueza-explico-la-condena-en-libertad-por-el-choque-fatal-en-pellegrini-y-espana-20261217-0072.html",
+        "image": "https://www.rosario3.com/__export/1797542527800/sites/rosario3/img/2023/03/26/siniestro_vial.jpeg_1825222445.jpeg",
+        "summary": "En un adelanto de los fundamentos, Paula Álvarez explicó por qué impuso tres años de prisión condicional al conductor que en marzo de 2023 cruzó en rojo y mató a un motociclista que también había atravesado el semáforo con luz roja",
         "pubDate": "2026-12-17T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,10 +49,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "La Provincia dispuso asueto administrativo para el 24 y 31 de diciembre",
-        "link": "https://www.rosario3.com/informaciongeneral/la-provincia-dispuso-asueto-administrativo-para-el-24-y-31-de-diciembre-20261217-0075.html",
-        "image": "https://www.rosario3.com/__export/1797545431102/sites/rosario3/img/2026/12/17/asueto.jpg_1825222445.jpg",
-        "summary": "La medida alcanza al personal de la Administración Pública Provincial y establece que deberán garantizarse los servicios esenciales. Se suma al asueto que ya había dispuesto la Municipalidad de Rosario, mientras se espera una definición del Gobierno nacional",
+        "title": "El Senado nacional aprobó el Presupuesto 2027, que volverá a Diputados por los cambios",
+        "link": "https://www.rosario3.com/informaciongeneral/el-senado-nacional-aprobo-el-presupuesto-2027-que-volvera-a-diputados-por-los-cambios-20261217-0078.html",
+        "image": "https://www.rosario3.com/__export/1797554173002/sites/rosario3/img/2026/12/17/senado_2.jpg_1825222445.jpg",
+        "summary": "La iniciativa obtuvo 44 votos afirmativos, 25 negativos y una abstención. El acuerdo con las universidades modificó los fondos destinados al sector a $9,3 billones. La Cámara baja buscará sancionarlo el próximo martes",
         "pubDate": "2026-12-17T11:55:00+00:00",
         "approxTime": true
       },
@@ -67,19 +67,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Atento Central: se sortearon las fases previas de Libertadores y ya están los 47 equipos que jugarán la Copa 2027",
-        "link": "https://www.rosario3.com/deportes/atento-central-se-sortearon-las-fases-previas-de-libertadores-y-ya-estan-los-47-equipos-que-jugaran-la-copa-2027-20261217-0017.html",
-        "image": "https://www.rosario3.com/__export/1797511940931/sites/rosario3/img/2026/12/13/rc_di_maria.jpg_1838792380.jpg",
-        "summary": "Los auriazules, que en 2027 estarán en el Bombo 2 del sorteo, ya empiezan a ver posibles rivales para el torneo de clubes más importante del Continente. Hoy se conocieron los cruces de la primera fase",
+        "title": "Scott Bessent aseguró que Argentina está en el centro de la estrategia de Trump para controlar el hemisferio: \"Desde Tierra del Fuego hasta Groenlandia\"",
+        "link": "https://www.rosario3.com/informaciongeneral/scott-bessent-aseguro-que-argentina-esta-en-el-centro-de-la-estrategia-de-trump-para-controlar-el-hemisferio-desde-tierra-del-fuego-hasta-groenlandia-20261217-0076.html",
+        "image": "https://www.rosario3.com/__export/1760552202113/sites/rosario3/img/2025/10/15/scott.jpg_928314581.jpg",
+        "summary": "El secretario del Tesoro de Estados Unidos destacó la alianza con Javier Milei y vinculó el respaldo financiero a la Argentina con los objetivos geopolíticos de Washington. 'Desde Tierra del Fuego hasta Groenlandia', afirmó durante una entrevista en Miami",
         "pubDate": "2026-12-17T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El arzobispo de Córdoba y una insólita alusión al presidente de la AFA: “Hay que optar entre el efecto León XIV o el efecto Chiqui Tapia”",
-        "link": "https://www.rosario3.com/informaciongeneral/el-arzobispo-de-cordoba-y-una-insolita-alusion-al-presidente-de-la-afa-hay-que-optar-entre-el-efecto-leon-xiv-o-el-efecto-chiqui-tapia-20261217-0063.html",
-        "image": "https://www.rosario3.com/__export/1797534578322/sites/rosario3/img/2026/12/17/arzobispo_cordoba_.png_786111822.png",
-        "summary": "El cardenal Ángel Rossi cuestionó el vínculo entre el fútbol y las apuestas online, y calificó como una “extorsión afectiva” los dichos del dirigente sobre las consecuencias que tendría la caída del juego para los clubes argentinos. Además, advirtió sobre los intereses…",
+        "title": "La Provincia dispuso asueto administrativo para el 24 y 31 de diciembre",
+        "link": "https://www.rosario3.com/informaciongeneral/la-provincia-dispuso-asueto-administrativo-para-el-24-y-31-de-diciembre-20261217-0075.html",
+        "image": "https://www.rosario3.com/__export/1797545431102/sites/rosario3/img/2026/12/17/asueto.jpg_1825222445.jpg",
+        "summary": "La medida alcanza al personal de la Administración Pública Provincial y establece que deberán garantizarse los servicios esenciales. Se suma al asueto que ya había dispuesto la Municipalidad de Rosario, mientras se espera una definición del Gobierno nacional",
         "pubDate": "2026-12-17T11:52:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Uber habilitado, cuidacoches y tope a la TGI: los logros de La Libertad Avanza en su primer año en el Concejo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/uber-habilitado-cuidacoches-y-tope-la-tgi-los-logros-la-libertad-avanza-su-primer-ano-el-concejo-n10298223.html",
+        "image": "https://media.lacapital.com.ar/p/9ccb2e14371ad8005aa56ee76f79dc01/adjuntos/203/imagenes/103/598/0103598608/2026-12-17-aleart.jpg",
+        "summary": "\"Estamos muy contentos de haber marcado agenda durante todo el año\", sostuvo el edil Juan Pedro Aleart",
+        "pubDate": "2026-12-18T01:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Netflix transmitirá el Mundial 2030 para Estados Unidos",
         "link": "https://www.lacapital.com.ar/ovacion/netflix-transmitira-el-mundial-2030-estados-unidos-n10298218.html",
         "image": "https://media.lacapital.com.ar/p/d4f764bb6e738474ac85a720d60372ae/adjuntos/203/imagenes/103/598/0103598585/2026-12-17-netflix-mundial.jpg",
@@ -181,7 +190,7 @@
         "link": "https://www.lacapital.com.ar/fito-paez-suspendio-el-show-el-anfiteatro-la-tormenta-n10298210.html",
         "image": "https://media.lacapital.com.ar/p/cfa1291d567664fd95209d7cd11f5bb2/adjuntos/203/imagenes/103/598/0103598475/2026-12-17-suspension-show-fito-paez.jpg",
         "summary": "La intensa actividad eléctrica y el alerta amarillo obligaron a los organizadores a posponer el recital de este jueves",
-        "pubDate": "2026-12-18T00:04:37+00:00",
+        "pubDate": "2026-12-18T00:04:00+00:00",
         "approxTime": false
       },
       {
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/7e52231e6896cf630796474e9736956f/adjuntos/203/imagenes/103/598/0103598022/mallolv.jpg",
         "summary": "El zaguero es pretendido por el club uruguayo, que debe afrontar la Fase 1 de la próxima Copa Libertadores. Tiene contrato con el Canalla hasta fines de 2027",
         "pubDate": "2026-12-17T19:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Justicia ordenó sacarle la tobillera a Cristina Kirchner y flexibilizó el régimen de visitas",
-        "link": "https://www.lacapital.com.ar/politica/la-justicia-ordeno-sacarle-la-tobillera-cristina-kirchner-y-flexibilizo-el-regimen-visitas-n10298158.html",
-        "image": "https://media.lacapital.com.ar/p/d8b81ab7a301a96f966156414194b7fe/adjuntos/203/imagenes/103/417/0103417252/2026-09-21-cristina.jpg",
-        "summary": "La Cámara Federal de Casación Penal dejó sin efecto el uso del dispositivo electrónico para la expresidenta, condenada en la causa Vialidad",
-        "pubDate": "2026-12-17T19:30:00+00:00",
         "approxTime": false
       }
     ]
