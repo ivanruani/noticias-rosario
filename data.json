@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:31:00.354607+00:00",
+  "generatedAt": "2026-12-18T10:01:03.441965+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "\"Todo el centro es Navidad\": Rosario tendrá música, actividades y un show con más de cien artistas",
+        "link": "https://www.lacapital.com.ar/zoom/todo-el-centro-es-navidad-rosario-tendra-musica-actividades-y-un-show-mas-cien-artistas-n10298101.html",
+        "image": "https://media.lacapital.com.ar/p/8940d10cd558a863d1bce4bb1c366f06/adjuntos/203/imagenes/101/284/0101284402/1200x675/smart/navidadjpg.jpg",
+        "summary": "Este sábado 19, las peatonales y galerías ofrecerán música en vivo y descuentos. El cierre será en la plaza San Martín con “Santa Fe canta la Navidad”",
+        "pubDate": "2026-12-18T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "En el campo, la inteligencia artificial rinde más rápido en el escritorio que en el lote",
         "link": "https://www.lacapital.com.ar/agro/en-el-campo-la-inteligencia-artificial-rinde-mas-rapido-el-escritorio-que-el-lote-n10298177.html",
         "image": "https://media.lacapital.com.ar/p/e61c541d4c3c9a739ab9ac441e6f4ee8/adjuntos/203/imagenes/103/598/0103598188/1200x675/1166x599:1186x619/oficina-campo-ia.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/618bee6a1e6603d9bd634144e86a544b/adjuntos/203/imagenes/103/598/0103598275/casa-gris.jpg",
         "summary": "Así lo estableció el gobierno provincial, luego de que el pasado lunes hiciera lo propio la Municipalidad de Rosario",
         "pubDate": "2026-12-17T22:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Animales y crecida del río Paraná: el desafío de cuidar crías para devolverlas a la naturaleza",
-        "link": "https://www.lacapital.com.ar/la-ciudad/animales-y-crecida-del-rio-parana-el-desafio-cuidar-crias-devolverlas-la-naturaleza-n10298096.html",
-        "image": "https://media.lacapital.com.ar/p/c26bdebec1ac454307d8f3ac80d47ebf/adjuntos/203/imagenes/103/597/0103597680/1200x675/smart/diseno-titulo.png",
-        "summary": "La reserva MundoAparte lleva adelante un trabajo minucioso para proteger y liberar ejemplares que quedaron sin sus padres por las inundaciones",
-        "pubDate": "2026-12-17T21:00:43+00:00",
         "approxTime": false
       }
     ]
