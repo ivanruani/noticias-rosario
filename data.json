@@ -1,32 +1,41 @@
 {
-  "generatedAt": "2026-12-18T00:31:02.429092+00:00",
+  "generatedAt": "2026-12-18T01:01:11.327060+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Noche eléctrica en Rosario: se mentiene el alerta por tormentas fuertes para este viernes en Rosario y la región",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-fuertes-para-este-jueves-y-viernes-en-rosario-y-la-region-20261216-0064.html",
+        "image": "https://www.rosario3.com/__export/1797551643377/sites/rosario3/img/2026/12/17/tormenta_elxctrica_top.jpg_982625323.jpg",
+        "summary": "El Servicio Meteorológico anticipaba lluvias que hacia la madrugada podrían volverse intensas, con ráfagas y posible caída de granizo. La mejora llegaría el viernes por la tarde, aunque la inestabilidad podría regresar la semana próxima",
+        "pubDate": "2026-12-16T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "\"No es una absolución\": la jueza explicó la condena en libertad por el choque fatal en Pellegrini y España",
         "link": "https://www.rosario3.com/policiales/no-es-una-absolucion-la-jueza-explico-la-condena-en-libertad-por-el-choque-fatal-en-pellegrini-y-espana-20261217-0072.html",
         "image": "https://www.rosario3.com/__export/1797542527800/sites/rosario3/img/2023/03/26/siniestro_vial.jpeg_1825222445.jpeg",
         "summary": "En un adelanto de los fundamentos, Paula Álvarez explicó por qué impuso tres años de prisión condicional al conductor que en marzo de 2023 cruzó en rojo y mató a un motociclista que también había atravesado el semáforo con luz roja",
-        "pubDate": "2026-12-17T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Senado provincial convirtió en ley el Presupuesto 2027 y el nuevo esquema impositivo de Santa Fe",
-        "link": "https://www.rosario3.com/informaciongeneral/el-senado-provincial-convirtio-en-ley-el-presupuesto-2027-y-el-nuevo-esquema-impositivo-de-santa-fe-20261217-0071.html",
-        "image": "https://www.rosario3.com/__export/1797542537076/sites/rosario3/img/2026/12/17/senado.jpg_1825222445.jpg",
-        "summary": "El Presupuesto prevé gastos por $18,87 billones y una inversión de $2,45 billones en obra pública. La Ley Tributaria establece cambios en impuestos provinciales, descuentos para contribuyentes cumplidores y beneficios fiscales para empresas y sectores productivos",
         "pubDate": "2026-12-17T11:59:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Suspendieron el show de Fito Páez en el Anfiteatro por el alerta de tormentas",
+        "title": "El Senado nacional aprobó el Presupuesto 2027, que volverá a Diputados por los cambios",
+        "link": "https://www.rosario3.com/informaciongeneral/el-senado-nacional-aprobo-el-presupuesto-2027-que-volvera-a-diputados-por-los-cambios-20261217-0078.html",
+        "image": "https://www.rosario3.com/__export/1797554173002/sites/rosario3/img/2026/12/17/senado_2.jpg_1825222445.jpg",
+        "summary": "La iniciativa obtuvo 44 votos afirmativos, 25 negativos y una abstención. El acuerdo con las universidades modificó los fondos destinados al sector a $9,3 billones. La Cámara baja buscará sancionarlo el próximo martes",
+        "pubDate": "2026-12-17T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "El show de Fito Páez en el Anfiteatro fue reprogramado para el martes 22 por la tormenta",
         "link": "https://www.rosario3.com/ocio/fito-paez-cierra-el-ano-en-rosario-con-tres-conciertos-para-volar-20261217-0022.html",
         "image": "https://www.rosario3.com/__export/1797514589942/sites/rosario3/img/2026/12/17/fito_pxez.jpg_54252853.jpg",
-        "summary": "La presentación iba a ser la primera de una serie de tres conciertos con los que el músico rosarino tenía previsto cerrar el año en su ciudad. La decisión se tomó cuando una intensa actividad eléctrica se observaba en el cielo de Rosario y la región con el inicio de las…",
-        "pubDate": "2026-12-17T11:58:00+00:00",
+        "summary": "La presentación de este jueves iba a ser la primera de una serie de tres conciertos con los que el músico rosarino tiene previsto cerrar el año en su ciudad. La decisión se tomó cuando una intensa actividad eléctrica se observaba en el cielo de Rosario y la región. Están…",
+        "pubDate": "2026-12-17T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,15 +44,6 @@
         "link": "https://www.rosario3.com/politica/cristina-kirchner-podra-recibir-visitas-sin-autorizacion-judicial-y-dejara-de-usar-la-tobillera-20261217-0064.html",
         "image": "https://www.rosario3.com/__export/1797536181056/sites/rosario3/img/2026/12/17/cfk.jpg_1825222445.jpg",
         "summary": "La Cámara Federal de Casación Penal hizo lugar al planteo de la defensa de la expresidenta y eliminó las restricciones que limitaban la cantidad, la duración y la frecuencia de las visitas. La condena de seis años de prisión domiciliaria se mantiene vigente",
-        "pubDate": "2026-12-17T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Parque acuático, desde el aire: así avanzan las obras a orillas del río Paraná",
-        "link": "https://www.rosario3.com/informaciongeneral/parque-acuatico-desde-el-aire-asi-avanzan-las-obras-a-orillas-del-rio-parana-20261217-0051.html",
-        "image": "https://www.rosario3.com/__export/1797530206263/sites/rosario3/img/2026/12/17/pa.jpg_628315663.jpg",
-        "summary": "Los trabajos encargados por la Municipalidad en la costanera norte serán inaugurados a mediados de enero. Tendrán dos sectores conectados y un sector gastronómico. Las imágenes con el drone de El Tres",
         "pubDate": "2026-12-17T11:56:00+00:00",
         "approxTime": true
       },
@@ -58,10 +58,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Un nuevo inyectable contra el VIH amplía las opciones de prevención en Argentina",
-        "link": "https://www.rosario3.com/informaciongeneral/un-nuevo-inyectable-contra-el-vih-amplia-las-opciones-de-prevencion-en-argentina-20261217-0068.html",
-        "image": "https://www.rosario3.com/__export/1797539734130/sites/rosario3/img/2026/12/17/inyectable.jpg_1825222445.jpg",
-        "summary": "La Anmat autorizó el lenacapavir, un medicamento inyectable de acción prolongada que se administra cada seis meses. En paralelo, la OPS anunció un acuerdo para facilitar su acceso en 14 países de América Latina y el Caribe, entre ellos Argentina",
+        "title": "El Senado provincial convirtió en ley el Presupuesto 2027 y el nuevo esquema impositivo de Santa Fe",
+        "link": "https://www.rosario3.com/informaciongeneral/el-senado-provincial-convirtio-en-ley-el-presupuesto-2027-y-el-nuevo-esquema-impositivo-de-santa-fe-20261217-0071.html",
+        "image": "https://www.rosario3.com/__export/1797542537076/sites/rosario3/img/2026/12/17/senado.jpg_1825222445.jpg",
+        "summary": "El Presupuesto prevé gastos por $18,87 billones y una inversión de $2,45 billones en obra pública. La Ley Tributaria establece cambios en impuestos provinciales, descuentos para contribuyentes cumplidores y beneficios fiscales para empresas y sectores productivos",
         "pubDate": "2026-12-17T11:54:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Noche eléctrica en Rosario: se mentiene el alerta por tormentas fuertes para este viernes en Rosario y la región",
-        "link": "https://www.rosario3.com/informaciongeneral/alerta-por-tormentas-fuertes-para-este-jueves-y-viernes-en-rosario-y-la-region-20261216-0064.html",
-        "image": "https://www.rosario3.com/__export/1797551643377/sites/rosario3/img/2026/12/17/tormenta_elxctrica_top.jpg_982625323.jpg",
-        "summary": "Desde la tarde, el Servicio Meteorológico anticipaba lluvias que hacia la madrugada podrían volverse intensas, con ráfagas y posible caída de granizo. La mejora llegaría el viernes por la tarde, aunque la inestabilidad podría regresar la semana próxima",
-        "pubDate": "2026-12-16T11:50:00+00:00",
+        "title": "Parque acuático, desde el aire: así avanzan las obras a orillas del río Paraná",
+        "link": "https://www.rosario3.com/informaciongeneral/parque-acuatico-desde-el-aire-asi-avanzan-las-obras-a-orillas-del-rio-parana-20261217-0051.html",
+        "image": "https://www.rosario3.com/__export/1797530206263/sites/rosario3/img/2026/12/17/pa.jpg_628315663.jpg",
+        "summary": "Los trabajos encargados por la Municipalidad en la costanera norte serán inaugurados a mediados de enero. Tendrán dos sectores conectados y un sector gastronómico. Las imágenes con el drone de El Tres",
+        "pubDate": "2026-12-17T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -112,11 +112,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Un nuevo inyectable contra el VIH amplía las opciones de prevención en Argentina",
+        "link": "https://www.rosario3.com/informaciongeneral/un-nuevo-inyectable-contra-el-vih-amplia-las-opciones-de-prevencion-en-argentina-20261217-0068.html",
+        "image": "https://www.rosario3.com/__export/1797539734130/sites/rosario3/img/2026/12/17/inyectable.jpg_1825222445.jpg",
+        "summary": "La Anmat autorizó el lenacapavir, un medicamento inyectable de acción prolongada que se administra cada seis meses. En paralelo, la OPS anunció un acuerdo para facilitar su acceso en 14 países de América Latina y el Caribe, entre ellos Argentina",
+        "pubDate": "2026-12-17T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El Colegio de Médicos se constituyó como entidad habilitada para el registro de la firma digital",
         "link": "https://www.rosario3.com/informaciongeneral/el-colegio-de-medicos-se-constituyo-como-entidad-habilitada-para-el-registro-de-la-firma-digital-20261217-0065.html",
         "image": "https://www.rosario3.com/__export/1797537620642/sites/rosario3/img/2026/12/17/colegio_de_medicos.png_786111822.png",
         "summary": "La institución ahora es Autoridad de Registro de Firma Digital, tanto para profesionales médicos como para público en general. La atención será en su sede, con turno previo y cupos diarios",
-        "pubDate": "2026-12-17T11:48:00+00:00",
+        "pubDate": "2026-12-17T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,20 @@
         "link": "https://www.rosario3.com/policiales/condenaron-a-tres-anos-de-prision-condicional-al-conductor-que-cruzo-en-rojo-y-mato-a-un-motociclista-en-espana-y-pellegrini-20261217-0058.html",
         "image": "https://www.rosario3.com/__export/1797531660228/sites/rosario3/img/2026/12/17/imputado_tragedia_vial.jpg_982625323.jpg",
         "summary": "El hecho ocurrió en marzo de 2023. El condenado circulaba a más de 60 kilómetros. No se probó que estuviera bajo los efectos de marihuana, tal como planteó la acusación. La jueza también lo inhabilitó para conducir por ocho años",
-        "pubDate": "2026-12-17T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El paro de la CGT afectará a los bancos: cómo atenderán el lunes en Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/el-paro-de-la-cgt-afectara-a-los-bancos-como-atenderan-el-lunes-en-rosario-20261217-0039.html",
-        "image": "https://www.rosario3.com/__export/1797524480169/sites/rosario3/img/2022/04/27/la_bancaria_x1x.jpg_566798719.jpg",
-        "summary": "La Asociación Bancaria adhirió a la medida convocada a nivel nacional y la atención al público se verá reducida en el inicio de la semana",
         "pubDate": "2026-12-17T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Netflix transmitirá el Mundial 2030 para Estados Unidos",
+        "link": "https://www.lacapital.com.ar/ovacion/netflix-transmitira-el-mundial-2030-estados-unidos-n10298218.html",
+        "image": "https://media.lacapital.com.ar/p/d4f764bb6e738474ac85a720d60372ae/adjuntos/203/imagenes/103/598/0103598585/2026-12-17-netflix-mundial.jpg",
+        "summary": "Le ganó la pulseada a Amazon y a la dupla Fox Sports y Univision",
+        "pubDate": "2026-12-18T00:54:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El respaldo Bessent bajó el riesgo país pese a los limites del swap",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d8b81ab7a301a96f966156414194b7fe/adjuntos/203/imagenes/103/417/0103417252/2026-09-21-cristina.jpg",
         "summary": "La Cámara Federal de Casación Penal dejó sin efecto el uso del dispositivo electrónico para la expresidenta, condenada en la causa Vialidad",
         "pubDate": "2026-12-17T19:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Mano a mano: Milei invitó a Pedro Rosemblat a entrevistarlo en vivo",
-        "link": "https://www.lacapital.com.ar/politica/mano-mano-milei-invito-pedro-rosemblat-entrevistarlo-vivo-n10298145.html",
-        "image": "https://media.lacapital.com.ar/p/70b09e691e38db935b2687c712592cc1/adjuntos/203/imagenes/103/598/0103598010/1200x675/smart/milei-rosemblat-web.jpeg",
-        "summary": "El presidente convocó al conductor a Casa Rosada cuando regrese de Estados Unidos. La propuesta llegó tras los cruces por los videos contra periodistas",
-        "pubDate": "2026-12-17T19:28:00+00:00",
         "approxTime": false
       }
     ]
