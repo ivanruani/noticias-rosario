@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:31:25.527100+00:00",
+  "generatedAt": "2026-12-18T23:01:25.300393+00:00",
   "sites": {
     "rosario3": [
       {
@@ -16,7 +16,7 @@
         "title": "Paro en aeropuertos: con medidas de ATE sobre 100 vuelos en las Fiestas, qué pasará con los de Rosario",
         "link": "https://www.rosario3.com/informaciongeneral/paro-en-aeropuertos-con-medidas-de-ate-sobre-100-vuelos-que-pasara-con-los-de-rosario-20261218-0055.html",
         "image": "https://www.rosario3.com/__export/1791919248698/sites/rosario3/img/2026/10/13/aeropuerto_rosario.png_786111822.png",
-        "summary": "El gremio estatal anunció un esquema de medidas de fuerza y anunció unilateralmente el esquema de servicios que se verán afectados. En medio de la tensión, el Ministerio de Capital Humano convocó a ATE y a la ANAC a una audiencia para el lunes 21 a las 12 con el objetivo de…",
+        "summary": "El gremio estatal anunció un esquema de medidas de fuerza con servicios que se verán afectados, aunque desde el Ministerio de Desarrollo Productivo de Santa Fe aclararon que no pesarán sobre el Islas Malvinas de Fisherton. En medio de la tensión, el Ministerio de Capital Humano…",
         "pubDate": "2026-12-18T11:59:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Condenan a abogado penalista por narcotráfico: planificó el traslado de cocaína con un preso de alto perfil",
+        "link": "https://www.lacapital.com.ar/policiales/condenan-abogado-penalista-narcotrafico-planifico-el-traslado-cocaina-un-preso-alto-perfil-n10298358.html",
+        "image": "https://media.lacapital.com.ar/p/0f519eddd290e5ab923c4c7db4ec1176/adjuntos/203/imagenes/100/053/0100053889/1200x675/smart/image-2022-03-10t165007141jpg.jpg",
+        "summary": "Es de Acebal y trabajaba para la banda de Fabián \"Calavera\" Pelozo. Recibió una pena de seis años de prisión en un juicio abreviado",
+        "pubDate": "2026-12-18T22:52:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Tres películas nuevas para disfrutar el fin de semana en Netflix",
         "link": "https://www.lacapital.com.ar/zoom/tres-peliculas-nuevas-disfrutar-el-fin-semana-netflix-n10298375.html",
         "image": "https://media.lacapital.com.ar/p/38b3d4310311f48ae26cea0a6d9e1b1a/adjuntos/203/imagenes/103/600/0103600336/1200x675/smart/image-33.png",
@@ -243,7 +252,7 @@
         "title": "La desocupación en el Gran Rosario fue del 9,9% en el tercer trimestre",
         "link": "https://www.lacapital.com.ar/economia/la-desocupacion-el-gran-rosario-fue-del-99-el-tercer-trimestre-n10298381.html",
         "image": "https://media.lacapital.com.ar/p/8570d2fff9cf5d665d3a7f6a1761d299/adjuntos/203/imagenes/100/026/0100026356/1200x675/smart/desempleojpg.jpg",
-        "summary": "El Indec difundió los datos del mercado de trabajo. En la región subió un punto en relación al mismo período del año anterior. Es el cuarto aglomerado con mayor tasa de desempleo. Cayó fuerte el empleo y aumentó la subocupación",
+        "summary": "El Indec difundió los datos del mercado de trabajo. En la región subió un punto en relación al mismo período del año anterior. Es el cuarto aglomerado con mayor tasa de desempleo. Cayó el empleo y aumentó fuerte la subocupación",
         "pubDate": "2026-12-18T19:30:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/119c5903b4a13944fa5f2f53918b169b/adjuntos/203/imagenes/103/600/0103600113/1200x675/smart/el-chofer-que-murio-intentar-rescatar-las-ninas-desaparecidas-el-temporal-bahia-blanca-53.png",
         "summary": "A pocos días del casamiento con Rodrigo de Paul, las tinistas colocaron un pasacalle con una frase de “Posta”",
         "pubDate": "2026-12-18T17:43:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Sancionaron a alumnos del Verbo Encarnado por tomar fotos de compañeras sin consentimiento",
-        "link": "https://www.lacapital.com.ar/la-ciudad/sancionaron-alumnos-del-verbo-encarnado-tomar-fotos-companeras-consentimiento-n10298289.html",
-        "image": "https://media.lacapital.com.ar/p/7cbc36d1218addd5797cce61d466b1c7/adjuntos/203/imagenes/103/599/0103599670/colegio-verbo-encarnado-1.jpeg",
-        "summary": "El colegio definió la medida luego de las denuncias sobre violencia digital y manipulación de imágenes de adolescentes con inteligencia artificial",
-        "pubDate": "2026-12-18T17:37:00+00:00",
         "approxTime": false
       }
     ]
