@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:31:22.272016+00:00",
+  "generatedAt": "2026-12-18T16:01:14.826270+00:00",
   "sites": {
     "rosario3": [
       {
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "La Municipalidad lanzó una colecta solidaria de juguetes para repartir en Navidad",
+        "link": "https://www.rosario3.com/informaciongeneral/la-municipalidad-lanzo-una-colecta-solidaria-de-juguetes-para-repartir-en-navidad-20261218-0023.html",
+        "image": "https://www.rosario3.com/__export/1796761139746/sites/rosario3/img/2026/12/08/casa_de_las_infancias.jpg_928314580.jpg",
+        "summary": "Las donaciones se reciben de 8 a 14 hs en la Casa de las Infancias o los seis distritos municipales. Las personas tienen tiempo hasta el 24 de diciembre para acercar su obsequio y ayudar a que los niños reciban un regalo debajo del arbolito",
+        "pubDate": "2026-12-18T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El actor porno Nacho Vidal, preso por una causa de abuso sexual",
         "link": "https://www.rosario3.com/informaciongeneral/el-actor-porno-nacho-vidal-preso-por-una-causa-de-abuso-sexual-20261218-0033.html",
         "image": "https://www.rosario3.com/__export/1797606616953/sites/rosario3/img/2026/12/18/nacho_vidal.jpg_672794304.jpg",
         "summary": "Ignacio Jordà, quien está retirado del cine XXX desde 2019, sumó otra causa penal: una ex pareja lo denunció por agresión sexual luego de un encuentro en su casa de Valencia. Meses atrás fue condenado en una causa por tenencia de drogas",
-        "pubDate": "2026-12-18T11:49:00+00:00",
+        "pubDate": "2026-12-18T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,29 +125,38 @@
         "link": "https://www.rosario3.com/politica/la-inflacion-de-santa-fe-es-similar-a-la-nacional-que-pasa-con-los-sueldos-estatales-20261218-0035.html",
         "image": "https://www.rosario3.com/__export/1794951010973/sites/rosario3/img/2026/11/17/inflacixn.jpg_1768679257.jpg",
         "summary": "El Ipec midió, como el Indec, 1,5% en noviembre, con fuerte incidencia del rubro vivienda y servicios básicos. Economía resaltó la solidez de las cuentas provinciales",
-        "pubDate": "2026-12-18T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Susana Rueda dijo que le encantaría ser intendenta, pero aclaró que las candidaturas las definirán los partidos políticos",
-        "link": "https://www.rosario3.com/politica/susana-rueda-dijo-que-le-encantaria-ser-intendenta-pero-aclaro-que-las-candidaturas-las-definiran-los-partidos-politicos-20261218-0020.html",
-        "image": "https://www.rosario3.com/__export/1797602336703/sites/rosario3/img/2026/12/18/susana_rueda_radio2.jpg_938818496.jpg",
-        "summary": "La ministra de Cultura explicó que su prioridad es la gestión y que en 2027 hará “lo que más le sirva a la ciudad y a la provincia”",
         "pubDate": "2026-12-18T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Modificaron el horario de venta de bebidas alcohólicas en Rosario después de 20 años",
-        "link": "https://www.rosario3.com/informaciongeneral/modificaron-el-horario-de-venta-de-bebidas-alcoholicas-en-rosario-despues-de-20-anos-20261218-0012.html",
-        "image": "https://www.rosario3.com/__export/1797595319467/sites/rosario3/img/2026/12/18/alcohol.jpg_928314581.jpg",
-        "summary": "El Concejo aprobó por mayoría reglamentaria la iniciativa del concejal libertario Lautaro Enríquez que amplía las horas de comercialización. Cómo queda establecido el expendio en la ciudad ahora, tras la caída de una ordenanza puesta en marcha en 2004",
+        "title": "Conmebol anunció el cronograma oficial de la Recopa Sudamericana que jugarán Boca y Palmeiras",
+        "link": "https://www.rosario3.com/deportes/conmebol-anuncio-el-cronograma-oficial-de-la-recopa-sudamericana-que-jugaran-boca-y-palmeiras-20261218-0031.html",
+        "image": "https://www.rosario3.com/__export/1797605342331/sites/rosario3/img/2026/12/18/recopa.jpg_928314581.jpg",
+        "summary": "El encuentro de ida se jugará el jueves 18 de febrero en Buenos Aires mientras que la revancha será en San Pablo el 25 de febrero",
         "pubDate": "2026-12-18T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Conmebol modificó el reglamento de cara a la Copa Libertadores 2027: los principales cambios",
+        "link": "https://www.lacapital.com.ar/ovacion/conmebol-modifico-el-reglamento-cara-la-copa-libertadores-2027-los-principales-cambios-n10298296.html",
+        "image": "https://media.lacapital.com.ar/p/64b5398a694d24924e37a1a8b2b839ce/adjuntos/203/imagenes/103/572/0103572402/1200x675/smart/copa-libertadores-2026-2.jpg",
+        "summary": "La Copa tendrá algunos ajustes en la próxima edición: habrá restricciones en octavos de final, cambios en las listas de buena fe y nuevas exigencias para los estadios",
+        "pubDate": "2026-12-18T15:45:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Susto en YPF: un paquete con explosivos fue desactivado en la sede de Puerto Madero",
+        "link": "https://www.lacapital.com.ar/informacion-general/susto-ypf-un-paquete-explosivos-fue-desactivado-la-sede-puerto-madero-n10298314.html",
+        "image": "https://media.lacapital.com.ar/p/e4235c3e0e7fed786f8b78325a879a04/adjuntos/203/imagenes/103/599/0103599863/1200x675/smart/explosivos-ypf.png",
+        "summary": "El artefacto fue enviado a nombre del CEO de la compañía, Horacio Marín, y detectado mediante un escáner en el ingreso del establecimiento",
+        "pubDate": "2026-12-18T15:42:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El recuerdo de los héroes de Qatar 2022: dónde están hoy los 26 campeones del mundo",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/6c1d84f1752493efc52b73d51267e2ab/adjuntos/203/imagenes/102/399/0102399351/1200x675/smart/aceiteros05jpg.jpg",
         "summary": "La federación nacional y el sindicato de San Lorenzo alcanzaron un acuerdo y sigue la negociación paritaria para 2027",
         "pubDate": "2026-12-18T12:19:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cómo configurar una passkey en WhatsApp y proteger la cuenta con datos biométricos",
-        "link": "https://www.lacapital.com.ar/informacion-general/como-configurar-una-passkey-whatsapp-y-proteger-la-cuenta-datos-biometricos-n10298120.html",
-        "image": "https://media.lacapital.com.ar/p/9e91369c3c14d0841aeb84dd2df0ef2c/adjuntos/203/imagenes/103/328/0103328442/1200x675/smart/whatsapp.png",
-        "summary": "La llave de acceso permite al usuario entrar a su cuenta a través del reconocimiento facial, la huella dactilar o el código de bloqueo del teléfono",
-        "pubDate": "2026-12-18T12:18:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rosario amplía el horario de venta de bebidas alcohólicas después de más de 20 años",
-        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-amplia-el-horario-venta-bebidas-alcoholicas-despues-mas-20-anos-n10298236.html",
-        "image": "https://media.lacapital.com.ar/p/2c1e435cb554c52af0198240b8e896da/adjuntos/203/imagenes/103/022/0103022447/cerveza.jpeg",
-        "summary": "El expendio nocturno en kioscos, minimercados, almacenes y otros negocios similares se extenderá hasta la madrugada en fines de semana",
-        "pubDate": "2026-12-18T11:38:00+00:00",
         "approxTime": false
       }
     ]
