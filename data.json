@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-18T23:01:25.300393+00:00",
+  "generatedAt": "2026-12-18T23:31:02.122578+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Detuvieron al sospechoso del ataque incendiario contra la sede del PJ de Rosario: tiene 56 años y será imputado el martes",
+        "link": "https://www.rosario3.com/policiales/detuvieron-al-sospechoso-del-ataque-incendiario-contra-la-sede-del-pj-de-rosario-tiene-56-anos-y-sera-imputado-el-martes-20261218-0071.html",
+        "image": "https://www.rosario3.com/__export/1797635999952/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_928314581.jpg",
+        "summary": "La Policía de Investigaciones logró identificarlo a partir del análisis de imágenes del sistema Lince. Está acusado de haber protagonizado el ataque contra la sede departamental del Partido Justicialista, ubicada en Sarmiento al 1700, ocurrido el pasado 8 de diciembre",
+        "pubDate": "2026-12-18T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "El desempleo saltó de 6,6% a 8,3% en el país y en el Gran Rosario llegó a 9,9%, de los más altos",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-desempleo-salto-de-66-a-83-en-el-pais-y-en-el-gran-rosario-llego-a-99-de-los-mas-altos-20261218-0058.html",
         "image": "https://www.rosario3.com/__export/1797623139269/sites/rosario3/img/2026/12/18/empleo.jpg_395595010.jpg",
         "summary": "El Indec dio a conocer los datos oficiales del tercer trimestre de 2026 que reflejan un aumento de las personas sin empleo. Rosario solo es superado por el conurbano bonaerense, Gran Córdoba y Santa Rosa. Es el peor registro desde la pandemia",
-        "pubDate": "2026-12-18T12:00:00+00:00",
+        "pubDate": "2026-12-18T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/paro-en-aeropuertos-con-medidas-de-ate-sobre-100-vuelos-que-pasara-con-los-de-rosario-20261218-0055.html",
         "image": "https://www.rosario3.com/__export/1791919248698/sites/rosario3/img/2026/10/13/aeropuerto_rosario.png_786111822.png",
         "summary": "El gremio estatal anunció un esquema de medidas de fuerza con servicios que se verán afectados, aunque desde el Ministerio de Desarrollo Productivo de Santa Fe aclararon que no pesarán sobre el Islas Malvinas de Fisherton. En medio de la tensión, el Ministerio de Capital Humano…",
-        "pubDate": "2026-12-18T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Temporal en la región: severos daños en Oliveros tras el paso de una \"cola de tornado\" y efecto dispar en Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/temporal-en-la-region-severos-danos-en-oliveros-tras-el-paso-de-una-cola-de-tornado-y-efecto-dispar-en-rosario-20261218-0048.html",
-        "image": "https://www.rosario3.com/__export/1797617713552/sites/rosario3/img/2026/12/18/techos_oliveros.jpg_506286608.jpg",
-        "summary": "Las ráfagas de viento de la madrugada volaron techos, derribaron árboles y cortaron servicios en Oliveros, donde cayeron 102 milímetros hasta las 8. En Cañada de Gómez se registraron unos 90 milímetros y dos episodios de caída de piedras. En Rosario, la zona noroeste fue la más…",
         "pubDate": "2026-12-18T11:58:00+00:00",
         "approxTime": true
       },
@@ -40,11 +40,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Temporal en la región: severos daños en Oliveros tras el paso de una \"cola de tornado\" y efecto dispar en Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/temporal-en-la-region-severos-danos-en-oliveros-tras-el-paso-de-una-cola-de-tornado-y-efecto-dispar-en-rosario-20261218-0048.html",
+        "image": "https://www.rosario3.com/__export/1797617713552/sites/rosario3/img/2026/12/18/techos_oliveros.jpg_506286608.jpg",
+        "summary": "Las ráfagas de viento de la madrugada volaron techos, derribaron árboles y cortaron servicios en Oliveros, donde cayeron 102 milímetros hasta las 8. En Cañada de Gómez se registraron unos 90 milímetros y dos episodios de caída de piedras. En Rosario, la zona noroeste fue la más…",
+        "pubDate": "2026-12-18T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Radiografía de Los Menores, la \"cooperativa\" narco que reconfiguró el mapa criminal de Rosario y copó la barra de Central",
         "link": "https://www.rosario3.com/policiales/radiografia-de-los-menores-la-cooperativa-narco-que-reconfiguro-el-mapa-criminal-de-rosario-y-copo-la-barra-de-central-20261218-0030.html",
         "image": "https://www.rosario3.com/__export/1797604017294/sites/rosario3/img/2026/12/18/los_menores_en_la_playa.jpg_1010838702.jpg",
         "summary": "La estructura delictiva, cuyo líder permanece prófugo desde 2024, fue acusada esta semana por narcotráfico y lavado de activos por un cuerpo de fiscales federales. Otra parte de la banda había sido ya expuesta en distintos legajos provinciales, como en el asesinato del ex líder…",
-        "pubDate": "2026-12-18T11:56:00+00:00",
+        "pubDate": "2026-12-18T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,7 +62,7 @@
         "link": "https://www.rosario3.com/deportes/newells-entre-los-clubes-con-mas-cheques-rechazados-durante-2026-el-comunicado-de-la-dirigencia-20261218-0062.html",
         "image": "https://www.rosario3.com/__export/1797625809216/sites/rosario3/img/2025/11/13/entrada_nob_coloso.jpg_506286608.jpg",
         "summary": "El club rosarino difundió un comunicado para explicar su situación financiera. La Comisión Directiva de Ignacio Boero aseguró que ninguno fue emitido por la actual conducción, sino que corresponden a la del expresidente Ignacio Astore. Además, destacaron una reducción del…",
-        "pubDate": "2026-12-18T11:55:00+00:00",
+        "pubDate": "2026-12-18T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -62,15 +71,6 @@
         "link": "https://www.rosario3.com/policiales/asesoramiento-juridico-y-algo-mas-condenan-a-seis-anos-a-penalista-que-estaba-al-servicio-del-narco-calavera-pelozo-20261218-0052.html",
         "image": "https://www.rosario3.com/__export/1797621204476/sites/rosario3/img/2026/12/18/calavera_pelozo.jpeg_272875998.jpeg",
         "summary": "El abogado Gregorio Gómez acordó esa pena por colaborar con el traslado de 465 kilos de cocaína, cargamento que fue interceptado en julio de 2024 en San Justo. Con la fachada de defensor, visitaba al pesado narcotraficante de Ibarlucea en la cárcel de Ezeiza y retransmitía…",
-        "pubDate": "2026-12-18T11:54:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Controles viales en Santa Fe por las fiestas y el verano: \"La licencia digital tiene validez\"",
-        "link": "https://www.rosario3.com/informaciongeneral/controles-viales-en-santa-fe-por-las-fiestas-y-el-verano-la-licencia-digital-tiene-validez-20261218-0037.html",
-        "image": "https://www.rosario3.com/__export/1797606602693/sites/rosario3/img/2026/12/18/transito.jpg_928314581.jpg",
-        "summary": "El titular de la Agencia Provincial de Seguridad Vial, Carlos Torres detalló las disposiciones para las rutas del territorio santafesino de cara a las fiestas y las vacaciones. Explicó que las aplicaciones oficiales en el teléfono permiten acreditar la habilitación reglamentaria",
         "pubDate": "2026-12-18T11:53:00+00:00",
         "approxTime": true
       },
@@ -94,20 +94,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "A un año del asesinato de Jeremías Monzón, la Fiscalía insiste en un único juicio por jurados para madre e hija",
-        "link": "https://www.rosario3.com/policiales/a-un-ano-del-asesinato-de-jeremias-monzon-la-fiscalia-insiste-en-un-unico-juicio-por-jurados-para-madre-e-hija-20261218-0044.html",
-        "image": "https://www.rosario3.com/__export/1797613951341/sites/rosario3/img/2026/01/05/jeremias-monzon-santa-fe-crimen.jpg_672794304.jpg",
-        "summary": "El fiscal Francisco Cecchini confirmó que la acusación está presentada y la causa en condiciones de ir a juicio. Un juez rechazó el pedido de unificar los debates, pero la Fiscalía apeló y espera una respuesta de la Cámara. Busca evitar que los testigos y el entorno de la…",
-        "pubDate": "2026-12-18T11:50:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Nuevo golpe a “Los Picudos”: caen cuatro presuntos integrantes en allanamientos por drogas y amenazas a escuelas",
         "link": "https://www.rosario3.com/policiales/nuevo-golpe-a-los-picudos-caen-cuatro-presuntos-integrantes-en-allanamientos-por-drogas-y-amenazas-a-escuelas-20261218-0065.html",
         "image": "https://www.rosario3.com/__export/1797628280990/sites/rosario3/img/2026/12/18/detenidos.jpg_982625323.jpg",
         "summary": "Los operativos, realizados por la Policía Federal en el marco del Plan Bandera, incluyeron ocho allanamientos y se suman a otras cuatro detenciones efectuadas en septiembre",
-        "pubDate": "2026-12-18T11:49:00+00:00",
+        "pubDate": "2026-12-18T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/estados-unidos-prohibio-la-venta-de-autos-chinos-hasta-2042-que-establece-la-nueva-ley-20261218-0054.html",
         "image": "https://www.rosario3.com/__export/1797621086844/sites/rosario3/img/2026/12/18/autos_chinos_.png_786111822.png",
         "summary": "La Cámara de Representantes aprobó una legislación que impide la importación, fabricación y comercialización de vehículos vinculados a China durante al menos 15 años. La medida también alcanza a componentes tecnológicos y sistemas de software relacionados con países considerados…",
-        "pubDate": "2026-12-18T11:48:00+00:00",
+        "pubDate": "2026-12-18T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -125,7 +116,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-riesgo-pais-perforo-los-800-puntos-y-bajo-300-desde-el-pico-de-noviembre-20261218-0051.html",
         "image": "https://www.rosario3.com/__export/1797620031807/sites/rosario3/img/2026/12/18/riesgo_paxs_1.jpg_928314580.jpg",
         "summary": "El indicador que elabora el J.P. Morgan cayó este viernes a 788 puntos, 28 por debajo del cierre anterior. Había llegado a 1.094 el martes 24 de noviembre",
-        "pubDate": "2026-12-18T11:47:00+00:00",
+        "pubDate": "2026-12-18T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -134,11 +125,47 @@
         "link": "https://www.rosario3.com/deportes/eduardo-berizzo-ultima-detalles-para-firmar-con-newells-y-ya-tiene-en-carpeta-los-primeros-refuerzos-20261218-0042.html",
         "image": "https://www.rosario3.com/__export/1797612633036/sites/rosario3/img/2026/12/18/berizzo.jpg_928314581.jpg",
         "summary": "El entrenador aguarda la oficialización de su llegada al Parque Independencia. Mientras se resuelve la salida de Matías Cóccaro, la dirigencia analiza nombres como Milton Giménez, Cristian Tarragona, Carlos Rotondi, Guido Mainero y Gonzalo Ríos, además del inminente anuncio de…",
+        "pubDate": "2026-12-18T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Controles viales en Santa Fe por las fiestas y el verano: \"La licencia digital tiene validez\"",
+        "link": "https://www.rosario3.com/informaciongeneral/controles-viales-en-santa-fe-por-las-fiestas-y-el-verano-la-licencia-digital-tiene-validez-20261218-0037.html",
+        "image": "https://www.rosario3.com/__export/1797606602693/sites/rosario3/img/2026/12/18/transito.jpg_928314581.jpg",
+        "summary": "El titular de la Agencia Provincial de Seguridad Vial, Carlos Torres detalló las disposiciones para las rutas del territorio santafesino de cara a las fiestas y las vacaciones. Explicó que las aplicaciones oficiales en el teléfono permiten acreditar la habilitación reglamentaria",
         "pubDate": "2026-12-18T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El Centro Cultural Croci organiza un festival para seguir creciendo en Pichincha",
+        "link": "https://www.lacapital.com.ar/zoom/el-centro-cultural-croci-organiza-un-festival-seguir-creciendo-pichincha-n10298377.html",
+        "image": "https://media.lacapital.com.ar/p/a22b7e8cb3ff130f530f3ab8a6d8766d/adjuntos/203/imagenes/103/600/0103600380/1200x675/smart/image-2026-12-18t170122939.png",
+        "summary": "La escuela de música del barrio, recientemente habilitada como centro cultural independiente, realizará dos jornadas a puro rock este viernes y sábado",
+        "pubDate": "2026-12-18T23:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Qué ver en plataformas de streaming el fin de semana",
+        "link": "https://www.lacapital.com.ar/zoom/que-ver-plataformas-streaming-el-fin-semana-n10298395.html",
+        "image": "https://media.lacapital.com.ar/p/566268dc1de657b3e9b85e13b2c26640/adjuntos/203/imagenes/103/600/0103600600/1200x675/smart/image-34.png",
+        "summary": "Opciones de comedia, drama y suspenso para disfrutar en las distintas plataformas de streaming",
+        "pubDate": "2026-12-18T23:22:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Ataque contra la sede del PJ en Rosario: detuvieron a un hombre en el centro y será imputado",
+        "link": "https://www.lacapital.com.ar/politica/ataque-contra-la-sede-del-pj-rosario-detuvieron-un-hombre-el-centro-y-sera-imputado-n10298440.html",
+        "image": "https://media.lacapital.com.ar/p/9705b494ecc21b7cd8a590e57fe1f5d8/adjuntos/203/imagenes/103/579/0103579084/german-martinez.jpeg",
+        "summary": "Tiene 56 años y desde el Ministerio de Seguridad provincial señalaron que hay evidencias que lo sindican como autor del hecho",
+        "pubDate": "2026-12-18T23:16:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Condenan a abogado penalista por narcotráfico: planificó el traslado de cocaína con un preso de alto perfil",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/aa3588d8095cda123820bd92c3e57e67/adjuntos/203/imagenes/100/198/0100198326/1200x675/smart/ferias-navidenasjpg.jpg",
         "summary": "En Timbúes las actividades se concentrarán en el Parque Urbano Comunal, mientras que Baigorria tendrá distintas locaciones al aire libre para promover las compras navideñas",
         "pubDate": "2026-12-18T19:32:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La desocupación en el Gran Rosario fue del 9,9% en el tercer trimestre",
-        "link": "https://www.lacapital.com.ar/economia/la-desocupacion-el-gran-rosario-fue-del-99-el-tercer-trimestre-n10298381.html",
-        "image": "https://media.lacapital.com.ar/p/8570d2fff9cf5d665d3a7f6a1761d299/adjuntos/203/imagenes/100/026/0100026356/1200x675/smart/desempleojpg.jpg",
-        "summary": "El Indec difundió los datos del mercado de trabajo. En la región subió un punto en relación al mismo período del año anterior. Es el cuarto aglomerado con mayor tasa de desempleo. Cayó el empleo y aumentó fuerte la subocupación",
-        "pubDate": "2026-12-18T19:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Quedó libre en Brasil, quiso volver a Boca y podría terminar jugando en River",
-        "link": "https://www.lacapital.com.ar/ovacion/quedo-libre-brasil-quiso-volver-boca-y-podria-terminar-jugando-river-n10298362.html",
-        "image": "https://media.lacapital.com.ar/p/cac416580a9762b141eacdd90d911593/adjuntos/203/imagenes/100/847/0100847602/1200x675/smart/f1hqfa1waaesqtujpg.jpg",
-        "summary": "Cristian Medina termina su contrato con Botafogo y el Millonario acelera las tratativas para sumarlo al plantel de Ponzio",
-        "pubDate": "2026-12-18T18:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El polémico pasacalles que las fanáticas de Tini pusieron frente a la casa de su padre",
-        "link": "https://www.lacapital.com.ar/zoom/el-polemico-pasacalles-que-las-fanaticas-tini-pusieron-frente-la-casa-su-padre-n10298341.html",
-        "image": "https://media.lacapital.com.ar/p/119c5903b4a13944fa5f2f53918b169b/adjuntos/203/imagenes/103/600/0103600113/1200x675/smart/el-chofer-que-murio-intentar-rescatar-las-ninas-desaparecidas-el-temporal-bahia-blanca-53.png",
-        "summary": "A pocos días del casamiento con Rodrigo de Paul, las tinistas colocaron un pasacalle con una frase de “Posta”",
-        "pubDate": "2026-12-18T17:43:00+00:00",
         "approxTime": false
       }
     ]
