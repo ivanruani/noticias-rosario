@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:01:24.730831+00:00",
+  "generatedAt": "2026-12-18T22:31:25.527100+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Tres películas nuevas para disfrutar el fin de semana en Netflix",
+        "link": "https://www.lacapital.com.ar/zoom/tres-peliculas-nuevas-disfrutar-el-fin-semana-netflix-n10298375.html",
+        "image": "https://media.lacapital.com.ar/p/38b3d4310311f48ae26cea0a6d9e1b1a/adjuntos/203/imagenes/103/600/0103600336/1200x675/smart/image-33.png",
+        "summary": "Tramas de comedia, suspenso y drama desembarcaron con expectativa en la plataforma. Cuáles son las favoritas",
+        "pubDate": "2026-12-18T22:20:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La entrevista que Pedro Rosemblat le hará a Milei ya tiene fecha y hora: cuándo y dónde será",
         "link": "https://www.lacapital.com.ar/politica/la-entrevista-que-pedro-rosemblat-le-hara-milei-ya-tiene-fecha-y-hora-cuando-y-donde-sera-n10298423.html",
         "image": "https://media.lacapital.com.ar/p/6adf5164e807af80aabf5ede958f520e/adjuntos/203/imagenes/103/600/0103600682/1200x675/smart/milei_rosemblat_1280x720.jpg",
@@ -213,8 +222,8 @@
       },
       {
         "source": "La Capital",
-        "title": "Central niega haber recibido ofertas por Franco Ibarra pero en México aseguran que jugará en Atlas",
-        "link": "https://www.lacapital.com.ar/ovacion/central-niega-haber-recibido-ofertas-franco-ibarra-pero-mexico-aseguran-que-jugara-atlas-n10298386.html",
+        "title": "Central dice que no recibió ofertas por Franco Ibarra pero en México aseguran que jugará en Atlas",
+        "link": "https://www.lacapital.com.ar/ovacion/central-dice-que-no-recibio-ofertas-franco-ibarra-pero-mexico-aseguran-que-jugara-atlas-n10298386.html",
         "image": "https://media.lacapital.com.ar/p/db174304634f3d6969a590cb961e8288/adjuntos/203/imagenes/103/124/0103124771/1200x675/smart/image-4.jpg",
         "summary": "Hay al menos otros dos equipos interesados en el volante: Olimpiakos y Vasco da Gama, aunque ninguno contactó al club de Arroyito",
         "pubDate": "2026-12-18T19:42:00+00:00",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/7cbc36d1218addd5797cce61d466b1c7/adjuntos/203/imagenes/103/599/0103599670/colegio-verbo-encarnado-1.jpeg",
         "summary": "El colegio definió la medida luego de las denuncias sobre violencia digital y manipulación de imágenes de adolescentes con inteligencia artificial",
         "pubDate": "2026-12-18T17:37:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's está segundo en un ranking que revela la severa crisis económica de los clubes argentinos",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-esta-segundo-un-ranking-que-revela-la-severa-crisis-economica-los-clubes-argentinos-n10298343.html",
-        "image": "https://media.lacapital.com.ar/p/0cb29167bb02a85a4e40254601a10cf9/adjuntos/203/imagenes/028/779/0028779551/1200x675/smart/sede-newellsjpg.jpg",
-        "summary": "Lo revela un informe periodístico sobre las dificultades financieras de los clubes de primera y el ascenso. El problema de los cheques sin fondos",
-        "pubDate": "2026-12-18T17:27:00+00:00",
         "approxTime": false
       }
     ]
