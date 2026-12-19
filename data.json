@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-19T01:31:04.479175+00:00",
+  "generatedAt": "2026-12-19T02:01:08.267741+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "El Paraná volvió a subir en Rosario y anticipan lluvias que podrían sostener la crecida en los próximos días",
+        "link": "https://www.rosario3.com/informaciongeneral/el-parana-volvio-a-subir-en-rosario-y-anticipan-lluvias-que-podrian-sostener-la-crecida-en-los-proximos-dias-20261218-0070.html",
+        "image": "https://www.rosario3.com/__export/1794491331440/sites/rosario3/img/2026/10/26/rioaltura.jpg_928314581.jpg",
+        "summary": "El río alcanzó un nivel de 4,87 metros este viernes, quedando a 14 centímetros de la alerta. Las precipitaciones previstas para los próximos siete días y el volumen acumulado en la Cuenca del Plata mantienen la vigilancia activa y abren la chance de un repunte hacia el tramo…",
+        "pubDate": "2026-12-18T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Detuvieron al sospechoso del ataque incendiario contra la sede del PJ de Rosario: tiene 56 años y será imputado el martes",
         "link": "https://www.rosario3.com/policiales/detuvieron-al-sospechoso-del-ataque-incendiario-contra-la-sede-del-pj-de-rosario-tiene-56-anos-y-sera-imputado-el-martes-20261218-0071.html",
         "image": "https://www.rosario3.com/__export/1797635999952/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_928314581.jpg",
         "summary": "La Policía de Investigaciones logró identificarlo a partir del análisis de imágenes del sistema Lince. Está acusado de haber protagonizado el ataque contra la sede departamental del Partido Justicialista, ubicada en Sarmiento al 1700, ocurrido el pasado 8 de diciembre",
-        "pubDate": "2026-12-18T12:00:00+00:00",
+        "pubDate": "2026-12-18T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-desempleo-salto-de-66-a-83-en-el-pais-y-en-el-gran-rosario-llego-a-99-de-los-mas-altos-20261218-0058.html",
         "image": "https://www.rosario3.com/__export/1797623139269/sites/rosario3/img/2026/12/18/empleo.jpg_395595010.jpg",
         "summary": "El Indec dio a conocer los datos oficiales del tercer trimestre de 2026 que reflejan un aumento de las personas sin empleo. Rosario solo es superado por el conurbano bonaerense, Gran Córdoba y Santa Rosa. Es el peor registro desde la pandemia",
-        "pubDate": "2026-12-18T11:59:00+00:00",
+        "pubDate": "2026-12-18T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,7 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/milei-califico-como-intento-de-atentado-el-envio-de-explosivos-a-ypf-y-denuncio-otro-caso-contra-un-funcionario-20261218-0073.html",
         "image": "https://www.rosario3.com/__export/1797639686745/sites/rosario3/img/2026/12/18/milei_1.jpg_982625323.jpg",
         "summary": "El presidente arremetió contra la prensa tras los operativos en la petrolera y dijo que “son infinitos los intereses enquistados de gente muy peligrosa que se cree con el derecho de seguir robándole a los argentinos”. Además, denunció que en el Gobierno también descubrieron el…",
-        "pubDate": "2026-12-18T11:58:00+00:00",
+        "pubDate": "2026-12-18T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,15 +44,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/paro-en-aeropuertos-con-medidas-de-ate-sobre-100-vuelos-que-pasara-con-los-de-rosario-20261218-0055.html",
         "image": "https://www.rosario3.com/__export/1791919248698/sites/rosario3/img/2026/10/13/aeropuerto_rosario.png_786111822.png",
         "summary": "El gremio estatal anunció un esquema de medidas de fuerza con servicios que se verán afectados, aunque desde el Ministerio de Desarrollo Productivo de Santa Fe aclararon que no pesarán sobre el Islas Malvinas de Fisherton. En medio de la tensión, el Ministerio de Capital Humano…",
-        "pubDate": "2026-12-18T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Temporal en la región: severos daños en Oliveros tras el paso de una \"cola de tornado\" y efecto dispar en Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/temporal-en-la-region-severos-danos-en-oliveros-tras-el-paso-de-una-cola-de-tornado-y-efecto-dispar-en-rosario-20261218-0048.html",
-        "image": "https://www.rosario3.com/__export/1797617713552/sites/rosario3/img/2026/12/18/techos_oliveros.jpg_506286608.jpg",
-        "summary": "Las ráfagas de viento de la madrugada volaron techos, derribaron árboles y cortaron servicios en Oliveros, donde cayeron 102 milímetros hasta las 8. En Cañada de Gómez se registraron unos 90 milímetros y dos episodios de caída de piedras. En Rosario, la zona noroeste fue la más…",
         "pubDate": "2026-12-18T11:56:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Temporal en la región: severos daños en Oliveros tras el paso de una \"cola de tornado\" y efecto dispar en Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/temporal-en-la-region-severos-danos-en-oliveros-tras-el-paso-de-una-cola-de-tornado-y-efecto-dispar-en-rosario-20261218-0048.html",
+        "image": "https://www.rosario3.com/__export/1797617713552/sites/rosario3/img/2026/12/18/techos_oliveros.jpg_506286608.jpg",
+        "summary": "Las ráfagas de viento de la madrugada volaron techos, derribaron árboles y cortaron servicios en Oliveros, donde cayeron 102 milímetros hasta las 8. En Cañada de Gómez se registraron unos 90 milímetros y dos episodios de caída de piedras. En Rosario, la zona noroeste fue la más…",
+        "pubDate": "2026-12-18T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Radiografía de Los Menores, la \"cooperativa\" narco que reconfiguró el mapa criminal de Rosario y copó la barra de Central",
         "link": "https://www.rosario3.com/policiales/radiografia-de-los-menores-la-cooperativa-narco-que-reconfiguro-el-mapa-criminal-de-rosario-y-copo-la-barra-de-central-20261218-0030.html",
         "image": "https://www.rosario3.com/__export/1797604017294/sites/rosario3/img/2026/12/18/los_menores_en_la_playa.jpg_1010838702.jpg",
         "summary": "La estructura delictiva, cuyo líder permanece prófugo desde 2024, fue acusada esta semana por narcotráfico y lavado de activos por un cuerpo de fiscales federales. Otra parte de la banda había sido ya expuesta en distintos legajos provinciales, como en el asesinato del ex líder…",
-        "pubDate": "2026-12-18T11:50:00+00:00",
+        "pubDate": "2026-12-18T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,15 +116,6 @@
         "link": "https://www.rosario3.com/policiales/nuevo-golpe-a-los-picudos-caen-cuatro-presuntos-integrantes-en-allanamientos-por-drogas-y-amenazas-a-escuelas-20261218-0065.html",
         "image": "https://www.rosario3.com/__export/1797628280990/sites/rosario3/img/2026/12/18/detenidos.jpg_982625323.jpg",
         "summary": "Los operativos, realizados por la Policía Federal en el marco del Plan Bandera, incluyeron ocho allanamientos y se suman a otras cuatro detenciones efectuadas en septiembre",
-        "pubDate": "2026-12-18T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Estados Unidos prohibió la venta de autos chinos hasta 2042: qué establece la nueva ley",
-        "link": "https://www.rosario3.com/informaciongeneral/estados-unidos-prohibio-la-venta-de-autos-chinos-hasta-2042-que-establece-la-nueva-ley-20261218-0054.html",
-        "image": "https://www.rosario3.com/__export/1797621086844/sites/rosario3/img/2026/12/18/autos_chinos_.png_786111822.png",
-        "summary": "La Cámara de Representantes aprobó una legislación que impide la importación, fabricación y comercialización de vehículos vinculados a China durante al menos 15 años. La medida también alcanza a componentes tecnológicos y sistemas de software relacionados con países considerados…",
         "pubDate": "2026-12-18T11:48:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El tiempo en Rosario: fin de semana con nubes, caluroso y con inestabilidad",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-fin-semana-nubes-caluroso-y-inestabilidad-n10298450.html",
+        "image": "https://media.lacapital.com.ar/p/9bbee0b278194464f199c893df1f4c30/adjuntos/203/imagenes/100/008/0100008031/2021-11-15-nublado-clima-by_vbenedetto-76828898jpg.jpg",
+        "summary": "Las nubes y las temperaturas por encima de los 30 grados, con altos porcentajes de humedad, serán parte del panorama tanto el sábado como el domingo",
+        "pubDate": "2026-12-19T01:31:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Detienen a integrantes de la vieja banda de Los Picudos",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/6433a15641143e66c4c449621a7dd3fe/adjuntos/203/imagenes/103/438/0103438291/1200x675/smart/nob-boero-24157.jpg",
         "summary": "El club salió a aclarar que ningún cheque librado por las autoridades que asumieron hace un año fue rechazado",
         "pubDate": "2026-12-18T20:40:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Horror en Córdoba: revelaron cómo fueron los minutos previos al suicidio del adolescente en la escuela",
-        "link": "https://www.lacapital.com.ar/informacion-general/horror-cordoba-revelaron-como-fueron-los-minutos-previos-al-suicidio-del-adolescente-la-escuela-n10298357.html",
-        "image": "https://media.lacapital.com.ar/p/722998f8ca58c20502792d46fc29110c/adjuntos/203/imagenes/103/600/0103600335/1200x675/smart/cruz-del-eje-cordoba-escuela-proa-1812.jpg",
-        "summary": "El joven de 17 años ingresó armado al establecimiento de Cruz del Eje y se mató frente a los docentes. Se investiga de dónde sacó el arma que utilizó",
-        "pubDate": "2026-12-18T20:37:00+00:00",
         "approxTime": false
       }
     ]
