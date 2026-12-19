@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:01:20.718251+00:00",
+  "generatedAt": "2026-12-19T11:31:03.887352+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "\"Avengers: Doomsday\": récord de taquilla y cierta desilusión",
+        "link": "https://www.lacapital.com.ar/zoom/avengers-doomsday-record-taquilla-y-cierta-desilusion-n10298345.html",
+        "image": "https://media.lacapital.com.ar/p/75803c1902ed83bd350bf2e7904870e9/adjuntos/203/imagenes/103/550/0103550311/1200x675/smart/image-2026-11-24t132453772.jpg",
+        "summary": "La esperada película de Marvel llegó a los cines del mundo y generó reacciones diversas, dominada por cierta decepción. ¿Se acerca el final de las franquicias?",
+        "pubDate": "2026-12-19T11:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Venado Tuerto: Los Buzones de la vida cerraron el año con 91 posibles denuncias por narcotráfico y trata",
+        "link": "https://www.lacapital.com.ar/la-region/venado-tuerto-los-buzones-la-vida-cerraron-el-ano-91-posibles-denuncias-narcotrafico-y-trata-n10298429.html",
+        "image": "https://media.lacapital.com.ar/p/5404485a34efe63264b70f56916d2562/adjuntos/203/imagenes/103/600/0103600734/1200x675/smart/venado-buzon-lavida.jpg",
+        "summary": "La quinta y última apertura de 2026 se realizó en el Palacio Municipal. Los sobres colectados quedaron en manos de la Fiscalía",
+        "pubDate": "2026-12-19T11:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El Niño provoca alerta por leptospirosis en Rosario: las señales que hay que tener en cuenta",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-nino-provoca-alerta-leptospirosis-rosario-las-senales-que-hay-que-tener-cuenta-n10298337.html",
         "image": "https://media.lacapital.com.ar/p/5d6be13783243ffa1362528bd5feb2d1/adjuntos/203/imagenes/103/600/0103600110/1200x675/smart/inundacion-leptospirosis.jpg",
@@ -159,10 +177,10 @@
       },
       {
         "source": "La Capital",
-        "title": "En Central no dejan de aplaudir al goleador histórico: esta vez sí se retira Marco Ruben",
-        "link": "https://www.lacapital.com.ar/ovacion/en-central-no-dejan-aplaudir-al-goleador-historico-esta-vez-si-se-retira-marco-ruben-n10298433.html",
-        "image": "https://media.lacapital.com.ar/p/361607f983f9d16759694616bd98a10b/adjuntos/203/imagenes/103/600/0103600768/9.jpeg",
-        "summary": "El emblemático nueve canalla cierra una era inolvidable en Arroyito. Títulos, idolatría y la pasión de volver a Central siempre por más",
+        "title": "El Niño se despertó y bañó de optimismo al maíz",
+        "link": "https://www.lacapital.com.ar/agro/el-nino-se-desperto-y-bano-optimismo-al-maiz-n10298214.html",
+        "image": "https://media.lacapital.com.ar/p/63d8863559a238400b2f5621e68cc3a5/adjuntos/305/imagenes/101/019/0101019740/1200x675/smart/cultivo-maiz-2jpg.jpg",
+        "summary": "En 15 días, la forrajera recibió 80 mm y llega a floración con excelentes a muy buenas condiciones. La Guía Estratégica para el Agro advirtió que se reduce la ventana de siembra para la soja de segunda.",
         "pubDate": "2026-12-19T09:10:00+00:00",
         "approxTime": false
       },
@@ -177,20 +195,11 @@
       },
       {
         "source": "La Capital",
-        "title": "El Niño se despertó y bañó de optimismo al maíz",
-        "link": "https://www.lacapital.com.ar/agro/el-nino-se-desperto-y-bano-optimismo-al-maiz-n10298214.html",
-        "image": "https://media.lacapital.com.ar/p/63d8863559a238400b2f5621e68cc3a5/adjuntos/305/imagenes/101/019/0101019740/1200x675/smart/cultivo-maiz-2jpg.jpg",
-        "summary": "En 15 días, la forrajera recibió 80 mm y llega a floración con excelentes a muy buenas condiciones. La Guía Estratégica para el Agro advirtió que se reduce la ventana de siembra para la soja de segunda.",
+        "title": "En Central no dejan de aplaudir al goleador histórico: esta vez sí se retira Marco Ruben",
+        "link": "https://www.lacapital.com.ar/ovacion/en-central-no-dejan-aplaudir-al-goleador-historico-esta-vez-si-se-retira-marco-ruben-n10298433.html",
+        "image": "https://media.lacapital.com.ar/p/361607f983f9d16759694616bd98a10b/adjuntos/203/imagenes/103/600/0103600768/9.jpeg",
+        "summary": "El emblemático nueve canalla cierra una era inolvidable en Arroyito. Títulos, idolatría y la pasión de volver a Central siempre por más",
         "pubDate": "2026-12-19T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "En Newell's, el Toto Berizzo llega con gestos de arraigo y agradecimiento",
-        "link": "https://www.lacapital.com.ar/ovacion/en-newells-el-toto-berizzo-llega-gestos-arraigo-y-agradecimiento-n10298438.html",
-        "image": "https://media.lacapital.com.ar/p/816fb35ea4aeeb1fced8e807892b0968/adjuntos/203/imagenes/103/600/0103600815/nob-bberi-70.jpg",
-        "summary": "Viene con un salario más austero y terrenal, acorde a la realidad de Newell's, y su vínculo con la entidad rojinegra se extendería por un año",
-        "pubDate": "2026-12-19T09:05:00+00:00",
         "approxTime": false
       },
       {
@@ -199,6 +208,15 @@
         "link": "https://www.lacapital.com.ar/la-ciudad/crecida-del-rio-parana-anticipan-un-repunte-encima-del-nivel-evacuacion-el-10-enero-n10298332.html",
         "image": "https://media.lacapital.com.ar/p/390b61e6d71da678dcc4b3457fa5f1cc/adjuntos/203/imagenes/103/551/0103551572/2026-11-24-crecida-rio-parana-by_vbenedetto-82889343.jpg",
         "summary": "El Instituto Nacional del Agua pronosticó una altura oscilante en los 5,35 metros. Cuál será la tendencia durante todo el verano",
+        "pubDate": "2026-12-19T09:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "En Newell's, el Toto Berizzo llega con gestos de arraigo y agradecimiento",
+        "link": "https://www.lacapital.com.ar/ovacion/en-newells-el-toto-berizzo-llega-gestos-arraigo-y-agradecimiento-n10298438.html",
+        "image": "https://media.lacapital.com.ar/p/816fb35ea4aeeb1fced8e807892b0968/adjuntos/203/imagenes/103/600/0103600815/nob-bberi-70.jpg",
+        "summary": "Viene con un salario más austero y terrenal, acorde a la realidad de Newell's, y su vínculo con la entidad rojinegra se extendería por un año",
         "pubDate": "2026-12-19T09:05:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/58af78caeda91b961263501da9ee84c1/adjuntos/203/imagenes/103/600/0103600469/1200x675/smart/pik.jpg",
         "summary": "Cuatro personas fueron arrestadas por la Policía Federal en zona sur, en donde también se incautaron 18 teléfonos celulares y casi medio millón de pesos",
         "pubDate": "2026-12-19T00:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Salud mental: el Concejo aprobó la creación de una mesa para articular políticas en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/salud-mental-el-concejo-aprobo-la-creacion-una-mesa-articular-politicas-rosario-n10298348.html",
-        "image": "https://media.lacapital.com.ar/p/c80cdb9353d53696bf73970d355d1df7/adjuntos/203/imagenes/100/998/0100998287/1200x675/smart/salud-mental44jpg.jpg",
-        "summary": "La iniciativa establece un espacio permanente de articulación entre el Estado, universidades, trabajadores, profesionales y organizaciones sociales",
-        "pubDate": "2026-12-19T00:02:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Centro Cultural Croci organiza un festival para seguir creciendo en Pichincha",
-        "link": "https://www.lacapital.com.ar/zoom/el-centro-cultural-croci-organiza-un-festival-seguir-creciendo-pichincha-n10298377.html",
-        "image": "https://media.lacapital.com.ar/p/a22b7e8cb3ff130f530f3ab8a6d8766d/adjuntos/203/imagenes/103/600/0103600380/1200x675/smart/image-2026-12-18t170122939.png",
-        "summary": "La escuela de música del barrio, recientemente habilitada como centro cultural independiente, realizará dos jornadas a puro rock este viernes y sábado",
-        "pubDate": "2026-12-18T23:25:00+00:00",
         "approxTime": false
       }
     ]
