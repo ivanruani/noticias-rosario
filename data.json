@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:01:08.377934+00:00",
+  "generatedAt": "2026-12-19T17:31:09.365477+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Missing Children en Santa Fe: la organización impulsó un allanamiento en Berabevú",
+        "link": "https://www.lacapital.com.ar/policiales/missing-children-santa-fe-la-organizacion-impulso-un-allanamiento-berabevu-n10298512.html",
+        "image": "https://media.lacapital.com.ar/p/9156fc950828441588f8bfe644e4c5e1/adjuntos/203/imagenes/103/602/0103602002/subcomisaria-5-berabevu.jpg",
+        "summary": "El MPA confirmó el secuestro de dispositivos electrónicos durante un operativo por un alerta internacional",
+        "pubDate": "2026-12-19T17:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El Festival Faro 2027: tres días de música con entrada gratuita y una grilla repleta de artistas",
         "link": "https://www.lacapital.com.ar/zoom/el-festival-faro-2027-tres-dias-musica-entrada-gratuita-y-una-grilla-repleta-artistas-n10298505.html",
         "image": "https://media.lacapital.com.ar/p/ac926bf33916b1d7596c1c9c3c347c36/adjuntos/203/imagenes/102/169/0102169569/1200x675/smart/festival-faro6jpg.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d9408d40c4fedc1b154a20a56e23b695/adjuntos/203/imagenes/103/600/0103600323/imagen-nota.jpg",
         "summary": "La bodega de San Javier reunió a referentes del sector, clientes y amigos para presentar su portfolio de doce etiquetas",
         "pubDate": "2026-12-19T12:18:51+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "De Rosario al mundo: Free Way festejó sus primeros 40 años",
-        "link": "https://www.lacapital.com.ar/turismo/de-rosario-al-mundo-free-way-festejo-sus-primeros-40-anos-n10298350.html",
-        "image": "https://media.lacapital.com.ar/p/107b83c35faf45dae7816401819b0a29/adjuntos/203/imagenes/103/600/0103600139/imagen-nota.jpg",
-        "summary": "La operadora mayorista reunió a su equipo y referentes del sector para celebrar una trayectoria iniciada en 1986, que la llevó a expandirse por el mundo",
-        "pubDate": "2026-12-19T12:18:48+00:00",
         "approxTime": false
       }
     ]
