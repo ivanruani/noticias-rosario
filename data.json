@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-19T15:01:10.478201+00:00",
+  "generatedAt": "2026-12-19T15:30:57.477269+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "El Grinch aduanero: Arca y Fiscalía Federal fueron por electrónica floja de papeles en locales del centro",
+        "link": "https://www.rosario3.com/policiales/el-grinch-aduanero-la-arca-y-la-fiscalia-federal-fueron-por-la-electronica-floja-de-papeles-en-locales-del-centro-20261219-0007.html",
+        "image": "https://www.rosario3.com/__export/1797690447531/sites/rosario3/img/2026/12/19/celulares_pfa_arca_rosario.jpg_672794304.jpg",
+        "summary": "La Policía Federal incautó cientos de celulares y otros artículos electrónicos por infracciones al Código Aduanero, que regula el tráfico internacional de mercaderías y el pago de tributos aduaneros. Durante la investigación, utilizaron agentes encubiertos",
+        "pubDate": "2026-12-19T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "¿Vuelve Berlín?: el Concejo aprobó una excepción para que el histórico bar vuelva a funcionar en la cortada",
         "link": "https://www.rosario3.com/informaciongeneral/vuelve-berlin-el-concejo-aprobo-una-excepcion-para-que-el-historico-bar-vuelva-a-funcionar-en-la-cortada-20261218-0046.html",
         "image": "https://www.rosario3.com/__export/1797616598858/sites/rosario3/img/2026/12/18/09062022-img_9758_1_version1797616597810.jpg_1363768222.jpg",
         "summary": "El espacio cultural y nocturno de Pasaje Simeoni tuvo su última noche en 2025, después de algunos años de abandono y casi tres décadas como refugio de artistas y público rosarino. Ahora, sus nuevos responsables podrán avanzar con un proyecto que incluye cafetería, gastronomía y…",
-        "pubDate": "2026-12-18T12:00:00+00:00",
+        "pubDate": "2026-12-18T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/un-hombre-en-silla-de-ruedas-detenido-casi-un-ano-despues-del-balazo-a-una-nena-en-empalme-graneros-20261219-0005.html",
         "image": "https://www.rosario3.com/__export/1797687582459/sites/rosario3/img/2026/12/19/detenido_ottone_900_bis.jpg_672794304.jpg",
         "summary": "El hombre, de 42 años, fue arrestado por la PDI en Ottone al 900 bis. En diciembre del año pasado, la niña recibió un disparo en la espalda cuando caminaba hacia un quiosco con su primo. Ya hay otras tres personas detenidas por el ataque y por ocultar el arma utilizada",
-        "pubDate": "2026-12-19T11:59:00+00:00",
+        "pubDate": "2026-12-19T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/policiales/murio-un-motociclista-de-30-anos-tras-un-accidente-de-transito-en-zona-sur-20261219-0006.html",
         "image": "https://www.rosario3.com/__export/1797687469297/sites/rosario3/img/2026/12/19/whatsapp_image_2026-12-19_at_10_34_43.jpeg_982625323.jpeg",
         "summary": "El siniestro ocurrió durante la madrugada de este sábado en la esquina de Arturo Illia y San Martín. La víctima fue trasladada al Hospital de Emergencias Clemente Álvarez, donde falleció poco después",
-        "pubDate": "2026-12-19T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Charlas de Mercado: con fondos de inversión más cautos, ¿las grandes empresas se animarán a liderar el desarrollo de startups?",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/charlas-de-mercado-con-fondos-de-inversion-mas-cautos-las-grandes-empresas-se-animaran-a-liderar-el-desarrollo-de-startups-20261219-0002.html",
-        "image": "https://www.rosario3.com/__export/1797683022056/sites/rosario3/img/2026/12/19/turcato.jpg_1862791838.jpg",
-        "summary": "El caso de Porto Alegre, con la inversión millonaria de empresas como Randon y Gerdau, marca el rumbo. “Hay que pasar de la articulación a la coordinación, y por eso es relevante el involucramiento de la Bolsa para que lidere la llegada de las empresas tradicionales”, señaló el…",
         "pubDate": "2026-12-19T11:57:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Tini Stoessel y Rodrigo de Paul se casan: los faltazos que tendrá la gran fiesta",
+        "link": "https://www.lacapital.com.ar/zoom/tini-stoessel-y-rodrigo-paul-se-casan-los-faltazos-que-tendra-la-gran-fiesta-n10298493.html",
+        "image": "https://media.lacapital.com.ar/p/3691a6165e02a96c509f8c194839a2ec/adjuntos/203/imagenes/100/205/0100205578/1200x675/smart/tini-pauljpg.jpg",
+        "summary": "Habrá más de 300 invitados en El Dok Haras y varias figuras del espectáculo y del fútbol no podrán estar presentes",
+        "pubDate": "2026-12-19T15:11:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Mirtha Legrand grabó su último programa: quiénes la acompañaron",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0c7071c1e02eb6aa829d9f7e0c161a9d/adjuntos/203/imagenes/103/601/0103601152/brian-sarmiento-emiliano-vecchio-1.jpg",
         "summary": "El exfutbolista de Central cantó victoria en la pelea de boxeo con un fallo dividido, pero no quedó conforme y le ofreció la revancha al hincha de Newell's",
         "pubDate": "2026-12-19T12:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "\"Avengers: Doomsday\": récord de taquilla y cierta desilusión",
-        "link": "https://www.lacapital.com.ar/zoom/avengers-doomsday-record-taquilla-y-cierta-desilusion-n10298345.html",
-        "image": "https://media.lacapital.com.ar/p/75803c1902ed83bd350bf2e7904870e9/adjuntos/203/imagenes/103/550/0103550311/1200x675/smart/image-2026-11-24t132453772.jpg",
-        "summary": "La esperada película de Marvel llegó a los cines del mundo y generó reacciones diversas, dominada por cierta decepción. ¿Se acerca el final de las franquicias?",
-        "pubDate": "2026-12-19T11:00:00+00:00",
         "approxTime": false
       }
     ]
