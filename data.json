@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:31:00.389363+00:00",
+  "generatedAt": "2026-12-19T22:01:10.917514+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Rosario ya cuenta con dos ordenanzas que la declaran \"Capital de la democracia\"",
+        "link": "https://www.lacapital.com.ar/rosario-ya-cuenta-dos-ordenanzas-que-la-declaran-capital-la-democracia-n10298560.html",
+        "image": "https://media.lacapital.com.ar/p/6200e602e2062ae714de83dc3303193b/adjuntos/203/imagenes/103/602/0103602391/1200x675/smart/whatsapp-image-2026-12-19-at-183907.jpeg",
+        "summary": "Con el impulso del Foro Rosario por la Democracia y la entrega de copias a cargo de Fernanda Gigliani, el cuerpo legislativo fijó el 30 de octubre como efeméride local",
+        "pubDate": "2026-12-19T21:57:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Leo Messi engalanará este domingo la despedida de Carlos Tevez en la Bombonera",
         "link": "https://www.lacapital.com.ar/ovacion/leo-messi-engalanara-este-domingo-la-despedida-carlos-tevez-la-bombonera-n10298554.html",
         "image": "https://media.lacapital.com.ar/p/65b208a8984a9c4d24edcf66caccba7a/adjuntos/203/imagenes/103/602/0103602202/tev-0000000-930.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/db46ba4f03c57f70cd54c05d0cd1db3e/adjuntos/203/imagenes/103/601/0103601848/parroquia-san-francisco-solano.jpeg",
         "summary": "A dos años de asumir al frente del histórico templo, el sacerdote impulsa una colecta navideña y explica el fenómeno de las misas de los miércoles",
         "pubDate": "2026-12-19T16:01:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ginza celebró sus 20 años con la nueva Hilux: \"Toyota combinó dos mundos que parecían separados\"",
-        "link": "https://www.lacapital.com.ar/motores/ginza-celebro-sus-20-anos-la-nueva-hilux-toyota-combino-dos-mundos-que-parecian-separados-n10298496.html",
-        "image": "https://media.lacapital.com.ar/p/a0bf0fa06f120b8fbadeff461a970566/adjuntos/203/imagenes/103/601/0103601771/1200x675/smart/ginza-toyota-monumento-hilux.jpg",
-        "summary": "El concesionario festejó dos décadas junto a la marca con el lanzamiento de la pick-up de novena generación, un hito del mercado y la industria nacional",
-        "pubDate": "2026-12-19T15:44:00+00:00",
         "approxTime": false
       }
     ]
