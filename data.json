@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:31:20.285571+00:00",
+  "generatedAt": "2026-12-19T01:01:12.894852+00:00",
   "sites": {
     "rosario3": [
       {
@@ -76,10 +76,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Intentaron desenganchar un vagón del Belgrano Cargas y el tren estuvo parado una hora",
-        "link": "https://www.rosario3.com/informaciongeneral/intentaron-desenganchar-un-vagon-del-belgrano-cargas-y-el-tren-estuvo-parado-una-hora-20261218-0041.html",
-        "image": "https://www.rosario3.com/__export/1797611444753/sites/rosario3/img/2026/12/18/segui_y_felipe_more_paso_a_nivel.jpeg_1825222445.jpeg",
-        "summary": "Según trascendió, el carguero sufrió un intento de robo mientras circulaba por el asentamiento Vía Honda. La detención de la formación obstruyó el paso a nivel de Felipe Moré y Seguí y provocó una congestión vehicular",
+        "title": "Milei confirmó su agenda para la próxima semana con entrevistas picantes y hasta anunció una cadena nacional",
+        "link": "https://www.rosario3.com/informaciongeneral/milei-confirmo-su-agenda-para-la-proxima-semana-con-entrevistas-picantes-y-hasta-anuncio-una-cadena-nacional-20261218-0064.html",
+        "image": "https://www.rosario3.com/__export/1797627217318/sites/rosario3/img/2026/12/18/milei.jpg_982625323.jpg",
+        "summary": "El presidente adelantó sus próximas actividades a través de un mensaje publicado en su cuenta de X. El cronograma incluye dos entrevistas en vivo y una cadena nacional prevista para el martes por la noche",
         "pubDate": "2026-12-18T11:52:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Detienen a integrantes de la vieja banda de Los Picudos",
+        "link": "https://www.lacapital.com.ar/policiales/detienen-integrantes-la-vieja-banda-los-picudos-n10298385.html",
+        "image": "https://media.lacapital.com.ar/p/58af78caeda91b961263501da9ee84c1/adjuntos/203/imagenes/103/600/0103600469/1200x675/smart/pik.jpg",
+        "summary": "Cuatro personas fueron arrestadas por la Policía Federal en zona sur, en donde también se incautaron 18 teléfonos celulares y casi medio millón de pesos",
+        "pubDate": "2026-12-19T00:47:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Salud mental: el Concejo aprobó la creación de una mesa para articular políticas en Rosario",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/722998f8ca58c20502792d46fc29110c/adjuntos/203/imagenes/103/600/0103600335/1200x675/smart/cruz-del-eje-cordoba-escuela-proa-1812.jpg",
         "summary": "El joven de 17 años ingresó armado al establecimiento de Cruz del Eje y se mató frente a los docentes. Se investiga de dónde sacó el arma que utilizó",
         "pubDate": "2026-12-18T20:37:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central dice que no recibió ofertas por Franco Ibarra pero en México aseguran que jugará en Atlas",
-        "link": "https://www.lacapital.com.ar/ovacion/central-dice-que-no-recibio-ofertas-franco-ibarra-pero-mexico-aseguran-que-jugara-atlas-n10298386.html",
-        "image": "https://media.lacapital.com.ar/p/db174304634f3d6969a590cb961e8288/adjuntos/203/imagenes/103/124/0103124771/1200x675/smart/image-4.jpg",
-        "summary": "Hay al menos otros dos equipos interesados en el volante: Olimpiakos y Vasco da Gama, aunque ninguno contactó al club de Arroyito",
-        "pubDate": "2026-12-18T19:42:00+00:00",
         "approxTime": false
       }
     ]
