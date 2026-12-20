@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:31:24.641998+00:00",
+  "generatedAt": "2026-12-20T10:01:14.949514+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "En Rosario ya asoman proyectos de condominios y edificios para adultos mayores",
+        "link": "https://www.lacapital.com.ar/la-ciudad/en-rosario-ya-asoman-proyectos-condominios-y-edificios-adultos-mayores-n10296614.html",
+        "image": "https://media.lacapital.com.ar/p/64494136f2ad7058a2600363b7070b44/adjuntos/203/imagenes/103/597/0103597734/1200x675/smart/cinqueterre1.jpg",
+        "summary": "Son emprendimientos pensados para personas de la llamada tercera edad, con viviendas individuales, espacios comunes amplios y oferta de cuidados",
+        "pubDate": "2026-12-20T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Navidad con más cerdo: el bolsillo cambia la mesa de las fiestas en Rosario",
         "link": "https://www.lacapital.com.ar/la-ciudad/navidad-mas-cerdo-el-bolsillo-cambia-la-mesa-las-fiestas-rosario-n10297885.html",
         "image": "https://media.lacapital.com.ar/p/644a23ad21d0d670ef8f0e4f056046c2/adjuntos/203/imagenes/103/595/0103595651/1200x675/smart/80432761.jpg",
@@ -168,6 +177,15 @@
       },
       {
         "source": "La Capital",
+        "title": "Con Eduardo Berizzo, se retoma en Newell's la línea de entrenadores identificados con el club",
+        "link": "https://www.lacapital.com.ar/ovacion/con-eduardo-berizzo-se-retoma-newells-la-linea-entrenadores-identificados-el-club-n10298555.html",
+        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
+        "summary": "A un paso de oficializarse su llegada, el Toto llega con sentido de pertenencia luego de un período con solo tres técnicos de la casa sobre los últimos doce",
+        "pubDate": "2026-12-20T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Suspenso gigante: Almirón dilató demasiado la respuesta y Central necesita rápido un DT",
         "link": "https://www.lacapital.com.ar/ovacion/suspenso-gigante-almiron-dilato-demasiado-la-respuesta-y-central-necesita-rapido-un-dt-n10298581.html",
         "image": "https://media.lacapital.com.ar/p/f6d92ea06a8fe44aaf969ab4b75f02cc/adjuntos/203/imagenes/103/602/0103602693/rcccc.jpg",
@@ -181,15 +199,6 @@
         "link": "https://www.lacapital.com.ar/ovacion/conozco-el-secreto-la-cancha-newells-pero-respeto-la-decision-del-club-n10298557.html",
         "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
         "summary": "Tras 38 años, no se le renovó el contrato al canchero Guillermo Fernández, quien dijo que quizás realice trabajos temporarios. El club explicó cómo seguirá el cuidado del terreno",
-        "pubDate": "2026-12-20T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Con Eduardo Berizzo, se retoma en Newell's la línea de entrenadores identificados con el club",
-        "link": "https://www.lacapital.com.ar/ovacion/con-eduardo-berizzo-se-retoma-newells-la-linea-entrenadores-identificados-el-club-n10298555.html",
-        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
-        "summary": "A un paso de oficializarse su llegada, el Toto llega con sentido de pertenencia luego de un período con solo tres técnicos de la casa sobre los últimos doce",
         "pubDate": "2026-12-20T09:10:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f9ace8a365c4477fc244a5e0ee139199/adjuntos/203/imagenes/102/953/0102953100/1200x675/smart/biodiesel.jpg",
         "summary": "La nueva ley que regulará la actividad sube del corte obligatorio. El ministro de Desarrollo Productivo estimó un aumento de 377.200 toneladas en el volumen producido. Permitirá aprovechar la capacidad industrial ociosa.",
         "pubDate": "2026-12-19T22:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Narcomenudeo: desarticulan una banda con base en cárceles federales",
-        "link": "https://www.lacapital.com.ar/policiales/narcomenudeo-desarticulan-una-banda-base-carceles-federales-n10298526.html",
-        "image": "https://media.lacapital.com.ar/p/60ff116a2a28ef6d04ebf80c9e79dbda/adjuntos/203/imagenes/103/602/0103602047/1200x675/smart/peni.jpg",
-        "summary": "Se realizaron 24 allanamientos en distintas cárceles del país, incluida la de Coronda, y en domicilios de la ciudad de Buenos Aires y de Villa Mercedes, en San Luis",
-        "pubDate": "2026-12-19T22:10:00+00:00",
         "approxTime": false
       }
     ]
