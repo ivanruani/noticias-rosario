@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-20T00:31:06.358475+00:00",
+  "generatedAt": "2026-12-20T01:01:17.310382+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Deudas, alquileres y planes de vivienda: los reclamos en la Oficina del Consumidor crecieron casi un 45% en 2026",
+        "link": "https://www.rosario3.com/informaciongeneral/deudas-alquileres-y-planes-de-vivienda-los-reclamos-en-la-oficina-del-consumidor-crecieron-casi-un-45-en-2026-20261218-0036.html",
+        "image": "https://www.rosario3.com/__export/1797607152711/sites/rosario3/img/2026/12/18/dsc02810_version1797607151619.jpg_1096344066.jpg",
+        "summary": "La dependencia municipal recibió 9.394 actuaciones entre diciembre de 2025 y diciembre de 2026, frente a las 6.486 del período anterior. Los problemas financieros encabezaron las consultas, con un aumento cercano al 68%. También se incrementaron las denuncias por alquileres y…",
+        "pubDate": "2026-12-18T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Atentado político: vive a menos de media cuadra de la departamental del PJ y lo identificaron por las cámaras",
         "link": "https://www.rosario3.com/policiales/atentado-politico-vive-a-menos-de-media-cuadra-de-la-departamental-del-pj-y-lo-identificaron-por-las-camaras-20261219-0020.html",
         "image": "https://www.rosario3.com/__export/1797703735043/sites/rosario3/img/2026/12/19/detenido_pj_incendio.jpg_672794304.jpg",
         "summary": "Tras el atentado incendiario en el local de Sarmiento 1735, dieron con un presunto autor en un edificio cercano. Ahora buscan establecer el móvil a través del peritaje de su celular y su notebook",
-        "pubDate": "2026-12-19T12:00:00+00:00",
+        "pubDate": "2026-12-19T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/detuvieron-a-matias-gazzani-el-lider-de-la-banda-narco-los-menores-que-llevaba-dos-anos-profugo-20261219-0023.html",
         "image": "https://www.rosario3.com/__export/1797709142088/sites/rosario3/img/2026/12/19/matias_gazzani.jpg_506286608.jpg",
         "summary": "El señalado jefe de la organización narco fue arrestado este sábado en la Ciudad de Buenos Aires por la Central de Inteligencia y Operaciones Especiales de Santa Fe. Tenía pedidos de captura de la Justicia provincial y federal por asociación ilícita, narcotráfico y lavado de…",
-        "pubDate": "2026-12-19T11:59:00+00:00",
+        "pubDate": "2026-12-19T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-municipio-asiste-con-alimentos-a-200-mil-personas-en-rosario-y-prepara-un-operativo-especial-por-navidad-20261219-0004.html",
         "image": "https://www.rosario3.com/__export/1797686518283/sites/rosario3/img/2026/12/19/nicolasgianelloni_1766755693_3796144357074892532_1632803163_version1797686517620.jpg_2032239209.jpg",
         "summary": "El secretario de Desarrollo Humano y Hábitat, Nicolás Gianelloni, aseguró que la asistencia alimentaria llega de manera directa a unas 200 mil personas a través de los centros municipales. Además, destacó que está activa la tercera edición de la colecta Rosario Cuida, que recibe…",
-        "pubDate": "2026-12-19T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Murió Luis Landriscina, el maestro del humor y los cuentos que hizo reír a generaciones de argentinos",
-        "link": "https://www.rosario3.com/ocio/murio-luis-landriscina-el-maestro-del-humor-y-los-cuentos-que-hizo-reir-a-generaciones-de-argentinos-20261219-0021.html",
-        "image": "https://www.rosario3.com/__export/1797702418435/sites/rosario3/img/2026/12/19/luis_landriscina.jpg_506286608.jpg",
-        "summary": "El reconocido humorista chaqueño falleció este sábado, el mismo día en que cumplió 91 años. Su familia comunicó la noticia a través de las redes sociales. Con una extensa trayectoria en televisión, radio y teatro, construyó un estilo propio basado en la narración de historias y…",
         "pubDate": "2026-12-19T11:57:00+00:00",
         "approxTime": true
       },
@@ -42,7 +42,7 @@
         "source": "Rosario3",
         "title": "River goleó a Belgrano y celebra el título en la final del Trofeo de Campeones",
         "link": "https://www.rosario3.com/deportes/belgrano-y-river-van-por-el-ultimo-titulo-del-ano-hora-tv-y-todos-los-detalles-de-la-final-del-trofeo-de-campeones-20261218-0067.html",
-        "image": "https://www.rosario3.com/__export/1797630849737/sites/rosario3/img/2026/12/18/river_belgrano.jpg_928314580.jpg",
+        "image": "https://www.rosario3.com/__export/1797726858636/sites/rosario3/img/2026/12/19/00025037-05.jpg_928314580.jpg",
         "summary": "El Millonario se impusó categóricamente 4 a 0 al Pirata con goles de Driussi, Almada, Montiel y Correa. El equipo cordobés, que se había quedado con el Apertura, fue una sombra. Y el conjunto de Núñez sumó su segundo campeonato en una semana",
         "pubDate": "2026-12-18T11:56:00+00:00",
         "approxTime": true
