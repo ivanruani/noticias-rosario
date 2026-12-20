@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:05:03.341821+00:00",
+  "generatedAt": "2026-12-20T16:31:03.696121+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Alvear reconoció a los alumnos con los mejores promedios de siete escuelas",
+        "link": "https://www.lacapital.com.ar/la-region/alvear-reconocio-los-alumnos-los-mejores-promedios-siete-escuelas-n10298625.html",
+        "image": "https://media.lacapital.com.ar/p/2a78e60935949bdb48d81c4ff8a8ae4a/adjuntos/203/imagenes/103/603/0103603059/1200x675/smart/alumnosalvear1.jpg",
+        "summary": "El intendente Carlos Pighin encabezó un encuentro con estudiantes destacados de los niveles primario, secundario y de adultos",
+        "pubDate": "2026-12-20T16:14:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El Chacho Coudet vuelve a dirigir en Europa luego de su frustrante paso por Riverl",
+        "link": "https://www.lacapital.com.ar/ovacion/el-chacho-coudet-vuelve-dirigir-europa-luego-su-frustrante-paso-riverl-n10298623.html",
+        "image": "https://media.lacapital.com.ar/p/b25c90748ab2aaed31c7f3ed60aa8390/adjuntos/203/imagenes/103/362/0103362637/2026-08-27-coudet.jpg",
+        "summary": "El ex-Central regresa al Elche, el club donde trabajaba cuando vino para ser el entrenador del Millonario",
+        "pubDate": "2026-12-20T16:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Un hombre fue asesinado y otro resultó herido en un ataque a tiros en la zona sur de Rosario",
         "link": "https://www.lacapital.com.ar/policiales/un-hombre-fue-asesinado-y-otro-resulto-herido-un-ataque-tiros-la-zona-sur-rosario-n10298621.html",
         "image": "https://media.lacapital.com.ar/p/94bb4da7461fd0fb6298c05e86979757/adjuntos/203/imagenes/103/314/0103314336/heca.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/da09711b5cfbbd39b9b8f31e26cbe198/adjuntos/203/imagenes/103/599/0103599799/1200x675/smart/image-2026-12-18t125518460.jpg",
         "summary": "Después de dieciséis años sin visitar la ciudad, darán un show en marzo de 2027 junto a Nonpalidece, en lo que promete ser un show histórico. Entrevista exclusiva con el bajista Bi Ribeiro",
         "pubDate": "2026-12-20T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cencosud relanzó Portal Rosario con más locales, gastronomía y un centro municipal para trámites",
-        "link": "https://www.lacapital.com.ar/la-ciudad/cencosud-relanzo-portal-rosario-mas-locales-gastronomia-y-un-centro-municipal-tramites-n10298369.html",
-        "image": "https://media.lacapital.com.ar/p/ff1f7b93396d8be3edbda26323ea1461/adjuntos/203/imagenes/103/600/0103600222/1200x675/smart/cencosud-relanzo-portal-rosario-mas-locales-gastronomia-y-un-centro-municipal-tramites.jpg",
-        "summary": "En 2027 abrirá un gimnasio de 1.079 m² de Smart Fit y se sumará una pista de karting de 500 metros. Mientras tanto, en el Centro Municipal Villa Hortensia, que ya funciona en el shopping, se pueden realizar trámites como DNI, pasaporte y licencia de conducir",
-        "pubDate": "2026-12-20T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "En Rosario ya asoman proyectos de condominios y edificios para adultos mayores",
-        "link": "https://www.lacapital.com.ar/la-ciudad/en-rosario-ya-asoman-proyectos-condominios-y-edificios-adultos-mayores-n10296614.html",
-        "image": "https://media.lacapital.com.ar/p/64494136f2ad7058a2600363b7070b44/adjuntos/203/imagenes/103/597/0103597734/1200x675/smart/cinqueterre1.jpg",
-        "summary": "Son emprendimientos pensados para personas de la llamada tercera edad, con viviendas individuales, espacios comunes amplios y oferta de cuidados",
-        "pubDate": "2026-12-20T09:30:00+00:00",
         "approxTime": false
       }
     ]
