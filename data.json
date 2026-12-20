@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:01:13.508947+00:00",
+  "generatedAt": "2026-12-20T20:31:09.016448+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Fito Páez anunció que en 2027 dejará los escenarios para estudiar música",
+        "link": "https://www.lacapital.com.ar/zoom/fito-paez-anuncio-que-2027-dejara-los-escenarios-estudiar-musica-n10298642.html",
+        "image": "https://media.lacapital.com.ar/p/28f228e89d06cb2d236b4e0ee11db168/adjuntos/203/imagenes/103/445/0103445424/1200x675/smart/image-2026-10-04t104256669.jpg",
+        "summary": "El músico rosarino reveló en el Anfiteatro que se tomará un año para perfeccionarse en la composición y dirección orquestal",
+        "pubDate": "2026-12-20T20:16:14+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Paro de la CGT y ATE: qué servicios se verán afectados este lunes en Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/paro-la-cgt-y-ate-que-servicios-se-veran-afectados-este-lunes-rosario-n10298641.html",
+        "image": "https://media.lacapital.com.ar/p/8650181536d46fd97a0e8fc2424840dd/adjuntos/203/imagenes/103/603/0103603286/1200x675/smart/image-70.jpg",
+        "summary": "La central obrera convocó a un cese de actividades de cuatro horas, mientras que el gremio de estatales realizará una huelga nacional durante toda la jornada",
+        "pubDate": "2026-12-20T20:10:39+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Consumo problemático: los casos abordados en Santa Fe crecieron más del 150 % en dos años",
         "link": "https://www.lacapital.com.ar/la-ciudad/consumo-problematico-los-casos-abordados-santa-fe-crecieron-mas-del-150-dos-anos-n10298634.html",
         "image": "https://media.lacapital.com.ar/p/1172e0d7fbf641245ea40009822cad10/adjuntos/203/imagenes/103/603/0103603152/1200x675/smart/image-69.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c6639cd103d716f3b9c8ceed811f18c7/adjuntos/203/imagenes/103/602/0103602898/1200x675/smart/biribiri-negocios.jpg",
         "summary": "La convocatoria primera edición rosarina de la exposición de arquitectura y diseño ya tiene en marcha su proceso de selección. Evalúan sumar un espacio más",
         "pubDate": "2026-12-20T13:11:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El fenómeno de El Niño obliga a reforzar el dragado del Paraná: llegó una nueva draga al país",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-fenomeno-el-nino-obliga-reforzar-el-dragado-del-parana-llego-una-nueva-draga-al-pais-n10298599.html",
-        "image": "https://media.lacapital.com.ar/p/afe57234709e21cda06bd6d2e2d1c78a/adjuntos/203/imagenes/103/602/0103602950/1200x675/smart/draga.jpeg",
-        "summary": "La embarcación Francesco di Giorgio se incorporará a las tareas de mantenimiento de la vía navegable troncal para hacer frente al aumento de la sedimentación",
-        "pubDate": "2026-12-20T12:25:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "De las burbujas de la pandemia a los primeros egresos de los polos UNR en General Lagos y Puerto San Martín",
-        "link": "https://www.lacapital.com.ar/la-region/de-las-burbujas-la-pandemia-los-primeros-egresos-los-polos-unr-general-lagos-y-puerto-san-martin-n10298169.html",
-        "image": "https://media.lacapital.com.ar/p/18c4f3eb9d2a97513a9683c30179fb6f/adjuntos/203/imagenes/103/598/0103598162/1200x675/smart/puerto-san-martin-escuela-unr-8.jpeg",
-        "summary": "Seis años después de un inicio con restricciones, las escuelas preuniversitarias de Puerto San Martín y General Lagos despidieron a sus primeras promociones",
-        "pubDate": "2026-12-20T12:00:00+00:00",
         "approxTime": false
       }
     ]
