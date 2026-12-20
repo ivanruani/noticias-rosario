@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:30:56.278355+00:00",
+  "generatedAt": "2026-12-20T23:01:11.273201+00:00",
   "sites": {
     "rosario3": [
       {
@@ -130,15 +130,24 @@
       },
       {
         "source": "Rosario3",
-        "title": "Crisis histórica: el Manchester United de Pochettino cayó ante Arsenal y quedó último",
-        "link": "https://www.rosario3.com/deportes/crisis-historica-el-manchester-united-de-pochettino-cayo-ante-arsenal-y-quedo-ultimo-20261220-0020.html",
-        "image": "https://www.rosario3.com/__export/1797802791113/sites/rosario3/img/2026/12/20/arsenal_manchester_pochettino_-1-.jpg_928314580.jpg",
-        "summary": "El equipo conducido por el entrenador santafesino perdió 3 a 2 en Londres frente al líder y sumó su quinta derrota en seis partidos. Es la primera vez en 90 años que los Diablos Rojos ocupan el último puesto de la liga inglesa a esta altura de la temporada",
+        "title": "Insólito doble nocaut: se golpearon al mismo tiempo y cayeron juntos a la lona",
+        "link": "https://www.rosario3.com/deportes/insolito-doble-nocaut-se-golpearon-al-mismo-tiempo-y-cayeron-juntos-a-la-lona-20261220-0021.html",
+        "image": "https://www.rosario3.com/__export/1797806901367/sites/rosario3/img/2026/12/20/box.jpg_2006535973.jpg",
+        "summary": "Ocurrió durante la velada de boxeo Reign II, en Inglaterra. Ashley Small y Tim 'Timbo Slice' Healy se conectaron simultáneamente en el rostro en el segundo asalto, pero solo uno logró recuperarse a tiempo para llevarse la victoria",
         "pubDate": "2026-12-20T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El jefe de Los Salteños, condenado a prisión perpetua por instigar un crimen desde la cárcel",
+        "link": "https://www.lacapital.com.ar/policiales/el-jefe-los-saltenos-condenado-prision-perpetua-instigar-un-crimen-la-carcel-n10298660.html",
+        "image": "https://media.lacapital.com.ar/p/b3f799e10cfb9d74757cf6456724d4f8/adjuntos/203/imagenes/100/297/0100297546/1200x675/smart/image-1jpg.jpg",
+        "summary": "Carlos Villazón recibió esa pena junto a un acusado de ejecutar a Alejandro Orona en 2023 en Empalme Graneros. Una mujer fue sentenciada a 13 años como partícipe",
+        "pubDate": "2026-12-20T22:52:16+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Revelan que el jefe de la Side de Milei asesoró legalmente a la familia de Lázaro Báez",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d468ac34179edb65fb996dc08c7bac71/adjuntos/203/imagenes/103/603/0103603004/1200x675/smart/gazzani-ezeiza1.png",
         "summary": "Tras dos años prófugo, el líder de la banda Los Menores fue trasladado al Complejo Penitenciario Federal I de Ezeiza",
         "pubDate": "2026-12-20T14:23:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Más controles a chatarrerías: creció un 342% la regularización de estos comercios",
-        "link": "https://www.lacapital.com.ar/la-ciudad/mas-controles-chatarrerias-crecio-un-342-la-regularizacion-estos-comercios-n10298612.html",
-        "image": "https://media.lacapital.com.ar/p/05edcef7218a9478a39df219a06d6cb9/adjuntos/203/imagenes/103/603/0103603001/1200x675/smart/chatarrerias.jpg",
-        "summary": "En los últimos tres años se realizaron 82 inspecciones en 21 localidades de nueve departamentos de Santa Fe. Se decomisaron 3.000 toneladas de metales",
-        "pubDate": "2026-12-20T13:58:00+00:00",
         "approxTime": false
       }
     ]
