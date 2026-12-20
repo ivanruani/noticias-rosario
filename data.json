@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:01:13.274189+00:00",
+  "generatedAt": "2026-12-20T09:31:24.641998+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,69 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Navidad con más cerdo: el bolsillo cambia la mesa de las fiestas en Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/navidad-mas-cerdo-el-bolsillo-cambia-la-mesa-las-fiestas-rosario-n10297885.html",
+        "image": "https://media.lacapital.com.ar/p/644a23ad21d0d670ef8f0e4f056046c2/adjuntos/203/imagenes/103/595/0103595651/1200x675/smart/80432761.jpg",
+        "summary": "El consumo de carne porcina se triplicó en las últimas dos décadas en el país y ya representa el 20% del mercado rosarino. Sus cortes cuestan menos de la mitad que los vacunos",
+        "pubDate": "2026-12-20T09:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Navidad y Año Nuevo a la carta: la gastronomía de Rosario ofrece varias opciones en estas fiestas",
+        "link": "https://www.lacapital.com.ar/la-ciudad/navidad-y-ano-nuevo-la-carta-la-gastronomia-rosario-ofrece-varias-opciones-estas-fiestas-n10297956.html",
+        "image": "https://media.lacapital.com.ar/p/aff667f2d4fe652addf17fddc4d06d63/adjuntos/203/imagenes/103/600/0103600065/1200x675/smart/reservas.jpg",
+        "summary": "La gastronomía rosarina espera una alta ocupación para Navidad y Año Nuevo, con cartas abundantes y menús adaptados a diversas preferencias",
+        "pubDate": "2026-12-20T09:20:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Ganadería: recomendaciones para el manejo del rodeo ante inundaciones",
+        "link": "https://www.lacapital.com.ar/agro/ganaderia-recomendaciones-el-manejo-del-rodeo-inundaciones-n10297933.html",
+        "image": "https://media.lacapital.com.ar/p/e616959f7e15398999a297f8e179e466/adjuntos/305/imagenes/102/328/0102328698/1200x675/smart/ganaderiajpg.jpg",
+        "summary": "Ante la posibilidad de períodos de lluvias intensas e inundaciones, el Inta Corrientes trabaja junto con productores ganaderos en la planificación de medidas que permitan anticiparse y reducir sus efectos sobre los animales y los sistemas productivos",
+        "pubDate": "2026-12-20T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Suspenso gigante: Almirón dilató demasiado la respuesta y Central necesita rápido un DT",
+        "link": "https://www.lacapital.com.ar/ovacion/suspenso-gigante-almiron-dilato-demasiado-la-respuesta-y-central-necesita-rapido-un-dt-n10298581.html",
+        "image": "https://media.lacapital.com.ar/p/f6d92ea06a8fe44aaf969ab4b75f02cc/adjuntos/203/imagenes/103/602/0103602693/rcccc.jpg",
+        "summary": "Crece la expectativa en el Canalla por la demora en la resolución de quién será el DT en 2027. Horas decisivas en Arroyito",
+        "pubDate": "2026-12-20T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "\"Conozco el secreto de la cancha de Newell's, pero respeto la decisión del club\"",
+        "link": "https://www.lacapital.com.ar/ovacion/conozco-el-secreto-la-cancha-newells-pero-respeto-la-decision-del-club-n10298557.html",
+        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
+        "summary": "Tras 38 años, no se le renovó el contrato al canchero Guillermo Fernández, quien dijo que quizás realice trabajos temporarios. El club explicó cómo seguirá el cuidado del terreno",
+        "pubDate": "2026-12-20T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Con Eduardo Berizzo, se retoma en Newell's la línea de entrenadores identificados con el club",
+        "link": "https://www.lacapital.com.ar/ovacion/con-eduardo-berizzo-se-retoma-newells-la-linea-entrenadores-identificados-el-club-n10298555.html",
+        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
+        "summary": "A un paso de oficializarse su llegada, el Toto llega con sentido de pertenencia luego de un período con solo tres técnicos de la casa sobre los últimos doce",
+        "pubDate": "2026-12-20T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Navidad anticipada de Milei y  los tironeos electorales en Unidos",
+        "link": "https://www.lacapital.com.ar/suscriptores/la-navidad-anticipada-milei-y-los-tironeos-electorales-unidos-n10298584.html",
+        "image": "https://media.lacapital.com.ar/p/467257a43c59068956e9c4d7d86f7895/adjuntos/203/imagenes/103/602/0103602705/1200x675/smart/milei-reforma-electoral-web.jpg",
+        "summary": "El gobierno consiguió el paquete de leyes que se propuso, pero la economía no ayuda. La suspensión de las Paso, ¿solución o búmeran? La revancha de Cristina y el futuro del PJ. Radicales y socialistas anticipan su pulseada y el PRO manda mensajes",
+        "pubDate": "2026-12-20T09:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "River vapuleó a Belgrano a ritmo de baile y se quedó con el Trofeo de Campeones",
         "link": "https://www.lacapital.com.ar/ovacion/river-vapuleo-belgrano-ritmo-baile-y-se-quedo-el-trofeo-campeones-n10298588.html",
         "image": "https://media.lacapital.com.ar/p/9c88fc806ff607684c1189a75fbf25b5/adjuntos/203/imagenes/103/602/0103602808/riv-000-82968983.jpg",
@@ -209,69 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/60ff116a2a28ef6d04ebf80c9e79dbda/adjuntos/203/imagenes/103/602/0103602047/1200x675/smart/peni.jpg",
         "summary": "Se realizaron 24 allanamientos en distintas cárceles del país, incluida la de Coronda, y en domicilios de la ciudad de Buenos Aires y de Villa Mercedes, en San Luis",
         "pubDate": "2026-12-19T22:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El truco de una piloto para no tener miedo a las turbulencias",
-        "link": "https://www.lacapital.com.ar/informacion-general/el-truco-una-piloto-no-tener-miedo-las-turbulencias-n10298409.html",
-        "image": "https://media.lacapital.com.ar/p/5149e2571776946cde7f6a3caf26646c/adjuntos/203/imagenes/103/600/0103600613/1200x675/smart/image-35.png",
-        "summary": "Una piloto tiktoker compartió un truco para dejar de asustarse cuando se presentan turbulencias en los viajes en avión. De qué se trata",
-        "pubDate": "2026-12-19T22:01:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rosario ya cuenta con dos ordenanzas que la declaran \"Capital de la democracia\"",
-        "link": "https://www.lacapital.com.ar/rosario-ya-cuenta-dos-ordenanzas-que-la-declaran-capital-la-democracia-n10298560.html",
-        "image": "https://media.lacapital.com.ar/p/6200e602e2062ae714de83dc3303193b/adjuntos/203/imagenes/103/602/0103602391/1200x675/smart/whatsapp-image-2026-12-19-at-183907.jpeg",
-        "summary": "Con el impulso del Foro Rosario por la Democracia y la entrega de copias a cargo de Fernanda Gigliani, el cuerpo legislativo fijó el 30 de octubre como efeméride local",
-        "pubDate": "2026-12-19T21:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Leo Messi engalanará este domingo la despedida de Carlos Tevez en la Bombonera",
-        "link": "https://www.lacapital.com.ar/ovacion/leo-messi-engalanara-este-domingo-la-despedida-carlos-tevez-la-bombonera-n10298554.html",
-        "image": "https://media.lacapital.com.ar/p/65b208a8984a9c4d24edcf66caccba7a/adjuntos/203/imagenes/103/602/0103602202/tev-0000000-930.jpg",
-        "summary": "El evento se desarrollará a las 19 y contará con súperestrellas que acompañaron su fantástico recorrido futbolístico",
-        "pubDate": "2026-12-19T21:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cómo quedó la lista de recompensas por los prófugos más buscados tras la detención de Matías Gazzani",
-        "link": "https://www.lacapital.com.ar/policiales/como-quedo-la-lista-recompensas-los-profugos-mas-buscados-la-detencion-matias-gazzani-n10298549.html",
-        "image": "https://media.lacapital.com.ar/p/31b1427ada2d3223c1c9ec1eba785b5f/adjuntos/203/imagenes/103/602/0103602146/1200x675/smart/los-mas-buscados-sf-1912.jpg",
-        "summary": "El líder de Los Menores cayó este sábado en la ciudad de Buenos Aires y con su captura sólo quedan cuatro evadidos en el programa provincial",
-        "pubDate": "2026-12-19T21:08:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Netflix estrenó \"Felicidades\", la nueva película argentina con Suar y Siciliani",
-        "link": "https://www.lacapital.com.ar/zoom/netflix-estreno-felicidades-la-nueva-pelicula-argentina-suar-y-siciliani-n10298359.html",
-        "image": "https://media.lacapital.com.ar/p/0d4ce6076bcd5029ba390294d120579e/adjuntos/203/imagenes/103/600/0103600156/1200x675/smart/image-32.png",
-        "summary": "Se trata de una comedia llena de humor negro y tintes grotescos, adaptada de la obra teatral homónima y dirigida por el español Álex de la Iglesia",
-        "pubDate": "2026-12-19T20:46:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Jorge Sampaoli demandará al prestigioso diario francés L'Equipe por publicar que fumaba marihuana",
-        "link": "https://www.lacapital.com.ar/ovacion/jorge-sampaoli-demandara-al-prestigioso-diario-frances-lequipe-publicar-que-fumaba-marihuana-n10298547.html",
-        "image": "https://media.lacapital.com.ar/p/29df77d54ff09c34cfe6e8d26a30abd4/adjuntos/203/imagenes/029/643/0029643627/1200x675/smart/sampaolijpg.jpg",
-        "summary": "El entrenador nacido en Casilda dijo que no tiene nada contra el acto de consumir marihuana, pero que la afirmación del diario es falsa",
-        "pubDate": "2026-12-19T20:08:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Detuvieron a Matías Gazzani, líder de Los Menores y uno de los prófugos más buscados de Santa Fe",
-        "link": "https://www.lacapital.com.ar/policiales/detuvieron-matias-gazzani-lider-los-menores-y-uno-los-profugos-mas-buscados-santa-fe-n10298537.html",
-        "image": "https://media.lacapital.com.ar/p/ed74c409a080fab3e6135a2fb7dfec15/adjuntos/203/imagenes/103/602/0103602098/1200x675/smart/matias-gazzani.jpeg",
-        "summary": "Tenía pedido de captura internacional con alerta roja y fue detenido en un local de la ciudad de Buenos Aires tras más de dos años de búsqueda",
-        "pubDate": "2026-12-19T19:16:00+00:00",
         "approxTime": false
       }
     ]
