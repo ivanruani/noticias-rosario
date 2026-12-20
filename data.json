@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:31:05.450399+00:00",
+  "generatedAt": "2026-12-20T18:01:14.417183+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Salta 2141: avanza la construcción de la nueva sede del Instituto de Música Carlos Guastavino",
+        "link": "https://www.lacapital.com.ar/la-ciudad/salta-2141-avanza-la-construccion-la-nueva-sede-del-instituto-musica-carlos-guastavino-n10298633.html",
+        "image": "https://media.lacapital.com.ar/p/b0c97af73c58fc01b06328a620a2bf98/adjuntos/203/imagenes/103/603/0103603151/1200x675/smart/musica2.jpg",
+        "summary": "La obra incorporará aulas para el dictado de clases y prácticas instrumentales, boxes destinados al estudio individual y biblioteca",
+        "pubDate": "2026-12-20T17:42:05+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Un libro rosarino, protagonista en la Bienal Iberoamericana de Diseño en Madrid",
+        "link": "https://www.lacapital.com.ar/la-ciudad/un-libro-rosarino-protagonista-la-bienal-iberoamericana-diseno-madrid-n10298629.html",
+        "image": "https://media.lacapital.com.ar/p/a2f38242c9132810a9c80c8ae6025097/adjuntos/203/imagenes/101/923/0101923446/artes-hacer-2jpg.jpg",
+        "summary": "Se trata de la publicación “Artes de Hacer”, un proyecto editorial de Sofía López King que hace eje en los oficios rosarinos",
+        "pubDate": "2026-12-20T17:35:14+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Tras el testimonio de Rocío Robles, su mamá expuso el presunto robo de su hija: \"Por primera vez me escuchan\"",
         "link": "https://www.lacapital.com.ar/la-ciudad/tras-el-testimonio-rocio-robles-su-mama-expuso-el-presunto-robo-su-hija-por-primera-vez-me-escuchan-n10298536.html",
         "image": "https://media.lacapital.com.ar/p/93e7ed7657b5f62ad8e2e0e1b6aeb661/adjuntos/203/imagenes/103/602/0103602072/1200x675/smart/susana-tucio-1912.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/74b972835b7ca138b1ab889075ede0ea/adjuntos/203/imagenes/103/137/0103137401/1200x675/smart/emprendedores.png",
         "summary": "A partir de las 18, en la costanera central habrá una feria con más de 200 propuestas y la posibilidad de sacarse fotos con Papá Noel",
         "pubDate": "2026-12-20T11:49:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "De la fábrica al público directo: Inelro desembarca en bulevar Oroño con un nuevo concepto de tienda especializada",
-        "link": "https://www.lacapital.com.ar/negocios/de-la-fabrica-al-publico-directo-inelro-desembarca-bulevar-orono-un-nuevo-concepto-tienda-especializada-n10297659.html",
-        "image": "https://media.lacapital.com.ar/p/bbe34cef33f6dc6c9ccf246be6f99ab6/adjuntos/203/imagenes/103/593/0103593457/6f955390-b11a-4de3-a7ef-52b5c9d8d75f.jpg",
-        "summary": "Con una fuerte inversión en el corredor sur del bulevar, la histórica fabricante de equipos de refrigeración de Salto Grande inaugura InelroStore. El espacio busca trasladar la tecnología desarrollada para grandes marcas internacionales al público hogareño y gastronómico…",
-        "pubDate": "2026-12-20T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cremación de mascotas en Rosario: por qué importa el marco sanitario y el trato digno",
-        "link": "https://www.lacapital.com.ar/negocios/cremacion-mascotas-rosario-que-importa-el-marco-sanitario-y-el-trato-digno-n10298131.html",
-        "image": "https://media.lacapital.com.ar/p/18332d517f35e6bb7e07306616439b9a/adjuntos/203/imagenes/103/597/0103597838/ecomax.jpeg",
-        "summary": "Ecomax es una empresa familiar pionera en la cremación de mascotas donde el valor agregado es la calidez en el servicio. Están hace 20 años en el sector y abrieron nuevo espacio",
-        "pubDate": "2026-12-20T11:00:00+00:00",
         "approxTime": false
       }
     ]
