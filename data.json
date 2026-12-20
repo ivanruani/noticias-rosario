@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:01:08.329864+00:00",
+  "generatedAt": "2026-12-20T13:31:17.921484+00:00",
   "sites": {
     "rosario3": [
       {
@@ -67,11 +67,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "La reinvención de Leda: más cerca de los pobres y en lucha contra la “indiferencia que mata”",
-        "link": "https://www.rosario3.com/informaciongeneral/la-reinvencion-de-leda-mas-cerca-de-los-pobres-y-en-lucha-contra-la-indiferencia-que-mata-20261216-0023.html",
-        "image": "https://www.rosario3.com/__export/1797431369817/sites/rosario3/img/2026/12/16/leda20261.jpg_928314581.jpg",
-        "summary": "Sin el respaldo de la iglesia católica en Rosario, la líder de Soplo de Dios Viviente habla de romper estructuras y unirse en las diferencias. Este año se acercó al evangelismo y reforzó su tarea social, mientras continúa con sus reuniones espirituales en todo el país. A 3 años…",
-        "pubDate": "2026-12-16T11:53:00+00:00",
+        "title": "Diputados y el Senado sesionan este martes con el Presupuesto 2027 y el acuerdo con Estados Unidos en agenda",
+        "link": "https://www.rosario3.com/politica/diputados-y-el-senado-sesionan-este-martes-con-el-presupuesto-2027-y-el-acuerdo-con-estados-unidos-en-agenda-20261220-0005.html",
+        "image": "https://www.rosario3.com/__export/1797772675678/sites/rosario3/img/2026/12/20/congreso.jpg_1825222445.jpg",
+        "summary": "La jornada incluirá el tratamiento del Súper RIGI, el financiamiento de las universidades nacionales, el régimen de cabotaje y otras iniciativas económicas y regulatorias impulsadas por el Gobierno",
+        "pubDate": "2026-12-20T11:53:00+00:00",
         "approxTime": true
       },
       {
@@ -112,33 +112,42 @@
       },
       {
         "source": "Rosario3",
+        "title": "Tamara Pettinato habló de la salud de su hermano Felipe: \"Es muy difícil vivir con alguien con adicción\"",
+        "link": "https://www.rosario3.com/ocio/tamara-pettinato-hablo-de-la-salud-de-su-hermano-felipe-es-muy-dificil-vivir-con-alguien-con-adiccion-20261220-0004.html",
+        "image": "https://www.rosario3.com/__export/1797772678442/sites/rosario3/img/2026/12/20/felipe_y_tamara_pettinato.jpg_1768679257.jpg",
+        "summary": "La panelista participó de PH, Podemos Hablar donde contó que actualmente comparte departamento con él porque cumple prisión domiciliaria y aún así, sufrió una recaída",
+        "pubDate": "2026-12-20T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Buscaban un avión de combate y encontraron un barco hundido hace casi 150 años, intacto y hasta con la pintura puesta",
+        "link": "https://www.rosario3.com/informaciongeneral/buscaban-un-avion-de-combate-y-encontraron-un-barco-hundido-hace-casi-150-anos-intacto-y-hasta-con-la-pintura-puesta-20261217-0060.html",
+        "image": "https://www.rosario3.com/__export/1797531329228/sites/rosario3/img/2026/12/17/barco.png_786111822.png",
+        "summary": "La búsqueda de un avión de la Fuerza Aérea derribado en el lago Superior llevó a un descubrimiento extraordinario: un barco hundido hace casi 150 años y conservado prácticamente intacto. Mirá",
+        "pubDate": "2026-12-17T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Un arquero le salvó la vida a un rival luego de desplomarse en medio de un partido",
         "link": "https://www.rosario3.com/deportes/un-arquero-le-salvo-la-vida-a-un-rival-luego-de-desplomarse-en-medio-de-un-partido-20261219-0027.html",
         "image": "https://www.rosario3.com/__export/1797710192699/sites/rosario3/img/2026/12/19/arquero.jpg_928314580.jpg",
         "summary": "Durante el duelo entre CR Belouizdad de Argelia y AS Maniema Union por la Copa Confederación de la CAF, el defensor Exoucia Moanda se desplomó tras un choque involuntario. Ante la inacción del juez, el arquero local Farid Chaal asistió al futbolista y evitó que se asfixiara",
-        "pubDate": "2026-12-19T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Carlo Ancelotti puso en duda su continuidad en la selección de Brasil por incumplimientos de la CBF",
-        "link": "https://www.rosario3.com/deportes/carlo-ancelotti-puso-en-duda-su-continuidad-en-la-seleccion-de-brasil-por-incumplimientos-de-la-cbf-20261219-0029.html",
-        "image": "https://www.rosario3.com/__export/1778857863556/sites/rosario3/img/2026/05/15/rodrygo-ancelotti-brasil_png_1282772098.jpg_1221028662.jpg",
-        "summary": "El entrenador italiano, con contrato vigente hasta 2030 y una cláusula de rescisión cercana a los 30 millones de reales, analiza sondeos de clubes europeos en medio de críticas internas y ajustes financieros en la Confederación Brasileña",
-        "pubDate": "2026-12-19T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Atentado político: vive a menos de media cuadra de la departamental del PJ y lo identificaron por las cámaras",
-        "link": "https://www.rosario3.com/policiales/atentado-politico-vive-a-menos-de-media-cuadra-de-la-departamental-del-pj-y-lo-identificaron-por-las-camaras-20261219-0020.html",
-        "image": "https://www.rosario3.com/__export/1797703735043/sites/rosario3/img/2026/12/19/detenido_pj_incendio.jpg_672794304.jpg",
-        "summary": "Tras el atentado incendiario en el local de Sarmiento 1735, dieron con un presunto autor en un edificio cercano. Ahora buscan establecer el móvil a través del peritaje de su celular y su notebook",
         "pubDate": "2026-12-19T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Casa FOA en Rosario: 84 postulantes buscan quedarse con uno de los 32 espacios de la muestra",
+        "link": "https://www.lacapital.com.ar/la-ciudad/casa-foa-rosario-84-postulantes-buscan-quedarse-uno-los-32-espacios-la-muestra-n10298602.html",
+        "image": "https://media.lacapital.com.ar/p/c6639cd103d716f3b9c8ceed811f18c7/adjuntos/203/imagenes/103/602/0103602898/1200x675/smart/biribiri-negocios.jpg",
+        "summary": "La convocatoria primera edición rosarina de la exposición de arquitectura y diseño ya tiene en marcha su proceso de selección. Evalúan sumar un espacio más",
+        "pubDate": "2026-12-20T13:11:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El fenómeno de El Niño obliga a reforzar el dragado del Paraná: llegó una nueva draga al país",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f6d92ea06a8fe44aaf969ab4b75f02cc/adjuntos/203/imagenes/103/602/0103602693/rcccc.jpg",
         "summary": "Crece la expectativa en el Canalla por la demora en la resolución de quién será el DT en 2027. Horas decisivas en Arroyito",
         "pubDate": "2026-12-20T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Navidad anticipada de Milei y  los tironeos electorales en Unidos",
-        "link": "https://www.lacapital.com.ar/suscriptores/la-navidad-anticipada-milei-y-los-tironeos-electorales-unidos-n10298584.html",
-        "image": "https://media.lacapital.com.ar/p/467257a43c59068956e9c4d7d86f7895/adjuntos/203/imagenes/103/602/0103602705/1200x675/smart/milei-reforma-electoral-web.jpg",
-        "summary": "El gobierno consiguió el paquete de leyes que se propuso, pero la economía no ayuda. La suspensión de las Paso, ¿solución o búmeran? La revancha de Cristina y el futuro del PJ. Radicales y socialistas anticipan su pulseada y el PRO manda mensajes",
-        "pubDate": "2026-12-20T09:05:00+00:00",
         "approxTime": false
       }
     ]
