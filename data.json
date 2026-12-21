@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:01:16.813890+00:00",
+  "generatedAt": "2026-12-21T09:31:03.175131+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,10 +13,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Alerta naranja en Rosario: tormenta fuerte el lunes y luego una semana de inestabilidad",
+        "title": "El clima en Rosario: empieza el verano con un lunes entre amarillo y naranja por tormentas fuertes",
         "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-varios-dias-de-inestabilidad-rigen-alertas-por-tormentas-y-anuncian-lluvias-toda-la-semana-20261220-0001.html",
         "image": "https://www.rosario3.com/__export/1797766405126/sites/rosario3/img/2026/12/20/lluvia.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico elevó el nivel de la advertencia para todo el sur santafesino. Para el martes también rige un alerta pero amarilla. Y se espera mal tiempo hasta el viernes de Navidad",
+        "summary": "El Servicio Meteorológico Nacional (SMN) emitió un alerta amarilla para la mañana que se intensificará hacia la tarde y la noche. Se esperan tormentas fuertes a severas, acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que…",
         "pubDate": "2026-12-20T11:59:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,87 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Balance 2026: un año marcado por el cierre de industrias",
+        "link": "https://www.lacapital.com.ar/economia/balance-2026-un-ano-marcado-el-cierre-industrias-n10298663.html",
+        "image": "https://media.lacapital.com.ar/p/bc87e07099b0bb8b192e22662c899158/adjuntos/203/imagenes/103/291/0103291372/1200x675/644x713:664x733/vgg-industria.jpeg",
+        "summary": "El secretario de Fisfe, Walter Andreozzi, analizó la política económica de Milei y Caputo y advirtió sobre el impacto del cierre de industrias en el entramado productivo santafesino",
+        "pubDate": "2026-12-21T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Las economías regionales sufren por la importación y la caída del consumo",
+        "link": "https://www.lacapital.com.ar/agro/las-economias-regionales-sufren-la-importacion-y-la-caida-del-consumo-n10298221.html",
+        "image": "https://media.lacapital.com.ar/p/b441e53f7c4b16b291c2d8f784ea7a5b/adjuntos/305/imagenes/029/552/0029552947/1200x675/smart/lecheria-tambojpg.jpg",
+        "summary": "El Centro de Economía Política Argentina publicó su primer monitor sobre ocho actividades de peso en catorce provincias. En todas las economías regionales bajó el precio que percibe el productor",
+        "pubDate": "2026-12-21T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "¿Quién le teme al Che Guevara?",
+        "link": "https://www.lacapital.com.ar/la-ciudad/quien-le-teme-al-che-guevara-n10298551.html",
+        "image": "https://media.lacapital.com.ar/p/19d238cb95bdaf13e2960c41e8a0fc86/adjuntos/203/imagenes/103/602/0103602123/1200x675/smart/che-guevara-1140x815.jpg",
+        "summary": "Un encuentro casual como disparador de una reflexión sobre el áspero presente, con la figura del Che Guevara como eje y Milei como trasfondo",
+        "pubDate": "2026-12-21T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Seis meses para el impacto",
+        "link": "https://www.lacapital.com.ar/suscriptores/seis-meses-el-impacto-n10298421.html",
+        "image": "https://media.lacapital.com.ar/p/cd2e3480bb20f948d94583cf031403f4/adjuntos/203/imagenes/103/567/0103567414/1200x675/smart/image.png",
+        "summary": "Pullaro acelera su precampaña para la reelección en el cierre del año. La apuesta a la seguridad como principal activo, más fortalecer el vínculo con la Justicia",
+        "pubDate": "2026-12-21T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Las farmacias denuncian mora de 90 días en el cobro y advierten riesgo de cierre",
+        "link": "https://www.lacapital.com.ar/la-ciudad/las-farmacias-denuncian-mora-90-dias-el-cobro-y-advierten-riesgo-cierre-n10298153.html",
+        "image": "https://media.lacapital.com.ar/p/2646689cf74cb9e4351f255858e3d48c/adjuntos/203/imagenes/101/600/0101600996/1200x675/smart/farmaciasjpg.jpg",
+        "summary": "\"No podemos permitir que la crisis financiera del sistema de salud se transforme en una crisis de acceso a los medicamentos\", expresaron en un comunicado desde la Confederación Farmacéutica Argentina",
+        "pubDate": "2026-12-21T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Central: a la espera del sí de Almirón, los que vuelven de sus préstamos",
+        "link": "https://www.lacapital.com.ar/ovacion/central-la-espera-del-si-almiron-los-que-vuelven-sus-prestamos-n10298673.html",
+        "image": "https://media.lacapital.com.ar/p/39c35bfcf3a7586ac36f21c5ce84c050/adjuntos/203/imagenes/103/603/0103603566/1200x675/smart/image-2026-12-20t200121005.png",
+        "summary": "En el Canalla hay optimismo para que se acuerde la continuidad del entrenador por un año más. Además varios jugadores deben retornar tras sus cesiones a otros clubes",
+        "pubDate": "2026-12-21T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El reto de apuntar alto de Newell's será la mejor receta para olvidarse del promedio",
+        "link": "https://www.lacapital.com.ar/ovacion/el-reto-apuntar-alto-newells-sera-la-mejor-receta-olvidarse-del-promedio-n10298657.html",
+        "image": "https://www.lacapital.com.ar/css-custom/203/images/mtg_logo-v2.png",
+        "summary": "El desafío del club será armar un equipo que compita por cosas importantes, lo que le permitirá engrosar rápido un coeficiente de puntos en el que empezará 24º",
+        "pubDate": "2026-12-21T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El club Libertad reescribió su historia deportiva con un 2026 inolvidable y con grandes logros",
+        "link": "https://www.lacapital.com.ar/ovacion/el-club-libertad-reescribio-su-historia-deportiva-un-2026-inolvidable-y-grandes-logros-n10298652.html",
+        "image": "https://media.lacapital.com.ar/p/44cab0afb764c8eb00742ecd73475246/adjuntos/203/imagenes/103/603/0103603497/1200x675/smart/image-2026-12-20t192754133.png",
+        "summary": "El emblemático club de barrio Azcuénaga tuvo una temporada histórica: en futsal ascendió a 1ª división por primera vez, el básquet volvió a la Superliga tras nueve años, una gimnasta se consagró campeona sudamericana en viga y el vóley femenino batalló en el repechaje para…",
+        "pubDate": "2026-12-21T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Verano: el mandato del cuerpo \"perfecto\" incide a edades cada vez más tempranas",
+        "link": "https://www.lacapital.com.ar/verano-el-mandato-del-cuerpo-perfecto-incide-edades-cada-vez-mas-tempranas-n10298451.html",
+        "image": "https://media.lacapital.com.ar/p/68f2c92ded3b57bb98bedecd04ec26c9/adjuntos/203/imagenes/103/602/0103602427/cuerpos-pileta.jpg",
+        "summary": "Niños y jóvenes con contexturas que difieren del modelo hegemónico rechazan actividades que los exponen en verano. Cómo evitar que sean o se sientan excluidos",
+        "pubDate": "2026-12-21T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: lunes con alerta naranja y martes con alerta amarillo",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-lunes-alerta-naranja-y-martes-alerta-amarillo-n10298685.html",
         "image": "https://media.lacapital.com.ar/p/c259dd35021164138968e9830914e0c4/adjuntos/203/imagenes/103/603/0103603736/2026-12-20-clima-cmutti-78755839.jpg",
@@ -191,87 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9514a4db0143d96c6b87f08d60534aa3/adjuntos/203/imagenes/103/603/0103603626/2026-12-20-quini-6.jpg",
         "summary": "Las modalidades Tradicional, La Segunda y Revancha quedaron vacantes",
         "pubDate": "2026-12-21T00:43:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La semana abre con doble sesión en el Congreso",
-        "link": "https://www.lacapital.com.ar/politica/la-semana-abre-doble-sesion-el-congreso-n10298650.html",
-        "image": "https://media.lacapital.com.ar/p/b6ffa3d0d7d9887cd77331c8b9b5f63e/adjuntos/203/imagenes/103/567/0103567480/2026-12-02-martin-menem.jpg",
-        "summary": "Senadores sesiona este martes y podría extender una sesión más el 29 para tratar la ley Malvinas. Diputados también legislará este 22.",
-        "pubDate": "2026-12-20T23:49:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La Rosarina cerró un buen año con la final del Ivancich y el Olaeta fue una fiesta",
-        "link": "https://www.lacapital.com.ar/ovacion/la-rosarina-cerro-un-buen-ano-la-final-del-ivancich-y-el-olaeta-fue-una-fiesta-n10298668.html",
-        "image": "https://media.lacapital.com.ar/p/eb07d4607fb197c9a63c38575449e326/adjuntos/203/imagenes/103/603/0103603498/1200x675/smart/image-2026-12-20t193729377.png",
-        "summary": "Con Pablo VI campeón del torneo Ivancich, el evento organizado por la Asociación Rosarina con la presencia de ambas hinchadas fue un éxito total",
-        "pubDate": "2026-12-20T23:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Mayoristas advierten que Ingresos Brutos absorbe la mitad del margen comercial",
-        "link": "https://www.lacapital.com.ar/economia/mayoristas-advierten-que-ingresos-brutos-absorbe-la-mitad-del-margen-comercial-n10298664.html",
-        "image": "https://media.lacapital.com.ar/p/edf5e1de78f24a3c2064db4eef04ab84/adjuntos/203/imagenes/101/664/0101664496/1200x675/smart/78896735jpg.jpg",
-        "summary": "La presión de Ingresos Brutos sobre los mayoristas alcanza el 49,6 % acumulado desde 2010, superando al sector minorista desde 2014",
-        "pubDate": "2026-12-20T23:44:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La salida de dólares superó al superávit comercial en casi u$s 30.000 millones",
-        "link": "https://www.lacapital.com.ar/economia/la-salida-dolares-supero-al-superavit-comercial-casi-us-30000-millones-n10298665.html",
-        "image": "https://media.lacapital.com.ar/p/0e66f2f3bbd363841212210afdb91632/adjuntos/305/imagenes/101/770/0101770306/1200x675/smart/barco-puerto-visecjpeg.jpeg",
-        "summary": "La consultora Mate advirtió sobre el crecimiento del endeudamiento público y privado y las dificultades que enfrentará el gobierno nacional para cubrir la demanda de divisas en 2027",
-        "pubDate": "2026-12-20T23:42:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El día que jugaron juntos Messi, Batistuta, Colapinto, Caniggia, Buffon... y Carlitos Tevez",
-        "link": "https://www.lacapital.com.ar/ovacion/el-dia-que-jugaron-juntos-messi-batistuta-colapinto-caniggia-buffon-y-carlitos-tevez-n10298675.html",
-        "image": "https://media.lacapital.com.ar/p/830ed0ca41020dc14e7f0dd308861ea2/adjuntos/203/imagenes/103/603/0103603646/2026-12-20-tevez2.jpg",
-        "summary": "La despedida del Apache estuvo repleta de estrellas del fútbol mundial y también hubo invitados especiales de otros deportes",
-        "pubDate": "2026-12-20T23:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El jefe de Los Salteños, condenado a prisión perpetua por instigar un crimen desde la cárcel",
-        "link": "https://www.lacapital.com.ar/policiales/el-jefe-los-saltenos-condenado-prision-perpetua-instigar-un-crimen-la-carcel-n10298660.html",
-        "image": "https://media.lacapital.com.ar/p/b3f799e10cfb9d74757cf6456724d4f8/adjuntos/203/imagenes/100/297/0100297546/1200x675/smart/image-1jpg.jpg",
-        "summary": "Carlos Villazón recibió esa pena junto a un acusado de ejecutar a Alejandro Orona en 2023 en Empalme Graneros. Una mujer fue sentenciada a 13 años como partícipe",
-        "pubDate": "2026-12-20T22:52:16+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Revelan que el jefe de la Side de Milei asesoró legalmente a la familia de Lázaro Báez",
-        "link": "https://www.lacapital.com.ar/politica/revelan-que-el-jefe-la-side-milei-asesoro-legalmente-la-familia-lazaro-baez-n10298655.html",
-        "image": "https://media.lacapital.com.ar/p/229975407f003fa1f1144d42b8a676b5/adjuntos/203/imagenes/103/603/0103603438/2026-12-20-jefe-la-side.jpg",
-        "summary": "Habría sido contador y asesor durante unos diez años del hijo menor de Báez y de su madre, quien se divorció del empresario en 2015",
-        "pubDate": "2026-12-20T21:49:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "En Rosario se identificaron a los autores de 7 de cada 10 homicidios registrados en 2026",
-        "link": "https://www.lacapital.com.ar/policiales/en-rosario-se-identificaron-los-autores-7-cada-10-homicidios-registrados-2026-n10298647.html",
-        "image": "https://media.lacapital.com.ar/p/4d8d4778e681d1bb3145b003137fd8ed/adjuntos/203/imagenes/103/470/0103470112/2026-10-14-policia-crimen-02.jpg",
-        "summary": "Además, según los datos de Fiscalía, fue el año con menor cantidad de muertes violentas desde 2014 en toda la provincia",
-        "pubDate": "2026-12-20T21:41:49+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Fito Páez anunció que en 2027 dejará los escenarios para estudiar música",
-        "link": "https://www.lacapital.com.ar/zoom/fito-paez-anuncio-que-2027-dejara-los-escenarios-estudiar-musica-n10298642.html",
-        "image": "https://media.lacapital.com.ar/p/9173170f87b89330e71350bd191ef444/adjuntos/203/imagenes/103/603/0103603288/1200x675/smart/fito.jpg",
-        "summary": "El músico rosarino reveló en el Anfiteatro que se tomará un año para perfeccionarse en la composición y dirección orquestal",
-        "pubDate": "2026-12-20T20:16:00+00:00",
         "approxTime": false
       }
     ]
