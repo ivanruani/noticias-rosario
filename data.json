@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:31:00.735903+00:00",
+  "generatedAt": "2026-12-21T01:01:12.868514+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El Quini 6 navideño tuvo 47 ganadores en el superpozo del Siempre Sale",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-quini-6-navideno-tuvo-47-ganadores-el-superpozo-del-siempre-sale-n10298678.html",
+        "image": "https://media.lacapital.com.ar/p/9514a4db0143d96c6b87f08d60534aa3/adjuntos/203/imagenes/103/603/0103603626/2026-12-20-quini-6.jpg",
+        "summary": "Las modalidades Tradicional, La Segunda y Revancha quedaron vacantes",
+        "pubDate": "2026-12-21T00:43:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La semana abre con doble sesión en el Congreso",
         "link": "https://www.lacapital.com.ar/politica/la-semana-abre-doble-sesion-el-congreso-n10298650.html",
         "image": "https://media.lacapital.com.ar/p/b6ffa3d0d7d9887cd77331c8b9b5f63e/adjuntos/203/imagenes/103/567/0103567480/2026-12-02-martin-menem.jpg",
@@ -179,7 +188,7 @@
         "source": "La Capital",
         "title": "El día que jugaron juntos Messi, Sabatini, Batistuta, Colapinto, Buffon... y Carlitos Tevez",
         "link": "https://www.lacapital.com.ar/ovacion/el-dia-que-jugaron-juntos-messi-sabatini-batistuta-colapinto-buffon-y-carlitos-tevez-n10298675.html",
-        "image": "https://media.lacapital.com.ar/p/626a0e779a7f9a42d9213f8a9b479f39/adjuntos/203/imagenes/103/603/0103603579/2026-12-20-tevez.jpg",
+        "image": "https://media.lacapital.com.ar/p/830ed0ca41020dc14e7f0dd308861ea2/adjuntos/203/imagenes/103/603/0103603646/2026-12-20-tevez2.jpg",
         "summary": "La despedida del Apache estuvo repleta de estrellas del fútbol mundial y también hubo invitados especiales de otros deportes",
         "pubDate": "2026-12-20T23:41:00+00:00",
         "approxTime": false
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/93e7ed7657b5f62ad8e2e0e1b6aeb661/adjuntos/203/imagenes/103/602/0103602072/1200x675/smart/susana-tucio-1912.jpg",
         "summary": "Susana Tucio, madre de Rocío Robles, encontró \"una luz\" para reimpulsar una pregunta que lleva 36 años; ¿Qué pasó en el Hospital Provincial con Florencia?",
         "pubDate": "2026-12-20T17:07:38+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Alvear reconoció a los alumnos con los mejores promedios de siete escuelas",
-        "link": "https://www.lacapital.com.ar/la-region/alvear-reconocio-los-alumnos-los-mejores-promedios-siete-escuelas-n10298625.html",
-        "image": "https://media.lacapital.com.ar/p/2a78e60935949bdb48d81c4ff8a8ae4a/adjuntos/203/imagenes/103/603/0103603059/1200x675/smart/alumnosalvear1.jpg",
-        "summary": "El intendente Carlos Pighin encabezó un encuentro con estudiantes destacados de los niveles primario, secundario y de adultos",
-        "pubDate": "2026-12-20T16:14:00+00:00",
         "approxTime": false
       }
     ]
