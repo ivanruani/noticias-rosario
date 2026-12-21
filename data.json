@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:01:19.299383+00:00",
+  "generatedAt": "2026-12-21T20:31:07.850843+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,10 +22,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Colectas de sangre en Rosario: \"Nuestros donantes se toman vacaciones, los pacientes no\"",
-        "link": "https://www.rosario3.com/informaciongeneral/colectas-de-sangre-en-rosario-nuestros-donantes-se-toman-vacaciones-los-pacientes-no-20261221-0046.html",
-        "image": "https://www.rosario3.com/__export/1797872571628/sites/rosario3/img/2026/12/21/sangre.jpg_928314581.jpg",
-        "summary": "El Centro Único de Donación, Ablación e Implante de Órganos llevó adelante una jornada solidaria en la Jefatura policial rosarina para mantener las reservas del sistema sanitario de cara al receso estival. Desde el organismo provincial y la cartera de Seguridad destacaron la…",
+        "title": "El Banco Nación y la municipalidad de Rosario sellaron la paz por el cobro del Drei",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/el-banco-nacion-y-la-municipalidad-de-rosario-sellaron-la-paz-por-el-cobro-del-drei-20261221-0061.html",
+        "image": "https://www.rosario3.com/__export/1797881623439/sites/rosario3/img/2026/12/21/dsc03794_version1797881622421.jpg_1096344066.jpg",
+        "summary": "A cambio de un alivio fiscal a la entidad, que ya había logrado un fallo a favor en la Cámara Federal en el litigio contra el Palacio de Los Leones, la Intendencia obtiene un aporte directo de $3.600 millones, un piso mensual de recaudación y compromisos de financiamiento y…",
         "pubDate": "2026-12-21T11:58:00+00:00",
         "approxTime": true
       },
@@ -121,10 +121,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Paro nacional parcial en Rosario: protestas en el centro, cortes de tránsito y olla popular en Circunvalación",
-        "link": "https://www.rosario3.com/informaciongeneral/paro-nacional-parcial-en-rosario-protestas-en-el-centro-cortes-de-transito-y-olla-popular-en-circunvalacion-20261221-0024.html",
-        "image": "https://www.rosario3.com/__export/1797862439626/sites/rosario3/img/2026/12/21/corte-circunvalacixn.jpg_928314580.jpg",
-        "summary": "La medida de fuerza se desarrolló este lunes entre las 10 y las 14 con tres cortes en la ciudad, uno en Villa Gobernador Gálvez y el restante en San Lorenzo",
+        "title": "Colectas de sangre en Rosario: \"Nuestros donantes se toman vacaciones, los pacientes no\"",
+        "link": "https://www.rosario3.com/informaciongeneral/colectas-de-sangre-en-rosario-nuestros-donantes-se-toman-vacaciones-los-pacientes-no-20261221-0046.html",
+        "image": "https://www.rosario3.com/__export/1797872571628/sites/rosario3/img/2026/12/21/sangre.jpg_928314581.jpg",
+        "summary": "El Centro Único de Donación, Ablación e Implante de Órganos llevó adelante una jornada solidaria en la Jefatura policial rosarina para mantener las reservas del sistema sanitario de cara al receso estival. Desde el organismo provincial y la cartera de Seguridad destacaron la…",
         "pubDate": "2026-12-21T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Rosario bajo alerta naranja por tormentas: se esperan lluvias intensas y granizo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-alerta-naranja-tormentas-se-esperan-lluvias-intensas-y-granizo-n10298843.html",
+        "image": "https://media.lacapital.com.ar/p/8ed6ce4cdf1a4fd5c0cd0101163729e7/adjuntos/203/imagenes/103/312/0103312458/lluvia-alerta-amarillo-tormentas.png",
+        "summary": "Después de una jornada marcada por el calor y la humedad, se esperan precipitaciones intensas durante la tarde y la noche",
+        "pubDate": "2026-12-21T20:22:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "La economía argentina encadenó su cuarto mes consecutivo en baja",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/bd0064130607044556f1ef3fe1cef041/adjuntos/203/imagenes/103/605/0103605131/1200x675/smart/pagina-1-imagen-portada.jpeg",
         "summary": "El G20, las decisiones climáticas y los nuevos acuerdos internacionales exponen caminos distintos para la inserción de Argentina en un mundo en transformación.",
         "pubDate": "2026-12-21T18:01:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Otros tiempos: cuando Matías Gazzani, jefe de Los Menores, pidió justicia por un amigo asesinado",
-        "link": "https://www.lacapital.com.ar/policiales/otros-tiempos-cuando-matias-gazzani-jefe-los-menores-pidio-justicia-un-amigo-asesinado-n10298807.html",
-        "image": "https://media.lacapital.com.ar/p/c03aa73e2f60d6cb342f5e3516832812/adjuntos/203/imagenes/103/605/0103605107/1200x675/smart/gazzanipidejusticia.jpg",
-        "summary": "En febrero de 2013, con 17 años, Matías Gazzani estuvo entre los manifestantes que exigían justicia por el asesinato a balazos de Franco Nahuel Zalazar",
-        "pubDate": "2026-12-21T17:59:00+00:00",
         "approxTime": false
       }
     ]
