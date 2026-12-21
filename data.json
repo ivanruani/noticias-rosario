@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:01:16.591899+00:00",
+  "generatedAt": "2026-12-21T19:31:03.087043+00:00",
   "sites": {
     "rosario3": [
       {
@@ -49,19 +49,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Paro nacional parcial en Rosario: protestas en el centro, cortes de tránsito y olla popular en Circunvalación",
-        "link": "https://www.rosario3.com/informaciongeneral/paro-nacional-parcial-en-rosario-protestas-en-el-centro-cortes-de-transito-y-olla-popular-en-circunvalacion-20261221-0024.html",
-        "image": "https://www.rosario3.com/__export/1797862439626/sites/rosario3/img/2026/12/21/corte-circunvalacixn.jpg_928314580.jpg",
-        "summary": "La medida de fuerza se desarrolló este lunes entre las 10 y las 14 con tres cortes en la ciudad, uno en Villa Gobernador Gálvez y el restante en San Lorenzo",
+        "title": "Coto activó protocolos de seguridad tras detectar un ciberataque y suspendió su venta online",
+        "link": "https://www.rosario3.com/informaciongeneral/coto-activo-protocolos-de-seguridad-tras-detectar-un-ciberataque-y-suspendio-su-venta-online-20261221-0058.html",
+        "image": "https://www.rosario3.com/__export/1797879390165/sites/rosario3/img/2026/12/21/coto_-1-.png_786111822.png",
+        "summary": "La cadena interrumpió preventivamente las compras a través de Coto Digital tras detectar actividades inusuales en sus sistemas. El incidente comenzó el sábado 19 de diciembre, a pocos días de Navidad, y todavía no hay fecha confirmada para el restablecimiento del servicio",
         "pubDate": "2026-12-21T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El día más largo del año: a qué hora exacta comienza el verano en Argentina",
-        "link": "https://www.rosario3.com/informaciongeneral/el-dia-mas-largo-del-ano-a-que-hora-exacta-comienza-el-verano-en-argentina-20261221-0038.html",
-        "image": "https://www.rosario3.com/__export/1771674201725/sites/rosario3/img/2025/12/07/clima_tiempo_verano_rxo_parque_costa_aire_libre_calor-2844.jpg_1825222445.jpg",
-        "summary": "El solsticio de diciembre se produce este lunes 21 de diciembre por la tarde. La jornada es la de mayor cantidad de horas de luz solar y la noche más corta de todo el año en Rosario y el resto del hemisferio sur",
+        "title": "Paro nacional parcial en Rosario: protestas en el centro, cortes de tránsito y olla popular en Circunvalación",
+        "link": "https://www.rosario3.com/informaciongeneral/paro-nacional-parcial-en-rosario-protestas-en-el-centro-cortes-de-transito-y-olla-popular-en-circunvalacion-20261221-0024.html",
+        "image": "https://www.rosario3.com/__export/1797862439626/sites/rosario3/img/2026/12/21/corte-circunvalacixn.jpg_928314580.jpg",
+        "summary": "La medida de fuerza se desarrolló este lunes entre las 10 y las 14 con tres cortes en la ciudad, uno en Villa Gobernador Gálvez y el restante en San Lorenzo",
         "pubDate": "2026-12-21T11:54:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,42 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "La UIA le presentó a Caputo una propuesta para reducir presión tributaria y fomentar empleo en la industria",
+        "link": "https://www.lacapital.com.ar/economia/la-uia-le-presento-caputo-una-propuesta-reducir-presion-tributaria-y-fomentar-empleo-la-industria-n10298829.html",
+        "image": "https://media.lacapital.com.ar/p/534d565b5191d6515f047b51e969dfee/adjuntos/203/imagenes/103/605/0103605243/1200x675/smart/uia-caputo.jpg",
+        "summary": "La Unión Industrial Argentina (UIA) presentó un plan de 35 páginas para reducir la presión tributaria sobre las pymes industriales",
+        "pubDate": "2026-12-21T19:23:07+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Newell's se mete en la llegada de Frank Kudelka a Talleres tras su partida del Parque",
+        "link": "https://www.lacapital.com.ar/newells-se-mete-la-llegada-frank-kudelka-talleres-su-partida-del-parque-n10298710.html",
+        "image": "https://media.lacapital.com.ar/p/e905703f2039a17215ba8a7ffc84cb95/adjuntos/203/imagenes/103/544/0103544614/1200x675/smart/image-6.jpg",
+        "summary": "El exentrenador del Rojinegro tendría todo arreglado para el desembarco en el Tallarín tras la salida de Omar De Felippe, pero surgió una traba que retrasa su firma",
+        "pubDate": "2026-12-21T19:21:47+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Mirtha Legrand se despide de la televisión: este lunes se emite su último programa",
+        "link": "https://www.lacapital.com.ar/zoom/mirtha-legrand-se-despide-la-television-este-lunes-se-emite-su-ultimo-programa-n10298824.html",
+        "image": "https://media.lacapital.com.ar/p/e5feaa5597f1b82775e428782c20ec8c/adjuntos/203/imagenes/101/453/0101453015/1200x675/smart/mirtha-legrandpng.png",
+        "summary": "La conductora convocó a familiares y famosos en los estudios de El Trece para una última emisión especial",
+        "pubDate": "2026-12-21T19:16:32+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Las farmacias rosarinas enfrentan la crisis: ¿siguen atendiendo Pami?",
+        "link": "https://www.lacapital.com.ar/la-ciudad/las-farmacias-rosarinas-enfrentan-la-crisis-siguen-atendiendo-pami-n10298700.html",
+        "image": "https://media.lacapital.com.ar/p/76f3b8f8584ceacb907aad8e4b4e67a7/adjuntos/203/imagenes/103/604/0103604068/1200x675/smart/pastillas-pami-farmacias.jpg",
+        "summary": "Los farmacéuticos advirtieron a Nación y a obras sociales que muchos pueden cerrar por atrasos en los pagos. Qué pasa en Rosario",
+        "pubDate": "2026-12-21T19:06:28+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Antalya, sin pacto: una COP honesta",
@@ -236,42 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d4e84be1ad192fcedbf7e36e4bd30d8b/adjuntos/203/imagenes/103/605/0103605127/1200x675/smart/paro-cgt-2112.jpg",
         "summary": "El paro de la CGT en Rosario tuvo alta adhesión, pero pocas medidas de fuerza. A las 18 se reúnen los gremios locales en la Plaza Pringles. Sindicatos como UTA y Gastronómicos no fueron al paro",
         "pubDate": "2026-12-21T17:51:49+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Diseñadores y cadenas comerciales",
-        "link": "https://www.lacapital.com.ar/novedades/disenadores-y-cadenas-comerciales-n10298796.html",
-        "image": "https://media.lacapital.com.ar/p/fa7d0e311238da01fcd84f447ce27153/adjuntos/203/imagenes/103/604/0103604982/1200x675/smart/brics-1-2.jpg",
-        "summary": "Las claves de los expertos latinoamericanos del BRICS+ Fashion Summit para colaborar con éxito",
-        "pubDate": "2026-12-21T17:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La caída de Matías Gazzani: del poder de Los Menores a los interrogantes que deja su detención",
-        "link": "https://www.lacapital.com.ar/policiales/la-caida-matias-gazzani-del-poder-los-menores-los-interrogantes-que-deja-su-detencion-n10298789.html",
-        "image": "https://media.lacapital.com.ar/p/7517b35d119bf1ccb4425e44725d75d7/adjuntos/203/imagenes/103/603/0103603003/1200x675/smart/gazzani-ezeiza2.png",
-        "summary": "Cómo hizo Matías Gazzani para estar prófugo durante casi tres años y qué pasará tras su detención, preguntas que inquietan en el escenario local",
-        "pubDate": "2026-12-21T17:19:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Inauguraron la Circunvalación de Venado Tuerto: cómo es la nueva traza que une las rutas 8 y 33",
-        "link": "https://www.lacapital.com.ar/la-region/inauguraron-la-circunvalacion-venado-tuerto-como-es-la-nueva-traza-que-une-las-rutas-8-y-33-n10298787.html",
-        "image": "https://media.lacapital.com.ar/p/af889f69604604a5e0322033f056addb/adjuntos/203/imagenes/103/604/0103604983/1200x675/smart/venado-tuerto-circunvalacion-2.jpeg",
-        "summary": "El gobernador Maximiliano Pullaro, el ministro Lisandro Enrico y el intendente Leonel Chiarella habilitaron la traza de casi 12 kilómetros",
-        "pubDate": "2026-12-21T17:16:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Operativo verano: Roldán refuerza controles de tránsito de cara a la temporada estival",
-        "link": "https://www.lacapital.com.ar/la-region/operativo-verano-roldan-refuerza-controles-transito-cara-la-temporada-estival-n10298798.html",
-        "image": "https://media.lacapital.com.ar/p/2b3577e763ca60de544105b804726372/adjuntos/203/imagenes/103/604/0103604980/1200x675/smart/whatsapp-image-2026-12-21-at-115018.jpeg",
-        "summary": "Durante este fin de semana se retuvieron cinco vehículos con las licencias de sus conductores. Los registros de alcoholemia llegaron hasta 1,02 g/l, y un caso superó el rango máximo de medición",
-        "pubDate": "2026-12-21T16:57:00+00:00",
         "approxTime": false
       }
     ]
