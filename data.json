@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:01:17.224761+00:00",
+  "generatedAt": "2026-12-21T02:31:02.500435+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: lunes con alerta naranja y martes con alerta amarillo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-lunes-alerta-naranja-y-martes-alerta-amarillo-n10298685.html",
+        "image": "https://media.lacapital.com.ar/p/c259dd35021164138968e9830914e0c4/adjuntos/203/imagenes/103/603/0103603736/2026-12-20-clima-cmutti-78755839.jpg",
+        "summary": "La semana se anuncia con probabilidades de tormentas y precipitaciones que se mantendrían incluso hasta la Nochebuena y el día de Navidad",
+        "pubDate": "2026-12-21T02:12:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Industria metalúrgica: noviembre marcó la mayor capacidad ociosa en una década",
         "link": "https://www.lacapital.com.ar/economia/industria-metalurgica-noviembre-marco-la-mayor-capacidad-ociosa-una-decada-n10298658.html",
         "image": "https://media.lacapital.com.ar/p/7984735f58ab6784f75d0d8f037f1e8a/adjuntos/203/imagenes/102/659/0102659798/1200x675/485x223:505x243/industria-metalurgica.jpeg",
@@ -222,8 +231,8 @@
       },
       {
         "source": "La Capital",
-        "title": "El día que jugaron juntos Messi, Sabatini, Batistuta, Colapinto, Buffon... y Carlitos Tevez",
-        "link": "https://www.lacapital.com.ar/ovacion/el-dia-que-jugaron-juntos-messi-sabatini-batistuta-colapinto-buffon-y-carlitos-tevez-n10298675.html",
+        "title": "El día que jugaron juntos Messi, Batistuta, Colapinto, Caniggia, Buffon... y Carlitos Tevez",
+        "link": "https://www.lacapital.com.ar/ovacion/el-dia-que-jugaron-juntos-messi-batistuta-colapinto-caniggia-buffon-y-carlitos-tevez-n10298675.html",
         "image": "https://media.lacapital.com.ar/p/830ed0ca41020dc14e7f0dd308861ea2/adjuntos/203/imagenes/103/603/0103603646/2026-12-20-tevez2.jpg",
         "summary": "La despedida del Apache estuvo repleta de estrellas del fútbol mundial y también hubo invitados especiales de otros deportes",
         "pubDate": "2026-12-20T23:41:00+00:00",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9173170f87b89330e71350bd191ef444/adjuntos/203/imagenes/103/603/0103603288/1200x675/smart/fito.jpg",
         "summary": "El músico rosarino reveló en el Anfiteatro que se tomará un año para perfeccionarse en la composición y dirección orquestal",
         "pubDate": "2026-12-20T20:16:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Paro de la CGT y ATE: qué servicios se verán afectados este lunes en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/paro-la-cgt-y-ate-que-servicios-se-veran-afectados-este-lunes-rosario-n10298641.html",
-        "image": "https://media.lacapital.com.ar/p/8650181536d46fd97a0e8fc2424840dd/adjuntos/203/imagenes/103/603/0103603286/1200x675/smart/image-70.jpg",
-        "summary": "La central obrera convocó a un cese de actividades de cuatro horas, mientras que el gremio de estatales realizará una huelga nacional durante toda la jornada",
-        "pubDate": "2026-12-20T20:10:00+00:00",
         "approxTime": false
       }
     ]
