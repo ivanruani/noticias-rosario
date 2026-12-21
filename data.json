@@ -1,23 +1,32 @@
 {
-  "generatedAt": "2026-12-21T21:31:27.573365+00:00",
+  "generatedAt": "2026-12-21T22:01:10.689866+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Alerta en farmacias de Rosario por demoras de hasta tres meses en los pagos de las obras sociales: “La situación es bastante crítica”",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-en-farmacias-de-rosario-por-demoras-de-hasta-tres-meses-en-los-pagos-de-las-obras-sociales-la-situacion-es-bastante-critica-20261221-0069.html",
+        "image": "https://www.rosario3.com/__export/1797889079294/sites/rosario3/img/2026/12/21/farmacias.jpg_982625323.jpg",
+        "summary": "La vicepresidenta del Colegio de Farmacéuticos de Rosario describió un panorama crítico debido a la brecha existente entre plazos con droguerías a dos semanas y liquidaciones que tardan 90 días. Remarcó además que los retrasos de Pami ponen en jaque el stock de medicamentos y…",
+        "pubDate": "2026-12-21T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Cambia la factura de la EPE: habrá una sola fecha de vencimiento por cuota",
+        "link": "https://www.rosario3.com/informaciongeneral/cambia-la-factura-de-la-epe-habra-una-sola-fecha-de-vencimiento-por-cuota-20261221-0068.html",
+        "image": "https://www.rosario3.com/__export/1797887091830/sites/rosario3/img/2026/12/21/factura_epe.jpg_1825222445.jpg",
+        "summary": "La empresa eliminó los vencimientos posteriores con recargo y la última fecha de pago en entidades bancarias. Quienes abonen fuera de término recibirán el recargo correspondiente en la factura siguiente, sin necesidad de realizar trámites adicionales",
+        "pubDate": "2026-12-21T11:59:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "La actividad económica cayó 1,8% interanual y sumó cuatro meses consecutivos en rojo",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-actividad-economica-cayo-18-interanual-y-sumo-cuatro-meses-consecutivos-en-rojo-20261221-0062.html",
         "image": "https://www.rosario3.com/__export/1793134187603/sites/rosario3/img/2026/10/27/empleados_de_comercio.png_786111822.png",
         "summary": "Según datos del Indec, en octubre subieron rubros como Explotación de minas y Hoteles y restaurantes, pero bajaron comercio e industria, con mayor incidencia en la economía y el empleo",
-        "pubDate": "2026-12-21T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El clima en Rosario: extienden el alerta por tormentas fuertes hasta el miércoles inclusive",
-        "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-varios-dias-de-inestabilidad-rigen-alertas-por-tormentas-y-anuncian-lluvias-toda-la-semana-20261220-0001.html",
-        "image": "https://www.rosario3.com/__export/1797766405126/sites/rosario3/img/2026/12/20/lluvia.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico Nacional (SMN) emitió un alerta de nivel naranja para la tarde noche de este lunes que se convertirá en amarillo este martes e incluso miércoles. Se esperan abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden…",
-        "pubDate": "2026-12-20T11:59:00+00:00",
+        "pubDate": "2026-12-21T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-banco-nacion-y-la-municipalidad-de-rosario-sellaron-la-paz-por-el-cobro-del-drei-20261221-0061.html",
         "image": "https://www.rosario3.com/__export/1797881623439/sites/rosario3/img/2026/12/21/dsc03794_version1797881622421.jpg_1096344066.jpg",
         "summary": "A cambio de un alivio fiscal a la entidad, que ya había logrado un fallo a favor en la Cámara Federal en el litigio contra el Palacio de Los Leones, la Intendencia obtiene un aporte directo de $3.600 millones, un piso mensual de recaudación y compromisos de financiamiento y…",
-        "pubDate": "2026-12-21T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Vendían pirotecnia camuflada en una fábrica de aberturas de zona oeste y fueron descubiertos",
-        "link": "https://www.rosario3.com/informaciongeneral/vendian-pirotecnia-camuflada-en-una-fabrica-de-aberturas-de-zona-oeste-y-fueron-descubiertos-20261221-0052.html",
-        "image": "https://www.rosario3.com/__export/1797875100355/sites/rosario3/img/2026/12/21/pirotecnia1.jpg_928314581.jpg",
-        "summary": "Tras una alerta de vecinos y publicaciones digitales, inspectores municipales simularon una compra para desarticular un punto de acopio clandestino detrás de un taller de aluminio. El secretario Diego Herrera detalló que hallaron 9.300 elementos sonoros y 70 cajas de…",
         "pubDate": "2026-12-21T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,46 +49,46 @@
       },
       {
         "source": "Rosario3",
-        "title": "Coto activó protocolos de seguridad tras detectar un ciberataque y suspendió su venta online",
-        "link": "https://www.rosario3.com/informaciongeneral/coto-activo-protocolos-de-seguridad-tras-detectar-un-ciberataque-y-suspendio-su-venta-online-20261221-0058.html",
-        "image": "https://www.rosario3.com/__export/1797879390165/sites/rosario3/img/2026/12/21/coto_-1-.png_786111822.png",
-        "summary": "La cadena interrumpió preventivamente las compras a través de Coto Digital tras detectar actividades inusuales en sus sistemas. El incidente comenzó el sábado 19 de diciembre, a pocos días de Navidad, y todavía no hay fecha confirmada para el restablecimiento del servicio",
-        "pubDate": "2026-12-21T11:55:00+00:00",
+        "title": "El clima en Rosario: extienden el alerta por tormentas fuertes hasta el miércoles inclusive",
+        "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-varios-dias-de-inestabilidad-rigen-alertas-por-tormentas-y-anuncian-lluvias-toda-la-semana-20261220-0001.html",
+        "image": "https://www.rosario3.com/__export/1797766405126/sites/rosario3/img/2026/12/20/lluvia.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico Nacional (SMN) emitió un alerta de nivel naranja para la tarde noche de este lunes que se convertirá en amarillo este martes e incluso miércoles. Se esperan abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden…",
+        "pubDate": "2026-12-20T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El día más largo del año: a qué hora exacta comienza el verano en Argentina",
-        "link": "https://www.rosario3.com/informaciongeneral/el-dia-mas-largo-del-ano-a-que-hora-exacta-comienza-el-verano-en-argentina-20261221-0038.html",
-        "image": "https://www.rosario3.com/__export/1771674201725/sites/rosario3/img/2025/12/07/clima_tiempo_verano_rxo_parque_costa_aire_libre_calor-2844.jpg_1825222445.jpg",
-        "summary": "El solsticio de diciembre se produce este lunes 21 de diciembre por la tarde. La jornada es la de mayor cantidad de horas de luz solar y la noche más corta de todo el año en Rosario y el resto del hemisferio sur",
+        "title": "Coto activó protocolos de seguridad tras detectar un ciberataque y suspendió su venta online",
+        "link": "https://www.rosario3.com/informaciongeneral/coto-activo-protocolos-de-seguridad-tras-detectar-un-ciberataque-y-suspendio-su-venta-online-20261221-0058.html",
+        "image": "https://www.rosario3.com/__export/1797879390165/sites/rosario3/img/2026/12/21/coto_-1-.png_786111822.png",
+        "summary": "La cadena interrumpió preventivamente las compras a través de Coto Digital tras detectar actividades inusuales en sus sistemas. El incidente comenzó el sábado 19 de diciembre, a pocos días de Navidad, y todavía no hay fecha confirmada para el restablecimiento del servicio",
         "pubDate": "2026-12-21T11:54:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La licitación del ferrocarril Belgrano tuvo cuatro oferentes, uno de ellos Manzano",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-licitacion-del-ferrocarril-belgrano-tuvo-cuatro-oferentes-uno-de-ellos-manzano-20261221-0028.html",
-        "image": "https://www.rosario3.com/__export/1797863835450/sites/rosario3/img/2026/12/21/belgrano-cargas-24072025-2067617.jpg_1828403796.jpg",
-        "summary": "La concesión de vías e inmuebles aledaños de las líneas Belgrano, San Martín y Urquiza es por 50 años. Pose SA, Construcciones Electromecánicas del Oeste, Andina Electricidad y TBSA, las interesadas. ¿Y las cerealeras?",
+        "title": "Conflicto aeronáutico: el Gobierno dictó la conciliación obligatoria por 15 días",
+        "link": "https://www.rosario3.com/informaciongeneral/conflicto-aeronautico-el-gobierno-dicto-la-conciliacion-obligatoria-por-15-dias-20261221-0066.html",
+        "image": "https://www.rosario3.com/__export/1797884828316/sites/rosario3/img/2026/12/21/vuelos_aeropuerto.jpg_1825222445.jpg",
+        "summary": "La medida obliga al gremio a suspender las acciones directas y garantizar la normal prestación de los vuelos. La decisión se tomó ante la falta de acuerdo entre las partes, en medio de un cronograma de protestas que contemplaba posibles afectaciones durante las fiestas de fin de…",
         "pubDate": "2026-12-21T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La paradoja santafesina: dos de cada tres ven mal la economía, pero Milei recupera aprobación y encabeza la intención de voto",
-        "link": "https://www.rosario3.com/politica/la-paradoja-santafesina-dos-de-cada-tres-ven-mal-la-economia-pero-milei-recupera-aprobacion-y-encabeza-la-intencion-de-voto-20261221-0003.html",
-        "image": "https://www.rosario3.com/__export/1797855888196/sites/rosario3/img/2026/12/21/supermercad.jpg_1215345975.jpg",
-        "summary": "Como a nivel nacional, donde se ve que la ponderación de la gestión tuvo un repunte, la expectativa de mejora en la situación del bolsillo es baja. La actual oferta opositora no consigue canalizar la voluntad de cambio",
+        "title": "Vendían pirotecnia camuflada en una fábrica de aberturas de zona oeste y fueron descubiertos",
+        "link": "https://www.rosario3.com/informaciongeneral/vendian-pirotecnia-camuflada-en-una-fabrica-de-aberturas-de-zona-oeste-y-fueron-descubiertos-20261221-0052.html",
+        "image": "https://www.rosario3.com/__export/1797875100355/sites/rosario3/img/2026/12/21/pirotecnia1.jpg_928314581.jpg",
+        "summary": "Tras una alerta de vecinos y publicaciones digitales, inspectores municipales simularon una compra para desarticular un punto de acopio clandestino detrás de un taller de aluminio. El secretario Diego Herrera detalló que hallaron 9.300 elementos sonoros y 70 cajas de…",
         "pubDate": "2026-12-21T11:52:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El perfil de Eduardo Berizzo, nuevo técnico de Newell’s: de ayudante de Bielsa al fútbol europeo y de selecciones",
-        "link": "https://www.rosario3.com/deportes/el-perfil-de-eduardo-berizzo-nuevo-tecnico-de-newells-de-ayudante-de-bielsa-al-futbol-europeo-y-de-selecciones-20261221-0040.html",
-        "image": "https://www.rosario3.com/__export/1797869918890/sites/rosario3/img/2026/12/21/eduardo_berizzo_dt.jpg_506286608.jpg",
-        "summary": "El entrenador afrontará en 2027 su segundo desafío al frente de un equipo argentino, después de una breve experiencia en Estudiantes. Sus mejores resultados los consiguió con O'Higgins y Celta de Vigo, mientras que tuvo pasos más complicados por Athletic de Bilbao y las…",
+        "title": "Regalos de último momento para Navidad: ideas prácticas según cada perfil",
+        "link": "https://www.rosario3.com/informaciongeneral/regalos-de-ultimo-momento-para-navidad-ideas-practicas-segun-cada-perfil-20261221-0067.html",
+        "image": "https://www.rosario3.com/__export/1797886135362/sites/rosario3/img/2026/12/21/compras_navidad_am.jpg_1096344065.jpg",
+        "summary": "A 72 horas de Nochebuena, una guía rápida de opciones seguras que se consiguen fácilmente en comercios locales sin dar vueltas. Se aguarda la confirmación oficial de los horarios de cierre del 24 de diciembre en Rosario",
         "pubDate": "2026-12-21T11:51:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Sorpresa y disgusto en Central: Ferrari se va de Arroyito y trabajaría con Ponzio en River",
+        "link": "https://www.lacapital.com.ar/ovacion/sorpresa-y-disgusto-central-ferrari-se-va-arroyito-y-trabajaria-ponzio-river-n10298866.html",
+        "image": "https://media.lacapital.com.ar/p/f6aa42f8b29ad18ec5f50a83b8a41002/adjuntos/203/imagenes/103/605/0103605644/pf.jpg",
+        "summary": "Paulo Ferrari dejará sus funciones en el Canalla y se sumaría a la estructura del fútbol de River en el equipo de trabajo de Leonardo Ponzio",
+        "pubDate": "2026-12-21T21:42:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Carrefour lanzó sus ofertas de descuentos navideños y hasta 18 cuotas en electrodomésticos",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/65ac3550184b6785679efb4a50f77a0e/adjuntos/203/imagenes/103/605/0103605208/1200x675/smart/pagina-2-imagen-portada.png",
         "summary": "El informe de OpenAI sobre el consumo de ChatGPT abre un debate mayor: cómo medir el impacto ambiental de la IA y qué políticas deben adoptar los Estados.",
         "pubDate": "2026-12-21T18:39:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Desbaratan una banda que vendía ilegalmente teléfonos celulares",
-        "link": "https://www.lacapital.com.ar/policiales/desbaratan-una-banda-que-vendia-ilegalmente-telefonos-celulares-n10298776.html",
-        "image": "https://media.lacapital.com.ar/p/bab3e1ae4ac4b8faa690b065c2037ebb/adjuntos/203/imagenes/103/604/0103604693/1200x675/smart/telefonia-celular-allanamientos.png",
-        "summary": "Una investigación de agentes federales derivó en varios allanamientos donde también se incautaron equipos por 230 millones de pesos",
-        "pubDate": "2026-12-21T18:36:48+00:00",
         "approxTime": false
       }
     ]
