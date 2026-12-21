@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:01:12.655122+00:00",
+  "generatedAt": "2026-12-21T18:31:15.113998+00:00",
   "sites": {
     "rosario3": [
       {
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "El Gobierno endureció las penas por daños a la producción agropecuaria y penalizó el ingreso a campos",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/el-gobierno-endurecio-las-penas-por-danos-a-la-produccion-agropecuaria-y-penalizo-el-ingreso-a-campos-20261221-0044.html",
+        "image": "https://www.rosario3.com/__export/1797874266789/sites/rosario3/img/2023/06/17/silobolsa_robo.jpg_28271919.jpg",
+        "summary": "Este lunes se promulgó la ley 27.837 que modifica el Código Penal e incorpora dos nuevas figuras delictivas. Prevé hasta un año de prisión por ingresar sin autorización a establecimientos rurales y diez años para daños que afecten a la actividad productiva",
+        "pubDate": "2026-12-21T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Newell’s, a punto de cerrar el regreso de un volante formado en el club que busca revancha",
         "link": "https://www.rosario3.com/deportes/newells-a-punto-de-cerrar-el-regreso-de-un-volante-formado-en-el-club-que-busca-revancha-20261221-0050.html",
         "image": "https://www.rosario3.com/__export/1797873268381/sites/rosario3/img/2021/12/22/faravelli.jpg_1124828059.jpg",
         "summary": "Se trata de Lorenzo Faravelli, el mediocampista surgido de las inferiores rojinegras que tiene un acuerdo de palabra para regresar al Parque Independencia después de 11 años. Su último paso fue por Necaxa de México y llegaría con el pase en su poder para convertirse en uno de…",
-        "pubDate": "2026-12-21T11:49:00+00:00",
+        "pubDate": "2026-12-21T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/investigadores-argentinos-descubrieron-que-un-medicamento-digestivo-debilita-celulas-de-un-agresivo-tumor-cerebral-20261221-0032.html",
         "image": "https://www.rosario3.com/__export/1797866926602/sites/rosario3/img/2026/12/21/celulas.jpg_506286608.jpg",
         "summary": "Así lo revela un estudio experimental liderado por especialistas del CONICET y de la Universidad de Buenos Aires. La línea de trabajo aporta evidencia científica sobre el potencial de reutilizar un fármaco ya disponible para tratar el glioblastoma",
-        "pubDate": "2026-12-21T11:48:00+00:00",
+        "pubDate": "2026-12-21T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,38 @@
         "link": "https://www.rosario3.com/informaciongeneral/paro-de-la-cgt-vamos-a-llevar-la-conflictividad-hasta-las-ultimas-instancias-20261221-0035.html",
         "image": "https://www.rosario3.com/__export/1797868037534/sites/rosario3/img/2026/12/21/sola.jpg_928314581.jpg",
         "summary": "Jorge Sola, uno de los titulares de la confederación del trabajo, afirmó que la medida de fuerza de cuatro horas de este lunes es parte de un “plan de acción continuo” contra las políticas del gobierno de Javier Milei",
-        "pubDate": "2026-12-21T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Sorpresa en Central: Paulo Ferrari deja la coordinación de inferiores y suena en otro club",
-        "link": "https://www.rosario3.com/deportes/sorpresa-en-central-paulo-ferrari-deja-la-coordinacion-de-inferiores-y-suena-en-otro-club-20261221-0030.html",
-        "image": "https://www.rosario3.com/__export/1797864514293/sites/rosario3/img/2021/10/29/ferrari.jpg_1357154289.jpg",
-        "summary": "El exdefensor canalla no seguirá al frente de las divisiones inferiores auriazules y todo indica que se sumaría a la estructura de River. Su salida genera malestar entre los directivos canallas. Este año y bajo su conducción, la cantera auriazul finalizó primera en tabla genera…",
         "pubDate": "2026-12-21T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Por qué se cortó la luz en Rosario: avanzan las pruebas en la Estación Transformadora Mendoza",
+        "link": "https://www.lacapital.com.ar/la-ciudad/por-que-se-corto-la-luz-rosario-avanzan-las-pruebas-la-estacion-transformadora-mendoza-n10298801.html",
+        "image": "https://media.lacapital.com.ar/p/1572a2e2c017491d68e39907dd356655/adjuntos/203/imagenes/103/604/0103604996/1200x675/smart/corte-luz.png",
+        "summary": "La interrupción comenzó cerca del mediodía y afectó al centro y otros barrios. La EPE la vinculó con pruebas en la nueva estación transformadora",
+        "pubDate": "2026-12-21T18:26:35+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Seguridad vial: \"Muchas veces la imprudencia no es un error involuntario, sino una decisión\"",
+        "link": "https://www.lacapital.com.ar/motores/seguridad-vial-muchas-veces-la-imprudencia-no-es-un-error-involuntario-sino-una-decision-n10298755.html",
+        "image": "https://media.lacapital.com.ar/p/02d28f7c1e5310ade2c35774bdac6961/adjuntos/203/imagenes/103/604/0103604586/1200x675/smart/conductor-al-volante-auto-responsabilidad.jpg",
+        "summary": "Las conductas imprudentes al volante ponen en riesgo la vida propia y de los demás, por lo que un especialista resaltó: \"Antes del impacto hubo una decisión\"",
+        "pubDate": "2026-12-21T18:03:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La Argentina de hoy tomando decisiones de la Argentina de mañana",
+        "link": "https://www.lacapital.com.ar/fnga/la-argentina-hoy-tomando-decisiones-la-argentina-manana-n10298816.html",
+        "image": "https://media.lacapital.com.ar/p/bd0064130607044556f1ef3fe1cef041/adjuntos/203/imagenes/103/605/0103605131/1200x675/smart/pagina-1-imagen-portada.jpeg",
+        "summary": "El G20, las decisiones climáticas y los nuevos acuerdos internacionales exponen caminos distintos para la inserción de Argentina en un mundo en transformación.",
+        "pubDate": "2026-12-21T18:01:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Otros tiempos: cuando Matías Gazzani, jefe de Los Menores, pidió justicia por un amigo asesinado",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/05d3e1835f906b89444bd93cf91345d1/adjuntos/203/imagenes/103/604/0103604359/1200x675/smart/fito-paez.png",
         "summary": "El músico ya le regaló a Rosario dos noches que se erigieron sobre el optimismo de quienes buscan renacer. Este martes es la última fecha en la ciudad",
         "pubDate": "2026-12-21T15:59:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Riesgo de inundación en Rosario: qué hay detrás de la notificación que envió Google",
-        "link": "https://www.lacapital.com.ar/la-ciudad/riesgo-inundacion-rosario-que-hay-detras-la-notificacion-que-envio-google-n10298753.html",
-        "image": "https://media.lacapital.com.ar/p/26229bbdc21b5bc23e5c3eb369f17f51/adjuntos/203/imagenes/103/604/0103604556/1200x675/smart/crecida-parana.png",
-        "summary": "Google envió avisos a usuarios rosarinos. Cómo funciona el sistema predictivo y qué informaba la provincia sobre el nivel del Paraná",
-        "pubDate": "2026-12-21T15:32:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Gran corte de luz en el centro de Rosario y varios barrios",
-        "link": "https://www.lacapital.com.ar/la-ciudad/gran-corte-luz-el-centro-rosario-y-varios-barrios-n10298772.html",
-        "image": "https://media.lacapital.com.ar/p/38c87775e68c75f4ccd54067eeb2b261/adjuntos/203/imagenes/103/604/0103604646/1200x675/smart/corte-luz.jpg",
-        "summary": "La interrupción en el servicio de energía se registró cerca de las 12. Locales de la peatonal funcionaron con grupos electrógenos. Reclamos en varios barrios",
-        "pubDate": "2026-12-21T15:23:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "General Lagos presentó su nueva identidad institucional y comenzó a transitar el camino para ser ciudad",
-        "link": "https://www.lacapital.com.ar/la-region/general-lagos-presento-su-nueva-identidad-institucional-y-comenzo-transitar-el-camino-ser-ciudad-n10298770.html",
-        "image": "https://media.lacapital.com.ar/p/257c561ee3e383481aec92a503eb44ea/adjuntos/203/imagenes/103/604/0103604588/1200x675/smart/grallagos-lafosciudad-2.jpeg",
-        "summary": "Bajo el nombre “Lagos Ciudad”, la comuna dio a conocer una nueva imagen que acompañará su transformación institucional en municipio",
-        "pubDate": "2026-12-21T15:16:00+00:00",
         "approxTime": false
       }
     ]
