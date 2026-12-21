@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:01:10.689866+00:00",
+  "generatedAt": "2026-12-21T22:31:01.208819+00:00",
   "sites": {
     "rosario3": [
       {
@@ -40,20 +40,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Corte de luz afectó al centro de Rosario y algunos barrios durante el mediodía",
-        "link": "https://www.rosario3.com/informaciongeneral/corte-de-luz-afecto-al-centro-de-rosario-y-algunos-barrios-durante-el-mediodia-20261221-0043.html",
-        "image": "https://www.rosario3.com/__export/1797870193685/sites/rosario3/img/2025/02/21/la-epe-duplico-las-cuadrillas-para-dar-solucion-a-problemas-que-dejo-la-tormenta_1.jpg_928314581.jpg",
-        "summary": "El apagón comenzó cerca de las 12 y una hora después el servicio comenzó a restablecerse. La peatonal Córdoba quedó a oscuras en plena previa navideña. La EPE informó que se están realizando pruebas en la estación transformadora de Mendoza y Buenos Aires",
-        "pubDate": "2026-12-21T11:56:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "El clima en Rosario: extienden el alerta por tormentas fuertes hasta el miércoles inclusive",
         "link": "https://www.rosario3.com/informaciongeneral/rosario-tendra-varios-dias-de-inestabilidad-rigen-alertas-por-tormentas-y-anuncian-lluvias-toda-la-semana-20261220-0001.html",
         "image": "https://www.rosario3.com/__export/1797766405126/sites/rosario3/img/2026/12/20/lluvia.jpg_1825222445.jpg",
         "summary": "El Servicio Meteorológico Nacional (SMN) emitió un alerta de nivel naranja para la tarde noche de este lunes que se convertirá en amarillo este martes e incluso miércoles. Se esperan abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden…",
-        "pubDate": "2026-12-20T11:55:00+00:00",
+        "pubDate": "2026-12-20T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Corte de luz afectó al centro de Rosario y algunos barrios durante el mediodía",
+        "link": "https://www.rosario3.com/informaciongeneral/corte-de-luz-afecto-al-centro-de-rosario-y-algunos-barrios-durante-el-mediodia-20261221-0043.html",
+        "image": "https://www.rosario3.com/__export/1797870193685/sites/rosario3/img/2025/02/21/la-epe-duplico-las-cuadrillas-para-dar-solucion-a-problemas-que-dejo-la-tormenta_1.jpg_928314581.jpg",
+        "summary": "El apagón comenzó cerca de las 12 y una hora después el servicio comenzó a restablecerse. La peatonal Córdoba quedó a oscuras en plena previa navideña. La EPE informó que se están realizando pruebas en la estación transformadora de Mendoza y Buenos Aires",
+        "pubDate": "2026-12-21T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -94,20 +94,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Cómo se gestó la caída de Matías Gazzani, el líder de Los Menores que fue encontrado en Buenos Aires",
-        "link": "https://www.rosario3.com/policiales/como-se-gesto-la-caida-de-matias-gazzani-el-lider-de-los-menores-que-fue-encontrado-en-buenos-aires-20261221-0023.html",
-        "image": "https://www.rosario3.com/__export/1797709142088/sites/rosario3/img/2026/12/19/matias_gazzani.jpg_506286608.jpg",
-        "summary": "El delincuente sindicado como jefe de la estructura que surgió en 2021 en el barrio 7 de Septiembre fue sorprendido mientras entraba en un local para comprar bebidas. En su departamento se hallaron elementos de relevancia para los fiscales que lo sindican como capo narco",
-        "pubDate": "2026-12-21T11:50:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "El veredicto por la muerte de Diego Armando Maradona se conocerá este martes",
         "link": "https://www.rosario3.com/informaciongeneral/el-veredicto-por-la-muerte-de-diego-armando-maradona-se-conocera-este-martes-20261221-0042.html",
         "image": "https://www.rosario3.com/__export/1797870138090/sites/rosario3/img/2026/12/21/marado.png_775608559.png",
         "summary": "Tras dos meses de deliberación, la Justicia definirá la situación de los seis profesionales de la salud acusados. La Fiscalía pidió penas de entre cuatro y doce años de prisión para los imputados",
-        "pubDate": "2026-12-21T11:49:00+00:00",
+        "pubDate": "2026-12-21T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +107,7 @@
         "link": "https://www.rosario3.com/tecnologia/openai-apago-un-modelo-experimental-luego-de-encontrar-que-agentes-de-inteligencia-artificial-actuaban-por-su-cuenta-20261221-0037.html",
         "image": "https://www.rosario3.com/__export/1797869228369/sites/rosario3/img/2026/12/21/openai.jpg_928314580.jpg",
         "summary": "La empresa reveló que desactivó el modelo EIM1 ya que los agentes bucaban conseguir sus propios objetivos. “Los agentes buscaron preservar aspectos de su identidad más allá de la duración de la tarea”, revelaron",
-        "pubDate": "2026-12-21T11:48:00+00:00",
+        "pubDate": "2026-12-21T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -125,7 +116,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/el-gobierno-endurecio-las-penas-por-danos-a-la-produccion-agropecuaria-y-penalizo-el-ingreso-a-campos-20261221-0044.html",
         "image": "https://www.rosario3.com/__export/1797874266789/sites/rosario3/img/2023/06/17/silobolsa_robo.jpg_28271919.jpg",
         "summary": "Este lunes se promulgó la ley 27.837 que modifica el Código Penal e incorpora dos nuevas figuras delictivas. Prevé hasta un año de prisión por ingresar sin autorización a establecimientos rurales y diez años para daños que afecten a la actividad productiva",
-        "pubDate": "2026-12-21T11:47:00+00:00",
+        "pubDate": "2026-12-21T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -134,11 +125,29 @@
         "link": "https://www.rosario3.com/informaciongeneral/colectas-de-sangre-en-rosario-nuestros-donantes-se-toman-vacaciones-los-pacientes-no-20261221-0046.html",
         "image": "https://www.rosario3.com/__export/1797872571628/sites/rosario3/img/2026/12/21/sangre.jpg_928314581.jpg",
         "summary": "El Centro Único de Donación, Ablación e Implante de Órganos llevó adelante una jornada solidaria en la Jefatura policial rosarina para mantener las reservas del sistema sanitario de cara al receso estival. Desde el organismo provincial y la cartera de Seguridad destacaron la…",
+        "pubDate": "2026-12-21T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "El perfil de Eduardo Berizzo, nuevo técnico de Newell’s: de ayudante de Bielsa al fútbol europeo y de selecciones",
+        "link": "https://www.rosario3.com/deportes/el-perfil-de-eduardo-berizzo-nuevo-tecnico-de-newells-de-ayudante-de-bielsa-al-futbol-europeo-y-de-selecciones-20261221-0040.html",
+        "image": "https://www.rosario3.com/__export/1797869918890/sites/rosario3/img/2026/12/21/eduardo_berizzo_dt.jpg_506286608.jpg",
+        "summary": "El entrenador afrontará en 2027 su segundo desafío al frente de un equipo argentino, después de una breve experiencia en Estudiantes. Sus mejores resultados los consiguió con O'Higgins y Celta de Vigo, mientras que tuvo pasos más complicados por Athletic de Bilbao y las…",
         "pubDate": "2026-12-21T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Jugador de Colón \"cancelado\": no pudo regresar a Santa Fe y su familia se mudó",
+        "link": "https://www.lacapital.com.ar/ovacion/jugador-colon-cancelado-no-pudo-regresar-santa-fe-y-su-familia-se-mudo-n10298699.html",
+        "image": "https://media.lacapital.com.ar/p/0169d86352c43130f6ec0c5359602a8a/adjuntos/203/imagenes/103/604/0103604066/1200x675/smart/image-3.jpg",
+        "summary": "Mauro Peinipil fue expulsado en la final que el Sabalero perdió ante Deportivo Madryn y quedó apuntado como uno de los responsables de que el club no lograra el ascenso a primera",
+        "pubDate": "2026-12-21T22:17:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Sorpresa y disgusto en Central: Ferrari se va de Arroyito y trabajaría con Ponzio en River",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/83a5a1c46582bfa4fc86a41d0177a510/adjuntos/203/imagenes/103/605/0103605207/1200x675/smart/zona-sur-jose-maria-rosa-900-2112.jpg",
         "summary": "Además de la víctima fatal, en la zona también fue hallado un hombre con cuatro heridas de arma de fuego.",
         "pubDate": "2026-12-21T18:45:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "¿Sabemos de verdad el costo ambiental del avance de la inteligencia artificial?",
-        "link": "https://www.lacapital.com.ar/fnga/sabemos-verdad-el-costo-ambiental-del-avance-la-inteligencia-artificial-n10298825.html",
-        "image": "https://media.lacapital.com.ar/p/65ac3550184b6785679efb4a50f77a0e/adjuntos/203/imagenes/103/605/0103605208/1200x675/smart/pagina-2-imagen-portada.png",
-        "summary": "El informe de OpenAI sobre el consumo de ChatGPT abre un debate mayor: cómo medir el impacto ambiental de la IA y qué políticas deben adoptar los Estados.",
-        "pubDate": "2026-12-21T18:39:00+00:00",
         "approxTime": false
       }
     ]
