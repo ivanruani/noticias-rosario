@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:01:13.007527+00:00",
+  "generatedAt": "2026-12-21T21:31:27.573365+00:00",
   "sites": {
     "rosario3": [
       {
@@ -159,6 +159,15 @@
       },
       {
         "source": "La Capital",
+        "title": "Eduardo Berizzo: \"Quería volver y regresé para devolver algo de todo lo que me dieron\"",
+        "link": "https://www.lacapital.com.ar/ovacion/eduardo-berizzo-queria-volver-y-regrese-devolver-algo-todo-lo-que-me-dieron-n10298855.html",
+        "image": "https://media.lacapital.com.ar/p/32dffdccc3271f0ec98408edf818cd93/adjuntos/203/imagenes/103/605/0103605600/toto.jpg",
+        "summary": "El flamante entrenador de Newell's fue presentado en una conferencia de prensa realizada en Bella Vista. \"Me gusta jugar con protagonismo\", planteó el Toto",
+        "pubDate": "2026-12-21T20:33:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Rosario bajo alerta naranja por tormentas: se esperan lluvias intensas y granizo",
         "link": "https://www.lacapital.com.ar/la-ciudad/rosario-alerta-naranja-tormentas-se-esperan-lluvias-intensas-y-granizo-n10298843.html",
         "image": "https://media.lacapital.com.ar/p/8ed6ce4cdf1a4fd5c0cd0101163729e7/adjuntos/203/imagenes/103/312/0103312458/lluvia-alerta-amarillo-tormentas.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/bab3e1ae4ac4b8faa690b065c2037ebb/adjuntos/203/imagenes/103/604/0103604693/1200x675/smart/telefonia-celular-allanamientos.png",
         "summary": "Una investigación de agentes federales derivó en varios allanamientos donde también se incautaron equipos por 230 millones de pesos",
         "pubDate": "2026-12-21T18:36:48+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Por qué se cortó la luz en Rosario: avanzan las pruebas en la Estación Transformadora Mendoza",
-        "link": "https://www.lacapital.com.ar/la-ciudad/por-que-se-corto-la-luz-rosario-avanzan-las-pruebas-la-estacion-transformadora-mendoza-n10298801.html",
-        "image": "https://media.lacapital.com.ar/p/1572a2e2c017491d68e39907dd356655/adjuntos/203/imagenes/103/604/0103604996/1200x675/smart/corte-luz.png",
-        "summary": "La interrupción comenzó cerca del mediodía y afectó al centro y otros barrios. La EPE la vinculó con pruebas en la nueva estación transformadora",
-        "pubDate": "2026-12-21T18:26:35+00:00",
         "approxTime": false
       }
     ]
