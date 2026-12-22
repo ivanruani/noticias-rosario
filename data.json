@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:31:06.169135+00:00",
+  "generatedAt": "2026-12-22T23:01:19.476756+00:00",
   "sites": {
     "rosario3": [
       {
@@ -112,11 +112,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Alerta en el cine argentino: actores y actrices pidieron al Congreso que derogue dos artículos de la Ley de Modernización Laboral",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-en-el-cine-argentino-actores-y-actrices-pidieron-al-congreso-que-derogue-dos-articulos-de-la-ley-de-modernizacion-laboral-20261222-0068.html",
+        "image": "https://www.rosario3.com/__export/1797978654553/sites/rosario3/img/2026/12/22/bombita_darin.jpg_928314614.jpg",
+        "summary": "El Instituto Nacional de Cine y Artes Audiovisuales y Radio y Televisión Argentina perderán sus fuentes de financiamiento específico desde enero de 2028. Advierten que la medida puede afectar la producción audiovisual y el funcionamiento de los medios públicos",
+        "pubDate": "2026-12-22T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Temporal en Pergamino: cayeron más de 100 milímetros de lluvia, hubo destrozos y trabajan para recuperar la ciudad",
         "link": "https://www.rosario3.com/informaciongeneral/temporal-en-pergamino-cayeron-mas-de-100-milimetros-de-lluvia-hubo-destrozos-y-trabajan-para-recuperar-la-ciudad-20261222-0059.html",
         "image": "https://www.rosario3.com/__export/1797972563928/sites/rosario3/img/2026/12/22/pergamino.jpg_928314581.jpg",
         "summary": "La tormenta provocó la caída de árboles y postes, daños en viviendas y vehículos y cortes de luz y agua. Las cuadrillas municipales realizan tareas de limpieza y asistencia en distintos barrios",
-        "pubDate": "2026-12-22T11:48:00+00:00",
+        "pubDate": "2026-12-22T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,29 @@
         "link": "https://www.rosario3.com/policiales/la-justicia-rechazo-un-habeas-corpus-presentado-por-un-cuidacoches-que-buscaba-evitar-los-controles-20261222-0040.html",
         "image": "https://www.rosario3.com/__export/1797961436274/sites/rosario3/img/2024/05/27/_dsc7950.jpg_928314580.jpg",
         "summary": "El hombre de 63 años había recurrido a la Justicia después de que agentes municipales le retiraran los elementos que utilizaba para trabajar en la vía pública. La jueza consideró que no se acreditó una amenaza concreta contra su libertad y tomó en cuenta la nueva normativa que…",
-        "pubDate": "2026-12-22T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Cococcioni sobre la seguridad: \"Después del apagado del incendio viene la reconstrucción\"",
-        "link": "https://www.rosario3.com/informaciongeneral/cococcioni-sobre-la-seguridad-despues-del-apagado-del-incendio-viene-la-reconstruccion-20261222-0037.html",
-        "image": "https://www.rosario3.com/__export/1797960303794/sites/rosario3/img/2026/12/22/cococcioni2.jpg_928314580.jpg",
-        "summary": "El ministro afirmó que este 2026 cierra 'con menos de un tercio de los homicidios anuales que hace tres años'. Reconoció que por la caída de Matías Gazzani, líder de Los Menores, 'puede haber reacomodamientos y surgimiento de nuevos actores'. Además, anticipó controles para…",
         "pubDate": "2026-12-22T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El Niño: anticipan un pico en enero y se observan las primeras muestras de debilitamiento",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-nino-anticipan-un-pico-enero-y-se-observan-las-primeras-muestras-debilitamiento-n10298933.html",
+        "image": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
+        "summary": "A pesar de que el fenómeno comenzará a perder fuerza en los próximos meses, sus efectos se sentirán más allá de su desarrollo y piden no relajarse",
+        "pubDate": "2026-12-22T22:43:41+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Imputaron a Adorni y a su esposa por presunta evasión tributaria",
+        "link": "https://www.lacapital.com.ar/politica/imputaron-adorni-y-su-esposa-presunta-evasion-tributaria-n10299072.html",
+        "image": "https://media.lacapital.com.ar/p/e08f36abf39e02c14202795c39b5a0c7/adjuntos/203/imagenes/103/608/0103608073/2026-12-22-adorni.jpg",
+        "summary": "La causa quedó radicada en el fuero Penal Económico, luego de que el expediente por posible enriquecimiento ilícito cambiara de jurisdicción",
+        "pubDate": "2026-12-22T22:31:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Seis rituales de Navidad para atraer prosperidad y buena suerte",
@@ -180,7 +198,7 @@
         "title": "Ascenso: Central Córdoba, Argentino y Leones FC ya conocen a sus rivales en el torneo de Primera C",
         "link": "https://www.lacapital.com.ar/ovacion/ascenso-central-cordoba-argentino-y-leones-fc-ya-conocen-sus-rivales-el-torneo-primera-c-n10299070.html",
         "image": "https://media.lacapital.com.ar/p/c3f9ad52d15e24e6e9b510f134be9549/adjuntos/203/imagenes/103/464/0103464666/1200x675/smart/image-2026-10-12t224235551.png",
-        "summary": "El Charrúa y el club de la familia Messi volverán a compartir zona, como esta temporada, y debutarán como visitantes. El Salaíto arrancará en casa",
+        "summary": "El Charrúa y el club de la familia Messi volverán a compartir zona. Cuándo se jugará el clásico del Matador contra el Salaíto",
         "pubDate": "2026-12-22T22:12:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/87c655e3d412b39625d92be9b8312edc/adjuntos/203/imagenes/103/607/0103607712/1200x675/smart/las-rosas-fiesta-mate-2212.jpg",
         "summary": "Según la denuncia que circula en el MPA, el secretario de Cultura de Las Rosas, Mauricio Jesús Vescovo, recibió el dinero de los comerciantes en su cuenta personal de Mercado Pago",
         "pubDate": "2026-12-22T19:42:27+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Santa Fe busca potenciar la presencia de sus industrias en Expoagro 2027",
-        "link": "https://www.lacapital.com.ar/agro/santa-fe-busca-potenciar-la-presencia-sus-industrias-expoagro-2027-n10299044.html",
-        "image": "https://media.lacapital.com.ar/p/704bdb73c9c4f1da2194fa6281699e67/adjuntos/305/imagenes/102/251/0102251905/1200x675/smart/expoagrosfjpeg.jpeg",
-        "summary": "El gobierno provincial abrió la convocatoria a empresas del sector agroindustrial, con foco en la innovación tecnológica y el agregado de valor",
-        "pubDate": "2026-12-22T19:36:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Asado solidario de Nochebuena: estiman una asistencia de 600 personas para recibir la Navidad",
-        "link": "https://www.lacapital.com.ar/la-ciudad/asado-solidario-nochebuena-estiman-una-asistencia-600-personas-recibir-la-navidad-n10299016.html",
-        "image": "https://media.lacapital.com.ar/p/f2c438874f30e55fc97296e2e7ab8455/adjuntos/203/imagenes/103/607/0103607764/1200x675/smart/monsenor-martin.jpg",
-        "summary": "Desde la Arquidiócesis de Rosario y la ONG Rosario Solidaria destacaron la participación de cien voluntarios y las donaciones para el evento",
-        "pubDate": "2026-12-22T19:35:05+00:00",
         "approxTime": false
       }
     ]
