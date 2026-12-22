@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-22T13:01:38.948194+00:00",
+  "generatedAt": "2026-12-22T13:31:10.307112+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "El día después del incendio en el edificio del centro: qué se sabe sobre la fuga de gas y el posible origen de las llamas",
+        "link": "https://www.rosario3.com/informaciongeneral/el-dia-despues-del-incendio-en-el-edificio-del-centro-que-se-sabe-sobre-la-fuga-de-gas-y-el-posible-origen-de-las-llamas-20261222-0017.html",
+        "image": "https://www.rosario3.com/__export/1797944450872/sites/rosario3/img/2026/12/22/incendio_gas_italia_y_9_de_julio_-8-.jpg_506286608.jpg",
+        "summary": "Bomberos y peritos avanzan con las tareas para determinar cómo se originó el escape de gas que provocó el incendio y generó importantes daños en el edificio de Italia y 9 de Julio, que este martes sigue sin servicios. Muchos vecinos optan por irse a otros lugares en forma…",
+        "pubDate": "2026-12-22T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Calor agobiante, alerta y red exigida: persisten sectores sin luz y reclamos por baja tensión en Rosario",
         "link": "https://www.rosario3.com/informaciongeneral/calor-agobiante-alerta-y-red-exigida-persisten-sectores-sin-luz-y-reclamos-por-baja-tension-en-rosario-20261222-0011.html",
         "image": "https://www.rosario3.com/__export/1797941514757/sites/rosario3/img/2025/05/15/epe.jpg_1825222445.jpg",
         "summary": "Los inconvenientes comenzaron durante la noche del lunes y afectaron a distintos sectores de la ciudad, sobre todo en barrios del sur. Desde la Empresa Provincial de la Energía informaron que realizaron maniobras para reducir las interrupciones, aunque persistían problemas…",
-        "pubDate": "2026-12-22T12:00:00+00:00",
+        "pubDate": "2026-12-22T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/politica/rosatti-vinculo-intentos-de-robo-que-sufrio-con-movimientos-contra-el-narcotrafico-en-rosario-20261222-0010.html",
         "image": "https://www.rosario3.com/__export/1797938883359/sites/rosario3/img/2024/09/24/rosattijuez.jpg_928314581.jpg",
         "summary": "Dijo que los episodios de este tipo comenzaron después de que la Corte hizo un encuentro para profundizar las investigaciones",
-        "pubDate": "2026-12-22T11:59:00+00:00",
+        "pubDate": "2026-12-22T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,7 @@
         "link": "https://www.rosario3.com/politica/diputados-y-el-senado-sesionan-este-martes-con-el-presupuesto-2027-y-el-acuerdo-con-estados-unidos-en-agenda-20261220-0005.html",
         "image": "https://www.rosario3.com/__export/1797937006955/sites/rosario3/img/2026/10/02/milei-6abf78a54c895_1.jpg_1221028669.jpg",
         "summary": "La jornada incluirá el tratamiento del Súper RIGI, el financiamiento de las universidades nacionales, el régimen de cabotaje y otras iniciativas económicas y regulatorias impulsadas por el Gobierno. El mensaje del presidente se transmitirá a las 20.30",
-        "pubDate": "2026-12-20T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Efecto dominó: tras el despido de Alejandro Bercovich, Ernesto Tenembaum y Reynaldo Sietecase se van de Radio Con Vos",
-        "link": "https://www.rosario3.com/politica/efecto-domino-tras-el-despido-de-alejandro-bercovich-ernesto-tenembaum-y-reynaldo-sietecase-se-van-de-radio-con-vos-20261222-0009.html",
-        "image": "https://www.rosario3.com/__export/1797936493887/sites/rosario3/img/2026/12/22/bercox_tenex_siete.jpg_982625301.jpg",
-        "summary": "La emisora porteña había consolidado un perfil crítico del gobierno de Javier Milei. Bercovich atribuyó el levantamiento de su programa a “persecución ideológica” y el director del medio alegó cuestiones “editoriales y estéticas”. También decidió irse Diego Iglesias",
-        "pubDate": "2026-12-22T11:57:00+00:00",
+        "pubDate": "2026-12-20T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -112,11 +112,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Efecto dominó: tras el despido de Alejandro Bercovich, Ernesto Tenembaum y Reynaldo Sietecase se van de Radio Con Vos",
+        "link": "https://www.rosario3.com/politica/efecto-domino-tras-el-despido-de-alejandro-bercovich-ernesto-tenembaum-y-reynaldo-sietecase-se-van-de-radio-con-vos-20261222-0009.html",
+        "image": "https://www.rosario3.com/__export/1797936493887/sites/rosario3/img/2026/12/22/bercox_tenex_siete.jpg_982625301.jpg",
+        "summary": "La emisora porteña había consolidado un perfil crítico del gobierno de Javier Milei. Bercovich atribuyó el levantamiento de su programa a “persecución ideológica” y el director del medio alegó cuestiones “editoriales y estéticas”. También decidió irse Diego Iglesias",
+        "pubDate": "2026-12-22T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Javkin consiguió crédito más barato que Córdoba: qué vio el mercado en las cuentas de los dos municipios | Ecos365",
         "link": "https://www.rosario3.com/ecos365/noticias/javkin-consiguio-deuda-mas-barata-que-cordoba-que-vio-el-mercado-en-las-cuentas-de-los-dos-municipios-20261222-0002.html",
         "image": "https://www.rosario3.com/__export/1797935982163/sites/rosario3/img/2026/12/22/rosario_cxrdoba_deuda.png_446026524.png",
         "summary": "Las dos ciudades salieron al mercado de capitales en diciembre con la misma calificación crediticia, pero obtuvieron resultados diferentes. Rosario consiguió mejores tasas y plazos más largos. Las garantías, el destino de los fondos y el calendario de vencimientos explican parte…",
-        "pubDate": "2026-12-22T11:48:00+00:00",
+        "pubDate": "2026-12-22T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,29 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-veredicto-por-la-muerte-de-diego-armando-maradona-se-conocera-este-martes-20261221-0042.html",
         "image": "https://www.rosario3.com/__export/1797870138090/sites/rosario3/img/2026/12/21/marado.png_775608559.png",
         "summary": "Tras dos meses de deliberación, la Justicia definirá este mediodía la situación de los seis profesionales de la salud acusados. La Fiscalía pidió penas de entre cuatro y 12 años de prisión para los imputados",
-        "pubDate": "2026-12-21T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Cambia la factura de la EPE: habrá una sola fecha de vencimiento por cuota",
-        "link": "https://www.rosario3.com/informaciongeneral/cambia-la-factura-de-la-epe-habra-una-sola-fecha-de-vencimiento-por-cuota-20261221-0068.html",
-        "image": "https://www.rosario3.com/__export/1797887091830/sites/rosario3/img/2026/12/21/factura_epe.jpg_1825222445.jpg",
-        "summary": "La empresa eliminó los vencimientos posteriores con recargo y la última fecha de pago en entidades bancarias. Quienes abonen fuera de término recibirán el recargo correspondiente en la factura siguiente, sin necesidad de realizar trámites adicionales",
         "pubDate": "2026-12-21T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Cortes de luz en Rosario: la EPE activó un plan de contingencia con otras empresas",
+        "link": "https://www.lacapital.com.ar/la-ciudad/cortes-luz-rosario-la-epe-activo-un-plan-contingencia-otras-empresas-n10298919.html",
+        "image": "https://media.lacapital.com.ar/p/8827d5c2c6607a050565d2157bdce0ce/adjuntos/203/imagenes/102/173/0102173931/1200x675/smart/grupo-electrogenojpg.jpg",
+        "summary": "La compañía esperaba normalizar el servicio de media tensión este martes y convocó a todos sus operarios frente a la creciente demanda por el calor",
+        "pubDate": "2026-12-22T13:23:41+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Tratado UE-Mercosur y su arraigo ambiental",
+        "link": "https://www.lacapital.com.ar/fnga/tratado-ue-mercosur-y-su-arraigo-ambiental-n10298941.html",
+        "image": "https://media.lacapital.com.ar/p/9bf0ec24c6d072dcf15eeae02992a9c0/adjuntos/203/imagenes/103/606/0103606722/1200x675/smart/pagina-4-imagen-portada-2.jpg",
+        "summary": "El Acuerdo es uno de los acuerdos más ambiciosos respecto al desarrollo sustentable y la acción climática, ya que incluye compromisos concretos y exigibles.",
+        "pubDate": "2026-12-22T13:22:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Premios Olimpia 2026: Paredes se quedó con la estatuilla de oro al deportista del año",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8b0eae86bb535656bbdbf4f1c56543e4/adjuntos/203/imagenes/103/504/0103504788/1200x675/smart/trigo_13.jpg",
         "summary": "El trigo argentino sorprende con rindes superiores a lo esperado, mientras el maíz evalúa el impacto climático en Brasil y las exportaciones siguen activas",
         "pubDate": "2026-12-22T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los números de Eduardo Berizzo: su historial en clubes antes de Newell's",
-        "link": "https://www.lacapital.com.ar/ovacion/los-numeros-eduardo-berizzo-su-historial-clubes-antes-newells-n10298839.html",
-        "image": "https://media.lacapital.com.ar/p/a1bcd91bb7e6d56f558b3c19eeee89a6/adjuntos/203/imagenes/103/605/0103605387/image-87.png",
-        "summary": "Tras su debut en Estudiantes en 2011, \"Toto\" dirigió en equipos de Chile, España y México. Un repaso por sus estadísticas",
-        "pubDate": "2026-12-22T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Asociación Rosarina: los mejores del fútbol local cerraron el año con La Capital",
-        "link": "https://www.lacapital.com.ar/ovacion/asociacion-rosarina-los-mejores-del-futbol-local-cerraron-el-ano-la-capital-n10298883.html",
-        "image": "https://media.lacapital.com.ar/p/97fbcdd3fd95068e7cf9f1c973100d8a/adjuntos/203/imagenes/103/605/0103605793/1200x675/smart/image-2026-12-21t200522319.png",
-        "summary": "Técnicos y jugadores de Primera A, B y C, que sobresalieron en 2026, disfrutaron un grato momento unidos por Ovación. La Rosarina se consolidó como la liga más importante del interior del país",
-        "pubDate": "2026-12-22T09:10:00+00:00",
         "approxTime": false
       }
     ]
