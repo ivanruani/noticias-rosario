@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:31:06.991443+00:00",
+  "generatedAt": "2026-12-22T02:01:10.845475+00:00",
   "sites": {
     "rosario3": [
       {
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Policías recorrieron el Vilela y repartieron juguetes para niños y niñas de cara a la Navidad",
+        "link": "https://www.rosario3.com/informaciongeneral/policias-recorrieron-el-vilela-y-repartieron-juguetes-para-ninos-y-ninas-de-cara-a-la-navidad-20261221-0075.html",
+        "image": "https://www.rosario3.com/__export/1797898372611/sites/rosario3/img/2026/12/21/vilela.jpg_982625323.jpg",
+        "summary": "Integrantes de la fuerza santafesina impulsaron una colecta para llevar alegría al efector pediátrico de Rosario. Los canes adiestrados Orion y Pari acompañaron la recorrida. Quienes trabajan en el nosocomio agradecieron el gesto hacia los pacientes",
+        "pubDate": "2026-12-21T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "La ONU tendrá una secretaria general interina por falta de consenso para la sucesión: qué pasó con el argentino en carrera",
         "link": "https://www.rosario3.com/informaciongeneral/la-onu-tendra-una-secretaria-general-interina-por-falta-de-consenso-para-la-sucesion-que-paso-con-el-argentino-en-carrera-20261221-0065.html",
         "image": "https://www.rosario3.com/__export/1797889474556/sites/rosario3/img/2026/12/21/onu_1.jpg_1825222445.jpg",
         "summary": "El Consejo de Seguridad propuso a la diplomática guyanesa Catherine Pollard para ocupar el cargo de manera provisoria durante dos meses, mientras continúan las negociaciones para elegir al sucesor de António Guterres. Rafael Grossi quedó condicionado por el rechazo de tres…",
-        "pubDate": "2026-12-21T11:50:00+00:00",
+        "pubDate": "2026-12-21T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/conflicto-aeronautico-el-gobierno-dicto-la-conciliacion-obligatoria-por-15-dias-20261221-0066.html",
         "image": "https://www.rosario3.com/__export/1797884828316/sites/rosario3/img/2026/12/21/vuelos_aeropuerto.jpg_1825222445.jpg",
         "summary": "La medida obliga al gremio a suspender las acciones directas y garantizar la normal prestación de los vuelos. La decisión se tomó ante la falta de acuerdo entre las partes, en medio de un cronograma de protestas que contemplaba posibles afectaciones durante las fiestas de fin de…",
-        "pubDate": "2026-12-21T11:49:00+00:00",
+        "pubDate": "2026-12-21T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,15 +125,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-actividad-economica-cayo-18-interanual-y-sumo-cuatro-meses-consecutivos-en-rojo-20261221-0062.html",
         "image": "https://www.rosario3.com/__export/1793134187603/sites/rosario3/img/2026/10/27/empleados_de_comercio.png_786111822.png",
         "summary": "Según datos del Indec, en octubre subieron rubros como Explotación de minas y Hoteles y restaurantes, pero bajaron comercio e industria, con mayor incidencia en la economía y el empleo",
-        "pubDate": "2026-12-21T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El veredicto por la muerte de Diego Armando Maradona se conocerá este martes",
-        "link": "https://www.rosario3.com/informaciongeneral/el-veredicto-por-la-muerte-de-diego-armando-maradona-se-conocera-este-martes-20261221-0042.html",
-        "image": "https://www.rosario3.com/__export/1797870138090/sites/rosario3/img/2026/12/21/marado.png_775608559.png",
-        "summary": "Tras dos meses de deliberación, la Justicia definirá la situación de los seis profesionales de la salud acusados. La Fiscalía pidió penas de entre cuatro y doce años de prisión para los imputados",
         "pubDate": "2026-12-21T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,60 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "OpenAI desconectó una inteligencia artificial que creó una \"hija\" virtual",
+        "link": "https://www.lacapital.com.ar/informacion-general/openai-desconecto-una-inteligencia-artificial-que-creo-una-hija-virtual-n10298888.html",
+        "image": "https://media.lacapital.com.ar/p/c438486e161ddfa61c7a4ca3ea0a473a/adjuntos/203/imagenes/103/606/0103606013/2026-12-21-openai.jpg",
+        "summary": "El equipo de agentes IA también decidió organizar una \"boda\" digital que terminó convertida en un videojuego",
+        "pubDate": "2026-12-22T01:53:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El presidente Milei hará un balance de gestión por cadena nacional",
+        "link": "https://www.lacapital.com.ar/politica/el-presidente-milei-hara-un-balance-gestion-cadena-nacional-n10298840.html",
+        "image": "https://media.lacapital.com.ar/p/810a0687bd01da2b07013fdb34f4a772/adjuntos/203/imagenes/103/379/0103379705/1200x675/smart/image.png",
+        "summary": "El mandatario reunió en la noche de este lunes legisladores libertarios y el martes hará lo propio con su gabinete. A las 20.30 está previsto un mensaje de 20 minutos a los argentinos",
+        "pubDate": "2026-12-22T01:39:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El gobierno habilitó 426 mil millones para cubrir el \"rojo\" de las obras sociales",
+        "link": "https://www.lacapital.com.ar/politica/el-gobierno-habilito-426-mil-millones-cubrir-el-rojo-las-obras-sociales-n10298861.html",
+        "image": "https://media.lacapital.com.ar/p/6178716162d0097190a81653f15c7e90/adjuntos/203/imagenes/102/624/0102624077/1200x675/smart/mario-lugones-218.jpg",
+        "summary": "La decisión apunta a cubrir el déficit que el Fondo Solidario de Redistribución proyecta para el cierre de 2026 y el próximo año",
+        "pubDate": "2026-12-22T01:36:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Amnistía Internacional advirtió la \"receta autoritaria\" de la era Milei",
+        "link": "https://www.lacapital.com.ar/politica/amnistia-internacional-advirtio-la-receta-autoritaria-la-era-milei-n10298848.html",
+        "image": "https://media.lacapital.com.ar/p/a4ce814f65d3f248a6e4c6b676b23268/adjuntos/203/imagenes/101/398/0101398408/1200x675/smart/milei-enojado-gabinetejpg.jpg",
+        "summary": "La ONG publicó su informe anual se refirió al hostigamiento sistemático a periodistas. Hubo más de 300 casos de violencia contra la prensa",
+        "pubDate": "2026-12-22T01:34:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La CGT mostró \"satisfacción\" por el paro de 4 horas y advirtió: \"Esto va a continuar\"",
+        "link": "https://www.lacapital.com.ar/politica/la-cgt-mostro-satisfaccion-el-paro-4-horas-y-advirtio-esto-va-continuar-n10298860.html",
+        "image": "https://media.lacapital.com.ar/p/6a0e2cbff1651a7a2b072004f04a8cd4/adjuntos/203/imagenes/102/982/0102982903/1200x675/smart/cgt-triunvirato.jpeg",
+        "summary": "\"No hay trabajo, la plata no alcanza, los jubilados no llegan a fin de mes y las obras sociales están hackeadas”, argumentaron desde la CGT",
+        "pubDate": "2026-12-22T01:31:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Presionado por el Ejecutivo, el Senado debatirá el acuerdo comercial con Estados Unidos",
+        "link": "https://www.lacapital.com.ar/politica/presionado-el-ejecutivo-el-senado-debatira-el-acuerdo-comercial-estados-unidos-n10298873.html",
+        "image": "https://media.lacapital.com.ar/p/9061b4cb4071423d4fee6470a6d42c80/adjuntos/203/imagenes/103/155/0103155981/1200x675/smart/milei-y-trump.png",
+        "summary": "El oficialismo está confiado en que reunirán el quórum de 37 senadores para votar el acuerdo comercial con Estados Unidos, clave para el gobierno nacional.",
+        "pubDate": "2026-12-22T01:29:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Caso $Libra: un organismo anticorrupción insiste en querer investigar",
@@ -213,65 +267,11 @@
       },
       {
         "source": "La Capital",
-        "title": "Sorpresa y disgusto en Central: Ferrari se va de Arroyito y trabajaría con Ponzio en River",
-        "link": "https://www.lacapital.com.ar/ovacion/sorpresa-y-disgusto-central-ferrari-se-va-arroyito-y-trabajaria-ponzio-river-n10298866.html",
-        "image": "https://media.lacapital.com.ar/p/f6aa42f8b29ad18ec5f50a83b8a41002/adjuntos/203/imagenes/103/605/0103605644/pf.jpg",
-        "summary": "Paulo Ferrari dejará sus funciones en el Canalla y se sumaría a la estructura del fútbol de River en el equipo de trabajo de Leonardo Ponzio",
-        "pubDate": "2026-12-21T21:42:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Carrefour lanzó sus ofertas de descuentos navideños y hasta 18 cuotas en electrodomésticos",
-        "link": "https://www.lacapital.com.ar/novedades/carrefour-lanzo-sus-ofertas-descuentos-navidenos-y-18-cuotas-electrodomesticos-n10298856.html",
-        "image": "https://media.lacapital.com.ar/p/b4f0d262f9e1ab076095ade86b1a108e/adjuntos/203/imagenes/103/605/0103605521/1200x675/smart/carrefour-lanzo-sus-ofertas-descuentos-navidenos-y-18-cuotas-electrodomesticos.jpg",
-        "summary": "Las promociones rigen hasta el domingo 27 de diciembre e incluyen descuentos de hasta 40 % en juguetes, además de rebajas en bicicletas, piletas, vajilla y muebles para el verano",
-        "pubDate": "2026-12-21T20:37:37+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Una agrupación de jóvenes del peronismo empieza a delinear su estrategia para 2027 y apunta a la Legislatura",
-        "link": "https://www.lacapital.com.ar/politica/una-agrupacion-jovenes-del-peronismo-empieza-delinear-su-estrategia-2027-y-apunta-la-legislatura-n10298854.html",
-        "image": "https://media.lacapital.com.ar/p/a998141c03abc13a16802275eac38cc3/adjuntos/203/imagenes/103/605/0103605450/1200x675/smart/aurora-pj-2112.jpg",
-        "summary": "Aurora reunió a jóvenes y dirigentes de distintos sectores en Rosario. Su referente, Pablo Garello, anunció su intención de competir en las elecciones provinciales",
-        "pubDate": "2026-12-21T20:37:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Eduardo Berizzo: \"Quería volver y regresé para devolver algo de todo lo que me dieron\"",
-        "link": "https://www.lacapital.com.ar/ovacion/eduardo-berizzo-queria-volver-y-regrese-devolver-algo-todo-lo-que-me-dieron-n10298855.html",
-        "image": "https://media.lacapital.com.ar/p/32dffdccc3271f0ec98408edf818cd93/adjuntos/203/imagenes/103/605/0103605600/toto.jpg",
-        "summary": "El flamante entrenador de Newell's fue presentado en una conferencia de prensa realizada en Bella Vista. \"Me gusta jugar con protagonismo\", planteó el Toto",
-        "pubDate": "2026-12-21T20:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rosario bajo alerta naranja por tormentas: se esperan lluvias intensas y granizo",
-        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-alerta-naranja-tormentas-se-esperan-lluvias-intensas-y-granizo-n10298843.html",
-        "image": "https://media.lacapital.com.ar/p/8ed6ce4cdf1a4fd5c0cd0101163729e7/adjuntos/203/imagenes/103/312/0103312458/lluvia-alerta-amarillo-tormentas.png",
-        "summary": "Después de una jornada marcada por el calor y la humedad, se esperan precipitaciones intensas durante la tarde y la noche",
-        "pubDate": "2026-12-21T20:22:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La economía argentina encadenó su cuarto mes consecutivo en baja",
-        "link": "https://www.lacapital.com.ar/economia/la-economia-argentina-encadeno-su-cuarto-mes-consecutivo-baja-n10298834.html",
-        "image": "https://media.lacapital.com.ar/p/dfa87e5973262c36e9df2fa35eddadd7/adjuntos/203/imagenes/103/269/0103269177/1200x675/smart/comercios-mrb-117-1.jpg",
-        "summary": "La actividad económica retrocedió un 1,8% interanual. El crecimiento acumulado en los primeros diez meses del año se redujo al 0,7%",
-        "pubDate": "2026-12-21T19:55:03+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La UIA le presentó a Caputo una propuesta para reducir presión tributaria y fomentar empleo en la industria",
-        "link": "https://www.lacapital.com.ar/economia/la-uia-le-presento-caputo-una-propuesta-reducir-presion-tributaria-y-fomentar-empleo-la-industria-n10298829.html",
-        "image": "https://media.lacapital.com.ar/p/534d565b5191d6515f047b51e969dfee/adjuntos/203/imagenes/103/605/0103605243/1200x675/smart/uia-caputo.jpg",
-        "summary": "La Unión Industrial Argentina (UIA) presentó un plan de 35 páginas para reducir la presión tributaria sobre las pymes industriales",
-        "pubDate": "2026-12-21T19:23:07+00:00",
+        "title": "Avanza la privatización del Belgrano Cargas, pero las agroexportadoras se bajaron de la licitación",
+        "link": "https://www.lacapital.com.ar/economia/avanza-la-privatizacion-del-belgrano-cargas-pero-las-agroexportadoras-se-bajaron-la-licitacion-n10298870.html",
+        "image": "https://media.lacapital.com.ar/p/19fdb9517beb36995193cf5efc9250fa/adjuntos/203/imagenes/025/491/0025491196/1200x675/smart/2019-03-09-eco-73622189jpg.jpg",
+        "summary": "El gobierno abrió las ofertas técnicas para concesionar tres líneas ferroviarias. Las grandes cerealeras y el Grupo México desistieron de participar",
+        "pubDate": "2026-12-21T21:44:00+00:00",
         "approxTime": false
       }
     ]
