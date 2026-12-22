@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:31:04.340091+00:00",
+  "generatedAt": "2026-12-22T00:01:18.761881+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Caba: imputados por captar jóvenes en situación de calle para la guerra Rusia-Ucrania",
+        "link": "https://www.lacapital.com.ar/caba-imputados-captar-jovenes-situacion-calle-la-guerra-rusia-ucrania-n10298886.html",
+        "image": "https://media.lacapital.com.ar/p/60e79201919a5a71c3c57be960f78d35/adjuntos/203/imagenes/103/605/0103605831/2026-12-21-balvanera.jpg",
+        "summary": "Son dos ciudadanos rusos, un canadiense y un letón que fueron detenidos en el barrio porteño de Balvanera",
+        "pubDate": "2026-12-21T23:35:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Con la mira en 2027: seguridad, educación, obras públicas y territorio en el balance anual de Ciro Seisas",
         "link": "https://www.lacapital.com.ar/la-ciudad/con-la-mira-2027-seguridad-educacion-obras-publicas-y-territorio-el-balance-anual-ciro-seisas-n10298874.html",
         "image": "https://media.lacapital.com.ar/p/e0432c51e244fd5da44b126fb36feb7a/adjuntos/203/imagenes/103/543/0103543682/1200x675/smart/ciro-seisas.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0b34deffb8083338d97cbccfcdfc5ed1/adjuntos/203/imagenes/103/605/0103605240/1200x675/smart/pagina-7-imagen-portada-1-1.jpg",
         "summary": "Tres semanas después del cierre, una mirada a lo que quedó fuera del pacto, las iniciativas que encontraron espacio y por qué las COP siguen siendo necesarias.",
         "pubDate": "2026-12-21T18:58:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Sorteo de la Copa Argentina: Central y Newell's conocerán a sus rivales en el certamen federal",
-        "link": "https://www.lacapital.com.ar/ovacion/sorteo-la-copa-argentina-central-y-newells-conoceran-sus-rivales-el-certamen-federal-n10298821.html",
-        "image": "https://media.lacapital.com.ar/p/a1a9e36c1c2f50889648d6a9888f0215/adjuntos/203/imagenes/103/605/0103605227/trofeo-copa-argentina-495066-131657.jpg",
-        "summary": "La Copa Argentina tendrá su sorteo este martes 22 en el Predio Lionel Andrés Messi de la AFA. Están definidos los 64 equipos clasificados",
-        "pubDate": "2026-12-21T18:53:47+00:00",
         "approxTime": false
       }
     ]
