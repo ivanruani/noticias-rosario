@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:31:11.145525+00:00",
+  "generatedAt": "2026-12-22T13:01:38.948194+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Premios Olimpia 2026: Paredes se quedó con la estatuilla de oro al deportista del año",
+        "link": "https://www.lacapital.com.ar/ovacion/premios-olimpia-2026-paredes-se-quedo-la-estatuilla-oro-al-deportista-del-ano-n10298899.html",
+        "image": "https://media.lacapital.com.ar/p/113c9bcfe057b11c6e62f8e92e67829c/adjuntos/203/imagenes/103/606/0103606293/1200x675/smart/image.jpg",
+        "summary": "El capitán de Boca logró el premio principal que entrega el Círculo de Periodistas Deportivos y compartió el de Fútbol con Lionel Messi. Todos los ganadores",
+        "pubDate": "2026-12-22T12:33:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Incendio en edificio por escape de gas: vecinos sin energía eléctrica por varios días",
+        "link": "https://www.lacapital.com.ar/la-ciudad/incendio-edificio-escape-gas-vecinos-energia-electrica-varios-dias-n10298909.html",
+        "image": "https://media.lacapital.com.ar/p/b0375b14043e619e199f336f2114a441/adjuntos/203/imagenes/103/606/0103606641/1200x675/smart/fuga-gas.jpg",
+        "summary": "El siniestro sucedió el lunes a la noche en 9 de Julio e Italia, y destruyó por completo instalaciones de gas y todos los medidores de la EPE",
+        "pubDate": "2026-12-22T12:31:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La Doble L: denuncian que dos socios clave de Matías Gazzani seguían activos en prisión",
         "link": "https://www.lacapital.com.ar/policiales/la-doble-l-denuncian-que-dos-socios-clave-matias-gazzani-seguian-activos-prision-n10298491.html",
         "image": "https://media.lacapital.com.ar/p/63213ee1f00cf311fe59c453b8cbf2f3/adjuntos/203/imagenes/103/606/0103606281/matias-gazzani.jpeg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/97fbcdd3fd95068e7cf9f1c973100d8a/adjuntos/203/imagenes/103/605/0103605793/1200x675/smart/image-2026-12-21t200522319.png",
         "summary": "Técnicos y jugadores de Primera A, B y C, que sobresalieron en 2026, disfrutaron un grato momento unidos por Ovación. La Rosarina se consolidó como la liga más importante del interior del país",
         "pubDate": "2026-12-22T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Por unas fiestas con \"más luces y menos ruidos\": campaña sobre pirotecnia y población autista",
-        "link": "https://www.lacapital.com.ar/la-ciudad/por-unas-fiestas-mas-luces-y-menos-ruidos-campana-pirotecnia-y-poblacion-autista-n10298127.html",
-        "image": "https://media.lacapital.com.ar/p/225e8b8c238e79f4acd9b539f2023506/adjuntos/203/imagenes/103/605/0103605588/1200x675/smart/image-2026-12-21t172718810.jpg",
-        "summary": "La red TGD Padres Rosario TEA lanzó la iniciativa este sábado, con una \"cabina sensorial\" para experimentar los efectos en carne propia",
-        "pubDate": "2026-12-22T09:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El tiempo en Rosario: martes con alerta amarillo que seguiría hasta el miércoles",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-martes-alerta-amarillo-que-seguiria-el-miercoles-n10298892.html",
-        "image": "https://media.lacapital.com.ar/p/087ace7e1054574a033c6eac6fc3dc82/adjuntos/203/imagenes/103/606/0103606057/2026-12-21-clima-by_smeccia-80794281.jpg",
-        "summary": "También hay algunas probabilidades de tormentas fuertes el jueves 24 y chaparrones el viernes 25",
-        "pubDate": "2026-12-22T02:39:00+00:00",
         "approxTime": false
       }
     ]
