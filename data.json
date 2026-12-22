@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:01:15.156404+00:00",
+  "generatedAt": "2026-12-22T01:31:06.991443+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,10 +141,19 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Caso $Libra: un organismo anticorrupción insiste en querer investigar",
+        "link": "https://www.lacapital.com.ar/politica/caso-libra-un-organismo-anticorrupcion-insiste-querer-investigar-n10298877.html",
+        "image": "https://media.lacapital.com.ar/p/2923f8a517b2613a47ccada7543be636/adjuntos/203/imagenes/103/488/0103488501/1200x675/smart/milei-hayden-davis-libra.jpg",
+        "summary": "La Procuraduría de Investigaciones Administrativas (PIA), a cargo del fiscal nacional Sergio Rodríguez, presentó un nuevo recurso de queja",
+        "pubDate": "2026-12-22T01:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Bomberos combatían un importante incendio en el centro tras un escape de gas",
         "link": "https://www.lacapital.com.ar/la-ciudad/bomberos-combatian-un-importante-incendio-el-centro-un-escape-gas-n10298891.html",
-        "image": "https://media.lacapital.com.ar/p/e61bcc1033a705dc08a6b2ca841da900/adjuntos/203/imagenes/103/605/0103605920/2026-12-21-incendio-italia-1300-a.jpg",
-        "summary": "Se inició aproximadamente a las 20.40 en la cochera de un edificio de la esquina de Italia y 9 de Julio. Bomberos mantenían el área fría y esperaban que se corte el gas",
+        "image": "https://media.lacapital.com.ar/p/908eeb5642dc3b2caba5e21b3fdae96d/adjuntos/203/imagenes/103/605/0103605974/2026-12-21-incendio-italia-1300-c.jpg",
+        "summary": "Se inició aproximadamente a las 20.40 en el ingreso a la cochera de un edificio de la esquina de Italia y 9 de Julio. Bomberos mantenían el área fría y esperaban que se corte el gas",
         "pubDate": "2026-12-22T00:54:00+00:00",
         "approxTime": false
       },
@@ -182,6 +191,15 @@
         "image": "https://media.lacapital.com.ar/p/e20c79f65554696a1a5f59ef6df32a6c/adjuntos/203/imagenes/103/605/0103605759/2026-12-21-aerolineas.jpg",
         "summary": "ATE había lanzado una medida de fuerza que afectaría hasta el 31 de diciembre cien vuelos, incluidos seis en Rosario",
         "pubDate": "2026-12-21T22:48:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El BCRA activó fondos del swap con China y el riesgo país perforó los 800 puntos",
+        "link": "https://www.lacapital.com.ar/economia/el-bcra-activo-fondos-del-swap-china-y-el-riesgo-pais-perforo-los-800-puntos-n10298878.html",
+        "image": "https://media.lacapital.com.ar/p/b92fdd616a907fe0861fc3220b47a085/adjuntos/203/imagenes/100/001/0100001694/1200x675/smart/bcrajpg.jpg",
+        "summary": "El BCRA hizo uso de u$s 1.788 millones para reforzar su liquidez de cara a los vencimientos de deuda de enero. El dólar blue subió a $1.705",
+        "pubDate": "2026-12-21T22:36:49+00:00",
         "approxTime": false
       },
       {
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/534d565b5191d6515f047b51e969dfee/adjuntos/203/imagenes/103/605/0103605243/1200x675/smart/uia-caputo.jpg",
         "summary": "La Unión Industrial Argentina (UIA) presentó un plan de 35 páginas para reducir la presión tributaria sobre las pymes industriales",
         "pubDate": "2026-12-21T19:23:07+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's se mete en la llegada de Frank Kudelka a Talleres tras su partida del Parque",
-        "link": "https://www.lacapital.com.ar/newells-se-mete-la-llegada-frank-kudelka-talleres-su-partida-del-parque-n10298710.html",
-        "image": "https://media.lacapital.com.ar/p/e905703f2039a17215ba8a7ffc84cb95/adjuntos/203/imagenes/103/544/0103544614/1200x675/smart/image-6.jpg",
-        "summary": "El exentrenador del Rojinegro tendría todo arreglado para el desembarco en el Tallarín tras la salida de Omar De Felippe, pero surgió una traba que retrasa su firma",
-        "pubDate": "2026-12-21T19:21:47+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Mirtha Legrand se despide de la televisión: este lunes se emite su último programa",
-        "link": "https://www.lacapital.com.ar/zoom/mirtha-legrand-se-despide-la-television-este-lunes-se-emite-su-ultimo-programa-n10298824.html",
-        "image": "https://media.lacapital.com.ar/p/e5feaa5597f1b82775e428782c20ec8c/adjuntos/203/imagenes/101/453/0101453015/1200x675/smart/mirtha-legrandpng.png",
-        "summary": "La conductora convocó a familiares y famosos en los estudios de El Trece para una última emisión especial",
-        "pubDate": "2026-12-21T19:16:32+00:00",
         "approxTime": false
       }
     ]
