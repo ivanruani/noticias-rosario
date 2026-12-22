@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-22T00:31:04.450835+00:00",
+  "generatedAt": "2026-12-22T01:01:15.156404+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Evacuaron a vecinos de un edificio del centro por un incendio que se originó en una casilla de gas",
+        "link": "https://www.rosario3.com/informaciongeneral/evacuaron-a-vecinos-de-un-edificio-del-centro-por-un-incendio-que-se-origino-en-una-casilla-de-gas-20261221-0076.html",
+        "image": "https://www.rosario3.com/__export/1797899780610/sites/rosario3/img/2026/12/21/incendio.jpg_982625323.jpg",
+        "summary": "Dotaciones de bomberos Zapadores y Voluntarios trabajaban este lunes por la noche en la zona de 9 de Julio e Italia para controlar un incendio que se originó por una fuga de gas en la planta baja de un edificio de ocho pisos. El tránsito permaneció interrumpido mientras…",
+        "pubDate": "2026-12-21T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Rosario, bajo alerta por tormentas: el temporal golpeó a la región y seguirá lloviendo los próximos días",
         "link": "https://www.rosario3.com/informaciongeneral/rosario-bajo-alerta-por-tormentas-el-temporal-golpeo-a-la-region-y-seguira-lloviendo-los-proximos-dias-20261221-0074.html",
         "image": "https://www.rosario3.com/__export/1797898065430/sites/rosario3/img/2026/12/21/tormenta.jpg_1825222445.jpg",
         "summary": "El Servicio Meteorológico mantiene un alerta naranja para Rosario durante la noche de este lunes y amarillo desde la medianoche hasta el miércoles por la mañana. Mientras un tornado, caída de granizo y fuertes ráfagas afectaron a distintas localidades de la región, se esperan…",
-        "pubDate": "2026-12-21T12:00:00+00:00",
+        "pubDate": "2026-12-21T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/quedo-preso-matias-gazzani-jefe-de-los-menores-no-tengo-nada-que-ver-con-la-bajada-de-avionetas-20261221-0072.html",
         "image": "https://www.rosario3.com/__export/1797895103707/sites/rosario3/img/2026/12/21/matias_gazzani_detenido_2026.jpg_672794304.jpg",
         "summary": "El juez federal Eduardo Rodrígues Da Cruz dictó un año de prisión preventiva para el capo narco local detenido tras casi tres años prófugo. Gazzani negó vínculos con el tráfico mayorista de cocaína: 'Quiero que me muestren algún tipo de pruebas'. La Fiscalía expuso…",
-        "pubDate": "2026-12-21T11:59:00+00:00",
+        "pubDate": "2026-12-21T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/alerta-en-farmacias-de-rosario-por-demoras-de-hasta-tres-meses-en-los-pagos-de-las-obras-sociales-la-situacion-es-bastante-critica-20261221-0069.html",
         "image": "https://www.rosario3.com/__export/1797889079294/sites/rosario3/img/2026/12/21/farmacias.jpg_982625323.jpg",
         "summary": "La vicepresidenta del Colegio de Farmacéuticos de Rosario describió un panorama crítico debido a la brecha existente entre plazos con droguerías a dos semanas y liquidaciones que tardan 90 días. Remarcó además que los retrasos de Pami ponen en jaque el stock de medicamentos y…",
-        "pubDate": "2026-12-21T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Cambia la factura de la EPE: habrá una sola fecha de vencimiento por cuota",
-        "link": "https://www.rosario3.com/informaciongeneral/cambia-la-factura-de-la-epe-habra-una-sola-fecha-de-vencimiento-por-cuota-20261221-0068.html",
-        "image": "https://www.rosario3.com/__export/1797887091830/sites/rosario3/img/2026/12/21/factura_epe.jpg_1825222445.jpg",
-        "summary": "La empresa eliminó los vencimientos posteriores con recargo y la última fecha de pago en entidades bancarias. Quienes abonen fuera de término recibirán el recargo correspondiente en la factura siguiente, sin necesidad de realizar trámites adicionales",
         "pubDate": "2026-12-21T11:57:00+00:00",
         "approxTime": true
       },
@@ -76,19 +76,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Newell’s y Central conocerán este martes el fixture para 2027: cómo será el nuevo formato del fútbol argentino",
-        "link": "https://www.rosario3.com/deportes/newells-y-central-conoceran-este-martes-el-fixture-para-2027-como-sera-el-nuevo-formato-del-futbol-argentino-20261221-0053.html",
-        "image": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_506286608.jpg",
-        "summary": "La AFA realizará el sorteo del fixture de la Liga Profesional desde las 11 en el predio Lionel Messi. La principal novedad será el regreso al formato de todos contra todos, con 30 equipos y dos campeones durante la temporada. También se definirán los cruces de la Copa Argentina",
+        "title": "Rosario Central confirmó la continuidad de Jorge Almirón para la temporada 2027",
+        "link": "https://www.rosario3.com/deportes/rosario-central-confirmo-la-continuidad-de-jorge-almiron-para-la-temporada-2027-20261221-0077.html",
+        "image": "https://www.rosario3.com/__export/1797900144324/sites/rosario3/img/2026/12/21/almiron.jpg_1261663754.jpg",
+        "summary": "El entrenador extendió su contrato por una temporada más y dirigirá al Canalla durante 2027, un año en el que el equipo disputará la Copa Libertadores, los torneos locales, la Copa Argentina y la Recopa de Campeones",
         "pubDate": "2026-12-21T11:52:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Regalos de último momento para Navidad: ideas prácticas según cada perfil",
-        "link": "https://www.rosario3.com/informaciongeneral/regalos-de-ultimo-momento-para-navidad-ideas-practicas-segun-cada-perfil-20261221-0067.html",
-        "image": "https://www.rosario3.com/__export/1797886135362/sites/rosario3/img/2026/12/21/compras_navidad_am.jpg_1096344065.jpg",
-        "summary": "A 72 horas de Nochebuena, una guía rápida de opciones seguras que se consiguen fácilmente en comercios locales sin dar vueltas. Se aguarda la confirmación oficial de los horarios de cierre del 24 de diciembre en Rosario",
+        "title": "Newell’s y Central conocerán este martes el fixture para 2027: cómo será el nuevo formato del fútbol argentino",
+        "link": "https://www.rosario3.com/deportes/newells-y-central-conoceran-este-martes-el-fixture-para-2027-como-sera-el-nuevo-formato-del-futbol-argentino-20261221-0053.html",
+        "image": "https://www.rosario3.com/__export/1788804857572/sites/rosario3/img/2026/09/07/clasico_rosarino.jpg_506286608.jpg",
+        "summary": "La AFA realizará el sorteo del fixture de la Liga Profesional desde las 11 en el predio Lionel Messi. La principal novedad será el regreso al formato de todos contra todos, con 30 equipos y dos campeones durante la temporada. También se definirán los cruces de la Copa Argentina",
         "pubDate": "2026-12-21T11:51:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Bomberos combatían un importante incendio en el centro tras un escape de gas",
+        "link": "https://www.lacapital.com.ar/la-ciudad/bomberos-combatian-un-importante-incendio-el-centro-un-escape-gas-n10298891.html",
+        "image": "https://media.lacapital.com.ar/p/e61bcc1033a705dc08a6b2ca841da900/adjuntos/203/imagenes/103/605/0103605920/2026-12-21-incendio-italia-1300-a.jpg",
+        "summary": "Se inició aproximadamente a las 20.40 en la cochera de un edificio de la esquina de Italia y 9 de Julio. Bomberos mantenían el área fría y esperaban que se corte el gas",
+        "pubDate": "2026-12-22T00:54:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Fin de la novela DT 2027: Central confirmó la continuidad de Almirón",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/e5feaa5597f1b82775e428782c20ec8c/adjuntos/203/imagenes/101/453/0101453015/1200x675/smart/mirtha-legrandpng.png",
         "summary": "La conductora convocó a familiares y famosos en los estudios de El Trece para una última emisión especial",
         "pubDate": "2026-12-21T19:16:32+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Las farmacias rosarinas enfrentan la crisis: ¿siguen atendiendo Pami?",
-        "link": "https://www.lacapital.com.ar/la-ciudad/las-farmacias-rosarinas-enfrentan-la-crisis-siguen-atendiendo-pami-n10298700.html",
-        "image": "https://media.lacapital.com.ar/p/76f3b8f8584ceacb907aad8e4b4e67a7/adjuntos/203/imagenes/103/604/0103604068/1200x675/smart/pastillas-pami-farmacias.jpg",
-        "summary": "Los farmacéuticos advirtieron a Nación y a obras sociales que muchos pueden cerrar por atrasos en los pagos. Qué pasa en Rosario",
-        "pubDate": "2026-12-21T19:06:28+00:00",
         "approxTime": false
       }
     ]
