@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:01:16.568508+00:00",
+  "generatedAt": "2026-12-22T19:13:29.253036+00:00",
   "sites": {
     "rosario3": [
       {
@@ -103,11 +103,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Por ahora hay bancos el 24 y el 31 de diciembre: el gremio pidió asueto al Banco Central",
+        "link": "https://www.rosario3.com/informaciongeneral/por-ahora-hay-bancos-el-24-y-el-31-de-diciembre-el-gremio-pidio-asueto-al-banco-central-20261222-0038.html",
+        "image": "https://www.rosario3.com/__export/1797960302496/sites/rosario3/img/2026/12/17/bmr1.jpg_928314581.jpg",
+        "summary": "A la espera de una definición oficial, las sucursales bancarias abrirán con normalidad este jueves en Rosario y el resto del país. La Asociación Bancaria elevó una nota formal para que se dicte el asueto en las vísperas de Navidad y Año Nuevo, garantizando la operatoria digital",
+        "pubDate": "2026-12-22T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "La Corte Suprema sentenció que Gildo Insfrán no podrá presentarse como candidato a gobernador de Formosa por novena vez consecutiva",
         "link": "https://www.rosario3.com/informaciongeneral/la-corte-suprema-sentencio-que-gildo-insfran-no-podra-presentarse-como-candidato-a-gobernador-de-formosa-por-novena-vez-consecutiva-20261222-0046.html",
         "image": "https://www.rosario3.com/__export/1797964383584/sites/rosario3/img/2026/12/22/gildo_insfrxn.png_786111822.png",
         "summary": "El máximo tribunal declaró inconstitucional una cláusula de la Constitución provincial que habilitaba al mandatario a competir por un noveno período consecutivo. La decisión también alcanza al vicegobernador Eber Solís, quien no podrá buscar un tercer mandato",
-        "pubDate": "2026-12-22T11:49:00+00:00",
+        "pubDate": "2026-12-22T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-confianza-del-consumidor-repunto-en-diciembre-y-acumulo-una-recuperacion-del-2066-desde-2024-20261222-0035.html",
         "image": "https://www.rosario3.com/__export/1797956506897/sites/rosario3/img/2026/11/17/inflacixn.jpg_1768679257.jpg",
         "summary": "El índice de la Universidad Torcuato Di Tella aumentó 4,79% respecto de noviembre y llegó a 42,95 puntos. De acuerdo al informe, la suba se explica por un crecimiento entre los hogares de ingresos altos",
-        "pubDate": "2026-12-22T11:48:00+00:00",
+        "pubDate": "2026-12-22T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,16 +134,7 @@
         "link": "https://www.rosario3.com/politica/que-dijo-reynaldo-sietecase-sobre-su-salida-de-radio-con-vos-20261222-0034.html",
         "image": "https://www.rosario3.com/__export/1797956077160/sites/rosario3/img/2025/10/16/reynaldo_sietecase.png_786111822.png",
         "summary": "El periodista rosarino confirmó que dejará la FM 89.9 en febrero y explicó que tomó la decisión tras el levantamiento del programa de Alejandro Bercovich. Dijo que durante una década trabajó con “entera libertad” y habló de la decisión de irse junto con Ernesto Tenembaum",
-        "pubDate": "2026-12-22T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Traspié del oficialismo en el Senado: no hubo quórum y se posterga el debate del acuerdo con EE.UU.",
-        "link": "https://www.rosario3.com/politica/diputados-y-el-senado-sesionan-este-martes-con-el-presupuesto-2027-y-el-acuerdo-con-estados-unidos-en-agenda-20261220-0005.html",
-        "image": "https://www.rosario3.com/__export/1797937006955/sites/rosario3/img/2026/10/02/milei-6abf78a54c895_1.jpg_1221028669.jpg",
-        "summary": "Bullrich explicó que la decisión respondió a “razones de carácter político” y dijo que se intentará 'generar mayores espacios de diálogo y consenso”",
-        "pubDate": "2026-12-20T11:46:00+00:00",
+        "pubDate": "2026-12-22T11:46:00+00:00",
         "approxTime": true
       }
     ],
