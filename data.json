@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:31:06.025451+00:00",
+  "generatedAt": "2026-12-22T03:01:21.387410+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: martes con alerta amarillo que seguiría hasta el miércoles",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-martes-alerta-amarillo-que-seguiria-el-miercoles-n10298892.html",
+        "image": "https://media.lacapital.com.ar/p/087ace7e1054574a033c6eac6fc3dc82/adjuntos/203/imagenes/103/606/0103606057/2026-12-21-clima-by_smeccia-80794281.jpg",
+        "summary": "También hay algunas probabilidades de tormentas fuertes el jueves 24 y chaparrones el viernes 25",
+        "pubDate": "2026-12-22T02:39:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "OpenAI desconectó una inteligencia artificial que creó una \"hija\" virtual",
         "link": "https://www.lacapital.com.ar/informacion-general/openai-desconecto-una-inteligencia-artificial-que-creo-una-hija-virtual-n10298888.html",
         "image": "https://media.lacapital.com.ar/p/c438486e161ddfa61c7a4ca3ea0a473a/adjuntos/203/imagenes/103/606/0103606013/2026-12-21-openai.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0169d86352c43130f6ec0c5359602a8a/adjuntos/203/imagenes/103/604/0103604066/1200x675/smart/image-3.jpg",
         "summary": "Mauro Peinipil fue expulsado en la final que el Sabalero perdió ante Deportivo Madryn y quedó apuntado como uno de los responsables de que el club no lograra el ascenso a primera",
         "pubDate": "2026-12-21T22:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Avanza la privatización del Belgrano Cargas, pero las agroexportadoras se bajaron de la licitación",
-        "link": "https://www.lacapital.com.ar/economia/avanza-la-privatizacion-del-belgrano-cargas-pero-las-agroexportadoras-se-bajaron-la-licitacion-n10298870.html",
-        "image": "https://media.lacapital.com.ar/p/19fdb9517beb36995193cf5efc9250fa/adjuntos/203/imagenes/025/491/0025491196/1200x675/smart/2019-03-09-eco-73622189jpg.jpg",
-        "summary": "El gobierno abrió las ofertas técnicas para concesionar tres líneas ferroviarias. Las grandes cerealeras y el Grupo México desistieron de participar",
-        "pubDate": "2026-12-21T21:44:00+00:00",
         "approxTime": false
       }
     ]
