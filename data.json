@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T00:01:16.049348+00:00",
+  "generatedAt": "2026-12-23T00:24:43.984861+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Milei, en cadena nacional: “Construimos una Argentina que resiste las piedras de adentro y las tormentas de afuera”",
+        "title": "En cadena nacional, Milei aseguró que Argentina tendrá dólares para enfrentar \"intentos de desestabilización\" en 2027",
         "link": "https://www.rosario3.com/politica/milei-grabo-la-cadena-nacional-que-se-emitira-esta-noche-con-un-balance-de-su-gestion-20261222-0064.html",
         "image": "https://www.rosario3.com/__export/1797982519485/sites/rosario3/img/2026/12/22/cadena_nacional_milei.jpg_1825222445.jpg",
-        "summary": "El mensaje presidencial se transmitirá a las 20.30 y tendrá una duración aproximada de 16 minutos. El mandatario repasará las dificultades económicas de 2026 y defenderá las medidas de su Gobierno",
+        "summary": "El Presidente presentó un esquema de respaldo de US$120.000 millones que incluye swaps con Estados Unidos y China, reservas del Banco Central, exportaciones, inversiones y operaciones de futuros. Además, defendió el programa económico y anticipó que 2027 será un año de…",
         "pubDate": "2026-12-22T12:00:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El presidente Milei agradeció a los argentinos por \"soportar 18 meses difíciles\"",
+        "link": "https://www.lacapital.com.ar/politica/el-presidente-milei-agradecio-los-argentinos-soportar-18-meses-dificiles-n10299085.html",
+        "image": "https://media.lacapital.com.ar/p/0ec3d9fd1382cbf8bb44abb07efaca28/adjuntos/203/imagenes/103/608/0103608231/2026-12-22-milei.jpg",
+        "summary": "El mandatario habló por cadena nacional y remarcó: \"Hemos atravesado un diciembre tranquilo y en paz\"",
+        "pubDate": "2026-12-23T00:06:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El boom de las compras a China suma presión sobre el comercio en Navidad",
         "link": "https://www.lacapital.com.ar/economia/el-boom-las-compras-china-suma-presion-el-comercio-navidad-n10299078.html",
         "image": "https://media.lacapital.com.ar/p/be3eae1a219a6d805585137ebc3bb9d9/adjuntos/203/imagenes/103/608/0103608178/1200x675/smart/compras-navidad-consumo.jpeg",
@@ -168,8 +177,8 @@
       },
       {
         "source": "La Capital",
-        "title": "Trueno regresa a Rosario: dónde y cómo conseguir la entradas",
-        "link": "https://www.lacapital.com.ar/zoom/trueno-regresa-rosario-donde-y-como-conseguir-la-entradas-n10299015.html",
+        "title": "Trueno regresa a Rosario: dónde y cómo conseguir las entradas",
+        "link": "https://www.lacapital.com.ar/zoom/trueno-regresa-rosario-donde-y-como-conseguir-las-entradas-n10299015.html",
         "image": "https://media.lacapital.com.ar/p/17e1b78510b77d27de826b3e9cd99d96/adjuntos/203/imagenes/103/607/0103607657/1200x675/smart/image-2026-12-22t150536338.png",
         "summary": "El rapero dará un show como parte del ciclo Las Noches de Lunario. La cita será el 27 de febrero en La Segunda Seguros Arena",
         "pubDate": "2026-12-22T23:31:00+00:00",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c3f9ad52d15e24e6e9b510f134be9549/adjuntos/203/imagenes/103/464/0103464666/1200x675/smart/image-2026-10-12t224235551.png",
         "summary": "El Charrúa y el club de la familia Messi volverán a compartir zona. Cuándo se jugará el clásico del Matador contra el Salaíto",
         "pubDate": "2026-12-22T22:12:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Amplían acusación a Matías Gazzani: exponen sus comienzos y más vínculos con policías",
-        "link": "https://www.lacapital.com.ar/policiales/amplian-acusacion-matias-gazzani-exponen-sus-comienzos-y-mas-vinculos-policias-n10299057.html",
-        "image": "https://media.lacapital.com.ar/p/cd5868bd49bf461a3534f4f1ad50fdd4/adjuntos/203/imagenes/103/607/0103607964/1200x675/smart/gazzanienaudiencia.png",
-        "summary": "Fiscales federales lo indagaron por el secuestro de 168 kilos de marihuana en enero de 2024, episodio que develó el vínculo con otro narco y la protección policial",
-        "pubDate": "2026-12-22T21:36:46+00:00",
         "approxTime": false
       }
     ]
