@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:31:16.899669+00:00",
+  "generatedAt": "2026-12-23T10:01:18.293870+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,11 +141,29 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "La Vigil despide el año con música, circo y una gran fiesta en las calles de Tablada",
-        "link": "https://www.lacapital.com.ar/zoom/la-vigil-despide-el-ano-musica-circo-y-una-gran-fiesta-las-calles-tablada-n10299038.html",
-        "image": "https://media.lacapital.com.ar/p/88cd758b3bc021b0a94dcf93235ae662/adjuntos/203/imagenes/103/607/0103607868/1200x675/smart/image-2026-12-22t170206400.png",
-        "summary": "La séptima edición de la Fiesta en la Calle será este sábado 26 de diciembre, con entrada libre y gratuita, y una variada grilla musical",
-        "pubDate": "2026-12-23T09:15:00+00:00",
+        "title": "De Rosario a París: la artista que unió el Paraná con el Sena",
+        "link": "https://www.lacapital.com.ar/la-ciudad/de-rosario-paris-la-artista-que-unio-el-parana-el-sena-n10299025.html",
+        "image": "https://media.lacapital.com.ar/p/ade4ca5efd2e0855147ac28d536fbcf2/adjuntos/203/imagenes/103/607/0103607867/1200x675/smart/maria-cosatto-1.jpg",
+        "summary": "La artista plástica rosarina María Cosatto unió el río Paraná con el Sena a través de su obra Étreinte Océan",
+        "pubDate": "2026-12-23T09:35:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Endeudamiento en Rosario: crecieron un 68% los reclamos por deudas y refinanciaciones",
+        "link": "https://www.lacapital.com.ar/la-ciudad/endeudamiento-rosario-crecieron-un-68-los-reclamos-deudas-y-refinanciaciones-n10298937.html",
+        "image": "https://media.lacapital.com.ar/p/8bc66de153230476557796cc89ac80a6/adjuntos/203/imagenes/102/428/0102428493/1200x675/smart/mercado-pagojpg.jpg",
+        "summary": "La Oficina del Consumidor advierte sobre el endeudamiento circular. Muchas familias toman nuevos créditos para cubrir gastos básicos o deudas anteriores",
+        "pubDate": "2026-12-23T09:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Sergio Hernández, entrenador de básquet: \"Rosario siempre nos dio muchas alegrías\"",
+        "link": "https://www.lacapital.com.ar/ovacion/sergio-hernandez-entrenador-basquet-rosario-siempre-nos-dio-muchas-alegrias-n10298988.html",
+        "image": "https://media.lacapital.com.ar/p/5173f0fc59387043ad7b1395fd24adc7/adjuntos/203/imagenes/103/607/0103607341/oveja.jpg",
+        "summary": "\"Oveja\" estará presente en la ciudad para el 17º campus que lleva su nombre. La cita es en Náutico Sportivo Avellaneda del 28 al 30 de diciembre",
+        "pubDate": "2026-12-23T09:30:00+00:00",
         "approxTime": false
       },
       {
@@ -159,11 +177,11 @@
       },
       {
         "source": "La Capital",
-        "title": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's un mes después",
-        "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-un-mes-despues-n10298847.html",
-        "image": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
-        "summary": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
-        "pubDate": "2026-12-23T09:10:00+00:00",
+        "title": "La Vigil despide el año con música, circo y una gran fiesta en las calles de Tablada",
+        "link": "https://www.lacapital.com.ar/zoom/la-vigil-despide-el-ano-musica-circo-y-una-gran-fiesta-las-calles-tablada-n10299038.html",
+        "image": "https://media.lacapital.com.ar/p/88cd758b3bc021b0a94dcf93235ae662/adjuntos/203/imagenes/103/607/0103607868/1200x675/smart/image-2026-12-22t170206400.png",
+        "summary": "La séptima edición de la Fiesta en la Calle será este sábado 26 de diciembre, con entrada libre y gratuita, y una variada grilla musical",
+        "pubDate": "2026-12-23T09:15:00+00:00",
         "approxTime": false
       },
       {
@@ -172,6 +190,15 @@
         "link": "https://www.lacapital.com.ar/agro/el-inta-analiza-el-genoma-del-cannabis-mejorar-cultivos-agricolas-n10299036.html",
         "image": "https://media.lacapital.com.ar/p/ab56afb7ce57681db714c1dd0669992d/adjuntos/203/imagenes/100/606/0100606773/cannabis-marihuana-mmm-2023-rosario-argentina-foto-ap-69261537-1jpg.jpg",
         "summary": "Investigadores del Inta analizaron el comportamiento de regiones del ADN de la planta medicinal. Los resultados abren la puerta a marcadores moleculares de alta precisión para granos como soja, trigo, arroz y cebada",
+        "pubDate": "2026-12-23T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's un mes después",
+        "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-un-mes-despues-n10298847.html",
+        "image": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
+        "summary": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
         "pubDate": "2026-12-23T09:10:00+00:00",
         "approxTime": false
       },
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ce95d0fc3cf144f514c9f3a9273489ba/adjuntos/203/imagenes/023/314/0023314618/1200x675/smart/puertojpg.jpg",
         "summary": "El superávit comercial de la cuenta corriente, impulsado por bienes y secundario, fue de u$s 790 millones, pero la deuda externa aumentó u$s 1.327 millones.",
         "pubDate": "2026-12-23T00:23:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El presidente Milei agradeció a los argentinos por \"soportar 18 meses difíciles\"",
-        "link": "https://www.lacapital.com.ar/politica/el-presidente-milei-agradecio-los-argentinos-soportar-18-meses-dificiles-n10299085.html",
-        "image": "https://media.lacapital.com.ar/p/0ec3d9fd1382cbf8bb44abb07efaca28/adjuntos/203/imagenes/103/608/0103608231/2026-12-22-milei.jpg",
-        "summary": "Javier Milei habló por cadena nacional y remarcó: \"Hemos atravesado un diciembre tranquilo y en paz\"",
-        "pubDate": "2026-12-23T00:06:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El boom de las compras a China suma presión sobre el comercio en Navidad",
-        "link": "https://www.lacapital.com.ar/economia/el-boom-las-compras-china-suma-presion-el-comercio-navidad-n10299078.html",
-        "image": "https://media.lacapital.com.ar/p/be3eae1a219a6d805585137ebc3bb9d9/adjuntos/203/imagenes/103/608/0103608178/1200x675/smart/compras-navidad-consumo.jpeg",
-        "summary": "Los pedidos a través de plataformas internacionales se multiplicaron por seis en dos años, aunque la diferencia de precios con los comercios nacionales económicos es cada vez menor",
-        "pubDate": "2026-12-22T23:46:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un joven rosarino dará el salto al TC Mouras y sueña con llegar al Turismo Carretera",
-        "link": "https://www.lacapital.com.ar/motores/un-joven-rosarino-dara-el-salto-al-tc-mouras-y-suena-llegar-al-turismo-carretera-n10298347.html",
-        "image": "https://media.lacapital.com.ar/p/15993ac8056d99b6bff21c38804c50a1/adjuntos/203/imagenes/103/600/0103600121/1200x675/smart/ignacio-monti-tc-mouras-1.jpeg",
-        "summary": "Ignacio Monti, piloto de 21 años, se destacó en la Fórmula 2 y pasará a competir en autos con techo, con el sueño de llegar a la máxima categoría nacional",
-        "pubDate": "2026-12-22T23:45:00+00:00",
         "approxTime": false
       }
     ]
