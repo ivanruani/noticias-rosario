@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:01:18.293870+00:00",
+  "generatedAt": "2026-12-23T10:31:18.768039+00:00",
   "sites": {
     "rosario3": [
       {
@@ -115,7 +115,7 @@
         "title": "Realizaron 27 allanamientos contra Los Monos: dos detenidos y secuestro de drogas, armas y dinero",
         "link": "https://www.rosario3.com/policiales/realizaron-27-allanamientos-contra-los-monos-dos-detenidos-y-secuestro-de-drogas-armas-y-dinero-20261222-0066.html",
         "image": "https://www.rosario3.com/__export/1797976539707/sites/rosario3/img/2026/12/22/pdi.jpg_1825222445.jpg",
-        "summary": "Los procedimientos se llevaron adelante en los barrios Las Flores y La Granada, en el marco de una investigación por hechos de violencia y presuntos vínculos con la organización narcocriminal. La Policía secuestró 80 teléfonos celulares, casi 25 millones de pesos y más de 23.000…",
+        "summary": "Los procedimientos se llevaron adelante por parte de la División de Inteligencia de la PDI en los barrios Las Flores y La Granada, en el marco de una investigación por hechos de violencia y presuntos vínculos con la organización narcocriminal. Se secuestraron 80 celulares, casi…",
         "pubDate": "2026-12-22T11:48:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Tragedia en Landeta: dos primos de 3 y 4 años murieron ahogados en una pileta",
+        "link": "https://www.lacapital.com.ar/la-region/tragedia-landeta-dos-primos-3-y-4-anos-murieron-ahogados-una-pileta-n10299105.html",
+        "image": "https://media.lacapital.com.ar/p/60a59982109b2343e790eb1c7c887bf5/adjuntos/203/imagenes/101/203/0101203782/1200x675/smart/imagelandetajpg.jpg",
+        "summary": "La localidad del departamento San Martín, a unos 200 kilómetros de Rosario, se encuentra en estado de conmoción",
+        "pubDate": "2026-12-23T10:21:49+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Timbúes destinó casi $50 millones a un bono de fin de año y avanza con la construcción del costurero comunal",
+        "link": "https://www.lacapital.com.ar/la-region/timbues-destino-casi-50-millones-un-bono-fin-ano-y-avanza-la-construccion-del-costurero-comunal-n10299084.html",
+        "image": "https://media.lacapital.com.ar/p/268bbe70d57d51ac8a9ec464f194853e/adjuntos/203/imagenes/103/608/0103608218/1200x675/smart/timbues-costurero-comunal-3.jpeg",
+        "summary": "Antonio Fiorenza confirmó el refuerzo económico para los beneficiarios de la Tarjeta Timbúes Social en su recorrida por las obras prontas a inaugurarse",
+        "pubDate": "2026-12-23T10:00:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "De Rosario a París: la artista que unió el Paraná con el Sena",
@@ -186,19 +204,19 @@
       },
       {
         "source": "La Capital",
-        "title": "El Inta analiza el genoma del cannabis para mejorar cultivos agrícolas",
-        "link": "https://www.lacapital.com.ar/agro/el-inta-analiza-el-genoma-del-cannabis-mejorar-cultivos-agricolas-n10299036.html",
-        "image": "https://media.lacapital.com.ar/p/ab56afb7ce57681db714c1dd0669992d/adjuntos/203/imagenes/100/606/0100606773/cannabis-marihuana-mmm-2023-rosario-argentina-foto-ap-69261537-1jpg.jpg",
-        "summary": "Investigadores del Inta analizaron el comportamiento de regiones del ADN de la planta medicinal. Los resultados abren la puerta a marcadores moleculares de alta precisión para granos como soja, trigo, arroz y cebada",
+        "title": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's un mes después",
+        "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-un-mes-despues-n10298847.html",
+        "image": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
+        "summary": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
         "pubDate": "2026-12-23T09:10:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Por qué Central jugó días después del estallido de diciembre de 2001 y Newell's un mes después",
-        "link": "https://www.lacapital.com.ar/ovacion/por-que-central-jugo-dias-despues-del-estallido-diciembre-2001-y-newells-un-mes-despues-n10298847.html",
-        "image": "https://media.lacapital.com.ar/p/90372f2c5200e9e0474dbedaa5b90e48/adjuntos/203/imagenes/103/605/0103605554/image-92.png",
-        "summary": "Hace justamente 25 años, un 23 de diciembre, debían disputarse los partidos de canallas y leprosos, pero fueron postergados y reprogramados",
+        "title": "El Inta analiza el genoma del cannabis para mejorar cultivos agrícolas",
+        "link": "https://www.lacapital.com.ar/agro/el-inta-analiza-el-genoma-del-cannabis-mejorar-cultivos-agricolas-n10299036.html",
+        "image": "https://media.lacapital.com.ar/p/ab56afb7ce57681db714c1dd0669992d/adjuntos/203/imagenes/100/606/0100606773/cannabis-marihuana-mmm-2023-rosario-argentina-foto-ap-69261537-1jpg.jpg",
+        "summary": "Investigadores del Inta analizaron el comportamiento de regiones del ADN de la planta medicinal. Los resultados abren la puerta a marcadores moleculares de alta precisión para granos como soja, trigo, arroz y cebada",
         "pubDate": "2026-12-23T09:10:00+00:00",
         "approxTime": false
       },
@@ -249,29 +267,11 @@
       },
       {
         "source": "La Capital",
-        "title": "FOTON pone en marcha el primer camión pesado 100% eléctrico de la Argentina",
-        "link": "https://www.lacapital.com.ar/novedades/foton-pone-marcha-el-primer-camion-pesado-100-electrico-la-argentina-n10299086.html",
-        "image": "https://media.lacapital.com.ar/p/16445c826331ae574480fd9b83583843/adjuntos/203/imagenes/103/608/0103608252/1200x675/smart/federico-reser-gerente-estrategia-y-producto-juan-esteban-rios-transporte-er.jpg",
-        "summary": "Se trata de un FOTON e-Auman R, un camión pesado 100% eléctrico adquirido por Transporte Esteban Ríos para operar en el corredor logístico de Unilever entre Pilar y Tortuguitas. Su incorporación representa un avance hacia un transporte de cargas de alta eficiencia operativa y…",
-        "pubDate": "2026-12-23T00:25:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "La falta de compradores golpea la confianza de la industria y el comercio",
         "link": "https://www.lacapital.com.ar/economia/la-falta-compradores-golpea-la-confianza-la-industria-y-el-comercio-n10299063.html",
         "image": "https://media.lacapital.com.ar/p/b56e2379465b809eb67b82df7380a33b/adjuntos/203/imagenes/101/765/0101765035/1200x675/1541x1109:1561x1129/industria-metalmecanicajpg.jpg",
         "summary": "Las últimas encuestas del Indec muestran un deterioro de las expectativas empresariales y escasas perspectivas de recuperación de la actividad industrial en el inicio de 2027",
         "pubDate": "2026-12-23T00:25:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El superávit comercial sostuvo el saldo positivo de la cuenta corriente",
-        "link": "https://www.lacapital.com.ar/economia/el-superavit-comercial-sostuvo-el-saldo-positivo-la-cuenta-corriente-n10299080.html",
-        "image": "https://media.lacapital.com.ar/p/ce95d0fc3cf144f514c9f3a9273489ba/adjuntos/203/imagenes/023/314/0023314618/1200x675/smart/puertojpg.jpg",
-        "summary": "El superávit comercial de la cuenta corriente, impulsado por bienes y secundario, fue de u$s 790 millones, pero la deuda externa aumentó u$s 1.327 millones.",
-        "pubDate": "2026-12-23T00:23:00+00:00",
         "approxTime": false
       }
     ]
