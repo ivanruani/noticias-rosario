@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-23T15:31:03.237369+00:00",
+  "generatedAt": "2026-12-23T16:01:16.065607+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Condenaron a 6 policías por el millonario desvío de fondos destinado a la carga de combustible de patrulleros",
-        "link": "https://www.rosario3.com/policiales/condenaron-a-6-policias-por-el-millonario-desvio-de-fondos-destinado-a-la-carga-de-combustible-de-patrulleros-20261223-0019.html",
-        "image": "https://www.rosario3.com/__export/1774101102621/sites/rosario3/img/2023/05/30/jefatura_policia_unidad_regional_2.jpg_928314580.jpg",
-        "summary": "Los seis aceptaron un juicio abreviado este martes. Recibieron una pena de 3 años de prisión y multas económicas que van desde los 3 hasta los 9 millones de pesos",
+        "title": "Navidad en Rosario: cómo serán los controles de alcoholemia y la recolección de residuos durante las fiestas",
+        "link": "https://www.rosario3.com/informaciongeneral/navidad-en-rosario-como-seran-los-controles-de-alcoholemia-y-la-recoleccion-de-residuos-durante-las-fiestas-20261223-0018.html",
+        "image": "https://www.rosario3.com/__export/1798033647653/sites/rosario3/img/2026/12/23/timthumb_-2-.jpeg_928314581.jpeg",
+        "summary": "Desde la medianoche del 25 habrá operativos de tránsito y control del espacio público, mientras que el servicio de recolección tendrá modificaciones el 24 y estará suspendido durante toda la jornada de Navidad",
         "pubDate": "2026-12-23T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Audiencia en el Centro de Justicia Penal: \"Era imposible que Lucía se suicide\"",
+        "link": "https://www.rosario3.com/policiales/audiencia-en-el-centro-de-justicia-penal-era-imposible-que-lucia-se-suicide-20261223-0028.html",
+        "image": "https://www.rosario3.com/__export/1798040865017/sites/rosario3/img/2026/12/23/luciahome.jpg_928314581.jpg",
+        "summary": "Parientes y allegados de la joven de 23 años asesinada se concentraron en las puertas del edificio judicial de Mitre y Virasoro a la espera de la imputación formal contra el novio de la chica. Los allegados desmintieron de plano las coartadas esgrimidas por el detenido y…",
+        "pubDate": "2026-12-23T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,24 +26,15 @@
         "link": "https://www.rosario3.com/politica/para-ganar-hay-que-jugar-el-desafiante-video-de-bullrich-de-cara-a-las-elecciones-presidenciales-del-2027-20261223-0023.html",
         "image": "https://www.rosario3.com/__export/1798036776181/sites/rosario3/img/2026/12/23/bullrich_ancho_de_espada_spot_milei.jpg_928314580.jpg",
         "summary": "Con música de BOM, la senadora nacional lanzó un nuevo spot que reafirma su intención de competir por el Ejecutivo el año que viene. “Quiero vale cuatro”, reta la exministra de Seguridad con música de Lali de fondo",
-        "pubDate": "2026-12-23T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Schmuck quiere ser intendenta: \"No dependo de ningún varón, mi candidatura es una decisión colectiva\"",
-        "link": "https://www.rosario3.com/politica/schmuck-quiere-ser-intendenta-no-dependo-de-ningun-varon-mi-candidatura-es-una-decision-colectiva-20261223-0021.html",
-        "image": "https://www.rosario3.com/__export/1798035294672/sites/rosario3/img/2026/12/23/schmuck1.jpg_928314581.jpg",
-        "summary": "La titular del cuerpo deliberativo local repasó las ordenanzas clave del período, como la regulación de las aplicaciones de viajes y la prohibición de cuidacoches. Además, valoró el equilibrio fiscal alcanzado junto a Pablo Javkin, remarcó la baja de los índices delictivos en…",
         "pubDate": "2026-12-23T11:58:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Temporal en Rosario: 60 milímetros en pocas horas y unos 40 reclamos por problemas con el arbolado",
-        "link": "https://www.rosario3.com/informaciongeneral/temporal-en-rosario-60-milimetros-en-pocas-horas-y-unos-40-reclamos-por-problemas-con-el-arbolado-20261223-0016.html",
-        "image": "https://www.rosario3.com/__export/1798031731015/sites/rosario3/img/2026/10/22/lluvia.jpg_1825222445.jpg",
-        "summary": "El titular de Protección Civil, Gonzalo Ratner, indicó que las precipitaciones que comenzaron este martes por la noche estuvieron acompañadas por una intensa actividad eléctrica, pero sin ráfagas fuertes de viento. La mayoría de los reclamos fueron por ramas quebradas debido al…",
+        "title": "Condenaron a 6 policías por el millonario desvío de fondos destinado a la carga de combustible de patrulleros",
+        "link": "https://www.rosario3.com/policiales/condenaron-a-6-policias-por-el-millonario-desvio-de-fondos-destinado-a-la-carga-de-combustible-de-patrulleros-20261223-0019.html",
+        "image": "https://www.rosario3.com/__export/1774101102621/sites/rosario3/img/2023/05/30/jefatura_policia_unidad_regional_2.jpg_928314580.jpg",
+        "summary": "Los seis aceptaron un juicio abreviado este martes. Recibieron una pena de 3 años de prisión y multas económicas que van desde los 3 hasta los 9 millones de pesos",
         "pubDate": "2026-12-23T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,37 +49,37 @@
       },
       {
         "source": "Rosario3",
-        "title": "¿Va por la reelección? Pullaro habló de su candidatura y sorprendió con su respuesta",
-        "link": "https://www.rosario3.com/politica/va-por-la-reeleccion-pullaro-hablo-de-su-candidatura-y-sorprendio-con-su-respuesta-20261223-0008.html",
-        "image": "https://www.rosario3.com/__export/1790716197998/sites/rosario3/img/2026/09/29/pullaro.jpg_1825222445.jpg",
-        "summary": "En diálogo con la prensa del norte provincial, el mandatario santafesino se refirió a las declaraciones partidarias que lo impulsaron para un nuevo mandato al frente de la Casa Gris. Aseguró que la continuidad de la gestión no depende de nombres propios y remarcó la necesidad de…",
+        "title": "Otro estudio privado revela un aumento de la pobreza en este año",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/otro-estudio-privado-revela-un-aumento-de-la-pobreza-en-este-ano-20261223-0026.html",
+        "image": "https://www.rosario3.com/__export/1798040402388/sites/rosario3/img/2026/09/24/pobreza.jpg_1825222445.jpg",
+        "summary": "El Departamento de Economía de la Universidad Torcuato Di Tella registró una suba de la tasa de pobreza de 4,6 puntos en el semestre junio–noviembre de 2026, con relación al mismo período del año pasado. Es tras el ataque libertario a la cifra de la UCA, que también había…",
         "pubDate": "2026-12-23T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El clima en Rosario: lluvias intensas bajo un alerta de amarillo intermitente",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-lluvias-intensas-bajo-un-alerta-de-amarillo-intermitente-20261223-0005.html",
-        "image": "https://www.rosario3.com/__export/1798022008182/sites/rosario3/img/2026/12/23/cielotormenta.jpg_928314581.jpg",
-        "summary": "Desde el martes a la noche, se suceden tormentas con copiosa caida de agua y actividad eléctrica constante. El pronóstico advierte que el fenómeno persistirá toda la mañana y regresará a la noche, mientras que a la tarde la región quedará fuera del alerta. El panorama para el 24…",
+        "title": "Temporal en Rosario: 60 milímetros en pocas horas y unos 40 reclamos por problemas con el arbolado",
+        "link": "https://www.rosario3.com/informaciongeneral/temporal-en-rosario-60-milimetros-en-pocas-horas-y-unos-40-reclamos-por-problemas-con-el-arbolado-20261223-0016.html",
+        "image": "https://www.rosario3.com/__export/1798031731015/sites/rosario3/img/2026/10/22/lluvia.jpg_1825222445.jpg",
+        "summary": "El titular de Protección Civil, Gonzalo Ratner, indicó que las precipitaciones que comenzaron este martes por la noche estuvieron acompañadas por una intensa actividad eléctrica, pero sin ráfagas fuertes de viento. La mayoría de los reclamos fueron por ramas quebradas debido al…",
         "pubDate": "2026-12-23T11:54:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Murió Clint Eastwood, el icónico actor y director que marcó 70 años de cine",
-        "link": "https://www.rosario3.com/ocio/murio-clint-eastwood-el-iconico-actor-y-director-que-marco-70-anos-de-cine-20261223-0004.html",
-        "image": "https://www.rosario3.com/__export/1798022404261/sites/rosario3/img/2026/12/23/clint_eastwood_1.jpg_638104536.jpg",
-        "summary": "El legendario actor y director estadounidense, ganador de cuatro premios Óscar y figura clave del western, murió este martes a los 96 años en su casa de Carmel, California",
+        "title": "¿Va por la reelección? Pullaro habló de su candidatura y sorprendió con su respuesta",
+        "link": "https://www.rosario3.com/politica/va-por-la-reeleccion-pullaro-hablo-de-su-candidatura-y-sorprendio-con-su-respuesta-20261223-0008.html",
+        "image": "https://www.rosario3.com/__export/1790716197998/sites/rosario3/img/2026/09/29/pullaro.jpg_1825222445.jpg",
+        "summary": "En diálogo con la prensa del norte provincial, el mandatario santafesino se refirió a las declaraciones partidarias que lo impulsaron para un nuevo mandato al frente de la Casa Gris. Aseguró que la continuidad de la gestión no depende de nombres propios y remarcó la necesidad de…",
         "pubDate": "2026-12-23T11:53:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El vínculo de Clint Eastwood con el argentino Lalo Schifrin, el compositor de Harry el sucio",
-        "link": "https://www.rosario3.com/ocio/el-vinculo-de-clint-eastwood-con-el-argentino-lalo-schifrin-el-compositor-de-harry-el-sucio-20261223-0009.html",
-        "image": "https://www.rosario3.com/__export/1798026664186/sites/rosario3/img/2026/12/23/dos.jpg_888936037.jpg",
-        "summary": "Antes de iniciar una etapa prolífica como director, el fallecido actor encarnó al emblemático al inspector Harry Callahan cuya banda de sonido fue compuesta por el pianista nacido en Lanús",
+        "title": "Schmuck quiere ser intendenta: \"No dependo de ningún varón, mi candidatura es una decisión colectiva\"",
+        "link": "https://www.rosario3.com/politica/schmuck-quiere-ser-intendenta-no-dependo-de-ningun-varon-mi-candidatura-es-una-decision-colectiva-20261223-0021.html",
+        "image": "https://www.rosario3.com/__export/1798035294672/sites/rosario3/img/2026/12/23/schmuck1.jpg_928314581.jpg",
+        "summary": "La titular del cuerpo deliberativo local repasó las ordenanzas clave del período, como la regulación de las aplicaciones de viajes y la prohibición de cuidacoches. Además, valoró el equilibrio fiscal alcanzado junto a Pablo Javkin, remarcó la baja de los índices delictivos en…",
         "pubDate": "2026-12-23T11:52:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Diputados rechazó tratar la prórroga del Estatuto del Periodista: cómo votaron los legisladores santafesinos",
+        "link": "https://www.rosario3.com/informaciongeneral/diputados-rechazo-tratar-la-prorroga-del-estatuto-del-periodista-que-perdera-vigencia-en-2027-20261223-0025.html",
+        "image": "https://www.rosario3.com/__export/1798039102176/sites/rosario3/img/2026/12/23/diputados1.png_928314580.png",
+        "summary": "La iniciativa para extender por seis meses el estatuto tenía media sanción del Senado pero no hubo voluntad política de los bloques mayoritarios de la Cámara baja para que se discuta en el recinto. Su derogación está prevista para el 1° de enero de 2027 por la Ley de…",
+        "pubDate": "2026-12-23T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Cerca de 50 muertos han dejado en Perú dos grandes aludes de tierra y rocas",
         "link": "https://www.rosario3.com/informaciongeneral/cerca-de-50-muertos-han-dejado-en-peru-dos-grandes-aludes-de-tierra-y-rocas-20261223-0024.html",
         "image": "https://www.rosario3.com/__export/1798038434765/sites/rosario3/img/2026/12/23/peru1.jpg_928314581.jpg",
         "summary": "Tuvieron lugar en los Andes, en menos de una semana, a la vez que las lluvias causadas por el fenómeno climático de El Niño han afectado al norte del país y han disparado en la costa una epidemia de dengue que acumula más de 180.000 contagios y 251 fallecidos",
-        "pubDate": "2026-12-23T11:50:00+00:00",
+        "pubDate": "2026-12-23T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,24 +116,15 @@
         "link": "https://www.rosario3.com/ocio/zoe-hochbaum-hija-del-dueno-de-radio-con-vos-critico-el-despido-de-alejandro-bercovich-y-renuncio-me-parece-un-horror-20261223-0012.html",
         "image": "https://www.rosario3.com/__export/1798027641249/sites/rosario3/img/2026/12/23/zoe_hochbaum.jpg_54252853.jpg",
         "summary": "La actriz y productora de cine es hija del empresario Gabriel Hochbaum. A través de una publicación en redes sociales manifestó su desacuerdo con la desvinculación y anunció que el programa Elenco Inestable tampoco continúa",
-        "pubDate": "2026-12-23T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Por sembrar \"temor público\", dieron tres meses de prisión preventiva al hombre que prendió fuego la puerta del PJ rosarino",
-        "link": "https://www.rosario3.com/policiales/por-sembrar-temor-publico-dieron-tres-meses-de-prision-preventiva-al-hombre-que-prendio-fuego-la-puerta-del-pj-rosarino-20261223-0010.html",
-        "image": "https://www.rosario3.com/__export/1797702666790/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_928314581.jpg",
-        "summary": "Este martes fue formalmente imputado el principal sospechoso del ataque incendiario a la sede del Partido Justicialista de Sarmiento y Pellegrini. Tras reconstruir sus movimientos aquella madrugada del 8 de diciembre, lo acusaron de intimidación pública y generar “alarma…",
         "pubDate": "2026-12-23T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Claves del día: Milei promete dólares, el Congreso divide aguas y se mueve la banca santafesina | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-milei-promete-dolares-el-congreso-divide-aguas-y-se-mueve-la-banca-santafesina-20261223-0001.html",
-        "image": "https://www.rosario3.com/__export/1798020456674/sites/rosario3/img/2026/12/22/javier_milei.jpg_1896661181.jpg",
-        "summary": "Milei prometió respaldo financiero para 2027, mientras el Congreso aprobó Presupuesto y Súper RIGI y frenó el acuerdo con Estados Unidos. En Santa Fe se proyectan movimientos bancarios y energéticos, con la industria todavía bajo presión",
+        "title": "El clima en Rosario: lluvias intensas bajo un alerta de amarillo intermitente",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-lluvias-intensas-bajo-un-alerta-de-amarillo-intermitente-20261223-0005.html",
+        "image": "https://www.rosario3.com/__export/1798022008182/sites/rosario3/img/2026/12/23/cielotormenta.jpg_928314581.jpg",
+        "summary": "Desde el martes a la noche, se suceden tormentas con copiosa caida de agua y actividad eléctrica constante. El pronóstico advierte que el fenómeno persistirá toda la mañana y regresará a la noche, mientras que a la tarde la región quedará fuera del alerta. El panorama para el 24…",
         "pubDate": "2026-12-23T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,42 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Patricia Bullrich publicó un video y alimentó las versiones de candidatura de cara a 2027",
+        "link": "https://www.lacapital.com.ar/politica/patricia-bullrich-publico-un-video-y-alimento-las-versiones-candidatura-cara-2027-n10299165.html",
+        "image": "https://media.lacapital.com.ar/p/cce056ff7f0af198c1faa8c925282ac9/adjuntos/203/imagenes/103/609/0103609333/1200x675/smart/patricia-bullrich.png",
+        "summary": "La jefa del bloque de LLA en el Senado difundió una producción que aludía al truco y la Casa Rosada. \"Es bailar o quedarse mirando\", escribió",
+        "pubDate": "2026-12-23T15:50:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Controles durante los festejos de Navidad: más de 100 agentes trabajarán en Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/controles-los-festejos-navidad-mas-100-agentes-trabajaran-rosario-n10299179.html",
+        "image": "https://media.lacapital.com.ar/p/96f446db95e163133c24d6b6e37f1ac1/adjuntos/203/imagenes/102/118/0102118547/1200x675/smart/control-alcoholemia02jpg.jpg",
+        "summary": "La Municipalidad realizará pruebas de alcoholemia desde la medianoche del 25 de diciembre con tres fiestas grandes en agenda",
+        "pubDate": "2026-12-23T15:48:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Rosario se suma a la expectativa por la nueva serie de Harry Potter",
+        "link": "https://www.lacapital.com.ar/zoom/rosario-se-suma-la-expectativa-la-nueva-serie-harry-potter-n10299182.html",
+        "image": "https://media.lacapital.com.ar/p/c9efa440e5ec65770c16fceb3eafde2a/adjuntos/203/imagenes/103/609/0103609522/1200x675/smart/snitch.png",
+        "summary": "La Pottermanía ya se siente en todo el mundo y la ciudad no se quedó afuera. Una Snitch gigante en el Monumento, la elegida de HBO para los rosarinos",
+        "pubDate": "2026-12-23T15:37:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Quedó detenido el conductor de una camioneta que mató a un ciclista de 82 años",
+        "link": "https://www.lacapital.com.ar/la-ciudad/quedo-detenido-el-conductor-una-camioneta-que-mato-un-ciclista-82-anos-n10299174.html",
+        "image": "https://media.lacapital.com.ar/p/3aab2a43cd2fe4d90960074213bc7654/adjuntos/203/imagenes/103/604/0103604000/1200x675/smart/ciclista-embestido.jpg",
+        "summary": "Un fiscal ordenó su arresto al confirmarse que estaba borracho y drogado al provocar un incidente vial en el que terminó con su vehículo volcado",
+        "pubDate": "2026-12-23T15:30:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Amplían plazos para la quiebra de Bioceres SA y los acreedores se quejan de la demora",
@@ -172,7 +208,7 @@
         "link": "https://www.lacapital.com.ar/la-capital/jose-belizan-mas-cerca-el-prestigioso-obstetra-rosarino-que-desafio-la-dictadura-n10298175.html",
         "image": "https://media.lacapital.com.ar/p/454dc11be1ce070fd2fee020660e829d/adjuntos/203/imagenes/103/609/0103609301/1200x675/smart/dr-belizan.jpg",
         "summary": "Recibió un premio, que es la antesala del Nobel, por sus aportes en salud materno infantil que salvaron vidas en todo el mundo. En diálogo con Florencia O´Keeffe recordó, además, el Golpe del 76, y el exilio",
-        "pubDate": "2026-12-23T13:41:09+00:00",
+        "pubDate": "2026-12-23T13:41:00+00:00",
         "approxTime": false
       },
       {
@@ -236,42 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/51d9c05f2db877e68003bc2c278a27ad/adjuntos/203/imagenes/103/608/0103608746/1200x675/smart/romina-manguel.png",
         "summary": "La conductora dijo que tiene motivos para quedarse y para irse, cuestionó la salida de Bercovich y defendió la pluralidad de la radio",
         "pubDate": "2026-12-23T11:48:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ozempic y fiestas: las recomendaciones que no pueden obviar los pacientes",
-        "link": "https://www.lacapital.com.ar/salud/ozempic-y-fiestas-las-recomendaciones-que-no-pueden-obviar-los-pacientes-n10298914.html",
-        "image": "https://media.lacapital.com.ar/p/59040eafea8dbed8a0d9ae6fa98ce19d/adjuntos/203/imagenes/103/606/0103606667/1200x675/smart/fiesta-ozempic-comida.jpg",
-        "summary": "El uso de la droga para bajar de peso alcanzó niveles altísimos en el 2026. ¿Una \"comilona\" puede dejar efectos adversos en el cuerpo de los que usan el fármaco? Qué pasa con el alcohol",
-        "pubDate": "2026-12-23T11:38:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Allanamientos contra Los Monos: detenidos y secuestro armas, celulares y droga",
-        "link": "https://www.lacapital.com.ar/policiales/allanamientos-contra-los-monos-detenidos-y-secuestro-armas-celulares-y-droga-n10299110.html",
-        "image": "https://media.lacapital.com.ar/p/a0d4e7d57565478fa6aee03c0fe12d23/adjuntos/203/imagenes/103/608/0103608633/1200x675/smart/allanamientos-los-monos.png",
-        "summary": "Los procedimientos se realizaron durante en los barrios Las Flores y la Granada, en la zona sur de Rosario",
-        "pubDate": "2026-12-23T11:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "The Trust Project: por qué tener medios de comunicación confiables importa más que nunca",
-        "link": "https://www.lacapital.com.ar/informacion-general/the-trust-project-que-tener-medios-comunicacion-confiables-importa-mas-que-nunca-n10299111.html",
-        "image": "https://media.lacapital.com.ar/p/5559f1097f0f5a03f10eca5d4259c5b6/adjuntos/203/imagenes/100/468/0100468436/1200x675/smart/24m-archivo-museo-la-memoria-foto-sebastian-suarez-meccia-la-capital-75510482jpg.jpg",
-        "summary": "Entrevista a Sally Lehrman, directora y fundadora de The Trust Project. Esta semana, Diario La Capital obtuvo el estándar internacional de calidad impulsado por ese consorcio de medios",
-        "pubDate": "2026-12-23T11:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Milkaut lanza yogures Zero sin lactosa, sin grasas, sin azúcares añadidos y sin edulcorantes",
-        "link": "https://www.lacapital.com.ar/novedades/milkaut-lanza-yogures-zero-lactosa-grasas-azucares-anadidos-y-edulcorantes-n10294504.html",
-        "image": "https://media.lacapital.com.ar/p/14f8cb26004da6e5dd42753b11e4af50/adjuntos/203/imagenes/103/556/0103556694/1200x675/smart/milkaut-lanza-yogures-zero-lactosa-grasas-azucares-anadidos-y-edulcorantes.jpg",
-        "summary": "La láctea con origen en Franck sumó seis variedades en pote de 180 gramos y sachet de 900 gramos, en sabores natural, frutilla y vainilla, con aportes de entre 9 y 31 gramos de proteína",
-        "pubDate": "2026-12-23T11:00:00+00:00",
         "approxTime": false
       }
     ]
