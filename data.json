@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:01:13.224181+00:00",
+  "generatedAt": "2026-12-23T02:31:10.327882+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Fito Páez otra vez tuvo que suspender un show por el mal clima",
+        "link": "https://www.lacapital.com.ar/zoom/fito-paez-otra-vez-tuvo-que-suspender-un-show-el-mal-clima-n10299097.html",
+        "image": "https://media.lacapital.com.ar/p/97c7600130d3ad41efb2bb6aef665d18/adjuntos/203/imagenes/103/608/0103608424/2026-12-22-fito-paez.jpg",
+        "summary": "Ya habían sonado algunos temas cuando la actividad eléctrica obligó a parar el concierto, que nuevamente será reprogramado",
+        "pubDate": "2026-12-23T02:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Encontraron un gran mosaico donde Aristóteles educó a Alejandro Magno",
         "link": "https://www.lacapital.com.ar/informacion-general/encontraron-un-gran-mosaico-donde-aristoteles-educo-alejandro-magno-n10299095.html",
         "image": "https://media.lacapital.com.ar/p/d9a4e87f905bd6526a749c3df91d3cbd/adjuntos/203/imagenes/103/608/0103608378/2026-12-22-mosaico-grecia-82976654.jpg",
@@ -189,7 +198,7 @@
         "title": "El presidente Milei agradeció a los argentinos por \"soportar 18 meses difíciles\"",
         "link": "https://www.lacapital.com.ar/politica/el-presidente-milei-agradecio-los-argentinos-soportar-18-meses-dificiles-n10299085.html",
         "image": "https://media.lacapital.com.ar/p/0ec3d9fd1382cbf8bb44abb07efaca28/adjuntos/203/imagenes/103/608/0103608231/2026-12-22-milei.jpg",
-        "summary": "El mandatario habló por cadena nacional y remarcó: \"Hemos atravesado un diciembre tranquilo y en paz\"",
+        "summary": "Javier Milei habló por cadena nacional y remarcó: \"Hemos atravesado un diciembre tranquilo y en paz\"",
         "pubDate": "2026-12-23T00:06:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
         "summary": "A pesar de que el fenómeno comenzará a perder fuerza en los próximos meses, sus efectos se sentirán más allá de su desarrollo y piden no relajarse",
         "pubDate": "2026-12-22T22:43:41+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Imputaron a Adorni y a su esposa por presunta evasión tributaria",
-        "link": "https://www.lacapital.com.ar/politica/imputaron-adorni-y-su-esposa-presunta-evasion-tributaria-n10299072.html",
-        "image": "https://media.lacapital.com.ar/p/e08f36abf39e02c14202795c39b5a0c7/adjuntos/203/imagenes/103/608/0103608073/2026-12-22-adorni.jpg",
-        "summary": "La causa quedó radicada en el fuero Penal Económico, luego de que el expediente por posible enriquecimiento ilícito cambiara de jurisdicción",
-        "pubDate": "2026-12-22T22:31:00+00:00",
         "approxTime": false
       }
     ]
