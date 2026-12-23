@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-23T14:01:18.566239+00:00",
+  "generatedAt": "2026-12-23T14:31:28.992093+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Condenaron a 6 policías por el millonario desvío de fondos destinado a la carga de combustible de patrulleros",
+        "link": "https://www.rosario3.com/policiales/condenaron-a-6-policias-por-el-millonario-desvio-de-fondos-destinado-a-la-carga-de-combustible-de-patrulleros-20261223-0019.html",
+        "image": "https://www.rosario3.com/__export/1774101102621/sites/rosario3/img/2023/05/30/jefatura_policia_unidad_regional_2.jpg_928314580.jpg",
+        "summary": "Los seis aceptaron un juicio abreviado este martes. Recibieron una pena de 3 años de prisión y multas económicas que van desde los 3 hasta los 9 millones de pesos",
+        "pubDate": "2026-12-23T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Vranicich: \"Los fiscales ponen el cuerpo todos los días ante el crimen organizado\"",
         "link": "https://www.rosario3.com/informaciongeneral/vranicich-los-fiscales-ponen-el-cuerpo-todos-los-dias-ante-el-crimen-organizado-20261223-0015.html",
         "image": "https://www.rosario3.com/__export/1798031496139/sites/rosario3/img/2026/12/23/vranicich.jpg_928314581.jpg",
         "summary": "La jefa de los fiscales santafesinos repasó los resultados del trabajo institucional y analizó las tensiones que afrontan los funcionarios en causas complejas. Remarcó que no admitirá irregularidades tras la detención del exfiscal Ríos Artacho, y respaldó los dichos de Horacio…",
-        "pubDate": "2026-12-23T12:00:00+00:00",
+        "pubDate": "2026-12-23T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Schmuck quiere ser intendenta: \"No dependo de ningún varón, mi candidatura es una decisión colectiva\"",
+        "link": "https://www.rosario3.com/politica/schmuck-quiere-ser-intendenta-no-dependo-de-ningun-varon-mi-candidatura-es-una-decision-colectiva-20261223-0021.html",
+        "image": "https://www.rosario3.com/__export/1798035294672/sites/rosario3/img/2026/12/23/schmuck1.jpg_928314581.jpg",
+        "summary": "La titular del cuerpo deliberativo local repasó las ordenanzas clave del período, como la regulación de las aplicaciones de viajes y la prohibición de cuidacoches. Además, valoró el equilibrio fiscal alcanzado junto a Pablo Javkin, remarcó la baja de los índices delictivos en…",
+        "pubDate": "2026-12-23T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,24 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/temporal-en-rosario-60-milimetros-en-pocas-horas-y-unos-40-reclamos-por-problemas-con-el-arbolado-20261223-0016.html",
         "image": "https://www.rosario3.com/__export/1798031731015/sites/rosario3/img/2026/10/22/lluvia.jpg_1825222445.jpg",
         "summary": "El titular de Protección Civil, Gonzalo Ratner, indicó que las precipitaciones que comenzaron este martes por la noche estuvieron acompañadas por una intensa actividad eléctrica, pero sin ráfagas fuertes de viento. La mayoría de los reclamos fueron por ramas quebradas debido al…",
-        "pubDate": "2026-12-23T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Por sembrar \"temor público\", dieron tres meses de prisión preventiva al hombre que prendió fuego la puerta del PJ rosarino",
-        "link": "https://www.rosario3.com/policiales/por-sembrar-temor-publico-dieron-tres-meses-de-prision-preventiva-al-hombre-que-prendio-fuego-la-puerta-del-pj-rosarino-20261223-0010.html",
-        "image": "https://www.rosario3.com/__export/1797702666790/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_928314581.jpg",
-        "summary": "Este martes fue formalmente imputado el principal sospechoso del ataque incendiario a la sede del Partido Justicialista de Sarmiento y Pellegrini. Tras reconstruir sus movimientos aquella madrugada del 8 de diciembre, lo acusaron de intimidación pública y generar “alarma…",
-        "pubDate": "2026-12-23T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Milei recibe a Pedro Rosemblat en Casa Rosada: la sátira de Gelatina y cómo ver la nota en vivo",
-        "link": "https://www.rosario3.com/politica/milei-recibe-a-pedro-rosemblat-en-casa-rosada-la-satira-de-gelatina-y-como-ver-la-nota-en-vivo-20261223-0014.html",
-        "image": "https://www.rosario3.com/__export/1798029291843/sites/rosario3/img/2026/12/23/milei_y_pepe.jpg_338774103.jpg",
-        "summary": "Esta tarde el presidente recibirá al periodista para un mano a mano a partir de las 16. Según transcendió, pidió evitar temas personales; algo que muchos interpretaron por el vínculo matrimonial de Rosemblat con Lali, la artista a la que el Jefe de Estado atacó en más de una…",
         "pubDate": "2026-12-23T11:57:00+00:00",
         "approxTime": true
       },
@@ -94,19 +94,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Conmoción en una localidad santafesina por la muerte de dos primos de 3 y 4 años que se ahogaron en una pileta",
-        "link": "https://www.rosario3.com/informaciongeneral/conmocion-en-una-localidad-santafesina-por-la-muerte-de-dos-primos-de-3-y-4-anos-que-se-ahogaron-en-una-pileta-20261222-0074.html",
-        "image": "https://www.rosario3.com/__export/1797990073065/sites/rosario3/img/2026/12/22/landeta.jpg_928314580.jpg",
-        "summary": "El trágico episodio ocurrió este martes en una vivienda particular de Landeta. Los niños fueron encontrados sin vida en una piscina familiar. Los habría hallado un joven que realizaba tareas de corte de pasto en el domicilio",
-        "pubDate": "2026-12-22T11:50:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
         "title": "Zoe Hochbaum, hija del dueño de Radio Con Vos, criticó el despido de Alejandro Bercovich y renunció: “Me parece un horror”",
         "link": "https://www.rosario3.com/ocio/zoe-hochbaum-hija-del-dueno-de-radio-con-vos-critico-el-despido-de-alejandro-bercovich-y-renuncio-me-parece-un-horror-20261223-0012.html",
         "image": "https://www.rosario3.com/__export/1798027641249/sites/rosario3/img/2026/12/23/zoe_hochbaum.jpg_54252853.jpg",
         "summary": "La actriz y productora de cine es hija del empresario Gabriel Hochbaum. A través de una publicación en redes sociales manifestó su desacuerdo con la desvinculación y anunció que el programa Elenco Inestable tampoco continúa",
+        "pubDate": "2026-12-23T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Por sembrar \"temor público\", dieron tres meses de prisión preventiva al hombre que prendió fuego la puerta del PJ rosarino",
+        "link": "https://www.rosario3.com/policiales/por-sembrar-temor-publico-dieron-tres-meses-de-prision-preventiva-al-hombre-que-prendio-fuego-la-puerta-del-pj-rosarino-20261223-0010.html",
+        "image": "https://www.rosario3.com/__export/1797702666790/sites/rosario3/img/2026/12/09/sede_pj_2.jpg_928314581.jpg",
+        "summary": "Este martes fue formalmente imputado el principal sospechoso del ataque incendiario a la sede del Partido Justicialista de Sarmiento y Pellegrini. Tras reconstruir sus movimientos aquella madrugada del 8 de diciembre, lo acusaron de intimidación pública y generar “alarma…",
         "pubDate": "2026-12-23T11:49:00+00:00",
         "approxTime": true
       },
