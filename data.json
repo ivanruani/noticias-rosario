@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:31:10.327882+00:00",
+  "generatedAt": "2026-12-23T03:01:20.638494+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Murió Clint Eastwood, una de las grandes leyendas de Hollywood",
+        "link": "https://www.lacapital.com.ar/zoom/murio-clint-eastwood-una-las-grandes-leyendas-hollywood-n10299099.html",
+        "image": "https://media.lacapital.com.ar/p/e57a2394a54dcbd5c67afd1c24226e6c/adjuntos/203/imagenes/103/608/0103608447/2026-12-22-clint-eastwood.jpg",
+        "summary": "El actor, director, político y pianista de jazz tenía 96 años y sumaba cuatro premios Oscar por \"Los imperdonables\" y \"Million Dollar Baby\"",
+        "pubDate": "2026-12-23T02:37:35+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Fito Páez otra vez tuvo que suspender un show por el mal clima",
         "link": "https://www.lacapital.com.ar/zoom/fito-paez-otra-vez-tuvo-que-suspender-un-show-el-mal-clima-n10299097.html",
         "image": "https://media.lacapital.com.ar/p/97c7600130d3ad41efb2bb6aef665d18/adjuntos/203/imagenes/103/608/0103608424/2026-12-22-fito-paez.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/fc3b04fdc548d94b12c7ad4acf704bab/adjuntos/203/imagenes/103/608/0103608166/capi-plantel-e8e16c4.jpg",
         "summary": "Capibaras XV presentaron el plantel con el que afrontarán su segunda participación en esta competición. Arrancan el 19 de febrero ante Peñarol, en Rosario",
         "pubDate": "2026-12-22T23:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Niño: anticipan un pico en enero y se observan las primeras muestras de debilitamiento",
-        "link": "https://www.lacapital.com.ar/informacion-general/el-nino-anticipan-un-pico-enero-y-se-observan-las-primeras-muestras-debilitamiento-n10298933.html",
-        "image": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
-        "summary": "A pesar de que el fenómeno comenzará a perder fuerza en los próximos meses, sus efectos se sentirán más allá de su desarrollo y piden no relajarse",
-        "pubDate": "2026-12-22T22:43:41+00:00",
         "approxTime": false
       }
     ]
