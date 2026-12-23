@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:01:16.065607+00:00",
+  "generatedAt": "2026-12-23T16:31:05.616006+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,33 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Se viene una agenda cultural con actividades gratuitas para el verano en Villa Gobernador Gálvez",
+        "link": "https://www.lacapital.com.ar/la-region/se-viene-una-agenda-cultural-actividades-gratuitas-el-verano-villa-gobernador-galvez-n10299202.html",
+        "image": "https://media.lacapital.com.ar/p/518864a244159c648269d8b9c573ab24/adjuntos/203/imagenes/103/609/0103609647/1200x675/smart/vgg-talleres-verano.jpeg",
+        "summary": "La programación incluye talleres artísticos para chicos, una capacitación en muralismo y encuentros familiares en las plazas con propuestas recreativas que se extenderán todo enero y febrero",
+        "pubDate": "2026-12-23T16:26:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Los Menores y la caída de Gazzani: el trabajo de La Capital, clave para entender el mapa criminal",
+        "link": "https://www.lacapital.com.ar/policiales/los-menores-y-la-caida-gazzani-el-trabajo-la-capital-clave-entender-el-mapa-criminal-n10299135.html",
+        "image": "https://media.lacapital.com.ar/p/950eb6446252c9ae2824601f020c9852/adjuntos/203/imagenes/102/066/0102066485/1200x675/smart/menoresjpg.jpg",
+        "summary": "Como cada vez que las noticias policiales copan la agenda local, La Capital ratifica su compromiso con la audiencia",
+        "pubDate": "2026-12-23T16:20:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "BOM, de Lali y Miranda!, fue elegido como mejor álbum argentino de 2026: en marzo, en Rosario",
+        "link": "https://www.lacapital.com.ar/zoom/bom-lali-y-miranda-fue-elegido-como-mejor-album-argentino-2026-marzo-rosario-n10299196.html",
+        "image": "https://media.lacapital.com.ar/p/dab87431988e4aa04315a6f1b6d32a16/adjuntos/203/imagenes/103/609/0103609635/1200x675/smart/image-2026-12-23t130148620.png",
+        "summary": "El disco que reúne a la cantante y al dúo pop, que llegará a la ciudad en marzo, quedó en el primer puesto del ranking de Rolling Stone Argentina",
+        "pubDate": "2026-12-23T16:04:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Patricia Bullrich publicó un video y alimentó las versiones de candidatura de cara a 2027",
         "link": "https://www.lacapital.com.ar/politica/patricia-bullrich-publico-un-video-y-alimento-las-versiones-candidatura-cara-2027-n10299165.html",
         "image": "https://media.lacapital.com.ar/p/cce056ff7f0af198c1faa8c925282ac9/adjuntos/203/imagenes/103/609/0103609333/1200x675/smart/patricia-bullrich.png",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/da8b6ca87f50c5e53fd43b3db8be668d/adjuntos/203/imagenes/103/608/0103608941/1200x675/smart/pileta-chicos.png",
         "summary": "Consternación por la muerte de dos chicos en una pileta de la localidad de Landeta. La Sociedad Argentina de Pediatría difundió recomendaciones para tener en cuenta",
         "pubDate": "2026-12-23T12:37:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Gonzalo Belloso reveló el mensaje que recibió de Ángel Di María tras el sorteo del fixture 2027",
-        "link": "https://www.lacapital.com.ar/ovacion/gonzalo-belloso-revelo-el-mensaje-que-recibio-angel-di-maria-el-sorteo-del-fixture-2027-n10299109.html",
-        "image": "https://media.lacapital.com.ar/p/31fe6fcf94ac488e837e6ef8bc27288e/adjuntos/203/imagenes/102/878/0102878534/belloso.JPG",
-        "summary": "El presidente de Central contó que el delantero le hizo hincapié en que el primer clásico del año ante Newell's coincidirá con la fecha de su cumpleaños",
-        "pubDate": "2026-12-23T12:12:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Evacuaron un condominio de departamentos por un incendio en el barrio Refinería",
-        "link": "https://www.lacapital.com.ar/la-ciudad/evacuaron-un-condominio-departamentos-un-incendio-el-barrio-refineria-n10299115.html",
-        "image": "https://media.lacapital.com.ar/p/91890a26a283662fa2f832c735fea57e/adjuntos/203/imagenes/103/608/0103608978/incendio-condo-refinerias01.jpg",
-        "summary": "Dos personas fueron atendidas luego del siniestro. El resto de los habitantes del edificio se retiraron por orden de la policía y los bomberos",
-        "pubDate": "2026-12-23T12:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Romina Manguel habló sobre la crisis de Radio Con Vos y no descartó irse",
-        "link": "https://www.lacapital.com.ar/informacion-general/romina-manguel-hablo-la-crisis-radio-vos-y-no-descarto-irse-n10299119.html",
-        "image": "https://media.lacapital.com.ar/p/51d9c05f2db877e68003bc2c278a27ad/adjuntos/203/imagenes/103/608/0103608746/1200x675/smart/romina-manguel.png",
-        "summary": "La conductora dijo que tiene motivos para quedarse y para irse, cuestionó la salida de Bercovich y defendió la pluralidad de la radio",
-        "pubDate": "2026-12-23T11:48:00+00:00",
         "approxTime": false
       }
     ]
