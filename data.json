@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:31:07.154160+00:00",
+  "generatedAt": "2026-12-23T01:01:19.957214+00:00",
   "sites": {
     "rosario3": [
       {
@@ -40,11 +40,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Fito Páez tuvo que volver a suspender su show por la tormenta: \"Vamos a frenar, voy a volver y lo vamos a hacer\"",
+        "link": "https://www.rosario3.com/ocio/fito-paez-cierra-el-ano-en-rosario-con-tres-conciertos-para-volar-20261217-0022.html",
+        "image": "https://www.rosario3.com/__export/1797987305895/sites/rosario3/img/2026/03/15/fito_1.jpg_54252848.jpg",
+        "summary": "La presentación que inicialmente se había postergado el jueves por las inclemencias del tiempo tuvo que detenerse a poco de haberse iniciado este martes",
+        "pubDate": "2026-12-17T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Milei visitó Diputados, cantó con el oficialismo y se burló de la oposición con gestos de llanto",
         "link": "https://www.rosario3.com/politica/milei-visito-diputados-canto-con-el-oficialismo-y-se-burlo-de-la-oposicion-con-gestos-de-llanto-20261222-0069.html",
         "image": "https://www.rosario3.com/__export/1797980374123/sites/rosario3/img/2026/12/22/milei_1.jpg_1825222467.jpg",
         "summary": "El Presidente llegó al Congreso junto a Karina Milei después de grabar el mensaje de fin de año. Su presencia fue recibida con aplausos y cánticos de La Libertad Avanza, mientras que legisladores opositores expresaron su rechazo y algunos bloques abandonaron el recinto",
-        "pubDate": "2026-12-22T11:56:00+00:00",
+        "pubDate": "2026-12-22T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/imputaron-a-manuel-adorni-y-a-su-esposa-por-presunta-evasion-tributaria-20261222-0056.html",
         "image": "https://www.rosario3.com/__export/1797969264949/sites/rosario3/img/2026/12/22/adorni.jpg_1825222445.jpg",
         "summary": "La fiscal Gabriela Ruiz Morales impulsó la investigación en el fuero Penal Económico, luego de que se descartara la hipótesis de enriquecimiento ilícito. La causa busca determinar el origen de más de US$ 523.000 que habrían quedado fuera del sistema tributario",
-        "pubDate": "2026-12-22T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Diputados sancionó el Presupuesto 2027 y el Súper RIGI tras aceptar los cambios del Senado",
-        "link": "https://www.rosario3.com/politica/diputados-sanciono-el-presupuesto-2027-y-el-super-rigi-tras-aceptar-los-cambios-del-senado-20261222-0049.html",
-        "image": "https://www.rosario3.com/__export/1797965991939/sites/rosario3/img/2026/12/22/diputados.jpg_982625323.jpg",
-        "summary": "La Cámara Baja convirtió en ley ambos proyectos en una sesión con debate acotado, luego de que cayera por falta de quórum una sesión prevista en la Cámara Alta sobre el acuerdo comercial con Estados Unidos",
         "pubDate": "2026-12-22T11:54:00+00:00",
         "approxTime": true
       },
@@ -121,10 +121,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Buscan a un tercer mono tití que falta en Rosario: \"No puede estar solo y probablemente se muera\"",
-        "link": "https://www.rosario3.com/informaciongeneral/buscan-a-un-tercer-mono-titi-que-falta-en-rosario-no-puede-estar-solo-y-probablemente-se-muera-20261222-0047.html",
-        "image": "https://www.rosario3.com/__export/1797965105101/sites/rosario3/img/2026/12/22/monos_1.jpg_928314580.jpg",
-        "summary": "El ejemplar recuperado en barrio Las Flores fue derivado al centro de rescate La Esmeralda. Claudio Patalano, especialista de Mundo Aparte, dijo que tres monos oriundos de Brasil fueron traficados y vendidos en la región. Remarcó que falta hallar a uno y que esos animales sufren…",
+        "title": "Diputados sancionó el Presupuesto 2027 y el Súper RIGI tras aceptar los cambios del Senado",
+        "link": "https://www.rosario3.com/politica/diputados-sanciono-el-presupuesto-2027-y-el-super-rigi-tras-aceptar-los-cambios-del-senado-20261222-0049.html",
+        "image": "https://www.rosario3.com/__export/1797965991939/sites/rosario3/img/2026/12/22/diputados.jpg_982625323.jpg",
+        "summary": "La Cámara Baja convirtió en ley ambos proyectos en una sesión con debate acotado, luego de que cayera por falta de quórum una sesión prevista en la Cámara Alta sobre el acuerdo comercial con Estados Unidos",
         "pubDate": "2026-12-22T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "La falta de compradores golpea la confianza de la industria y el comercio",
+        "link": "https://www.lacapital.com.ar/economia/la-falta-compradores-golpea-la-confianza-la-industria-y-el-comercio-n10299063.html",
+        "image": "https://media.lacapital.com.ar/p/b56e2379465b809eb67b82df7380a33b/adjuntos/203/imagenes/101/765/0101765035/1200x675/1541x1109:1561x1129/industria-metalmecanicajpg.jpg",
+        "summary": "Las últimas encuestas del Indec muestran un deterioro de las expectativas empresariales y escasas perspectivas de recuperación de la actividad industrial en el inicio de 2027",
+        "pubDate": "2026-12-23T00:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "FOTON pone en marcha el primer camión pesado 100% eléctrico de la Argentina",
+        "link": "https://www.lacapital.com.ar/novedades/foton-pone-marcha-el-primer-camion-pesado-100-electrico-la-argentina-n10299086.html",
+        "image": "https://media.lacapital.com.ar/p/16445c826331ae574480fd9b83583843/adjuntos/203/imagenes/103/608/0103608252/1200x675/smart/federico-reser-gerente-estrategia-y-producto-juan-esteban-rios-transporte-er.jpg",
+        "summary": "Se trata de un FOTON e-Auman R, un camión pesado 100% eléctrico adquirido por Transporte Esteban Ríos para operar en el corredor logístico de Unilever entre Pilar y Tortuguitas. Su incorporación representa un avance hacia un transporte de cargas de alta eficiencia operativa y…",
+        "pubDate": "2026-12-23T00:25:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El superávit comercial sostuvo el saldo positivo de la cuenta corriente",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1b6eff409f9bba430bde51494bb2b4cc/adjuntos/203/imagenes/027/675/0027675180/1200x675/smart/14_celina-mutti-lovera_74413551__04-12-2019__200x800jpg.jpg",
         "summary": "A pesar de la baja del 18% en los embarques, la carne bovina acumuló ingresos récord por más de u$s 4.700 millones en el año",
         "pubDate": "2026-12-22T22:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central ya tiene la fecha para arrancar la pretemporada de cara a un exigente 2027",
-        "link": "https://www.lacapital.com.ar/ovacion/central-ya-tiene-la-fecha-arrancar-la-pretemporada-cara-un-exigente-2027-n10299066.html",
-        "image": "https://media.lacapital.com.ar/p/e1d88cdb2285861ab11b0eea02ad9bab/adjuntos/203/imagenes/103/608/0103608025/dimar.jpg",
-        "summary": "El cuerpo técnico canalla fijó el lunes 4 de enero para el regreso a los trabajos. El primer semestre tendrá el torneo Apertura y la Copa Libertadores",
-        "pubDate": "2026-12-22T22:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Incendio en la sede del PJ: el abogado del detenido asegura que no hubo motivación ideológica",
-        "link": "https://www.lacapital.com.ar/policiales/incendio-la-sede-del-pj-el-abogado-del-detenido-asegura-que-no-hubo-motivacion-ideologica-n10298976.html",
-        "image": "https://media.lacapital.com.ar/p/6a1274eb62d05c58655eb4fb28044bb5/adjuntos/203/imagenes/101/243/0101243941/1200x675/smart/imagejpg.jpg",
-        "summary": "Carlos Varela, representante de César Oscar R., despegó a su cliente de \"cualquier pelea ideológica\". El hombre quedó preso por intimidación pública y daños",
-        "pubDate": "2026-12-22T22:13:31+00:00",
         "approxTime": false
       }
     ]
