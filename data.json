@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:24:43.984861+00:00",
+  "generatedAt": "2026-12-23T00:31:07.154160+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El superávit comercial sostuvo el saldo positivo de la cuenta corriente",
+        "link": "https://www.lacapital.com.ar/economia/el-superavit-comercial-sostuvo-el-saldo-positivo-la-cuenta-corriente-n10299080.html",
+        "image": "https://media.lacapital.com.ar/p/ce95d0fc3cf144f514c9f3a9273489ba/adjuntos/203/imagenes/023/314/0023314618/1200x675/smart/puertojpg.jpg",
+        "summary": "El superávit comercial de la cuenta corriente, impulsado por bienes y secundario, fue de u$s 790 millones, pero la deuda externa aumentó u$s 1.327 millones.",
+        "pubDate": "2026-12-23T00:23:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El presidente Milei agradeció a los argentinos por \"soportar 18 meses difíciles\"",
         "link": "https://www.lacapital.com.ar/politica/el-presidente-milei-agradecio-los-argentinos-soportar-18-meses-dificiles-n10299085.html",
         "image": "https://media.lacapital.com.ar/p/0ec3d9fd1382cbf8bb44abb07efaca28/adjuntos/203/imagenes/103/608/0103608231/2026-12-22-milei.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/6a1274eb62d05c58655eb4fb28044bb5/adjuntos/203/imagenes/101/243/0101243941/1200x675/smart/imagejpg.jpg",
         "summary": "Carlos Varela, representante de César Oscar R., despegó a su cliente de \"cualquier pelea ideológica\". El hombre quedó preso por intimidación pública y daños",
         "pubDate": "2026-12-22T22:13:31+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ascenso: Central Córdoba, Argentino y Leones FC ya conocen a sus rivales en el torneo de la Primera C",
-        "link": "https://www.lacapital.com.ar/ovacion/ascenso-central-cordoba-argentino-y-leones-fc-ya-conocen-sus-rivales-el-torneo-la-primera-c-n10299070.html",
-        "image": "https://media.lacapital.com.ar/p/c3f9ad52d15e24e6e9b510f134be9549/adjuntos/203/imagenes/103/464/0103464666/1200x675/smart/image-2026-10-12t224235551.png",
-        "summary": "El Charrúa y el club de la familia Messi volverán a compartir zona. Cuándo se jugará el clásico del Matador contra el Salaíto",
-        "pubDate": "2026-12-22T22:12:00+00:00",
         "approxTime": false
       }
     ]
