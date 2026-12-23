@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:31:06.713170+00:00",
+  "generatedAt": "2026-12-23T20:36:49.634450+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Murió un piloto de automovilismo de 27 años que corrió en karting, TC Mouras y TC Pista",
+        "link": "https://www.lacapital.com.ar/ovacion/murio-un-piloto-automovilismo-27-anos-que-corrio-karting-tc-mouras-y-tc-pista-n10299281.html",
+        "image": "https://media.lacapital.com.ar/p/24efae035d27c57e18add859166e35b9/adjuntos/203/imagenes/103/610/0103610555/1200x675/smart/image-3.jpg",
+        "summary": "El cuerpo de Rubén Degoumois, que también era abogado, fue hallado en la casaquinta donde vivía, en la ciudad de Reconquista",
+        "pubDate": "2026-12-23T20:31:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Perón, la deuda y \"alta coimera\": las mejores 21 frases del Milei vs Rosemblat",
         "link": "https://www.lacapital.com.ar/peron-la-deuda-y-alta-coimera-las-mejores-21-frases-del-milei-vs-rosemblat-n10299278.html",
         "image": "https://media.lacapital.com.ar/p/b03dd8397488f855bdf415f757981ca8/adjuntos/203/imagenes/103/610/0103610260/1200x675/smart/milei-gelatina-2312-1.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c3f9ad52d15e24e6e9b510f134be9549/adjuntos/203/imagenes/103/464/0103464666/1200x675/smart/image-2026-10-12t224235551.png",
         "summary": "El Charrúa y el club de la familia Messi volverán a compartir zona. Cuándo se jugará el clásico rosarino del Matador contra el Salaíto",
         "pubDate": "2026-12-23T17:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tiroteo y detenidos en Buenos Aires: se investiga presuntos vínculos con Rosario",
-        "link": "https://www.lacapital.com.ar/policiales/tiroteo-y-detenidos-buenos-aires-se-investiga-presuntos-vinculos-rosario-n10299217.html",
-        "image": "https://media.lacapital.com.ar/p/4b081eee1cd5a210035527c6d14decaf/adjuntos/203/imagenes/103/609/0103609854/1200x675/smart/rn-8-operativo-gendarmeria-2312.jpg",
-        "summary": "Agentes de la fuerza federal interceptaron una camioneta en la ruta nacional 8 y ante la resistencia hubo intercambio de disparos. Todo quedó registrado por un camionero",
-        "pubDate": "2026-12-23T17:47:00+00:00",
         "approxTime": false
       }
     ]
