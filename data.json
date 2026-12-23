@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:31:20.629768+00:00",
+  "generatedAt": "2026-12-23T14:01:18.566239+00:00",
   "sites": {
     "rosario3": [
       {
@@ -130,15 +130,42 @@
       },
       {
         "source": "Rosario3",
-        "title": "La Corte Suprema dejó firme la absolución del intendente de Rufino en una causa por negociaciones incompatibles con la función pública",
-        "link": "https://www.rosario3.com/informaciongeneral/la-corte-suprema-dejo-firme-la-absolucion-del-intendente-de-rufino-en-una-causa-por-negociaciones-incompatibles-con-la-funcion-publica-20261222-0073.html",
-        "image": "https://www.rosario3.com/__export/1797984737385/sites/rosario3/img/2026/12/22/intendente_rufino.jpg_928314580.jpg",
-        "summary": "El máximo tribunal de Justicia de la Nación declaró inadmisible un recurso presentado por el fiscal Mauro Menéndez y cerró el proceso penal contra Abel Lattanzi. Había sido condenado en primera instancia en 2023 por una contratación de una empresa vinculada a su familia, pero…",
-        "pubDate": "2026-12-22T11:46:00+00:00",
+        "title": "Claves del día: Milei promete dólares, el Congreso divide aguas y se mueve la banca santafesina | Ecos365",
+        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-milei-promete-dolares-el-congreso-divide-aguas-y-se-mueve-la-banca-santafesina-20261223-0001.html",
+        "image": "https://www.rosario3.com/__export/1798020456674/sites/rosario3/img/2026/12/22/javier_milei.jpg_1896661181.jpg",
+        "summary": "Milei prometió respaldo financiero para 2027, mientras el Congreso aprobó Presupuesto y Súper RIGI y frenó el acuerdo con Estados Unidos. En Santa Fe se proyectan movimientos bancarios y energéticos, con la industria todavía bajo presión",
+        "pubDate": "2026-12-23T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "José Belizán: el prestigioso obstetra rosarino que desafió a la Dictadura",
+        "link": "https://www.lacapital.com.ar/la-capital/jose-belizan-mas-cerca-el-prestigioso-obstetra-rosarino-que-desafio-la-dictadura-n10298175.html",
+        "image": "https://media.lacapital.com.ar/p/454dc11be1ce070fd2fee020660e829d/adjuntos/203/imagenes/103/609/0103609301/1200x675/smart/dr-belizan.jpg",
+        "summary": "Recibió un premio, que es la antesala del Nobel, por sus aportes en salud materno infantil que salvaron vidas en todo el mundo. En diálogo con Florencia O´Keeffe recordó, además, el Golpe del 76, y el exilio",
+        "pubDate": "2026-12-23T13:41:09+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Murió Jorge Bocacci, el histórico presentador de \"Titanes en el Ring\" y referente del tango",
+        "link": "https://www.lacapital.com.ar/zoom/murio-jorge-bocacci-el-historico-presentador-titanes-el-ring-y-referente-del-tango-n10299131.html",
+        "image": "https://media.lacapital.com.ar/p/036641973918231020bcc5eb8f525ea7/adjuntos/203/imagenes/103/609/0103609167/1200x675/smart/jorge-bocacci.png",
+        "summary": "Tenía 81 años y estaba internado en Mar de Ajó por complicaciones de salud. Su trayectoria quedó marcada por la televisión y la difusión del tango en la radio",
+        "pubDate": "2026-12-23T13:32:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Javier Milei recibirá a Pedro Rosemblat: todo lo que se sabe de la entrevista en Casa Rosada",
+        "link": "https://www.lacapital.com.ar/politica/javier-milei-recibira-pedro-rosemblat-todo-lo-que-se-sabe-la-entrevista-casa-rosada-n10299151.html",
+        "image": "https://media.lacapital.com.ar/p/6adf5164e807af80aabf5ede958f520e/adjuntos/203/imagenes/103/600/0103600682/1200x675/smart/milei_rosemblat_1280x720.jpg",
+        "summary": "El presidente tendrá un mano a mano con el conductor de Gelatina este miércoles, a las 16. La charla se transmitirá en vivo por YouTube",
+        "pubDate": "2026-12-23T13:31:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Tragedia en Landeta: \"Estamos en shock, el impacto nos atravesó a todos\", dijo la intendenta",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/defa38a7b51b0489060e97d0c13d0687/adjuntos/203/imagenes/103/609/0103609045/timbues-costurero-comunal-3.jpeg",
         "summary": "Antonio Fiorenza confirmó el refuerzo económico para los beneficiarios de la Tarjeta Timbúes Social en su recorrida por las obras prontas a inaugurarse",
         "pubDate": "2026-12-23T10:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "De Rosario a París: la artista que unió el Paraná con el Sena",
-        "link": "https://www.lacapital.com.ar/la-ciudad/de-rosario-paris-la-artista-que-unio-el-parana-el-sena-n10299025.html",
-        "image": "https://media.lacapital.com.ar/p/ade4ca5efd2e0855147ac28d536fbcf2/adjuntos/203/imagenes/103/607/0103607867/1200x675/smart/maria-cosatto-1.jpg",
-        "summary": "La artista plástica rosarina María Cosatto unió el río Paraná con el Sena a través de su obra Étreinte Océan",
-        "pubDate": "2026-12-23T09:35:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Endeudamiento en Rosario: crecieron un 68% los reclamos por deudas y refinanciaciones",
-        "link": "https://www.lacapital.com.ar/la-ciudad/endeudamiento-rosario-crecieron-un-68-los-reclamos-deudas-y-refinanciaciones-n10298937.html",
-        "image": "https://media.lacapital.com.ar/p/8bc66de153230476557796cc89ac80a6/adjuntos/203/imagenes/102/428/0102428493/1200x675/smart/mercado-pagojpg.jpg",
-        "summary": "La Oficina del Consumidor advierte sobre el endeudamiento circular. Muchas familias toman nuevos créditos para cubrir gastos básicos o deudas anteriores",
-        "pubDate": "2026-12-23T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Sergio Hernández, entrenador de básquet: \"Rosario siempre nos dio muchas alegrías\"",
-        "link": "https://www.lacapital.com.ar/ovacion/sergio-hernandez-entrenador-basquet-rosario-siempre-nos-dio-muchas-alegrias-n10298988.html",
-        "image": "https://media.lacapital.com.ar/p/5173f0fc59387043ad7b1395fd24adc7/adjuntos/203/imagenes/103/607/0103607341/oveja.jpg",
-        "summary": "\"Oveja\" estará presente en la ciudad para el 17º campus que lleva su nombre. La cita es en Náutico Sportivo Avellaneda del 28 al 30 de diciembre",
-        "pubDate": "2026-12-23T09:30:00+00:00",
         "approxTime": false
       }
     ]
