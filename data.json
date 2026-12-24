@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:31:04.216150+00:00",
+  "generatedAt": "2026-12-24T02:01:37.277973+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,10 +22,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "La historia de Brenda y su hija moviliza una campaña solidaria para conseguir una vivienda digna",
-        "link": "https://www.rosario3.com/informaciongeneral/la-historia-de-brenda-y-su-hija-moviliza-una-campana-solidaria-para-conseguir-una-vivienda-digna-20261223-0069.html",
-        "image": "https://www.rosario3.com/__export/1798069355438/sites/rosario3/img/2026/12/23/brenda_y_su_hija.jpg_1825222445.jpg",
-        "summary": "La mujer, de 34 años, es ciega y vive con su hija de 7 en una casa precaria. Vecinos y amigos se organizaron para reunir donaciones y reclamar una solución habitacional",
+        "title": "Murió un joven de Funes durante un viaje a Rusia y su familia pide ayuda para repatriar sus restos",
+        "link": "https://www.rosario3.com/informaciongeneral/murio-un-joven-de-funes-durante-un-viaje-a-rusia-y-su-familia-pide-ayuda-para-repatriar-sus-restos-20261223-0066.html",
+        "image": "https://www.rosario3.com/__export/1798064675789/sites/rosario3/img/2026/12/23/nico_marrone.jpg_1825222445.jpg",
+        "summary": "Nicolás Marrone, de 35 años, falleció inesperadamente mientras dormía durante una estadía en el país, donde había viajado junto a su esposa para pasar las fiestas con la familia de ella. Sus allegados buscan reunir 25.000 euros para trasladar sus restos a la Argentina y…",
         "pubDate": "2026-12-23T11:58:00+00:00",
         "approxTime": true
       },
@@ -40,11 +40,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "La reacción del Gobierno tras la entrevista de Milei, el balance de Pedro y el mensaje de Lali",
+        "link": "https://www.rosario3.com/politica/la-reaccion-del-gobierno-tras-la-entrevista-de-milei-el-balance-de-pedro-y-el-mensaje-de-lali-20261223-0073.html",
+        "image": "https://www.rosario3.com/__export/1798076498339/sites/rosario3/img/2026/12/23/milei_rosemblant.jpg_1825222445.jpg",
+        "summary": "Funcionarios y dirigentes oficialistas cuestionaron el cierre del reportaje en la Casa Rosada, mientras el conductor defendió el trabajo de Gelatina y su esposa le dedicó un mensaje de respaldo en redes sociales",
+        "pubDate": "2026-12-23T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Milei dijo que no volvería a hacer el posteo sobre $LIBRA y respondió por el nombramiento de la esposa del juez que lo sobreseyó",
         "link": "https://www.rosario3.com/politica/milei-dijo-que-no-volveria-a-hacer-el-posteo-sobre-libra-y-respondio-por-el-nombramiento-de-la-esposa-del-juez-que-lo-sobreseyo-20261223-0062.html",
         "image": "https://www.rosario3.com/__export/1792786171411/sites/rosario3/img/2026/10/23/libra.jpg_1768679257.jpg",
         "summary": "El presidente negó haber cobrado por promocionar el criptoactivo y aseguró que tampoco lo hizo nadie de su entorno. Calificó como un “error enorme” la intervención de Santiago Caputo durante la entrevista que le había concedido a Jonatan Viale tras el escándalo",
-        "pubDate": "2026-12-23T11:56:00+00:00",
+        "pubDate": "2026-12-23T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/gracias-a-vos-le-cantaron-alta-coimera-milei-cruzo-a-rosemblat-por-la-causa-andis-y-defendio-a-su-hermana-20261223-0059.html",
         "image": "https://www.rosario3.com/__export/1798059344536/sites/rosario3/img/2026/12/23/mileirosemblat.jpg_982625323.jpg",
         "summary": "El presidente cuestionó al conductor de Gelatina por el jingle que se viralizó durante la campaña electoral de 2025 y adelantó que Karina Milei emprenderá acciones judiciales contra él y otros periodistas. Aseguró que los audios atribuidos a Diego Spagnuolo eran falsos, aunque…",
-        "pubDate": "2026-12-23T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Pedro Rosemblat terminó su entrevista con Milei discutiendo sobre Lali Espósito: \"Si dijo que vive del Estado no sabe ni quién es\"",
-        "link": "https://www.rosario3.com/informaciongeneral/pedro-rosemblat-termino-su-entrevista-con-milei-discutiendo-sobre-lali-esposito-si-dijo-que-vive-del-estado-no-sabe-ni-quien-es-20261223-0061.html",
-        "image": "https://www.rosario3.com/__export/1798065224876/sites/rosario3/img/2026/12/23/rosemblatmilei.jpg_982625323.jpg",
-        "summary": "Sobre el final de un extenso reportaje que el conductor de Gelatina le realizó este miércoles al presidente en Casa Rosada, ambos mantuvieron un tenso ida y vuelta por las acusaciones públicas que tanto el propio mandatario como referentes de su espacio lanzaron contra la…",
         "pubDate": "2026-12-23T11:54:00+00:00",
         "approxTime": true
       },
@@ -112,10 +112,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Memes, cruces, polémica y debate: las redes estallaron tras la entrevista de Pedro Rosemblat a Javier Milei",
-        "link": "https://www.rosario3.com/informaciongeneral/memes-cruces-polemica-y-debate-las-redes-estallaron-tras-la-entrevista-de-pedro-rosemblat-a-javier-milei-20261223-0065.html",
-        "image": "https://www.rosario3.com/__export/1798064503012/sites/rosario3/img/2026/12/23/milei_rosemblat_memees.jpg_928314580.jpg",
-        "summary": "El mano a mano entre el conductor de Gelatina y el presidente generó una fuerte repercusión en X y otras plataformas. Los usuarios comentaron las respuestas del mandatario, las repreguntas del periodista y algunos de los momentos más tensos de la charla",
+        "title": "La historia de Brenda y su hija moviliza una campaña solidaria para conseguir una vivienda digna",
+        "link": "https://www.rosario3.com/informaciongeneral/la-historia-de-brenda-y-su-hija-moviliza-una-campana-solidaria-para-conseguir-una-vivienda-digna-20261223-0069.html",
+        "image": "https://www.rosario3.com/__export/1798069355438/sites/rosario3/img/2026/12/23/brenda_y_su_hija.jpg_1825222445.jpg",
+        "summary": "La mujer, de 34 años, es ciega y vive con su hija de 7 en una casa precaria. Vecinos y amigos se organizaron para reunir donaciones y reclamar una solución habitacional",
         "pubDate": "2026-12-23T11:48:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "La actualización del régimen de cabotaje tuvo voces a favor y en contra",
+        "link": "https://www.lacapital.com.ar/la-actualizacion-del-regimen-cabotaje-tuvo-voces-favor-y-contra-n10299319.html",
+        "image": "https://media.lacapital.com.ar/p/9dc54dc748a2496a19941ed549e97002/adjuntos/203/imagenes/103/611/0103611027/2026-12-23-hidrovia.jpg",
+        "summary": "La Cámara de Diputados aprobó el proyecto que actualiza el régimen de cabotaje",
+        "pubDate": "2026-12-24T01:42:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Un ganador del Quini 6 festeja Navidad con tres mil millones de pesos",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/24efae035d27c57e18add859166e35b9/adjuntos/203/imagenes/103/610/0103610555/1200x675/smart/image-3.jpg",
         "summary": "El cuerpo de Rubén Degoumois, que también era abogado, fue hallado en la casaquinta donde vivía, en la ciudad de Reconquista",
         "pubDate": "2026-12-23T20:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Malvinas, la deuda y \"alta coimera\": las 23 frases del Milei vs Rosemblat",
-        "link": "https://www.lacapital.com.ar/malvinas-la-deuda-y-alta-coimera-las-23-frases-del-milei-vs-rosemblat-n10299278.html",
-        "image": "https://media.lacapital.com.ar/p/b03dd8397488f855bdf415f757981ca8/adjuntos/203/imagenes/103/610/0103610260/1200x675/smart/milei-gelatina-2312-1.jpg",
-        "summary": "El presidente recibió al periodista de Gelatina en la Casa Rosada en un mano a mano entre antagonistas. El mandatario dejó definiciones picantes en más de dos horas de entrevista",
-        "pubDate": "2026-12-23T20:17:00+00:00",
         "approxTime": false
       }
     ]
