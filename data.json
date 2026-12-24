@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:01:14.538741+00:00",
+  "generatedAt": "2026-12-24T21:31:04.608652+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Casilda anunció 2.000 nuevas conexiones de gas: Martín Nicolini destacó el trabajo de gestión y planificación detrás del proyecto",
+        "link": "https://www.lacapital.com.ar/casilda-anuncio-2000-nuevas-conexiones-gas-martin-nicolini-destaco-el-trabajo-gestion-y-planificacion-detras-del-proyecto-n10299481.html",
+        "image": "https://media.lacapital.com.ar/p/8a870960417fec4f836b1f756146bc72/adjuntos/203/imagenes/103/612/0103612731/2026-12-24-servcas-casilda-gas-1.jpg",
+        "summary": "El gerente de Servcas presentó los avances que permitirán ampliar el acceso al gas natural en la ciudad",
+        "pubDate": "2026-12-24T21:26:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Una diplomática guyanesa será la primera mujer en conducir la ONU",
+        "link": "https://www.lacapital.com.ar/el-mundo/una-diplomatica-guyanesa-sera-la-primera-mujer-conducir-la-onu-n10299480.html",
+        "image": "https://media.lacapital.com.ar/p/9880cbfe3d9d8fd2454f76223298e5e1/adjuntos/203/imagenes/103/612/0103612687/2026-12-24-pollard-onu.jpg",
+        "summary": "Catherine Pollard será líder interina tras la salida del portugués Guterres y ante la falta de consenso para elegir al próximo secretario general",
+        "pubDate": "2026-12-24T21:18:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Central: Navidad y nueve días más de descanso antes de poner en marcha los motores",
         "link": "https://www.lacapital.com.ar/ovacion/central-navidad-y-nueve-dias-mas-descanso-antes-poner-marcha-los-motores-n10299429.html",
         "image": "https://media.lacapital.com.ar/p/f894ccd4a2c4f2c2a1c6cc3366b96871/adjuntos/203/imagenes/103/612/0103612123/cencml.jpeg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/5c0a08c6c3d1100ea7cd03e63a635e23/adjuntos/203/imagenes/103/612/0103612383/1200x675/smart/image-6.jpg",
         "summary": "Central Córdoba (Rosario) incorporó al delantero David Escalante y el volante ofensivo Carlos Raga. Entre los que siguen en el Charrúa se destaca Matías Giroldi",
         "pubDate": "2026-12-24T18:34:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Diez futbolistas argentinos entre los mejores 100 del año, según el ranking de un diario inglés: Messi, noveno",
-        "link": "https://www.lacapital.com.ar/ovacion/diez-futbolistas-argentinos-los-mejores-100-del-ano-segun-el-ranking-un-diario-ingles-messi-noveno-n10299447.html",
-        "image": "https://media.lacapital.com.ar/p/129cdfcdfa7c5403bf308adbbc17fd74/adjuntos/203/imagenes/103/442/0103442468/arge.jpeg",
-        "summary": "El diario The Guardian incluyó al rosarino y otros nueve subcampeones con la selección en el Mundial 2026.",
-        "pubDate": "2026-12-24T18:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Las tradiciones de Navidad más extrañas celebradas alrededor del mundo",
-        "link": "https://www.lacapital.com.ar/informacion-general/las-tradiciones-navidad-mas-extranas-celebradas-alrededor-del-mundo-n10299191.html",
-        "image": "https://media.lacapital.com.ar/p/5f47682da318870e256e6c55d3123849/adjuntos/203/imagenes/103/609/0103609591/1200x675/smart/image-9.png",
-        "summary": "La festividad se celebra con costumbres muy diversas en los distintos países. En esta nota, las tradiciones más extravagantes en diferentes continentes",
-        "pubDate": "2026-12-24T17:59:00+00:00",
         "approxTime": false
       }
     ]
