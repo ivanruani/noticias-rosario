@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:01:26.682607+00:00",
+  "generatedAt": "2026-12-24T00:31:07.667886+00:00",
   "sites": {
     "rosario3": [
       {
@@ -94,11 +94,29 @@
       },
       {
         "source": "Rosario3",
+        "title": "El Gobierno acelera su plan para privatizar la construcción de una nueva central nuclear",
+        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-acelera-su-plan-para-privatizar-la-construccion-de-una-nueva-central-nuclear-20261223-0068.html",
+        "image": "https://www.rosario3.com/__export/1798069490498/sites/rosario3/img/2026/12/23/nucleoelxctrica.jpg_982625323.jpg",
+        "summary": "La empresa que opera Atucha I, Atucha II y Embalse llamó a inversores a ofertar para instalar la cuarta usina nuclear del país en Zárate. Las ofertas se abrirán el 8 de febrero",
+        "pubDate": "2026-12-23T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La selección argentina prepara una gira por Asia: jugará tres amistosos y espera por la confirmación de los rivales",
+        "link": "https://www.rosario3.com/deportes/la-seleccion-argentina-prepara-una-gira-por-asia-jugara-tres-amistosos-y-espera-por-la-confirmacion-de-los-rivales-20261223-0064.html",
+        "image": "https://www.rosario3.com/__export/1798062702555/sites/rosario3/img/2026/12/23/chiquijapones.jpg_1559198253.jpg",
+        "summary": "La AFA anunció un nuevo acuerdo comercial para que el equipo de Lionel Scaloni dispute tres encuentros en el continente asiático. Las sedes y las fechas todavía no fueron confirmadas y dependen de las autorizaciones correspondientes",
+        "pubDate": "2026-12-23T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Memes, cruces, polémica y debate: las redes estallaron tras la entrevista de Pedro Rosemblat a Javier Milei",
         "link": "https://www.rosario3.com/informaciongeneral/memes-cruces-polemica-y-debate-las-redes-estallaron-tras-la-entrevista-de-pedro-rosemblat-a-javier-milei-20261223-0065.html",
         "image": "https://www.rosario3.com/__export/1798064503012/sites/rosario3/img/2026/12/23/milei_rosemblat_memees.jpg_928314580.jpg",
         "summary": "El mano a mano entre el conductor de Gelatina y el presidente generó una fuerte repercusión en X y otras plataformas. Los usuarios comentaron las respuestas del mandatario, las repreguntas del periodista y algunos de los momentos más tensos de la charla",
-        "pubDate": "2026-12-23T11:50:00+00:00",
+        "pubDate": "2026-12-23T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/alerta-para-los-argentinos-que-viajan-a-brasil-aumentaron-las-playas-no-aptas-para-banarse-por-contaminacion-20261223-0057.html",
         "image": "https://www.rosario3.com/__export/1798058023175/sites/rosario3/img/2026/12/23/brasil.png_786111822.png",
         "summary": "Un informe ambiental reveló un incremento de los sectores costeros afectados por contaminación fecal en destinos turísticos como Río de Janeiro, Santa Catarina y Bahía. Especialistas advierten sobre los riesgos para la salud y recomiendan tomar precauciones antes de ingresar al…",
-        "pubDate": "2026-12-23T11:49:00+00:00",
+        "pubDate": "2026-12-23T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -116,24 +134,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-justicia-ratifico-que-nacion-debe-reparar-tres-rutas-clave-en-el-sur-de-santa-fe-20261223-0046.html",
         "image": "https://www.rosario3.com/__export/1780925506359/sites/rosario3/img/2025/12/09/ruta_33_desastre_1.jpg_928314580.jpg",
         "summary": "El tribunal federal de Rosario confirmó la obligación de arreglar de forma urgente las rutas 7, 8 y 33 en el departamento General López. El fallo ratificó la responsabilidad de Vialidad Nacional y Corredores Viales",
-        "pubDate": "2026-12-23T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Identificaron al principal sospechoso de enviar los paquetes explosivos a YPF y ordenaron su captura internacional",
-        "link": "https://www.rosario3.com/informaciongeneral/identificaron-al-principal-sospechoso-de-enviar-los-paquetes-explosivos-a-ypf-y-ordenaron-su-captura-internacional-20261223-0043.html",
-        "image": "https://www.rosario3.com/__export/1798052667537/sites/rosario3/img/2026/12/23/detenido.jpg_982625323.jpg",
-        "summary": "La Justicia ordenó la captura internacional de Tomás Schenberger, prófugo e identificado por huellas dactilares como presunto autor de los paquetes explosivos dirigidos a Horacio Marín, presidente de la petrolera, y al titular de la Administración de Parques Nacionales, mientras…",
-        "pubDate": "2026-12-23T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Operativo federal en un peaje bonaerense: 800 kilos de cocaína y posibles conexiones con narcos rosarinos",
-        "link": "https://www.rosario3.com/policiales/tiroteo-en-un-peaje-bonaerense-cinco-detenidos-dos-heridos-800-kilos-de-cocaina-y-posibles-conexiones-con-narcos-rosarinos-20261223-0042.html",
-        "image": "https://www.rosario3.com/__export/1798051143862/sites/rosario3/img/2026/12/23/peaje_de_solis_droga.jpg_672794304.jpg",
-        "summary": "Una operación de Gendarmería Nacional en el peaje de la localidad bonaerense de Solís arrojó el secuestro de un cargamento millonario de droga. Según los datos preliminares, la fuerza incautó tres camionetas y detuvo a cinco personas. Un video registró los disparos de efectivos…",
         "pubDate": "2026-12-23T11:46:00+00:00",
         "approxTime": true
       }
