@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:01:19.593061+00:00",
+  "generatedAt": "2026-12-24T16:24:35.674048+00:00",
   "sites": {
     "rosario3": [
       {
@@ -130,15 +130,60 @@
       },
       {
         "source": "Rosario3",
-        "title": "Quini 6: un apostador ganó más de $3 mil millones antes de Navidad",
-        "link": "https://www.rosario3.com/informaciongeneral/quini-6-un-apostador-gano-mas-de-3-mil-millones-antes-de-navidad-20261224-0018.html",
-        "image": "https://www.rosario3.com/__export/1787224764827/sites/rosario3/img/2026/07/06/quini_6_julio_2026.jpg_1707914397.jpg",
-        "summary": "Un jugador de Villa Nueva, Córdoba, acertó los seis números de la modalidad y se quedó con el pozo millonario. Además, 20 apostadores de todo el país ganaron premios en el Siempre Sale. Los resultados del sorteo",
+        "title": "Pichetto presentó un proyecto para prohibir por diez años la importación de autos chinos",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/pichetto-prsento-un-proyecto-para-prohibir-por-diez-anos-la-importacion-de-autos-chinos-20261224-0014.html",
+        "image": "https://www.rosario3.com/__export/1798115195097/sites/rosario3/img/2026/01/02/bydchina.jpg_982625323.jpg",
+        "summary": "La propuesta busca frenar la caída de la producción automotriz agentina, que cayó casi 16 por ciento en 2026",
         "pubDate": "2026-12-24T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Confirman el fallo que obliga a Nación a repavimentar las rutas 33, 8 y 7, en el sur santafesino",
+        "link": "https://www.lacapital.com.ar/la-region/confirman-el-fallo-que-obliga-nacion-repavimentar-las-rutas-33-8-y-7-el-sur-santafesino-n10299379.html",
+        "image": "https://media.lacapital.com.ar/p/05c90f8a15b9b3d314422e0724ee088e/adjuntos/203/imagenes/102/974/0102974566/1200x675/smart/ruta-33-112.jpg",
+        "summary": "La Cámara Federal de Apelaciones de Rosario ratificó la sentencia del Juzgado de Venado Tuerto tras el amparo que apunta a Vialidad y a las concesionarias",
+        "pubDate": "2026-12-24T16:18:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Moria Casán sobre Pedro Rosemblat tras la entrevista con Milei: \"Altivo, arrogante, tensionado\"",
+        "link": "https://www.lacapital.com.ar/zoom/moria-casan-pedro-rosemblat-la-entrevista-milei-altivo-arrogante-tensionado-n10299399.html",
+        "image": "https://media.lacapital.com.ar/p/5d57aece2fe5904c7d915697b4543ef2/adjuntos/203/imagenes/103/611/0103611752/1200x675/smart/el-chofer-que-murio-intentar-rescatar-las-ninas-desaparecidas-el-temporal-bahia-blanca-54.png",
+        "summary": "La conductora analizó el intercambio en la Casa Rosada, cuestionó la postura del periodista y definió a la entrevista como un show",
+        "pubDate": "2026-12-24T16:12:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El exfutbolista Aldo Osorio confesó que tuvo una relación \"muy linda\" con Victoria Villarruel",
+        "link": "https://www.lacapital.com.ar/ovacion/el-exfutbolista-aldo-osorio-confeso-que-tuvo-una-relacion-muy-linda-victoria-villarruel-n10298918.html",
+        "image": "https://media.lacapital.com.ar/p/3f0e7dadb773ccd01dd3801533d0eb18/adjuntos/203/imagenes/103/607/0103607762/1200x675/smart/whatsapp-image-2026-12-22-at-112410.jpeg",
+        "summary": "En diálogo exclusivo con La Capital, habló por primera vez sobre el tema y ratificó el vínculo que mantuvo con la actual vicepresidenta de la Nación",
+        "pubDate": "2026-12-24T16:12:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El exdelantero de Newell's que se inició en el remo, era \"patadura\" y tuvo un hermano que jugó en Central",
+        "link": "https://www.lacapital.com.ar/ovacion/el-exdelantero-newells-que-se-inicio-el-remo-era-patadura-y-tuvo-un-hermano-que-jugo-central-n10296955.html",
+        "image": "https://media.lacapital.com.ar/p/ec680628529cd738f594a1b9ed073de9/adjuntos/203/imagenes/103/607/0103607766/1200x675/smart/aldo-osorio.jpeg",
+        "summary": "Aldo Osorio confesó en el ciclo \"¿Qué es de tu vida?\" de La Capital que en sus inicios se había aburrido del fútbol y que \"los buenos eran mis hermanos\"",
+        "pubDate": "2026-12-24T16:11:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Paulo Ferrari tras su salida de Central: \"Estoy dolido, se dijeron muchas pavadas\"",
+        "link": "https://www.lacapital.com.ar/ovacion/paulo-ferrari-su-salida-central-estoy-dolido-se-dijeron-muchas-pavadas-n10299402.html",
+        "image": "https://media.lacapital.com.ar/p/aa4fc2acb03978d959c642778d5c540c/adjuntos/203/imagenes/103/611/0103611746/loncho.jpg",
+        "summary": "El Loncho dio su versión sobre cómo fueron los hechos y contó que la decisión de dejar el Canalla se la comunicó a Belloso en noviembre",
+        "pubDate": "2026-12-24T16:07:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Un ex-Newell's al que ya no quieren en México podría llegar a Gimnasia La Plata",
@@ -177,11 +222,11 @@
       },
       {
         "source": "La Capital",
-        "title": "El exdelantero de Newell's que se inició en el remo, era \"patadura\" y tuvo un hermano que jugó en Central",
-        "link": "https://www.lacapital.com.ar/ovacion/el-exdelantero-newells-que-se-inicio-el-remo-era-patadura-y-tuvo-un-hermano-que-jugo-central-n10296955.html",
-        "image": "https://media.lacapital.com.ar/p/ec680628529cd738f594a1b9ed073de9/adjuntos/203/imagenes/103/607/0103607766/1200x675/smart/aldo-osorio.jpeg",
-        "summary": "Aldo Osorio confesó en el ciclo \"¿Qué es de tu vida?\" de La Capital que en sus inicios se había aburrido del fútbol y que \"los buenos eran mis hermanos\"",
-        "pubDate": "2026-12-24T15:31:00+00:00",
+        "title": "El ex-Newell's que manejaba una parrilla, fue director deportivo en El Salvador y será DT en Maciel",
+        "link": "https://www.lacapital.com.ar/ovacion/el-ex-newells-que-manejaba-una-parrilla-fue-director-deportivo-el-salvador-y-sera-dt-maciel-n10299153.html",
+        "image": "https://media.lacapital.com.ar/p/e7478589b2442d95c4f5c7b4db92b176/adjuntos/203/imagenes/103/611/0103611183/1200x675/smart/image-8.jpg",
+        "summary": "Cristian Domizzi dejó el cargo de director deportivo en Deportivo Águila y regresará al país después de seis años en el exterior. Dirigirá en la Liga Totorense",
+        "pubDate": "2026-12-24T15:30:00+00:00",
         "approxTime": false
       },
       {
@@ -190,15 +235,6 @@
         "link": "https://www.lacapital.com.ar/ovacion/luego-no-renovar-newells-frank-kudelka-fue-anunciado-como-nuevo-entrenador-talleres-n10299376.html",
         "image": "https://media.lacapital.com.ar/p/d4ab7f5f1235cd1407647fb14b4cc317/adjuntos/203/imagenes/103/307/0103307674/1200x675/smart/kudelka22.jpg",
         "summary": "El técnico regresará al club cordobés después de dirigirlo entre 2015 y 2018. Reemplazará a Omar De Felippe",
-        "pubDate": "2026-12-24T15:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El ex-Newell's que manejaba una parrilla, fue director deportivo en El Salvador y será DT en Maciel",
-        "link": "https://www.lacapital.com.ar/ovacion/el-ex-newells-que-manejaba-una-parrilla-fue-director-deportivo-el-salvador-y-sera-dt-maciel-n10299153.html",
-        "image": "https://media.lacapital.com.ar/p/e7478589b2442d95c4f5c7b4db92b176/adjuntos/203/imagenes/103/611/0103611183/1200x675/smart/image-8.jpg",
-        "summary": "Cristian Domizzi dejó el cargo de director deportivo en Deportivo Águila y regresará al país después de seis años en el exterior. Dirigirá en la Liga Totorense",
         "pubDate": "2026-12-24T15:30:00+00:00",
         "approxTime": false
       },
@@ -236,42 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/7fa5ab67dac1b1bf437381ec81a6cdfb/adjuntos/203/imagenes/103/611/0103611620/ruta-nacional-9.jpg",
         "summary": "Un canal se desbordó por intensas lluvias y anegó parte de la ruta 33, entre Pujato y Zavalla. Hay también un corte en la ruta nacional 9 a la altura de Tortugas",
         "pubDate": "2026-12-24T14:25:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Milei pasa Navidad en Olivos y su gabinete toma vacaciones en enero sin límites de destino",
-        "link": "https://www.lacapital.com.ar/politica/milei-pasa-navidad-olivos-y-su-gabinete-toma-vacaciones-enero-limites-destino-n10299371.html",
-        "image": "https://media.lacapital.com.ar/p/7fee048e34e8d657cb5fe9070fd505f4/adjuntos/203/imagenes/103/490/0103490444/1200x675/smart/milei-fundacion-faro.jpg",
-        "summary": "De cara a la campaña electoral, el presidente indicó a sus ministros y secretarios que descansen durante el primer mes de 2027 y organicen guardias mínimas",
-        "pubDate": "2026-12-24T14:13:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El trigo superó los dos millones de toneladas en el centro norte de Santa Fe",
-        "link": "https://www.lacapital.com.ar/agro/el-trigo-supero-los-dos-millones-toneladas-el-centro-norte-santa-fe-n10299369.html",
-        "image": "https://media.lacapital.com.ar/p/83018dfe3cb8577ed3ca561c9dc12275/adjuntos/203/imagenes/005/838/0005838095/1200x675/smart/revancha-la-ultima-cosecha-trigo-fue-muy-baja-ahora-se-recuperaria.jpg",
-        "summary": "Con una menor superficie sembrada y una mayor incorporación de tecnología, en Santa Fe la campaña 2026 de trigo logró una producción similar a la del año anterior. Las precipitaciones condicionan el avance de la gruesa",
-        "pubDate": "2026-12-24T13:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Milei con Rosemblat: las reacciones de los políticos del oficialismo y de la oposición",
-        "link": "https://www.lacapital.com.ar/politica/milei-rosemblat-las-reacciones-los-politicos-del-oficialismo-y-la-oposicion-n10299359.html",
-        "image": "https://media.lacapital.com.ar/p/72e7fd668716f4737b16f65d91b6f245/adjuntos/203/imagenes/103/611/0103611317/1200x675/smart/entrevista-rosemblat-milei.png",
-        "summary": "Dirigentes libertarios celebraron el desempeño del presidente y criticaron al conductor de Gelatina. Pero hubo también quienes respaldaron al periodista",
-        "pubDate": "2026-12-24T13:46:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Luck Ra habló sobre Tuli Acosta y lanzó una indirecta a Tiago PZK: \"Yo buitre no soy\"",
-        "link": "https://www.lacapital.com.ar/zoom/luck-ra-hablo-tuli-acosta-y-lanzo-una-indirecta-tiago-pzk-yo-buitre-no-soy-n10299364.html",
-        "image": "https://media.lacapital.com.ar/p/2299a4e149896cacdde659cbdfb808c2/adjuntos/203/imagenes/103/611/0103611424/1200x675/smart/image-2026-12-24t102340024.png",
-        "summary": "El cantante habló de su amistad con la influencer tras una pregunta de Maru Botana en MasterChef Celebrity",
-        "pubDate": "2026-12-24T13:40:00+00:00",
         "approxTime": false
       }
     ]
