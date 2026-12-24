@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:31:04.390721+00:00",
+  "generatedAt": "2026-12-24T03:01:25.632329+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: el jueves no arranca bien pero podría mejorar en la Nochebuena",
+        "link": "https://www.lacapital.com.ar/el-tiempo-rosario-el-jueves-no-arranca-bien-pero-podria-mejorar-la-nochebuena-n10299322.html",
+        "image": "https://media.lacapital.com.ar/p/711d4bf75d774982eebd35d52571b85f/adjuntos/203/imagenes/103/611/0103611111/2026-12-23-navidad-clima-by_vbenedetto-82963130.jpg",
+        "summary": "La temperatura máxima se mantendría en 30º. El día de Navidad tiene bajas previsiones de tormentas aisladas",
+        "pubDate": "2026-12-24T02:33:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Alertan a quienes viajen a Brasil por playas con contaminación fecal",
         "link": "https://www.lacapital.com.ar/alertan-quienes-viajen-brasil-playas-contaminacion-fecal-n10299320.html",
         "image": "https://media.lacapital.com.ar/p/374f5e6bccd753455501cdfbeab163ab/adjuntos/203/imagenes/103/611/0103611065/2026-12-23-rio-janeiro.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/b5226cd8e8d8fd588073b5c03349681c/adjuntos/203/imagenes/020/973/0020973060/1200x675/smart/ardig-122-2010-campos-inundados-sur-sta-fe-ag-string-agro-23102010-publica-120717jpg.jpg",
         "summary": "La medida abarca a productores ganaderos, apícolas, frutícolas, vitivinícolas y frutihortícolas afectados. La asistencia se extienden hasta 2028",
         "pubDate": "2026-12-23T21:05:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El rector de la UNR celebró el presupuesto universitario 2027: \"Es un cambio sustancial\"",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-rector-la-unr-celebro-el-presupuesto-universitario-2027-es-un-cambio-sustancial-n10299249.html",
-        "image": "https://media.lacapital.com.ar/p/95619e3cdae6e8d698c6faa7414cc06e/adjuntos/203/imagenes/103/610/0103610164/1200x675/smart/barto.png",
-        "summary": "Franco Bartolacci destacó que, gracias a la sanción del Congreso, las universidades podrán cumplir con los parámetros establecidos en la ley de financiamiento",
-        "pubDate": "2026-12-23T21:01:47+00:00",
         "approxTime": false
       }
     ]
