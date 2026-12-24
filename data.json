@@ -1,23 +1,41 @@
 {
-  "generatedAt": "2026-12-24T12:01:16.891372+00:00",
+  "generatedAt": "2026-12-24T12:31:11.497609+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "El río Paraná superó hoy en Rosario los 5 metros y llegó al nivel de alerta",
+        "link": "https://www.rosario3.com/informaciongeneral/el-rio-parana-supero-hoy-en-rosario-los-5-metros-y-llego-al-nivel-de-alerta-20261224-0011.html",
+        "image": "https://www.rosario3.com/__export/1795791950189/sites/rosario3/img/2026/11/27/crecida_rio_rosario_-1-.jpg_506286608.jpg",
+        "summary": "La Prefectura Naval Argentina publicó este jueves los datos del puerto local que indican que el agua alcanzó los 5.01 metros de altura. Ayer el registro fue de 4.95 metros",
+        "pubDate": "2026-12-24T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Sin cine, pero con bancos, supermercados y shoppings abiertos: cómo funcionan los comercios este 24",
+        "link": "https://www.rosario3.com/informaciongeneral/sin-cine-pero-con-bancos-supermercados-y-shoppings-abiertos-como-funcionan-los-comercios-este-24-20261224-0013.html",
+        "image": "https://www.rosario3.com/__export/1798114918352/sites/rosario3/img/2025/12/24/navidad6.jpg_928314580.jpg",
+        "summary": "Si bien la administración pública nacional y provincial funciona con guardias mínimas para algunos servicios esenciales este jueves 24, las actividades que dependen de privados como los comercios y los bancos, comenzaron con normalidad en esta antesala de la Nochebuena, aunque…",
+        "pubDate": "2026-12-24T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Pichetto prsentó un proyecto para prohibir por diez años la importación de autos chinos",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/pichetto-prsento-un-proyecto-para-prohibir-por-diez-anos-la-importacion-de-autos-chinos-20261224-0014.html",
+        "image": "https://www.rosario3.com/__export/1798115195097/sites/rosario3/img/2026/01/02/bydchina.jpg_982625323.jpg",
+        "summary": "La propuesta busca frenar la caída de la producción automotriz agentina, que cayó casi 16 por ciento en 2026",
+        "pubDate": "2026-12-24T11:58:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Un hombre fue baleado en Vía Honda y falleció en el Heca",
         "link": "https://www.rosario3.com/policiales/un-hombre-fue-baleado-en-via-honda-y-fallecio-en-el-heca-20261224-0005.html",
         "image": "https://www.rosario3.com/__export/1797687304514/sites/rosario3/img/2026/07/20/heca.jpg_776569847.jpg",
         "summary": "Daniel E. de 27 años, fue derivado al hospital de Emergencias de Rosario con un tiro en la zona lumbar. Ingresó conciente y declaró que había sido baleado. Minutos después, se confirmó su muerte desde el sector de cirugía",
-        "pubDate": "2026-12-24T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Una joven que viajaba en una moto resultó herida de gravedad tras chocar con un auto",
-        "link": "https://www.rosario3.com/policiales/una-joven-que-viajaba-en-una-moto-resulto-herida-de-gravedad-tras-chocar-con-un-auto-20261224-0008.html",
-        "image": "https://www.rosario3.com/__export/1798111546075/sites/rosario3/img/2026/12/24/accidente1.jpg_928314581.jpg",
-        "summary": "El siniestro vial ocurrió este jueves en la zona oeste de Rosario. La víctima, quien sufrió una fractura de fémur y traumatismo de cráneo, se trasladaba como acompañante en una motocicleta conducida por un joven. Intervino el Sies la atención y traslado de la mujer al hospital…",
-        "pubDate": "2026-12-24T11:59:00+00:00",
+        "pubDate": "2026-12-24T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -26,24 +44,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/navidad-en-rosario-como-seran-los-controles-de-alcoholemia-y-la-recoleccion-de-residuos-durante-las-fiestas-20261223-0018.html",
         "image": "https://www.rosario3.com/__export/1798033647653/sites/rosario3/img/2026/12/23/timthumb_-2-.jpeg_928314581.jpeg",
         "summary": "Desde la medianoche del 25 habrá operativos de tránsito y control del espacio público que se moverán por toda la ciudad. El servicio de recolección se adelantará este jueves y estará suspendido todo el viernes. La venta de alcohol en comercios es hasta las 23",
-        "pubDate": "2026-12-23T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El clima en Rosario: tras una madrugada tormentosa, mañana con alerta y una Nochebuena pasada por agua",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-lluvias-intensas-bajo-un-alerta-de-amarillo-intermitente-20261223-0005.html",
-        "image": "https://www.rosario3.com/__export/1775302423692/sites/rosario3/img/2025/11/30/lluvia.jpg_1825222445.jpg",
-        "summary": "El alerta naranja por tormentas fuertes emitido por el Servicio Meteorológico Nacional se cumplió anoche. Ya en la mañana de hoy, la advertencia pasó a amarilla y desaparecerá para el resto del día. Sin embargo, persiste el fenómeno hasta la Navidad",
-        "pubDate": "2026-12-23T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La reacción del Gobierno tras la entrevista de Milei, el balance de Pedro y el mensaje de Lali",
-        "link": "https://www.rosario3.com/politica/la-reaccion-del-gobierno-tras-la-entrevista-de-milei-el-balance-de-pedro-y-el-mensaje-de-lali-20261223-0073.html",
-        "image": "https://www.rosario3.com/__export/1798076498339/sites/rosario3/img/2026/12/23/milei_rosemblant.jpg_1825222445.jpg",
-        "summary": "Funcionarios y dirigentes oficialistas cuestionaron el cierre del reportaje en la Casa Rosada, mientras el conductor defendió el trabajo de Gelatina y su esposa le dedicó un mensaje de respaldo en redes sociales",
         "pubDate": "2026-12-23T11:56:00+00:00",
         "approxTime": true
       },
@@ -58,11 +58,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "Claves del día: Arcor y Danone redibujan La Serenísima, el campo se endeuda en dólares y Cocos mueve sus fichas | Ecos365",
-        "link": "https://www.rosario3.com/ecos365/noticias/claves-del-dia-arcor-y-danone-redibujan-la-serenisima-el-campo-se-endeuda-en-dolares-y-cocos-mueve-sus-fichas-20261224-0001.html",
-        "image": "https://www.rosario3.com/__export/1796678869524/sites/rosario3/img/2026/12/07/720_-_2026-12-07t182556_108.jpg_993569295.jpg",
-        "summary": "La Serenísima modifica su estructura societaria, Santa Fe concentra casi el 20% del crédito agrícola y Cocos amplía su estructura empresarial. Una histórica cadena de supermercados busca sobrevivir vendiendo activos y Vaca Muerta suma otro proyecto millonario",
-        "pubDate": "2026-12-24T11:54:00+00:00",
+        "title": "El clima en Rosario: tras una madrugada tormentosa, mañana con alerta y una Nochebuena pasada por agua",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-lluvias-intensas-bajo-un-alerta-de-amarillo-intermitente-20261223-0005.html",
+        "image": "https://www.rosario3.com/__export/1775302423692/sites/rosario3/img/2025/11/30/lluvia.jpg_1825222445.jpg",
+        "summary": "El alerta naranja por tormentas fuertes emitido por el Servicio Meteorológico Nacional se cumplió anoche. Ya en la mañana de hoy, la advertencia pasó a amarilla y desaparecerá para el resto del día. Sin embargo, persiste el fenómeno hasta la Navidad",
+        "pubDate": "2026-12-23T11:54:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La reacción del Gobierno tras la entrevista de Milei, el balance de Pedro y el mensaje de Lali",
+        "link": "https://www.rosario3.com/politica/la-reaccion-del-gobierno-tras-la-entrevista-de-milei-el-balance-de-pedro-y-el-mensaje-de-lali-20261223-0073.html",
+        "image": "https://www.rosario3.com/__export/1798076498339/sites/rosario3/img/2026/12/23/milei_rosemblant.jpg_1825222445.jpg",
+        "summary": "Funcionarios y dirigentes oficialistas cuestionaron el cierre del reportaje en la Casa Rosada, mientras el conductor defendió el trabajo de Gelatina y su esposa le dedicó un mensaje de respaldo en redes sociales",
+        "pubDate": "2026-12-23T11:53:00+00:00",
         "approxTime": true
       },
       {
@@ -71,15 +80,6 @@
         "link": "https://www.rosario3.com/politica/milei-recibe-a-pedro-rosemblat-en-casa-rosada-la-satira-de-gelatina-y-como-ver-la-nota-en-vivo-20261223-0014.html",
         "image": "https://www.rosario3.com/__export/1798054417659/sites/rosario3/img/2026/12/23/milei_rosemblat.png_392254262.png",
         "summary": "En una entrevista de dos horas y veinte minutos con el conductor de Gelatina, el presidente defendió su gestión económica y social, aseguró que hay sectores liberales que no lo quieren porque lo consideran “un negro de mierda” y se comprometió a cumplir íntegramente la ley de…",
-        "pubDate": "2026-12-23T11:53:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Pedro Rosemblat terminó su entrevista con Milei discutiendo sobre Lali Espósito: \"Si dijo que vive del Estado no sabe ni quién es\"",
-        "link": "https://www.rosario3.com/informaciongeneral/pedro-rosemblat-termino-su-entrevista-con-milei-discutiendo-sobre-lali-esposito-si-dijo-que-vive-del-estado-no-sabe-ni-quien-es-20261223-0061.html",
-        "image": "https://www.rosario3.com/__export/1798065224876/sites/rosario3/img/2026/12/23/rosemblatmilei.jpg_982625323.jpg",
-        "summary": "Sobre el final de un extenso reportaje que el conductor de Gelatina le realizó este miércoles al presidente en Casa Rosada, ambos mantuvieron un tenso ida y vuelta por las acusaciones públicas que tanto el propio mandatario como referentes de su espacio lanzaron contra la…",
         "pubDate": "2026-12-23T11:52:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Una joven que viajaba en una moto resultó herida de gravedad tras chocar con un auto",
+        "link": "https://www.rosario3.com/policiales/una-joven-que-viajaba-en-una-moto-resulto-herida-de-gravedad-tras-chocar-con-un-auto-20261224-0008.html",
+        "image": "https://www.rosario3.com/__export/1798111546075/sites/rosario3/img/2026/12/24/accidente1.jpg_928314581.jpg",
+        "summary": "El siniestro vial ocurrió este jueves en la zona oeste de Rosario. La víctima, quien sufrió una fractura de fémur y traumatismo de cráneo, se trasladaba como acompañante en una motocicleta conducida por un joven. Intervino el Sies la atención y traslado de la mujer al hospital…",
+        "pubDate": "2026-12-24T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Últimas dos ferias navideñas en el centro este jueves para completar el arbolito",
         "link": "https://www.rosario3.com/informaciongeneral/ferias-rosarinas-y-navidenas-cuales-funcionan-este-domingo-y-como-sigue-el-calendario-esta-semana-20261213-0003.html",
         "image": "https://www.rosario3.com/__export/1797162018594/sites/rosario3/img/2026/12/13/ferias_rosario.jpg_54252072.jpg",
         "summary": "Con más de 100 ferias, la iniciativa municipal sumó al cronograma habitual la oferta de productos navideños y regalos con puestos en distintos puntos de la ciudad",
-        "pubDate": "2026-12-13T11:50:00+00:00",
+        "pubDate": "2026-12-13T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,15 +116,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/imputaron-a-matias-gazzani-por-el-triple-crimen-de-la-familia-caminos-y-otros-ataques-en-rosario-20261223-0070.html",
         "image": "https://www.rosario3.com/__export/1798070607514/sites/rosario3/img/2026/12/23/gazzani.jpg_928314580.jpg",
         "summary": "El presunto jefe de la banda Los Menores fue acusado como organizador de una asociación ilícita, instigador de una tentativa de homicidio y coautor de tres asesinatos. Entre las víctimas del triple crimen figuran Marcos Caminos, su pareja y su hijo de un año. La Fiscalía pidió…",
-        "pubDate": "2026-12-23T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Gobierno acelera su plan para privatizar la construcción de una nueva central nuclear",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-acelera-su-plan-para-privatizar-la-construccion-de-una-nueva-central-nuclear-20261223-0068.html",
-        "image": "https://www.rosario3.com/__export/1798069490498/sites/rosario3/img/2026/12/23/nucleoelxctrica.jpg_982625323.jpg",
-        "summary": "La empresa que opera Atucha I, Atucha II y Embalse llamó a inversores a ofertar para instalar la cuarta usina nuclear del país en Zárate. Las ofertas se abrirán el 8 de febrero",
         "pubDate": "2026-12-23T11:48:00+00:00",
         "approxTime": true
       },
@@ -130,15 +130,24 @@
       },
       {
         "source": "Rosario3",
-        "title": "Hernán de Mala Fama presentó a su hijo Bartolo: de tocar el güiro al trap, quién es Koki LS",
-        "link": "https://www.rosario3.com/ocio/hernan-de-mala-fama-presento-a-su-hijo-bartolo-de-tocar-el-guiro-al-trap-quien-es-koki-ls-20261224-0009.html",
-        "image": "https://www.rosario3.com/__export/1798113524497/sites/rosario3/img/2026/12/24/mala_fama.jpg_54252853.jpg",
-        "summary": "El cantante fue a un streaming acompañado del joven que inició su carrera en la bada de su papá y hoy tiene proyecto propio. Su presencia se viralizó en redes sociales",
-        "pubDate": "2026-12-24T11:46:00+00:00",
+        "title": "Pedro Rosemblat terminó su entrevista con Milei discutiendo sobre Lali Espósito: \"Si dijo que vive del Estado no sabe ni quién es\"",
+        "link": "https://www.rosario3.com/informaciongeneral/pedro-rosemblat-termino-su-entrevista-con-milei-discutiendo-sobre-lali-esposito-si-dijo-que-vive-del-estado-no-sabe-ni-quien-es-20261223-0061.html",
+        "image": "https://www.rosario3.com/__export/1798065224876/sites/rosario3/img/2026/12/23/rosemblatmilei.jpg_982625323.jpg",
+        "summary": "Sobre el final de un extenso reportaje que el conductor de Gelatina le realizó este miércoles al presidente en Casa Rosada, ambos mantuvieron un tenso ida y vuelta por las acusaciones públicas que tanto el propio mandatario como referentes de su espacio lanzaron contra la…",
+        "pubDate": "2026-12-23T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Seguridad, obras públicas y territorio en el balance anual 2026 del senador Ciro Seisas",
+        "link": "https://www.lacapital.com.ar/la-region/seguridad-obras-publicas-y-territorio-el-balance-anual-2026-del-senador-ciro-seisas-n10299208.html",
+        "image": "https://media.lacapital.com.ar/p/e0432c51e244fd5da44b126fb36feb7a/adjuntos/203/imagenes/103/543/0103543682/1200x675/smart/ciro-seisas.png",
+        "summary": "El legislador repasó la ley de cuidacoches y el mercado ilícito de celulares, claves para la seguridad en Rosario.",
+        "pubDate": "2026-12-24T12:00:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Un hombre de Funes murió en Rusia y su familia pide ayuda para repatriarlo",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/711d4bf75d774982eebd35d52571b85f/adjuntos/203/imagenes/103/611/0103611111/2026-12-23-navidad-clima-by_vbenedetto-82963130.jpg",
         "summary": "La temperatura máxima se mantendría en 30º. El día de Navidad tiene bajas previsiones de tormentas aisladas",
         "pubDate": "2026-12-24T02:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Alertan a quienes viajen a Brasil por playas con contaminación fecal",
-        "link": "https://www.lacapital.com.ar/alertan-quienes-viajen-brasil-playas-contaminacion-fecal-n10299320.html",
-        "image": "https://media.lacapital.com.ar/p/374f5e6bccd753455501cdfbeab163ab/adjuntos/203/imagenes/103/611/0103611065/2026-12-23-rio-janeiro.jpg",
-        "summary": "En diversos puntos de Río de Janeiro, Santa Catarina y Bahía se registraron más playas no aptas para el baño en comparación con 2025",
-        "pubDate": "2026-12-24T02:15:00+00:00",
         "approxTime": false
       }
     ]
