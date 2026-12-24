@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:01:19.677819+00:00",
+  "generatedAt": "2026-12-24T15:31:30.249806+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Roldán: Canut financiará una obra de cloacas para la disposición final de los efluentes tratados",
+        "link": "https://www.lacapital.com.ar/la-region/roldan-canut-financiara-una-obra-cloacas-la-disposicion-final-los-efluentes-tratados-n10299283.html",
+        "image": "https://media.lacapital.com.ar/p/61a06d5d13e34fafb2de113f16b863d7/adjuntos/203/imagenes/103/610/0103610556/1200x675/smart/roldan-cloacas.jpeg",
+        "summary": "Será un trabajo conjunto entre el municipio y la provincia que incluye un colector y una estación elevadora que demandará entre 45 y 60 días y será financiado por la empresa",
+        "pubDate": "2026-12-24T15:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Controles de tránsito por las fiestas: qué documentos se piden en las rutas de Santa Fe",
         "link": "https://www.lacapital.com.ar/la-region/controles-transito-las-fiestas-que-documentos-se-piden-las-rutas-santa-fe-n10299345.html",
         "image": "https://media.lacapital.com.ar/p/b98cde80d6b3b642e1d95253ed598ab8/adjuntos/203/imagenes/027/839/0027839155/1200x675/smart/operativo-veranojpg.jpg",
@@ -161,7 +170,7 @@
         "source": "La Capital",
         "title": "En víspera de Navidad, el agua complica el tránsito en algunas zonas de la región",
         "link": "https://www.lacapital.com.ar/la-region/en-vispera-navidad-el-agua-complica-el-transito-algunas-zonas-la-region-n10299374.html",
-        "image": "https://media.lacapital.com.ar/p/d47bc80c7c7d5dea1f2c0de8c78fb8f4/adjuntos/203/imagenes/103/611/0103611497/1200x675/smart/ruta-9.jpg",
+        "image": "https://media.lacapital.com.ar/p/7fa5ab67dac1b1bf437381ec81a6cdfb/adjuntos/203/imagenes/103/611/0103611620/ruta-nacional-9.jpg",
         "summary": "Un canal se desbordó por intensas lluvias y anegó parte de la ruta 33, entre Pujato y Zavalla. Hay también un corte en la ruta nacional 9 a la altura de Tortugas",
         "pubDate": "2026-12-24T14:25:00+00:00",
         "approxTime": false
@@ -231,19 +240,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Condenaron al narco Brian Bilbao, detenido con una tonelada de cocaína mientras estaba prófugo",
-        "link": "https://www.lacapital.com.ar/policiales/condenaron-al-narco-brian-bilbao-detenido-una-tonelada-cocaina-mientras-estaba-profugo-n10299347.html",
-        "image": "https://media.lacapital.com.ar/p/6e760af3c0387930f8d8d4a2bdadbdd1/adjuntos/203/imagenes/102/813/0102813176/1200x675/smart/procedimiento-gna-956-kilos-cocaina-camioneta-avioneta-allanamientos-2.jpg",
-        "summary": "Había logrado evadirse de la Justicia durante más de dos años. Mientras tanto su estructura lavaba dinero con comercios y empresas de la ciudad",
+        "title": "El sugestivo mensaje de la mamá de Tini en redes sociales tras el casamiento de su hija",
+        "link": "https://www.lacapital.com.ar/zoom/el-sugestivo-mensaje-la-mama-tini-redes-sociales-el-casamiento-su-hija-n10299354.html",
+        "image": "https://media.lacapital.com.ar/p/37b100521183c38e8cc54fa2b8220d4b/adjuntos/203/imagenes/103/611/0103611267/1200x675/smart/image-2026-12-24t093753488.png",
+        "summary": "Mariana Muzlera compartió una historia de Instagram musicalizada con un tema de Michael Bublé que muchos usuarios interpretaron como una indirecta",
         "pubDate": "2026-12-24T12:54:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "El sugestivo mensaje de la mamá de Tini en redes sociales tras el casamiento de su hija",
-        "link": "https://www.lacapital.com.ar/zoom/el-sugestivo-mensaje-la-mama-tini-redes-sociales-el-casamiento-su-hija-n10299354.html",
-        "image": "https://media.lacapital.com.ar/p/37b100521183c38e8cc54fa2b8220d4b/adjuntos/203/imagenes/103/611/0103611267/1200x675/smart/image-2026-12-24t093753488.png",
-        "summary": "Mariana Muzlera compartió una historia de Instagram musicalizada con un tema de Michael Bublé que muchos usuarios interpretaron como una indirecta",
+        "title": "Condenaron al narco Brian Bilbao, detenido con una tonelada de cocaína mientras estaba prófugo",
+        "link": "https://www.lacapital.com.ar/policiales/condenaron-al-narco-brian-bilbao-detenido-una-tonelada-cocaina-mientras-estaba-profugo-n10299347.html",
+        "image": "https://media.lacapital.com.ar/p/6e760af3c0387930f8d8d4a2bdadbdd1/adjuntos/203/imagenes/102/813/0102813176/1200x675/smart/procedimiento-gna-956-kilos-cocaina-camioneta-avioneta-allanamientos-2.jpg",
+        "summary": "Había logrado evadirse de la Justicia durante más de dos años. Mientras tanto su estructura lavaba dinero con comercios y empresas de la ciudad",
         "pubDate": "2026-12-24T12:54:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4faa541afa610c4058f97f86f6a7e3b4/adjuntos/203/imagenes/100/690/0100690436/1200x675/smart/angel-brito-2jpg.jpg",
         "summary": "El periodista sugirió una posible salida del ciclo de espectáculos y también confirmó que no seguirá en el programa de streaming que conducía desde 2024",
         "pubDate": "2026-12-24T12:52:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Seguridad, obras públicas y territorio en el balance anual 2026 del senador Ciro Seisas",
-        "link": "https://www.lacapital.com.ar/la-region/seguridad-obras-publicas-y-territorio-el-balance-anual-2026-del-senador-ciro-seisas-n10299208.html",
-        "image": "https://media.lacapital.com.ar/p/e0432c51e244fd5da44b126fb36feb7a/adjuntos/203/imagenes/103/543/0103543682/1200x675/smart/ciro-seisas.png",
-        "summary": "El legislador repasó la ley de cuidacoches y el mercado ilícito de celulares, claves para la seguridad en Rosario.",
-        "pubDate": "2026-12-24T12:00:00+00:00",
         "approxTime": false
       }
     ]
