@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-25T11:30:59.846387+00:00",
+  "generatedAt": "2026-12-25T12:01:15.079417+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "El triple crimen de una familia, una de las masacres que marcaron el ascenso de Los Menores",
+        "link": "https://www.rosario3.com/policiales/el-triple-crimen-de-una-familia-una-de-las-masacres-que-marcaron-el-ascenso-de-los-menores-20261224-0065.html",
+        "image": "https://www.rosario3.com/__export/1797894922512/sites/rosario3/img/2026/12/19/matias_gazzani.jpg_506286608.jpg",
+        "summary": "La Fiscalía le atribuye al narco Matías Gazzani haber digitado la ejecución de Marcos Caminos, su pareja y el hijo de ambos, de apenas un año. Según la investigación, participó de las tareas de inteligencia previas y monitoreó el ataque, en abril de 2022, como parte de la…",
+        "pubDate": "2026-12-24T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Refuerzan los controles en las rutas por las fiestas y recomiendan organizar el regreso si se consume alcohol",
         "link": "https://www.rosario3.com/informaciongeneral/refuerzan-los-controles-en-las-rutas-por-las-fiestas-y-recomiendan-organizar-el-regreso-si-se-consume-alcohol-20261224-0057.html",
         "image": "https://www.rosario3.com/__export/1798141740398/sites/rosario3/img/2026/12/24/controles.jpg_1825222445.jpg",
         "summary": "El secretario de la Agencia Provincial de Seguridad Vial, Carlos Torres, brindó recomendaciones para evitar siniestros durante los festejos y recordó las sanciones previstas para quienes superen el límite permitido de alcohol en sangre",
-        "pubDate": "2026-12-24T12:00:00+00:00",
+        "pubDate": "2026-12-24T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "El clima en Rosario: Navidad calurosa y con alerta amarilla por tormentas",
+        "link": "https://www.rosario3.com/informaciongeneral/navidad-con-tormentas-emiten-alerta-para-la-manana-la-tarde-y-la-noche-del-viernes-25-20261224-0069.html",
+        "image": "https://www.rosario3.com/__export/1798152850156/sites/rosario3/img/2026/12/24/clima_tiempo_temporal_tormenta_arboles_caidos_calle_inundada-2433.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico Nacional prevé lluvias y tormentas durante toda la jornada de este jueves 25 de diciembre, con mayor probabilidad de precipitaciones por la tarde. Podrían acumularse entre 40 y 70 milímetros y registrarse ráfagas de hasta 90 kilómetros por hora. El…",
+        "pubDate": "2026-12-24T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,25 +35,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-papa-leon-xiv-celebro-la-misa-de-gallo-que-la-paz-de-la-navidad-se-difunda-hoy-en-todo-el-mundo-20261224-0073.html",
         "image": "https://www.rosario3.com/__export/1798156303431/sites/rosario3/img/2026/12/24/papa.jpg_1825222445.jpg",
         "summary": "El Pontífice encabezó la tradicional ceremonia religiosa en la basílica de San Pedro del Vaticano. Se trata de un rito de vigilia que conmemora el nacimiento de Jesús",
-        "pubDate": "2026-12-24T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Navidad con tormentas: emiten alerta para la mañana, la tarde y la noche del viernes 25",
-        "link": "https://www.rosario3.com/informaciongeneral/navidad-con-tormentas-emiten-alerta-para-la-manana-la-tarde-y-la-noche-del-viernes-25-20261224-0069.html",
-        "image": "https://www.rosario3.com/__export/1798152850156/sites/rosario3/img/2026/12/24/clima_tiempo_temporal_tormenta_arboles_caidos_calle_inundada-2433.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico advirtió por precipitaciones abundantes, posible caída de granizo, actividad eléctrica y ráfagas de viento de hasta 90 km h. Las condiciones comenzarán a mejorar el sábado",
-        "pubDate": "2026-12-24T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Balacera en Vía Honda: siete sospechosos aprehendidos tras un ataque que dejó dos heridos",
-        "link": "https://www.rosario3.com/policiales/balacera-en-via-honda-siete-sospechosos-aprehendidos-tras-un-ataque-que-dejo-dos-heridos-20261224-0067.html",
-        "image": "https://www.rosario3.com/__export/1798150354188/sites/rosario3/img/2026/03/01/policia_patrullero_1.jpg_1825222445.jpg",
-        "summary": "El herido más grave es un hombre de 54 años que recibió un disparo en una pierna y sufrió una fractura. Los siete sospechosos fueron aprehendidos en un sector cercano al lugar del ataque, ocurrido en Manantiales al 3700, entre Biedma y pasaje 1801",
         "pubDate": "2026-12-24T11:57:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Los Palmeras, música en vivo, cine y fiestas: qué hacer en Rosario el último fin de semana del año",
+        "link": "https://www.rosario3.com/ocio/los-palmeras-musica-en-vivo-cine-y-fiestas-que-hacer-en-rosario-el-ultimo-fin-de-semana-del-ano-20261224-0003.html",
+        "image": "https://www.rosario3.com/__export/1798111816351/sites/rosario3/img/2026/12/24/agenda_25.jpg_1722407285.jpg",
+        "summary": "Del viernes 25 al domingo 27 de diciembre, Rosario ofrecerá una variada agenda de espectáculos y actividades culturales para disfrutar en familia y con amigos",
+        "pubDate": "2026-12-24T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -44,7 +53,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-navidad-ilumina-el-mundo-las-mejores-postales-del-festejo-en-distintos-continentes-20261224-0071.html",
         "image": "https://www.rosario3.com/__export/1798153227153/sites/rosario3/img/2026/12/24/navidad_mundo_-1-.jpg_928314580.jpg",
         "summary": "Como cada 24 de diciembre, la celebración avanza de oriente a occidente según los husos horarios. Desde los primeros brindis en Oceanía hasta la previa en América, un recorrido en imágenes por la Nochebuena global",
-        "pubDate": "2026-12-24T11:56:00+00:00",
+        "pubDate": "2026-12-24T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/casi-10-mil-personas-reciben-la-navidad-evacuadas-en-argentina-santa-fe-tambien-sufre-el-agua-20261224-0053.html",
         "image": "https://www.rosario3.com/__export/1798140094187/sites/rosario3/img/2026/12/24/evacuados1.jpg_1825222445.jpg",
         "summary": "El noreste del país concentra la mayor parte de los desplazados, mientras que en la capital provincial ya hay más de 300 asistidos por la crecida del Paraná. Organismos técnicos advierten que el fenómeno climático seguirá hasta febrero",
-        "pubDate": "2026-12-24T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Repunte de ventas navideñas en jugueterías de Rosario: cuál es el \"éxito de la temporada\"",
-        "link": "https://www.rosario3.com/informaciongeneral/repunte-de-ventas-navidenas-en-jugueterias-de-rosario-cual-es-el-exito-de-la-temporada-20261224-0039.html",
-        "image": "https://www.rosario3.com/__export/1798130331181/sites/rosario3/img/2026/12/24/compras.jpg_928314580.jpg",
-        "summary": "Miguel Rucco, referente del paseo comercial de calle San Luis, sostuvo que en los últimos días hubo mayor movimiento que permitió oxigenar la economía de los negocios. Entre los artículos de mayor demanda, situó a los modelos antiestrés, los bloques magnéticos y los…",
         "pubDate": "2026-12-24T11:54:00+00:00",
         "approxTime": true
       },
@@ -121,19 +121,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Estudiantes, docentes y no docentes de la UNR podrán acceder gratis a La Florida y a las piletas del Parque Alem",
-        "link": "https://www.rosario3.com/informaciongeneral/estudiantes-docentes-y-no-docentes-de-la-unr-podran-acceder-gratis-a-la-florida-y-a-las-piletas-del-parque-alem-20261224-0064.html",
-        "image": "https://www.rosario3.com/__export/1798148007325/sites/rosario3/img/2026/12/24/florida.jpg_1825222445.jpg",
-        "summary": "El convenio renovado con la Municipalidad establece días y condiciones para utilizar el beneficio, que incluye un acompañante de lunes a jueves. Para acreditar la pertenencia a la universidad se deberá presentar la documentación correspondiente",
+        "title": "Balacera en Vía Honda: siete sospechosos aprehendidos tras un ataque que dejó dos heridos",
+        "link": "https://www.rosario3.com/policiales/balacera-en-via-honda-siete-sospechosos-aprehendidos-tras-un-ataque-que-dejo-dos-heridos-20261224-0067.html",
+        "image": "https://www.rosario3.com/__export/1798150354188/sites/rosario3/img/2026/03/01/policia_patrullero_1.jpg_1825222445.jpg",
+        "summary": "El herido más grave es un hombre de 54 años que recibió un disparo en una pierna y sufrió una fractura. Los siete sospechosos fueron aprehendidos en un sector cercano al lugar del ataque, ocurrido en Manantiales al 3700, entre Biedma y pasaje 1801",
         "pubDate": "2026-12-24T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Estudio en el Delta del Paraná alerta por una amplia y rápida expansión del ciervo axis y el jabalí",
-        "link": "https://www.rosario3.com/informaciongeneral/estudio-en-el-delta-del-parana-alerta-por-una-amplia-y-rapida-expansion-del-ciervo-axis-y-el-jabali-20261224-0054.html",
-        "image": "https://www.rosario3.com/__export/1798140324029/sites/rosario3/img/2026/12/24/ciervo_jabali_1.jpg_928314580.jpg",
-        "summary": "Investigadores del Inta instalaron cámaras trampa en 69 sitios y calcularon que el ciervo axis ocupa el 49% de los lugares monitoreados y el jabalí o cerdo silvestre, el 39%. Aconsejan a las autoridades “activar algún protocolo de contención”",
+        "title": "Estudiantes, docentes y no docentes de la UNR podrán acceder gratis a La Florida y a las piletas del Parque Alem",
+        "link": "https://www.rosario3.com/informaciongeneral/estudiantes-docentes-y-no-docentes-de-la-unr-podran-acceder-gratis-a-la-florida-y-a-las-piletas-del-parque-alem-20261224-0064.html",
+        "image": "https://www.rosario3.com/__export/1798148007325/sites/rosario3/img/2026/12/24/florida.jpg_1825222445.jpg",
+        "summary": "El convenio renovado con la Municipalidad establece días y condiciones para utilizar el beneficio, que incluye un acompañante de lunes a jueves. Para acreditar la pertenencia a la universidad se deberá presentar la documentación correspondiente",
         "pubDate": "2026-12-24T11:46:00+00:00",
         "approxTime": true
       }
