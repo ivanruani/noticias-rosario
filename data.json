@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:01:31.673932+00:00",
+  "generatedAt": "2026-12-25T19:31:07.436778+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,11 +22,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Los viajes que les esperan a Central y Newell’s: cuántos kilómetros recorrerán en 2027",
+        "link": "https://www.rosario3.com/deportes/los-viajes-que-les-esperan-a-central-y-newells-cuantos-kilometros-recorreran-en-2027-20261224-0031.html",
+        "image": "https://www.rosario3.com/__export/1798126235564/sites/rosario3/img/2026/12/24/central_nob.jpg_506286608.jpg",
+        "summary": "El fixture de la Liga Profesional ya permite dimensionar el recorrido que deberán afrontar los dos clubes de Rosario durante la próxima temporada del fútbol argentino. El Canalla acumulará 11.711 kilómetros, contra los 11.066 de la Lepra, sin contar los compromisos…",
+        "pubDate": "2026-12-24T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Una bala perdida, una pelea y dos ataques con armas blancas durante la noche de Navidad",
         "link": "https://www.rosario3.com/policiales/un-adolescente-fue-herido-en-la-cabeza-por-una-bala-perdida-en-baigorria-20261225-0012.html",
         "image": "https://www.rosario3.com/__export/1798212212559/sites/rosario3/img/2026/01/18/policrinico_eva_perxn_5_1.jpg_1825222445.jpg",
         "summary": "Un adolescente de 14 años fue herido en la cabeza en Granadero Baigorria y recibió el alta médica. En Rosario, un hombre de 28 años fue baleado en una pierna durante una pelea y otros dos sufrieron heridas de arma blanca en distintos episodios.",
-        "pubDate": "2026-12-25T11:58:00+00:00",
+        "pubDate": "2026-12-25T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,7 +44,7 @@
         "link": "https://www.rosario3.com/policiales/un-auto-termino-incrustado-contra-el-frente-de-una-casa-en-zona-sur-20261225-0006.html",
         "image": "https://www.rosario3.com/__export/1798206912665/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10_38_37.jpeg_982625323.jpeg",
         "summary": "Los episodios ocurrieron durante la madrugada y la mañana de este jueves en distintos puntos de la ciudad y la región. Una mujer de 33 años fue trasladada al Hospital Carrasco tras un choque en zona sur y otro automovilista fue aprehendido luego de intentar evadir el operativo…",
-        "pubDate": "2026-12-25T11:57:00+00:00",
+        "pubDate": "2026-12-25T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -44,7 +53,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/mas-de-diez-incendios-en-comodoro-rivadavia-durante-la-madrugada-de-navidad-20261225-0018.html",
         "image": "https://www.rosario3.com/__export/1798217214184/sites/rosario3/img/2026/12/25/incendios_comodoro.jpg_928314580.jpg",
         "summary": "Durante la madrugada de Navidad, cinco cuarteles de bomberos voluntarios trabajaron de manera simultánea para contener focos ígneos en distintos barrios de la ciudad chubutense. Las ráfagas dificultaron las tareas y el uso de pirotecnia volvió a quedar bajo la lupa",
-        "pubDate": "2026-12-25T11:56:00+00:00",
+        "pubDate": "2026-12-25T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +62,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/buenos-aires-dio-positivo-de-alcoholemia-se-enojo-y-le-revoleo-sobras-de-asado-a-los-agentes-de-transito-20261225-0015.html",
         "image": "https://www.rosario3.com/__export/1798214745778/sites/rosario3/img/2026/12/25/achuras.jpg_928314580.jpg",
         "summary": "En el marco de los operativos festivos desplegados en el Área Metropolitana de Buenos Aires, los inspectores retuvieron tres vehículos en el cruce de Juan B. Justo y Santa Fe",
-        "pubDate": "2026-12-25T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Rescataron a una yegua que había caído en un pozo de cuatro metros",
-        "link": "https://www.rosario3.com/informaciongeneral/rescataron-a-una-yegua-que-habia-caido-en-un-pozo-de-cuatro-metros-20261225-0014.html",
-        "image": "https://www.rosario3.com/__export/1798214258788/sites/rosario3/img/2026/12/25/yegua_atrapada.png_786111822.png",
-        "summary": "La intervención se realizó durante la noche de Navidad en Vicente Medina al 6900. Los agentes de la Brigada Ecológica trabajaron durante más de dos horas para poner a salvo al animal",
         "pubDate": "2026-12-25T11:54:00+00:00",
         "approxTime": true
       },
@@ -112,19 +112,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Dos astronautas realizaron una caminata espacial en la Estación Espacial Internacional para reparar una falla",
-        "link": "https://www.rosario3.com/informaciongeneral/dos-astronautas-realizaron-una-caminata-espacial-en-la-estacion-espacial-internacional-para-reparar-una-falla-20261225-0010.html",
-        "image": "https://www.rosario3.com/__export/1798209254540/sites/rosario3/img/2026/12/25/nasa.jpg_928314580.jpg",
-        "summary": "Dos cosmonautas salieron al exterior del laboratorio orbital este jueves durante más de seis horas en el marco de un operativo para sustituir una bomba averiada. La NASA garantizó la seguridad de los siete tripulantes y ya planificó una segunda intervención para este sábado",
+        "title": "Rescataron a una yegua que había caído en un pozo de cuatro metros",
+        "link": "https://www.rosario3.com/informaciongeneral/rescataron-a-una-yegua-que-habia-caido-en-un-pozo-de-cuatro-metros-20261225-0014.html",
+        "image": "https://www.rosario3.com/__export/1798214258788/sites/rosario3/img/2026/12/25/yegua_atrapada.png_786111822.png",
+        "summary": "La intervención se realizó durante la noche de Navidad en Vicente Medina al 6900. Los agentes de la Brigada Ecológica trabajaron durante más de dos horas para poner a salvo al animal",
         "pubDate": "2026-12-25T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Cédric Doumbé noqueó a Jake Paul en el sexto asalto en Dubái y desató un escándalo con un youtuber sobre el ring",
-        "link": "https://www.rosario3.com/deportes/cedric-doumbe-noqueo-a-jake-paul-en-el-sexto-asalto-en-dubai-y-desato-un-escandalo-con-un-youtuber-sobre-el-ring-20261225-0004.html",
-        "image": "https://www.rosario3.com/__export/1798205017613/sites/rosario3/img/2026/12/25/jake_paul.jpg_928314580.jpg",
-        "summary": "El peleador francés, bicampeón mundial de kickboxing, conectó un gancho de izquierda directo a la mandíbula previamente fracturada del estadounidense para definir el combate en el Coca-Cola Arena. Tras la derrota, el youtuber británico irrumpió en el cuadrilátero y protagonizó…",
+        "title": "Dos astronautas realizaron una caminata espacial en la Estación Espacial Internacional para reparar una falla",
+        "link": "https://www.rosario3.com/informaciongeneral/dos-astronautas-realizaron-una-caminata-espacial-en-la-estacion-espacial-internacional-para-reparar-una-falla-20261225-0010.html",
+        "image": "https://www.rosario3.com/__export/1798209254540/sites/rosario3/img/2026/12/25/nasa.jpg_928314580.jpg",
+        "summary": "Dos cosmonautas salieron al exterior del laboratorio orbital este jueves durante más de seis horas en el marco de un operativo para sustituir una bomba averiada. La NASA garantizó la seguridad de los siete tripulantes y ya planificó una segunda intervención para este sábado",
         "pubDate": "2026-12-25T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,33 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Goles son amores: el top 3 de los jugadores que más anotaron en el fútbol argentino en 2026",
+        "link": "https://www.lacapital.com.ar/ovacion/goles-son-amores-el-top-3-los-jugadores-que-mas-anotaron-el-futbol-argentino-2026-n10299464.html",
+        "image": "https://media.lacapital.com.ar/p/63ae5d109e901bd00dd906fffa9b8bd8/adjuntos/203/imagenes/103/612/0103612470/1200x675/smart/image-7.jpg",
+        "summary": "El máximo artillero jugó en la Primera Nacional y anotó 21 tantos en 33 partidos. Fue clave para que Godoy Cruz ascendiera",
+        "pubDate": "2026-12-25T19:29:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Uno de los clubes de Messi en España se lleva al delantero que más goles hizo este año en Argentina",
+        "link": "https://www.lacapital.com.ar/ovacion/uno-los-clubes-messi-espana-se-lleva-al-delantero-que-mas-goles-hizo-este-ano-argentina-n10299546.html",
+        "image": "https://media.lacapital.com.ar/p/63ae5d109e901bd00dd906fffa9b8bd8/adjuntos/203/imagenes/103/612/0103612470/1200x675/smart/image-7.jpg",
+        "summary": "Eldense comprará el pase del goleador Martín Pino, quien marcó 22 tantos en 33 partidos para Godoy Cruz",
+        "pubDate": "2026-12-25T19:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El río Paraná superó los cinco metros en Rosario y alcanzó el nivel de alerta",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-rio-parana-supero-los-cinco-metros-rosario-y-alcanzo-el-nivel-alerta-n10299540.html",
+        "image": "https://media.lacapital.com.ar/p/2fa92f75b7fd7c8eab16c0428372a4ad/adjuntos/203/imagenes/103/613/0103613411/1200x675/smart/crecida-del-parana.png",
+        "summary": "A 29 centímetros del nivel de evacuación, el río Paraná se acerca al pico de crecida previsto para enero. Qué dicen los reportes del INA",
+        "pubDate": "2026-12-25T19:01:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Harry Potter volvió en Navidad con una nueva serie: qué cambia respecto de las películas",
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0f46ba3c8e0c4e5816e29c9ce3d5d717/adjuntos/203/imagenes/103/613/0103613227/1200x675/smart/rafael-correa-expresidente-ecuador.jpeg",
         "summary": "En un golpe al lawfare, el Comité de Derechos Humanos de Naciones Unidas falló a favor del expresidente ecuatoriano Rafael Correa",
         "pubDate": "2026-12-25T16:16:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Controles en Navidad: siete remisiones de vehículos al corralón y un herido leve por pirotecnia",
-        "link": "https://www.lacapital.com.ar/la-ciudad/controles-navidad-siete-remisiones-vehiculos-al-corralon-y-un-herido-leve-pirotecnia-n10299527.html",
-        "image": "https://media.lacapital.com.ar/p/09d9d2f2720fcdd6b2d64ee5fc387e4e/adjuntos/203/imagenes/103/613/0103613230/1200x675/smart/controles-navidad-2026-2.png",
-        "summary": "La Municipalidad realizó un balance positivo de las actuaciones realizadas en distintos puntos de la ciudad",
-        "pubDate": "2026-12-25T16:08:52+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rescate en Nochebuena: sacaron a una yegua de un pozo de 4 metros de profundidad",
-        "link": "https://www.lacapital.com.ar/rescate-nochebuena-sacaron-una-yegua-un-pozo-4-metros-profundidad-n10299520.html",
-        "image": "https://media.lacapital.com.ar/p/71e4d0b4e44604be5dc3a55b6cefe01e/adjuntos/203/imagenes/103/613/0103613200/1200x675/smart/yegua-pozo.png",
-        "summary": "Agentes de la Brigada Ecológica y Rescate Animal trabajaron durante más de dos horas en la zona sudoeste de Rosario",
-        "pubDate": "2026-12-25T15:20:59+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Una motociclista resultó herida en un choque y detuvieron a un automovilista que evadió control policial",
-        "link": "https://www.lacapital.com.ar/la-ciudad/una-motociclista-resulto-herida-un-choque-y-detuvieron-un-automovilista-que-evadio-control-policial-n10299512.html",
-        "image": "https://media.lacapital.com.ar/p/8782dfb72e4c63d26c55eeb4d0045346/adjuntos/203/imagenes/103/613/0103613128/1200x675/smart/choque-auto-moto-zona-sur.png",
-        "summary": "Todo sucedió alrededor de las 4.30 de este viernes en la zona sur de Rosario",
-        "pubDate": "2026-12-25T14:39:51+00:00",
         "approxTime": false
       }
     ]
