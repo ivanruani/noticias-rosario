@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:01:12.304208+00:00",
+  "generatedAt": "2026-12-25T18:31:05.022259+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Cómo crear stickers con audio en WhatsApp",
+        "link": "https://www.lacapital.com.ar/informacion-general/como-crear-stickers-audio-whatsapp-n10299403.html",
+        "image": "https://media.lacapital.com.ar/p/955679fa6ea073aa655154790021b2cf/adjuntos/203/imagenes/102/237/0102237148/whatsapp-celularwebp.png",
+        "summary": "La aplicación sumó una función que permite incorporar voz y efectos sonoros a los stickers. Cómo se utiliza",
+        "pubDate": "2026-12-25T18:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Empalme Villa Constitución: un hombre pelea por su vida en el Heca y detuvieron a un joven de 20 años",
+        "link": "https://www.lacapital.com.ar/policiales/empalme-villa-constitucion-un-hombre-pelea-su-vida-el-heca-y-detuvieron-un-joven-20-anos-n10299537.html",
+        "image": "https://media.lacapital.com.ar/p/ee9ea45aeb0894ca3fd06bc25264f0f7/adjuntos/203/imagenes/103/613/0103613343/1200x675/smart/quemado-empalme-v-consittucion.png",
+        "summary": "La víctima sufrió graves quemaduras en una pelea, al parecer por un conflicto familiar. El agresor sería un familiar",
+        "pubDate": "2026-12-25T18:11:08+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El Charrúa ya piensa en el ascenso: sumó dos refuerzos y renovó varios contratos",
         "link": "https://www.lacapital.com.ar/ovacion/el-charrua-ya-piensa-el-ascenso-sumo-dos-refuerzos-y-renovo-varios-contratos-n10299451.html",
         "image": "https://media.lacapital.com.ar/p/5c0a08c6c3d1100ea7cd03e63a635e23/adjuntos/203/imagenes/103/612/0103612383/1200x675/smart/image-6.jpg",
@@ -190,7 +208,7 @@
         "link": "https://www.lacapital.com.ar/opinion/el-golpe-la-onu-al-lawfare-ahora-fue-el-turno-ecuador-n10299525.html",
         "image": "https://media.lacapital.com.ar/p/0f46ba3c8e0c4e5816e29c9ce3d5d717/adjuntos/203/imagenes/103/613/0103613227/1200x675/smart/rafael-correa-expresidente-ecuador.jpeg",
         "summary": "En un golpe al lawfare, el Comité de Derechos Humanos de Naciones Unidas falló a favor del expresidente ecuatoriano Rafael Correa",
-        "pubDate": "2026-12-25T16:16:02+00:00",
+        "pubDate": "2026-12-25T16:16:00+00:00",
         "approxTime": false
       },
       {
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1f177c2986eab2c072222a758dc8fcec/adjuntos/203/imagenes/103/611/0103611713/1200x675/smart/liebre.png",
         "summary": "La faena de liebre cayó casi un 60% en la última década y las exportaciones se redujeron un 63% entre 2015 y 2024. Especialistas de la UBA advierten sobre los cambios en el ambiente rural y la falta de censos poblacionales",
         "pubDate": "2026-12-25T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Daño ambiental: la Cámara Federal de Rosario fijó metas concretas para el tratamiento de efluentes cloacales",
-        "link": "https://www.lacapital.com.ar/la-ciudad/dano-ambiental-la-camara-federal-rosario-fijo-metas-concretas-el-tratamiento-efluentes-cloacales-n10299443.html",
-        "image": "https://media.lacapital.com.ar/p/f5eb2c88dce2db2f0ea128d29f0905ba/adjuntos/203/imagenes/102/780/0102780254/1200x675/1001x490:1021x510/emisario-sur.jpg",
-        "summary": "Aguas Santafesinas y la provincia deberán presentar un cronograma de plazos establecidos para construir una planta depuradora. La sentencia también alcanza a la Nación",
-        "pubDate": "2026-12-24T22:35:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El tiempo en Rosario: Navidad también tiene alerta amarillo por tormentas",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-navidad-tambien-tiene-alerta-amarillo-tormentas-n10299485.html",
-        "image": "https://media.lacapital.com.ar/p/ea090d4c95e097e0685ca9d75c5db91f/adjuntos/203/imagenes/103/612/0103612818/2026-12-24-clima-by_vbenedetto-78816533.jpg",
-        "summary": "El fin de semana habría pocas nubes y se anticipa un descenso de la temperatura máxima.",
-        "pubDate": "2026-12-24T22:29:00+00:00",
         "approxTime": false
       }
     ]
