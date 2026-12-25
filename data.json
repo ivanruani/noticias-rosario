@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T14:31:06.116485+00:00",
+  "generatedAt": "2026-12-25T15:01:11.173211+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Un auto terminó incrustado contra el frente de una casa en zona sur y el conductor se dio a la fuga",
+        "title": "Incidentes viales en Navidad: una motociclista herida, un conductor demorado y un auto incrustado en una casa",
         "link": "https://www.rosario3.com/policiales/un-auto-termino-incrustado-contra-el-frente-de-una-casa-en-zona-sur-20261225-0006.html",
         "image": "https://www.rosario3.com/__export/1798206912665/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10_38_37.jpeg_982625323.jpeg",
-        "summary": "El episodio ocurrió durante la mañana de Navidad, en la zona de Estado de Israel y Omar Carrasco. La propietaria de la vivienda, una mujer de 77 años, escuchó un fuerte estruendo y al salir encontró el Renault Megane dentro de su propiedad",
+        "summary": "Los episodios ocurrieron durante la madrugada y la mañana de este jueves en distintos puntos de la ciudad. Una mujer de 33 años fue trasladada al Hospital Carrasco tras un choque en zona sur y otro automovilista fue aprehendido luego de intentar evadir el operativo de tránsito…",
         "pubDate": "2026-12-25T12:00:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Una motociclista resultó herida en un choque y detuvieron a un automovilista que evadió control policial",
+        "link": "https://www.lacapital.com.ar/la-ciudad/una-motociclista-resulto-herida-un-choque-y-detuvieron-un-automovilista-que-evadio-control-policial-n10299512.html",
+        "image": "https://media.lacapital.com.ar/p/8782dfb72e4c63d26c55eeb4d0045346/adjuntos/203/imagenes/103/613/0103613128/1200x675/smart/choque-auto-moto-zona-sur.png",
+        "summary": "Todo sucedió alrededor de las 4.30 de este viernes en la zona sur de Rosario",
+        "pubDate": "2026-12-25T14:39:51+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Violento choque en zona sur: un auto se estrelló contra una casa y el chofer huyó del lugar",
         "link": "https://www.lacapital.com.ar/la-ciudad/violento-choque-zona-sur-un-auto-se-estrello-contra-una-casa-y-el-chofer-huyo-del-lugar-n10299510.html",
         "image": "https://media.lacapital.com.ar/p/19181fe2889ef5916416c4d16a73a7da/adjuntos/203/imagenes/103/613/0103613037/1200x675/smart/choque-contra-casa-carrasco-e-israel.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1cbacab0ef2d4d656157196280508335/adjuntos/203/imagenes/103/582/0103582084/1200x675/smart/soja-cultivo.jpg",
         "summary": "Todavía resta sembrar el 42% de la superficie de soja de segunda prevista en la región núcleo. Los técnicos advierten sobre posibles pérdidas de rendimiento por las demoras. Faltan cosechar 320.000 hectáreas de trigo",
         "pubDate": "2026-12-24T20:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Goles son amores: qué jugadores están en el top 3 de los que más anotaron en el fútbol argentino en 2026",
-        "link": "https://www.lacapital.com.ar/ovacion/goles-son-amores-que-jugadores-estan-el-top-3-los-que-mas-anotaron-el-futbol-argentino-2026-n10299464.html",
-        "image": "https://media.lacapital.com.ar/p/63ae5d109e901bd00dd906fffa9b8bd8/adjuntos/203/imagenes/103/612/0103612470/1200x675/smart/image-7.jpg",
-        "summary": "El máximo artillero jugó en la Primera Nacional y anotó 21 tantos en 33 partidos. Fue clave para que Godoy Cruz ascendiera",
-        "pubDate": "2026-12-24T20:02:00+00:00",
         "approxTime": false
       }
     ]
