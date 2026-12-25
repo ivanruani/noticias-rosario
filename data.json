@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:01:13.396304+00:00",
+  "generatedAt": "2026-12-25T23:31:20.608308+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Los guiños argentinos que aparecieron en Harry Potter: de Maradona a la pelota Tango",
+        "link": "https://www.lacapital.com.ar/zoom/los-guinos-argentinos-que-aparecieron-harry-potter-maradona-la-pelota-tango-n10299584.html",
+        "image": "https://media.lacapital.com.ar/p/83e1736f7e0e6a800a0f18986582042c/adjuntos/203/imagenes/103/613/0103613904/1200x675/smart/maradona-harry-potter.jpg",
+        "summary": "Los detalles no pasaron inadvertidos para los fanáticos de Harry Potter. Una figurita del Diez y la pelota del 78 presentes en la producción de que habla todo el mundo",
+        "pubDate": "2026-12-25T23:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Segundo refuerzo: Newell's está cerca de abrochar la incorporación del volante Gonzalo Ríos",
         "link": "https://www.lacapital.com.ar/ovacion/segundo-refuerzo-newells-esta-cerca-abrochar-la-incorporacion-del-volante-gonzalo-rios-n10299579.html",
         "image": "https://media.lacapital.com.ar/p/780f4c969bea823be377a75c0ad0a4ab/adjuntos/203/imagenes/103/613/0103613766/1200x675/smart/image-8.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/5c0a08c6c3d1100ea7cd03e63a635e23/adjuntos/203/imagenes/103/612/0103612383/1200x675/smart/image-6.jpg",
         "summary": "Central Córdoba (Rosario) incorporó al delantero David Escalante y el volante ofensivo Carlos Raga. Entre los que siguen en el Charrúa se destaca Matías Giroldi",
         "pubDate": "2026-12-25T17:56:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Pasó la Nochebuena y Newell's se prepara para el inicio de una nueva temporada",
-        "link": "https://www.lacapital.com.ar/ovacion/paso-la-nochebuena-y-newells-se-prepara-el-inicio-una-nueva-temporada-n10299456.html",
-        "image": "https://media.lacapital.com.ar/p/336287013f745c049179aca8f21e0e53/adjuntos/203/imagenes/103/608/0103608060/1200x675/smart/faravelli_berizzo.jpg",
-        "summary": "El plantel rojinegro volverá a los entrenamientos el lunes, con Berizzo como técnico y Faravelli como primer refuerzo",
-        "pubDate": "2026-12-25T17:53:00+00:00",
         "approxTime": false
       }
     ]
