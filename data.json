@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:01:10.226767+00:00",
+  "generatedAt": "2026-12-25T09:31:01.332706+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La producción de carne de liebre está en crisis: de plaga agrícola a negocio exportador",
+        "link": "https://www.lacapital.com.ar/agro/la-produccion-carne-liebre-esta-crisis-plaga-agricola-negocio-exportador-n10299400.html",
+        "image": "https://media.lacapital.com.ar/p/1f177c2986eab2c072222a758dc8fcec/adjuntos/203/imagenes/103/611/0103611713/1200x675/smart/liebre.png",
+        "summary": "La faena de liebre cayó casi un 60% en la última década y las exportaciones se redujeron un 63% entre 2015 y 2024. Especialistas de la UBA advierten sobre los cambios en el ambiente rural y la falta de censos poblacionales",
+        "pubDate": "2026-12-25T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Daño ambiental: la Cámara Federal de Rosario fijó metas concretas para el tratamiento efluentes cloacales",
         "link": "https://www.lacapital.com.ar/la-ciudad/dano-ambiental-la-camara-federal-rosario-fijo-metas-concretas-el-tratamiento-efluentes-cloacales-n10299443.html",
         "image": "https://media.lacapital.com.ar/p/f5eb2c88dce2db2f0ea128d29f0905ba/adjuntos/203/imagenes/102/780/0102780254/1200x675/1001x490:1021x510/emisario-sur.jpg",
@@ -195,19 +204,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Central: Navidad y nueve días más de descanso antes de poner en marcha los motores",
-        "link": "https://www.lacapital.com.ar/ovacion/central-navidad-y-nueve-dias-mas-descanso-antes-poner-marcha-los-motores-n10299429.html",
-        "image": "https://media.lacapital.com.ar/p/f894ccd4a2c4f2c2a1c6cc3366b96871/adjuntos/203/imagenes/103/612/0103612123/cencml.jpeg",
-        "summary": "El plantel canalla transita sus vacaciones hasta el 4 de enero, día en que iniciará la pretemporada de cara a un 2027 súper exigente",
+        "title": "Horas después del brindis, Newell's comenzará a pensar en el inicio de una nueva temporada",
+        "link": "https://www.lacapital.com.ar/ovacion/horas-despues-del-brindis-newells-comenzara-pensar-el-inicio-una-nueva-temporada-n10299456.html",
+        "image": "https://media.lacapital.com.ar/p/336287013f745c049179aca8f21e0e53/adjuntos/203/imagenes/103/608/0103608060/1200x675/smart/faravelli_berizzo.jpg",
+        "summary": "El plantel rojinegro volverá a los entrenamientos el lunes, con Berizzo como técnico y Faravelli como primer refuerzo",
         "pubDate": "2026-12-24T20:34:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Horas después del brindis, Newell's comenzará a pensar en el inicio de una nueva temporada",
-        "link": "https://www.lacapital.com.ar/ovacion/horas-despues-del-brindis-newells-comenzara-pensar-el-inicio-una-nueva-temporada-n10299456.html",
-        "image": "https://media.lacapital.com.ar/p/336287013f745c049179aca8f21e0e53/adjuntos/203/imagenes/103/608/0103608060/1200x675/smart/faravelli_berizzo.jpg",
-        "summary": "El plantel rojinegro volverá a los entrenamientos el lunes, con Berizzo como técnico y Faravelli como primer refuerzo",
+        "title": "Central: Navidad y nueve días más de descanso antes de poner en marcha los motores",
+        "link": "https://www.lacapital.com.ar/ovacion/central-navidad-y-nueve-dias-mas-descanso-antes-poner-marcha-los-motores-n10299429.html",
+        "image": "https://media.lacapital.com.ar/p/f894ccd4a2c4f2c2a1c6cc3366b96871/adjuntos/203/imagenes/103/612/0103612123/cencml.jpeg",
+        "summary": "El plantel canalla transita sus vacaciones hasta el 4 de enero, día en que iniciará la pretemporada de cara a un 2027 súper exigente",
         "pubDate": "2026-12-24T20:34:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/44138b7528fffb2e7dbc676e5dafeaac/adjuntos/203/imagenes/103/607/0103607535/82899967.jpeg",
         "summary": "Ignacio Tanzi estuvo en La Capital + donde contó su historia, con varios capítulos. Su paso por el motociclismo, la dificultad de tomar la empresa en un momento complejo, el resurgimiento, la nueva nave, más la inversión en una fábrica propia en España.",
         "pubDate": "2026-12-24T19:27:47+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Barco Ciudad de Rosario enciende motores para 2027",
-        "link": "https://www.lacapital.com.ar/la-ciudad/el-barco-ciudad-rosario-enciende-motores-2027-n10299444.html",
-        "image": "https://media.lacapital.com.ar/p/6403dc8debb8ceba899eacfb42c85859/adjuntos/203/imagenes/103/532/0103532834/1200x675/smart/barcociudad22.jpg",
-        "summary": "El plan integral en el Barco Ciudad de Rosario incluyó trabajos complejos que hicieron reprogramar su puesta en funcionamiento. Ahora vienen las pruebas finales",
-        "pubDate": "2026-12-24T18:49:00+00:00",
         "approxTime": false
       }
     ]
