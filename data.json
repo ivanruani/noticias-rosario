@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:01:36.040441+00:00",
+  "generatedAt": "2026-12-26T09:31:02.744463+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,11 +141,29 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "Sorpresas navideñas en Alto Rosario",
-        "link": "https://www.lacapital.com.ar/es-social/sorpresas-navidenas-alto-rosario-n10298800.html",
-        "image": "https://media.lacapital.com.ar/p/88f73a463eefba85e03d074086df3994/adjuntos/203/imagenes/103/604/0103604988/1200x675/smart/altovinos-1.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-26T03:00:00+00:00",
+        "title": "El precio de la leche al productor tocó un piso de diez años y achica el margen de los tambos",
+        "link": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
+        "image": "https://media.lacapital.com.ar/p/261c3e10cedee61490920b46dafa6ddd/adjuntos/203/imagenes/100/140/0100140694/1200x675/smart/tambojpg.jpg",
+        "summary": "La caída del consumo interno y la presión sobre los costos complican el negocio. Crea relevó que el precio que reciben los productores está más de un 20% por debajo del promedio de la última década. El impacto varía según la escala y la eficiencia de cada establecimiento. Qué…",
+        "pubDate": "2026-12-26T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Parece un banco, pero fue el primer molino en levantar su propio laboratorio en plena peatonal Córdoba",
+        "link": "https://www.lacapital.com.ar/agro/parece-un-banco-pero-fue-el-primer-molino-levantar-su-propio-laboratorio-plena-peatonal-cordoba-n10299272.html",
+        "image": "https://media.lacapital.com.ar/p/2bf15cfc0792cbf9f4a6796b604b8d1c/adjuntos/203/imagenes/103/613/0103613995/1200x675/smart/molinos-fenix-1.png",
+        "summary": "Detrás de una fachada que parecía de banco, Molinos Fénix, del alemán Emilio Werner, instaló un laboratorio químico en pleno centro rosarino para analizar las harinas de todas sus plantas",
+        "pubDate": "2026-12-26T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Newell's busca extremos: la clave ofensiva de Berizzo",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-busca-extremos-la-clave-ofensiva-berizzo-n10299578.html",
+        "image": "https://media.lacapital.com.ar/p/8296bc72357497f2ee31317670b40fd4/adjuntos/203/imagenes/103/613/0103613843/image-96.png",
+        "summary": "La falta de punteros es un déficit que el DT ya experimentó, afectando la potencia ofensiva de sus equipos. Hoy tiene solo a Santiago Solari y Thomas Ríos",
+        "pubDate": "2026-12-26T09:10:00+00:00",
         "approxTime": false
       },
       {
@@ -159,27 +177,9 @@
       },
       {
         "source": "La Capital",
-        "title": "Trascender celebró su 25° Aniversario",
-        "link": "https://www.lacapital.com.ar/es-social/trascender-celebro-su-25-aniversario-n10298992.html",
-        "image": "https://media.lacapital.com.ar/p/a5a40aec5b6e7336e17610db0193521e/adjuntos/203/imagenes/103/609/0103609515/1200x675/smart/foto-1.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-26T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Despedida de año de un referente de la cultura rosarina: Bernado Conde de Narbaíz",
-        "link": "https://www.lacapital.com.ar/es-social/despedida-ano-un-referente-la-cultura-rosarina-bernado-conde-narbaiz-n10298818.html",
-        "image": "https://media.lacapital.com.ar/p/b58babeb6eec5934fa3b86f8ae189b7f/adjuntos/203/imagenes/103/605/0103605154/1200x675/smart/bernardocumple-1.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-26T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Nuevas instructoras en Pilates Reformer",
-        "link": "https://www.lacapital.com.ar/es-social/nuevas-instructoras-pilates-reformer-n10298809.html",
-        "image": "https://media.lacapital.com.ar/p/efae19e84aed55cddb0ff0e719288e46/adjuntos/203/imagenes/103/605/0103605036/1200x675/smart/whatsapp-image-2026-12-19-at-154447-1.jpeg",
+        "title": "Sorpresas navideñas en Alto Rosario",
+        "link": "https://www.lacapital.com.ar/es-social/sorpresas-navidenas-alto-rosario-n10298800.html",
+        "image": "https://media.lacapital.com.ar/p/88f73a463eefba85e03d074086df3994/adjuntos/203/imagenes/103/604/0103604988/1200x675/smart/altovinos-1.jpg",
         "summary": "La Capital",
         "pubDate": "2026-12-26T03:00:00+00:00",
         "approxTime": false
@@ -195,9 +195,36 @@
       },
       {
         "source": "La Capital",
+        "title": "Nuevas instructoras en Pilates Reformer",
+        "link": "https://www.lacapital.com.ar/es-social/nuevas-instructoras-pilates-reformer-n10298809.html",
+        "image": "https://media.lacapital.com.ar/p/efae19e84aed55cddb0ff0e719288e46/adjuntos/203/imagenes/103/605/0103605036/1200x675/smart/whatsapp-image-2026-12-19-at-154447-1.jpeg",
+        "summary": "La Capital",
+        "pubDate": "2026-12-26T03:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Fundación Libertad despidió el año con su tradicional cena",
         "link": "https://www.lacapital.com.ar/es-social/fundacion-libertad-despidio-el-ano-su-tradicional-cena-n10298811.html",
         "image": "https://media.lacapital.com.ar/p/b4bc30f6655778aa180c398082e69894/adjuntos/203/imagenes/103/605/0103605123/1200x675/smart/fundacionlibertad-15.jpg",
+        "summary": "La Capital",
+        "pubDate": "2026-12-26T03:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Despedida de año de un referente de la cultura rosarina: Bernado Conde de Narbaíz",
+        "link": "https://www.lacapital.com.ar/es-social/despedida-ano-un-referente-la-cultura-rosarina-bernado-conde-narbaiz-n10298818.html",
+        "image": "https://media.lacapital.com.ar/p/b58babeb6eec5934fa3b86f8ae189b7f/adjuntos/203/imagenes/103/605/0103605154/1200x675/smart/bernardocumple-1.jpg",
+        "summary": "La Capital",
+        "pubDate": "2026-12-26T03:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Trascender celebró su 25° Aniversario",
+        "link": "https://www.lacapital.com.ar/es-social/trascender-celebro-su-25-aniversario-n10298992.html",
+        "image": "https://media.lacapital.com.ar/p/a5a40aec5b6e7336e17610db0193521e/adjuntos/203/imagenes/103/609/0103609515/1200x675/smart/foto-1.jpg",
         "summary": "La Capital",
         "pubDate": "2026-12-26T03:00:00+00:00",
         "approxTime": false
@@ -245,33 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/3f9c2371952c8e6ceabfd169f4b6d764/adjuntos/203/imagenes/103/613/0103613642/image-95.png",
         "summary": "El entrenador comienza a trabajar a las 8 con el plantel en Bella Vista, mientras espera que se avancen con los refuerzos. Por ahora, la cara nueva es Faravelli",
         "pubDate": "2026-12-25T22:02:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Juan Pablo Vojvoda seguirá al mando de Fortaleza: el club lo anunció como un regalo de Papá Noel",
-        "link": "https://www.lacapital.com.ar/ovacion/juan-pablo-vojvoda-seguira-al-mando-fortaleza-el-club-lo-anuncio-como-un-regalo-papa-noel-n10299561.html",
-        "image": "https://media.lacapital.com.ar/p/653ed8246f9572f48218c8d77122abab/adjuntos/203/imagenes/100/027/0100027717/1200x675/smart/vojvodajpg.jpg",
-        "summary": "El ex-Newell's y su cuerpo técnico conducirán al equipo hasta fines de 2027. Es el DT más exitoso en la historia de club del norte de Brasil",
-        "pubDate": "2026-12-25T20:45:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La pirotecnia desató una madrugada de incendios en Comodoro Rivadavia",
-        "link": "https://www.lacapital.com.ar/informacion-general/la-pirotecnia-desato-una-madrugada-incendios-comodoro-rivadavia-n10299556.html",
-        "image": "https://media.lacapital.com.ar/p/29e764203188fbdbc6276942b7d0bc86/adjuntos/203/imagenes/103/613/0103613449/1200x675/smart/comodoro-rivadia-incendios.jpg",
-        "summary": "Los bomberos realizaron cerca de 20 intervenciones durante la madrugada. La pirotecnia, el pasto seco y el viento favorecieron la propagación del fuego",
-        "pubDate": "2026-12-25T20:22:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Goles son amores: el top 3 de los jugadores que más anotaron en el fútbol argentino en 2026",
-        "link": "https://www.lacapital.com.ar/ovacion/goles-son-amores-el-top-3-los-jugadores-que-mas-anotaron-el-futbol-argentino-2026-n10299464.html",
-        "image": "https://media.lacapital.com.ar/p/63ae5d109e901bd00dd906fffa9b8bd8/adjuntos/203/imagenes/103/612/0103612470/1200x675/smart/image-7.jpg",
-        "summary": "El máximo artillero jugó en la Primera Nacional y anotó 21 tantos en 33 partidos. Fue clave para que Godoy Cruz ascendiera",
-        "pubDate": "2026-12-25T19:29:00+00:00",
         "approxTime": false
       }
     ]
