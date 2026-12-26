@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:01:21.073030+00:00",
+  "generatedAt": "2026-12-26T11:31:02.835662+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,11 +141,11 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "Una manera diferente de disfrutar las vacaciones en Riviera Maya",
-        "link": "https://www.lacapital.com.ar/turismo/una-manera-diferente-disfrutar-las-vacaciones-riviera-maya-n10299413.html",
-        "image": "https://media.lacapital.com.ar/p/acaa4c04e6554ba0a165d22fac671f2b/adjuntos/203/imagenes/103/612/0103612015/imagen-nota.jpg",
-        "summary": "Inaugurado a fines de 2025, Bahia Principe Escape Tequila combina gastronomía mexicana e internacional, entretenimiento y espacios de descanso",
-        "pubDate": "2026-12-26T10:00:00+00:00",
+        "title": "La Otra Solange vuelve al vivo con \"Cielos grises\", uno de los discos rosarinos del año",
+        "link": "https://www.lacapital.com.ar/zoom/la-otra-solange-vuelve-al-vivo-cielos-grises-uno-los-discos-rosarinos-del-ano-n10299421.html",
+        "image": "https://media.lacapital.com.ar/p/d6382de1ef13aaa8f8425cf5bb6d160f/adjuntos/203/imagenes/103/611/0103611956/1200x675/smart/image-2026-12-24t142003862.jpg",
+        "summary": "La artista y productora local despide el 2026 este sábado en el Bon Scott, repasando los temas de su más reciente trabajo",
+        "pubDate": "2026-12-26T11:00:00+00:00",
         "approxTime": false
       },
       {
@@ -154,6 +154,15 @@
         "link": "https://www.lacapital.com.ar/turismo/del-taj-mahal-al-golfo-persico-tres-mundos-un-mismo-itinerario-n10299411.html",
         "image": "https://media.lacapital.com.ar/p/b2ac7de433464b768087c415a911487f/adjuntos/203/imagenes/103/611/0103611993/taj-mahal.png",
         "summary": "El programa de 17 días, con salida el 5 de junio desde Buenos Aires, propone conocer atractivos de estos destinos, con coordinación y guías de habla hispana",
+        "pubDate": "2026-12-26T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Una manera diferente de disfrutar las vacaciones en Riviera Maya",
+        "link": "https://www.lacapital.com.ar/turismo/una-manera-diferente-disfrutar-las-vacaciones-riviera-maya-n10299413.html",
+        "image": "https://media.lacapital.com.ar/p/acaa4c04e6554ba0a165d22fac671f2b/adjuntos/203/imagenes/103/612/0103612015/imagen-nota.jpg",
+        "summary": "Inaugurado a fines de 2025, Bahia Principe Escape Tequila combina gastronomía mexicana e internacional, entretenimiento y espacios de descanso",
         "pubDate": "2026-12-26T10:00:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1e015492134dc1fc9213e5af035860aa/adjuntos/203/imagenes/102/233/0102233716/1200x675/smart/lluvia-tormenta-alerta-amarillo.png",
         "summary": "La advertencia rige durante la noche de este viernes de Navidad y afecta a otros departamentos de la provincia. Para el sábado no se esperan tormentas",
         "pubDate": "2026-12-25T23:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Amplio operativo de limpieza en toda la ciudad tras los festejos de Navidad",
-        "link": "https://www.lacapital.com.ar/la-ciudad/amplio-operativo-limpieza-toda-la-ciudad-los-festejos-navidad-n10299593.html",
-        "image": "https://media.lacapital.com.ar/p/f98a468d63dc81ee4ceebcb1df2cd380/adjuntos/203/imagenes/103/613/0103613972/1200x675/smart/unnamed.jpg",
-        "summary": "Unos 160 trabajadores realizaron tareas de barrido y recolección de residuos en parques, plazas, avenidas y sectores turísticos. El servicio de recolección se restablece a la medianoche",
-        "pubDate": "2026-12-25T23:45:00+00:00",
         "approxTime": false
       }
     ]
