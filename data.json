@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:31:20.608308+00:00",
+  "generatedAt": "2026-12-26T00:01:21.295884+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Se renovó el alerta naranja por tormentas en Rosario: cuándo mejora el tiempo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/se-renovo-el-alerta-naranja-tormentas-rosario-cuando-mejora-el-tiempo-n10299594.html",
+        "image": "https://media.lacapital.com.ar/p/1e015492134dc1fc9213e5af035860aa/adjuntos/203/imagenes/102/233/0102233716/1200x675/smart/lluvia-tormenta-alerta-amarillo.png",
+        "summary": "La advertencia rige durante la noche de este viernes de Navidad y afecta a otros departamentos de la provincia. Para el sábado no se esperan tormentas",
+        "pubDate": "2026-12-25T23:50:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Amplio operativo de limpieza en toda la ciudad tras los festejos de Navidad",
+        "link": "https://www.lacapital.com.ar/la-ciudad/amplio-operativo-limpieza-toda-la-ciudad-los-festejos-navidad-n10299593.html",
+        "image": "https://media.lacapital.com.ar/p/f98a468d63dc81ee4ceebcb1df2cd380/adjuntos/203/imagenes/103/613/0103613972/1200x675/smart/unnamed.jpg",
+        "summary": "Unos 160 trabajadores realizaron tareas de barrido y recolección de residuos en parques, plazas, avenidas y sectores turísticos. El servicio de recolección se restablece a la medianoche",
+        "pubDate": "2026-12-25T23:45:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Los guiños argentinos que aparecieron en Harry Potter: de Maradona a la pelota Tango",
         "link": "https://www.lacapital.com.ar/zoom/los-guinos-argentinos-que-aparecieron-harry-potter-maradona-la-pelota-tango-n10299584.html",
         "image": "https://media.lacapital.com.ar/p/83e1736f7e0e6a800a0f18986582042c/adjuntos/203/imagenes/103/613/0103613904/1200x675/smart/maradona-harry-potter.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/955679fa6ea073aa655154790021b2cf/adjuntos/203/imagenes/102/237/0102237148/whatsapp-celularwebp.png",
         "summary": "La aplicación sumó una función que permite incorporar voz y efectos sonoros a los stickers. Cómo se utiliza",
         "pubDate": "2026-12-25T18:17:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Empalme Villa Constitución: un hombre pelea por su vida en el Heca y detuvieron a un joven de 20 años",
-        "link": "https://www.lacapital.com.ar/policiales/empalme-villa-constitucion-un-hombre-pelea-su-vida-el-heca-y-detuvieron-un-joven-20-anos-n10299537.html",
-        "image": "https://media.lacapital.com.ar/p/ee9ea45aeb0894ca3fd06bc25264f0f7/adjuntos/203/imagenes/103/613/0103613343/1200x675/smart/quemado-empalme-v-consittucion.png",
-        "summary": "La víctima sufrió graves quemaduras en una pelea, al parecer por un conflicto familiar. El agresor sería un familiar",
-        "pubDate": "2026-12-25T18:11:08+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Charrúa ya piensa en el ascenso: sumó dos refuerzos y renovó varios contratos",
-        "link": "https://www.lacapital.com.ar/ovacion/el-charrua-ya-piensa-el-ascenso-sumo-dos-refuerzos-y-renovo-varios-contratos-n10299451.html",
-        "image": "https://media.lacapital.com.ar/p/5c0a08c6c3d1100ea7cd03e63a635e23/adjuntos/203/imagenes/103/612/0103612383/1200x675/smart/image-6.jpg",
-        "summary": "Central Córdoba (Rosario) incorporó al delantero David Escalante y el volante ofensivo Carlos Raga. Entre los que siguen en el Charrúa se destaca Matías Giroldi",
-        "pubDate": "2026-12-25T17:56:00+00:00",
         "approxTime": false
       }
     ]
