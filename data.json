@@ -1,23 +1,32 @@
 {
-  "generatedAt": "2026-12-26T00:31:03.358648+00:00",
+  "generatedAt": "2026-12-26T01:01:20.609666+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Un adolescente de 17 años está en terapia intensiva tras ser agredido durante los festejos de Navidad en Maciel",
+        "link": "https://www.rosario3.com/informaciongeneral/un-adolescente-de-17-anos-esta-en-terapia-intensiva-tras-ser-agredido-durante-los-festejos-de-navidad-en-maciel-20261225-0030.html",
+        "image": "https://www.rosario3.com/__export/1791896374790/sites/rosario3/img/2026/09/03/hospitalevaper.jpg_1825222445.jpg",
+        "summary": "Según relataron testigos, el joven sufrió un traumatismo de cráneo en un ataque ocurrido en el predio del ferrocarril durante la madrugada de este viernes. Fue operado y permanece en estado crítico en el Hospital Eva Perón de Granadero Baigorria",
+        "pubDate": "2026-12-25T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Fuga de amoníaco en Pérez: cortaron la ruta 14 y piden a los vecinos que permanezcan en sus casas",
+        "link": "https://www.rosario3.com/informaciongeneral/cortaron-la-ruta-14-por-una-fuga-de-amoniaco-en-perez-piden-a-los-vecinos-que-permanezcan-en-sus-casas-20261225-0031.html",
+        "image": "https://www.rosario3.com/__export/1798246766536/sites/rosario3/img/2026/12/25/ruta_14_y_roque_perez.jpg_506286608.jpg",
+        "summary": "Bomberos Voluntarios trabajan para controlar el escape en la zona de ruta 14 y Roque Pérez, en jurisdicción de la localidad ubicada al oeste de Rosario. El tránsito está totalmente interrumpido y solicitaron a los vecinos que permanezcan en sus viviendas con puertas y ventanas…",
+        "pubDate": "2026-12-25T11:59:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Más tarjeta de crédito y consumo prudente: las ventas navideñas crecieron apenas 0,1%",
         "link": "https://www.rosario3.com/informaciongeneral/mas-tarjeta-de-credito-y-consumo-prudente-las-ventas-navidenas-crecieron-apenas-01-20261225-0024.html",
         "image": "https://www.rosario3.com/__export/1798230229274/sites/rosario3/img/2026/12/25/ventas_navidad_2026.jpg_506286608.jpg",
         "summary": "Las ventas navideñas a nivel nacional registraron una leve suba interanual, aunque el consumo estuvo marcado por la cautela y el uso de tarjetas de crédito ante la falta de efectivo. Según un relevamiento, el 87% de los comercios implementó promociones o descuentos para…",
-        "pubDate": "2026-12-25T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El triple crimen de una familia, una de las masacres que marcaron el ascenso de Los Menores",
-        "link": "https://www.rosario3.com/policiales/el-triple-crimen-de-una-familia-una-de-las-masacres-que-marcaron-el-ascenso-de-los-menores-20261224-0065.html",
-        "image": "https://www.rosario3.com/__export/1797894922512/sites/rosario3/img/2026/12/19/matias_gazzani.jpg_506286608.jpg",
-        "summary": "La Fiscalía le atribuye al narco Matías Gazzani haber digitado la ejecución de Marcos Caminos, su pareja y el hijo de ambos, de apenas un año. Según la investigación, participó de las tareas de inteligencia previas y monitoreó el ataque, en abril de 2022, como parte de la…",
-        "pubDate": "2026-12-24T11:59:00+00:00",
+        "pubDate": "2026-12-25T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,16 @@
         "link": "https://www.rosario3.com/informaciongeneral/navidad-con-tormentas-emiten-alerta-para-la-manana-la-tarde-y-la-noche-del-viernes-25-20261224-0069.html",
         "image": "https://www.rosario3.com/__export/1798063353956/sites/rosario3/img/2026/12/23/lluvia.jpg_1825222445.jpg",
         "summary": "Tras una jornada pesada y calurosa, la alerta está vigente para la noche de este viernes y alcanza también a otros departamentos de la provincia. El tiempo mejorará desde el sábado",
-        "pubDate": "2026-12-24T11:58:00+00:00",
+        "pubDate": "2026-12-24T11:57:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Empalme Villa Constitución: un hombre está grave tras una presunta gresca familiar que terminó con la casa incendiada",
-        "link": "https://www.rosario3.com/policiales/empalme-villa-constitucion-un-hombre-esta-grave-tras-una-presunta-gresca-familiar-y-detuvieron-a-un-sospechoso-20261225-0025.html",
-        "image": "https://www.rosario3.com/__export/1798231359215/sites/rosario3/img/2026/12/25/hombre_grave_empalme.jpg_506286608.jpg",
-        "summary": "El episodio ocurrió este jueves en las horas previas a la cena de Navidad. La víctima fue trasladada de urgencia al hospital de Villa Constitución y luego derivada al Heca de Rosario, con quemaduras en el 60% del cuerpo. El sospechoso, de 20 años, fue interceptado cuando…",
-        "pubDate": "2026-12-25T11:57:00+00:00",
+        "title": "El triple crimen de una familia, una de las masacres que marcaron el ascenso de Los Menores",
+        "link": "https://www.rosario3.com/policiales/el-triple-crimen-de-una-familia-una-de-las-masacres-que-marcaron-el-ascenso-de-los-menores-20261224-0065.html",
+        "image": "https://www.rosario3.com/__export/1797894922512/sites/rosario3/img/2026/12/19/matias_gazzani.jpg_506286608.jpg",
+        "summary": "La Fiscalía le atribuye al narco Matías Gazzani haber digitado la ejecución de Marcos Caminos, su pareja y el hijo de ambos, de apenas un año. Según la investigación, participó de las tareas de inteligencia previas y monitoreó el ataque, en abril de 2022, como parte de la…",
+        "pubDate": "2026-12-24T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -44,7 +53,16 @@
         "link": "https://www.rosario3.com/deportes/los-viajes-que-les-esperan-a-central-y-newells-cuantos-kilometros-recorreran-en-2027-20261224-0031.html",
         "image": "https://www.rosario3.com/__export/1798126235564/sites/rosario3/img/2026/12/24/central_nob.jpg_506286608.jpg",
         "summary": "El fixture de la Liga Profesional ya permite dimensionar el recorrido que deberán afrontar los dos clubes de Rosario durante la próxima temporada del fútbol argentino. El Canalla acumulará 11.711 kilómetros, contra los 11.066 de la Lepra, sin contar los compromisos…",
-        "pubDate": "2026-12-24T11:56:00+00:00",
+        "pubDate": "2026-12-24T11:55:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Empalme Villa Constitución: un hombre está grave tras una presunta gresca familiar que terminó con la casa incendiada",
+        "link": "https://www.rosario3.com/policiales/empalme-villa-constitucion-un-hombre-esta-grave-tras-una-presunta-gresca-familiar-y-detuvieron-a-un-sospechoso-20261225-0025.html",
+        "image": "https://www.rosario3.com/__export/1798231359215/sites/rosario3/img/2026/12/25/hombre_grave_empalme.jpg_506286608.jpg",
+        "summary": "El episodio ocurrió este jueves en las horas previas a la cena de Navidad. La víctima fue trasladada de urgencia al hospital de Villa Constitución y luego derivada al Heca de Rosario, con quemaduras en el 60% del cuerpo. El sospechoso, de 20 años, fue interceptado cuando…",
+        "pubDate": "2026-12-25T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -53,16 +71,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-mensaje-de-javier-milei-en-navidad-en-clave-electoral-para-2027-empezamos-el-ano-mas-importante-de-la-historia-20261225-0026.html",
         "image": "https://www.rosario3.com/__export/1798020456674/sites/rosario3/img/2026/12/22/javier_milei.jpg_1825222445.jpg",
         "summary": "El influencer libertario Iñaki Gutiérrez compartió un video del presidente en el que destacó los logros de sus tres años de mandato",
-        "pubDate": "2026-12-25T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Navidad en Rosario: seis casos de alcoholemia positiva y un herido leve por pirotecnia",
-        "link": "https://www.rosario3.com/informaciongeneral/navidad-en-rosario-seis-casos-de-alcoholemia-positiva-y-un-herido-leve-por-pirotecnia-20261225-0013.html",
-        "image": "https://www.rosario3.com/__export/1798213569491/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_12_31_32_version1798213568875.jpeg_1825222445.jpeg",
-        "summary": "El municipio informó que remitió seis vehículos al corralón por conducir con alcohol en sangre. El registro más alto fue de 2,39 gramos por litro, en Pellegrini y Entre Ríos. También se detectó un caso positivo de narcolemia y se realizaron 39 intervenciones en locales…",
-        "pubDate": "2026-12-25T11:54:00+00:00",
+        "pubDate": "2026-12-25T11:53:00+00:00",
         "approxTime": true
       },
       {
@@ -71,7 +80,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/mucho-mas-que-una-tradicion-lo-que-la-navidad-nos-ensena-sobre-la-salud-humana-20261225-0028.html",
         "image": "https://www.rosario3.com/__export/1798238471704/sites/rosario3/img/2026/12/25/ciencia_navidad.jpg_506286608.jpg",
         "summary": "Llega fin de año y con ello un tiempo que percibimos de manera diferente, especialmente en la cultura occidental. La ciencia nos ayuda aentender mejor todo lo que experimentamos para esta época y qué tener en cuenta para mejorar nuestro bienestar",
-        "pubDate": "2026-12-25T11:53:00+00:00",
+        "pubDate": "2026-12-25T11:52:00+00:00",
         "approxTime": true
       },
       {
@@ -80,7 +89,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/rescataron-a-una-yegua-que-habia-caido-en-un-pozo-de-cuatro-metros-20261225-0014.html",
         "image": "https://www.rosario3.com/__export/1798228824691/sites/rosario3/img/2026/12/25/caballos.png_786111822.png",
         "summary": "Los operativos se realizaron entre la noche del jueves y el mediodía de Navidad, en Vicente Medina al 6900 y Ayacucho al 6700. Bomberos y personal de la Brigada Ecológica trabajaron para poner a salvo a los animales",
-        "pubDate": "2026-12-25T11:52:00+00:00",
+        "pubDate": "2026-12-25T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -89,7 +98,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/hasta-cuando-se-pueden-comer-las-sobras-de-navidad-los-cuidados-para-evitar-intoxicaciones-20261225-0020.html",
         "image": "https://www.rosario3.com/__export/1798220193295/sites/rosario3/img/2026/12/25/comida_navidexa.png_786111822.png",
         "summary": "El vitel toné, la mayonesa de ave, los piononos y el matambre arrollado son algunos de los clásicos que quedan después del brindis. Cuánto tiempo duran en la heladera y qué recomendaciones hay que tener en cuenta para consumirlos sin riesgos",
-        "pubDate": "2026-12-25T11:51:00+00:00",
+        "pubDate": "2026-12-25T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,16 +107,16 @@
         "link": "https://www.rosario3.com/policiales/un-adolescente-fue-herido-en-la-cabeza-por-una-bala-perdida-en-baigorria-20261225-0012.html",
         "image": "https://www.rosario3.com/__export/1798212212559/sites/rosario3/img/2026/01/18/policrinico_eva_perxn_5_1.jpg_1825222445.jpg",
         "summary": "Un adolescente de 14 años fue herido en la cabeza en Granadero Baigorria y recibió el alta médica. En Rosario, un hombre de 28 años fue baleado en una pierna durante una pelea y otros dos sufrieron heridas de arma blanca en distintos episodios.",
-        "pubDate": "2026-12-25T11:50:00+00:00",
+        "pubDate": "2026-12-25T11:49:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Incidentes viales en Navidad: una motociclista herida, un conductor demorado y un auto incrustado en una casa",
-        "link": "https://www.rosario3.com/policiales/un-auto-termino-incrustado-contra-el-frente-de-una-casa-en-zona-sur-20261225-0006.html",
-        "image": "https://www.rosario3.com/__export/1798206912665/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10_38_37.jpeg_982625323.jpeg",
-        "summary": "Los episodios ocurrieron durante la madrugada y la mañana de este jueves en distintos puntos de la ciudad y la región. Una mujer de 33 años fue trasladada al Hospital Carrasco tras un choque en zona sur y otro automovilista fue aprehendido luego de intentar evadir el operativo…",
-        "pubDate": "2026-12-25T11:49:00+00:00",
+        "title": "Navidad en Rosario: seis casos de alcoholemia positiva y un herido leve por pirotecnia",
+        "link": "https://www.rosario3.com/informaciongeneral/navidad-en-rosario-seis-casos-de-alcoholemia-positiva-y-un-herido-leve-por-pirotecnia-20261225-0013.html",
+        "image": "https://www.rosario3.com/__export/1798213569491/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_12_31_32_version1798213568875.jpeg_1825222445.jpeg",
+        "summary": "El municipio informó que remitió seis vehículos al corralón por conducir con alcohol en sangre. El registro más alto fue de 2,39 gramos por litro, en Pellegrini y Entre Ríos. También se detectó un caso positivo de narcolemia y se realizaron 39 intervenciones en locales…",
+        "pubDate": "2026-12-25T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-linea-de-la-costa-comienza-a-circular-todos-los-dias-cual-es-su-recorrido-20261224-0037.html",
         "image": "https://www.rosario3.com/__export/1798127733163/sites/rosario3/img/2022/12/06/micro.jpg_1768679258.jpg",
         "summary": "La Municipalidad anunció que el servicio de transporte que conecta el centro con distintos puntos de interés de la ribera rosarina amplía su funcionamiento a partir de este viernes 25 de diciembre, día de Navidad. Los horarios, las paradas y cómo consultar el paso de los…",
-        "pubDate": "2026-12-24T11:48:00+00:00",
+        "pubDate": "2026-12-24T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,16 +134,7 @@
         "link": "https://www.rosario3.com/ocio/los-palmeras-musica-en-vivo-cine-y-fiestas-que-hacer-en-rosario-el-ultimo-fin-de-semana-del-ano-20261224-0003.html",
         "image": "https://www.rosario3.com/__export/1798111816351/sites/rosario3/img/2026/12/24/agenda_25.jpg_1722407285.jpg",
         "summary": "Del viernes 25 al domingo 27 de diciembre, Rosario ofrecerá una variada agenda de espectáculos y actividades culturales para disfrutar en familia y con amigos",
-        "pubDate": "2026-12-24T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El ex Newell’s Juan Pablo Vojvoda renovó su contrato con Fortaleza y seguirá hasta finales de 2027",
-        "link": "https://www.rosario3.com/deportes/el-ex-newells-juan-pablo-vojvoda-renovo-su-contrato-con-fortaleza-y-seguira-hasta-finales-de-2027-20261225-0019.html",
-        "image": "https://www.rosario3.com/__export/1790602702600/sites/rosario3/img/2026/09/28/vojvoda_jpg_2045344936.jpg_1221028662.jpg",
-        "summary": "Tras regresar de manera interina en noviembre para lograr el ascenso a la primera división de Brasil, el entrenador argentino acordó su continuidad con la institución. El domingo 27 de diciembre comenzará la pretemporada de cara al próximo año",
-        "pubDate": "2026-12-25T11:46:00+00:00",
+        "pubDate": "2026-12-24T11:46:00+00:00",
         "approxTime": true
       }
     ],
