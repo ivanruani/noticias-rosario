@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-26T23:01:21.690163+00:00",
+  "generatedAt": "2026-12-26T23:31:04.770403+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "La confianza del campo en el Gobierno de Milei se deteriora de la mano de una mayor concentración: \"Hay cada vez menos productores\"",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-confianza-del-campo-en-el-gobierno-de-milei-se-deteriora-de-la-mano-de-una-mayor-concentracion-hay-cada-vez-menos-productores-20261226-0034.html",
+        "image": "https://www.rosario3.com/__export/1798318631700/sites/rosario3/img/2026/12/26/campo.jpg_2106848869.jpg",
+        "summary": "Las expectativas de inversión del sector se desplomaron un 30% según un relevamiento privado. Para el vicepresidente de Federación Agraria Argentina José Luis Volando, la situación se explica porque los récords productivos conviven con márgenes ajustados y una situación en la…",
+        "pubDate": "2026-12-26T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "La crecida del Paraná avanza en el norte santafesino: pusieron bolsas de arena para contener el agua en Puerto Reconquista",
         "link": "https://www.rosario3.com/informaciongeneral/la-crecida-del-parana-avanza-en-el-norte-santafesino-pusieron-bolsas-de-arena-para-contener-el-agua-en-puerto-reconquista-20261226-0020.html",
         "image": "https://www.rosario3.com/__export/1798302956786/sites/rosario3/img/2026/12/26/puerto_reconquista_crecida_-reconquistahoy.jpg_672794304.jpg",
         "summary": "El río llegó a los 6.20 metros y las proyecciones anticipan que seguirá creciendo durante los próximos días. El avance del agua complicó la actividad en un camping costero y genera incertidumbre en las guarderías náuticas",
-        "pubDate": "2026-12-26T12:00:00+00:00",
+        "pubDate": "2026-12-26T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/mas-de-la-mitad-de-las-muertes-viales-en-rosario-durante-2026-involucraron-motociclistas-20261226-0021.html",
         "image": "https://www.rosario3.com/__export/1798303659656/sites/rosario3/img/2026/12/26/_dsc6286_version1798303657713.jpg_1389742079.jpg",
         "summary": "La información surge de los registros preliminares del Observatorio Vial de Santa Fe, que contabiliza 76 víctimas fatales en el departamento Rosario. En 41 de esos casos aparece una motocicleta involucrada",
-        "pubDate": "2026-12-26T11:59:00+00:00",
+        "pubDate": "2026-12-26T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/javier-milei-viajara-a-suiza-para-volver-a-participar-del-foro-de-davos-20261226-0039.html",
         "image": "https://www.rosario3.com/__export/1798325807479/sites/rosario3/img/2026/12/26/milei.jpg_2106848869.jpg",
         "summary": "El presidente tendrá su único traslado internacional durante enero para asistir al Foro Económico Mundial, en la que será su cuarta participación como jefe de Estado. En paralelo, la mayor parte del Gabinete estará de vacaciones",
-        "pubDate": "2026-12-26T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El precio que recibe el tambero cayó al nivel más bajo en diez años y preocupa la situación del sector lechero",
-        "link": "https://www.rosario3.com/informaciongeneral/el-precio-que-recibe-el-tambero-cayo-al-nivel-mas-bajo-en-diez-anos-y-preocupa-la-situacion-del-sector-lechero-20261226-0035.html",
-        "image": "https://www.rosario3.com/__export/1798319336499/sites/rosario3/img/2026/12/26/tamberoviejo.jpg_928314580.jpg",
-        "summary": "El valor de la leche quedó un 21,4% por debajo del promedio de la última década, medido en términos reales. En noviembre, los productores cobraron alrededor de $559 por litro. En el centro de Santa Fe, un establecimiento necesitó $580 para cubrir sus costos de producción",
         "pubDate": "2026-12-26T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,19 +49,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Agustina Cosachov rompió el silencio tras la condena por la muerte de Diego Maradona: “Este fallo es totalmente injusto”",
-        "link": "https://www.rosario3.com/informaciongeneral/agustina-cosachov-rompio-el-silencio-tras-la-condena-por-la-muerte-de-diego-maradona-este-fallo-es-totalmente-injusto-20261226-0030.html",
-        "image": "https://www.rosario3.com/__export/1780000406782/sites/rosario3/img/2026/05/28/cosachov_maradona.png_786111822.png",
-        "summary": "Luego de conocerse el veredicto en su contra, la psiquiatra publicó dos historias en su cuenta de Instagram para rechazar la sentencia judicial. Además, denunció años de difamaciones y expresó su deseo de que la resolución se revierta",
+        "title": "El precio que recibe el tambero cayó al nivel más bajo en diez años y preocupa la situación del sector lechero",
+        "link": "https://www.rosario3.com/informaciongeneral/el-precio-que-recibe-el-tambero-cayo-al-nivel-mas-bajo-en-diez-anos-y-preocupa-la-situacion-del-sector-lechero-20261226-0035.html",
+        "image": "https://www.rosario3.com/__export/1798319336499/sites/rosario3/img/2026/12/26/tamberoviejo.jpg_928314580.jpg",
+        "summary": "El valor de la leche quedó un 21,4% por debajo del promedio de la última década, medido en términos reales. En noviembre, los productores cobraron alrededor de $559 por litro. En el centro de Santa Fe, un establecimiento necesitó $580 para cubrir sus costos de producción",
         "pubDate": "2026-12-26T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Milei respaldó un mensaje de Estados Unidos contra Cuba en medio de la escalada de tensión",
-        "link": "https://www.rosario3.com/informaciongeneral/milei-respaldo-un-mensaje-de-estados-unidos-contra-cuba-en-medio-de-la-escalada-de-tension-20261226-0031.html",
-        "image": "https://www.rosario3.com/__export/1798315370612/sites/rosario3/img/2026/12/26/milei-rubio.jpg_899313586.jpg",
-        "summary": "El presidente compartió en sus redes sociales un video del secretario de Estado norteamericano, Marco Rubio, dirigido a la población cubana. La publicación incluyó una frase contra el comunismo, en medio de las nuevas amenazas del gobierno de Donald Trump contra la isla",
+        "title": "Acuerdo comercial con EE. UU. y ley Malvinas: las prioridades del Gobierno en el Congreso tras el receso de verano",
+        "link": "https://www.rosario3.com/informaciongeneral/acuerdo-comercial-con-ee.-uu.-y-ley-malvinas-las-prioridades-del-gobierno-en-el-congreso-tras-el-receso-de-verano-20261226-0027.html",
+        "image": "https://www.rosario3.com/__export/1798310916335/sites/rosario3/img/2026/12/26/congreso.jpg_2106848869.jpg",
+        "summary": "El oficialismo se prepara para iniciar rápidamente el año legislativo con una agenda extraordinaria en febrero, luego de haber aprobado la mayoría de las leyes que formaron parte del paquete de diciembre, incluyendo la reforma electoral y el Presupuesto 2027",
         "pubDate": "2026-12-26T11:54:00+00:00",
         "approxTime": true
       },
@@ -103,11 +103,29 @@
       },
       {
         "source": "Rosario3",
+        "title": "Agustina Cosachov rompió el silencio tras la condena por la muerte de Diego Maradona: “Este fallo es totalmente injusto”",
+        "link": "https://www.rosario3.com/informaciongeneral/agustina-cosachov-rompio-el-silencio-tras-la-condena-por-la-muerte-de-diego-maradona-este-fallo-es-totalmente-injusto-20261226-0030.html",
+        "image": "https://www.rosario3.com/__export/1780000406782/sites/rosario3/img/2026/05/28/cosachov_maradona.png_786111822.png",
+        "summary": "Luego de conocerse el veredicto en su contra, la psiquiatra publicó dos historias en su cuenta de Instagram para rechazar la sentencia judicial. Además, denunció años de difamaciones y expresó su deseo de que la resolución se revierta",
+        "pubDate": "2026-12-26T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Milei respaldó un mensaje de Estados Unidos contra Cuba en medio de la escalada de tensión",
+        "link": "https://www.rosario3.com/informaciongeneral/milei-respaldo-un-mensaje-de-estados-unidos-contra-cuba-en-medio-de-la-escalada-de-tension-20261226-0031.html",
+        "image": "https://www.rosario3.com/__export/1798315370612/sites/rosario3/img/2026/12/26/milei-rubio.jpg_899313586.jpg",
+        "summary": "El presidente compartió en sus redes sociales un video del secretario de Estado norteamericano, Marco Rubio, dirigido a la población cubana. La publicación incluyó una frase contra el comunismo, en medio de las nuevas amenazas del gobierno de Donald Trump contra la isla",
+        "pubDate": "2026-12-26T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Leandro Bolmaro recibió el alta médica tras sufrir una fuerte caída en un partido de Euroliga",
         "link": "https://www.rosario3.com/deportes/leandro-bolmaro-recibio-el-alta-medica-tras-sufrir-una-fuerte-caida-en-un-partido-de-euroliga-20261226-0029.html",
         "image": "https://www.rosario3.com/__export/1798314147281/sites/rosario3/img/2026/12/26/bolmaroalsopi.jpg_928314579.jpg",
         "summary": "El basquetbolista cordobés había sufrido una conmoción cerebral luego de golpearse la cabeza contra el parquet durante un encuentro del Olimpia Milano. Los estudios descartaron lesiones de gravedad y podrá continuar con su recuperación fuera del hospital",
-        "pubDate": "2026-12-26T11:49:00+00:00",
+        "pubDate": "2026-12-26T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -116,29 +134,20 @@
         "link": "https://www.rosario3.com/ocio/las-referencias-argentinas-en-la-nueva-serie-de-harry-potter-que-sorprendieron-a-los-fanaticos-20261226-0018.html",
         "image": "https://www.rosario3.com/__export/1798299538852/sites/rosario3/img/2026/12/26/diego.jpg_928314580.jpg",
         "summary": "Los espectadores descubrieron dos alusiones directas al fútbol nacional en los primeros episodios de la adaptación de HBO Max. La propia creadora de la producción confirmó la presencia de la figurita del Diez en la habitación del protagonista",
-        "pubDate": "2026-12-26T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Ford cerrará su histórica fábrica de Alemania tras 100 años y despedirá a 2.300 trabajadores por la competencia china",
-        "link": "https://www.rosario3.com/informaciongeneral/ford-cerrara-su-historica-fabrica-de-alemania-tras-100-anos-y-despedira-a-2.300-trabajadores-por-la-competencia-china-20261226-0025.html",
-        "image": "https://www.rosario3.com/__export/1798308092292/sites/rosario3/img/2026/12/26/ford_planta_cologne.jpg_1825222445.jpg",
-        "summary": "La automotriz estadounidense dejará de producir vehículos en su planta de Colonia en junio de 2028, en una decisión que marca el final de una era para la industria alemana. Los costos de producción, la caída de la demanda de sus modelos eléctricos y la ventaja de precios de los…",
-        "pubDate": "2026-12-26T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Verano en Brasil: cobrarán 20 reales diarios a extranjeros en 2027",
-        "link": "https://www.rosario3.com/informaciongeneral/verano-en-brasil-cobraran-20-reales-diarios-a-extranjeros-en-2027-20261226-0005.html",
-        "image": "https://www.rosario3.com/__export/1794863127807/sites/rosario3/img/2026/11/16/ipanema.jpg_1825222445.jpg",
-        "summary": "La medida, que comenzará a regir en marzo, alcanza a los visitantes argentinos que se alojen en hoteles, posadas o alquileres temporarios de Río de Janeiro, con un tope de siete días por estadía",
         "pubDate": "2026-12-26T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Los depósitos privados en dólares batieron un récord desde el fin de la convertibilidad",
+        "link": "https://www.lacapital.com.ar/economia/los-depositos-privados-dolares-batieron-un-record-el-fin-la-convertibilidad-n10299693.html",
+        "image": "https://media.lacapital.com.ar/p/494f13edafb7b7a67793b60ca9b5e5e5/adjuntos/203/imagenes/103/310/0103310427/1200x675/1489x650:1509x670/dolares.jpeg",
+        "summary": "Según registros del Banco Central, llegaron a u$s 45 mil millones en el tramo final del año. Crece la búsqueda de cobertura cambiaria",
+        "pubDate": "2026-12-26T23:10:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El tiempo en Rosario: domingo muy agradable y con pleno sol",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/63ae5d109e901bd00dd906fffa9b8bd8/adjuntos/203/imagenes/103/612/0103612470/1200x675/smart/image-7.jpg",
         "summary": "Eldense comprará el pase del goleador Martín Pino, quien marcó 22 tantos en 33 partidos para Godoy Cruz",
         "pubDate": "2026-12-26T18:03:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's, de pretemporada: Cóccaro no pudo terminar el primer día de trabajos físicos",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-pretemporada-coccaro-no-pudo-terminar-el-primer-dia-trabajos-fisicos-n10299651.html",
-        "image": "https://media.lacapital.com.ar/p/5e95a4c30f7ae72a37f459dc9bd2683e/adjuntos/203/imagenes/102/983/0102983313/1200x675/smart/image-8.jpg",
-        "summary": "El ex-Huracán padeció todo el año una constante sobrecarga de los gemelos asociada con un síndrome de estrés tibial bilateral",
-        "pubDate": "2026-12-26T17:57:00+00:00",
         "approxTime": false
       }
     ]
