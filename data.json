@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:31:04.674798+00:00",
+  "generatedAt": "2026-12-26T14:01:18.035080+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Aguas anunció para este sábado un corte de servicio en el norte y noroeste de Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/aguas-anuncio-para-este-sabado-un-corte-de-servicio-en-el-norte-y-noroeste-de-rosario-20261226-0013.html",
+        "image": "https://www.rosario3.com/__export/1798292515868/sites/rosario3/img/2022/03/25/fouaxqtwuasdqug.jpg_1240655721.jpg",
+        "summary": "La empresa provincial realizará trabajos de inspección en la toma de la Planta Potabilizadora del Acueducto Gran Rosario, en Granadero Baigorria. Las tareas se desarrollarán hasta las 12 del mediodía y afectarán a los usuarios que no tengan reservas domiciliarias",
+        "pubDate": "2026-12-26T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Un auto embistió y arrancó de cuajo la señalización de un paso a nivel",
         "link": "https://www.rosario3.com/policiales/un-auto-embistio-y-arranco-de-cuajo-la-senalizacion-de-un-paso-a-nivel-20261226-0010.html",
         "image": "https://www.rosario3.com/__export/1798290277778/sites/rosario3/img/2026/12/26/corsa_barrera_choque.jpeg_1825222445.jpeg",
         "summary": "El choque ocurrió antes de las 21 en avenida Avellaneda y Laguna del Desierto, en el sudoeste rosarino. Un Chevrolet Corsa se llevó puesta la estructura que contiene la barrera automatizada, las luces y la cruz de San Andrés. No hubo heridos",
-        "pubDate": "2026-12-26T11:59:00+00:00",
+        "pubDate": "2026-12-26T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/charlas-de-mercado-un-ano-de-grandes-batallas-ganadas-para-el-lobby-agroindustrial-20261226-0009.html",
         "image": "https://www.rosario3.com/__export/1798290156436/sites/rosario3/img/2026/12/26/lobby.jpeg_1768678453.jpeg",
         "summary": "En el 2026 lograron la concesión de la hidrovía, la desregulación del cabotaje y la liberalización del biodiesel, dejando a punto caramelo la privatización del Belgrano y el inicio de la baja de retenciones. Confían que es la base para un salto al desarrollo como ocurrió a…",
-        "pubDate": "2026-12-26T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Newell’s pone primera: empieza la pretemporada con Berizzo en Bella Vista",
-        "link": "https://www.rosario3.com/deportes/newells-pone-primera-empieza-la-pretemporada-con-berizzo-en-bella-vista-20261225-0027.html",
-        "image": "https://www.rosario3.com/__export/1798237901525/sites/rosario3/img/2026/12/25/berizzo.jpg_506286608.jpg",
-        "summary": "El plantel rojinegro volverá al trabajo este sábado por la mañana, en el inicio del ciclo del Toto. Faravelli es la primera incorporación confirmada y la dirigencia continúa con las gestiones para sumar refuerzos de cara a una temporada que ya tiene su fixture definido",
-        "pubDate": "2026-12-25T11:57:00+00:00",
+        "pubDate": "2026-12-26T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Los top 10 de Central: Di María y Campaz están entre los más creativos de Sudamérica",
+        "link": "https://www.lacapital.com.ar/ovacion/los-top-10-central-di-maria-y-campaz-estan-los-mas-creativos-sudamerica-n10299616.html",
+        "image": "https://media.lacapital.com.ar/p/2aab153b88200a8813ce538600196b29/adjuntos/203/imagenes/102/949/0102949739/aaa4.jpg",
+        "summary": "El capitán Canalla y el Bicho quedaron entre los futbolistas con mejor puntaje de 2026 dentro de un ranking de generación de jugadas de ataque",
+        "pubDate": "2026-12-26T13:42:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Otra yegua quedó atrapada en un pozo a 12 horas de un rescate casi idéntico en Rosario",
@@ -261,15 +270,6 @@
         "title": "Fundación Libertad despidió el año con su tradicional cena",
         "link": "https://www.lacapital.com.ar/es-social/fundacion-libertad-despidio-el-ano-su-tradicional-cena-n10298811.html",
         "image": "https://media.lacapital.com.ar/p/b4bc30f6655778aa180c398082e69894/adjuntos/203/imagenes/103/605/0103605123/1200x675/smart/fundacionlibertad-15.jpg",
-        "summary": "La Capital",
-        "pubDate": "2026-12-26T03:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Despedida de año de un referente de la cultura rosarina: Bernado Conde de Narbaíz",
-        "link": "https://www.lacapital.com.ar/es-social/despedida-ano-un-referente-la-cultura-rosarina-bernado-conde-narbaiz-n10298818.html",
-        "image": "https://media.lacapital.com.ar/p/b58babeb6eec5934fa3b86f8ae189b7f/adjuntos/203/imagenes/103/605/0103605154/1200x675/smart/bernardocumple-1.jpg",
         "summary": "La Capital",
         "pubDate": "2026-12-26T03:00:00+00:00",
         "approxTime": false
