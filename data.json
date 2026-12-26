@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:01:16.550999+00:00",
+  "generatedAt": "2026-12-26T10:31:04.815315+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Una manera diferente de disfrutar las vacaciones en Riviera Maya",
+        "link": "https://www.lacapital.com.ar/turismo/una-manera-diferente-disfrutar-las-vacaciones-riviera-maya-n10299413.html",
+        "image": "https://media.lacapital.com.ar/p/acaa4c04e6554ba0a165d22fac671f2b/adjuntos/203/imagenes/103/612/0103612015/imagen-nota.jpg",
+        "summary": "Inaugurado a fines de 2025, Bahia Principe Escape Tequila combina gastronomía mexicana e internacional, entretenimiento y espacios de descanso",
+        "pubDate": "2026-12-26T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Del Taj Mahal al golfo Pérsico, tres mundos en un mismo itinerario",
+        "link": "https://www.lacapital.com.ar/turismo/del-taj-mahal-al-golfo-persico-tres-mundos-un-mismo-itinerario-n10299411.html",
+        "image": "https://media.lacapital.com.ar/p/b2ac7de433464b768087c415a911487f/adjuntos/203/imagenes/103/611/0103611993/taj-mahal.png",
+        "summary": "El programa de 17 días, con salida el 5 de junio desde Buenos Aires, propone conocer atractivos de estos destinos, con coordinación y guías de habla hispana",
+        "pubDate": "2026-12-26T10:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Central frente a un nuevo mercado de pases: cómo les fue a los últimos que llegaron como refuerzos",
         "link": "https://www.lacapital.com.ar/ovacion/central-frente-un-nuevo-mercado-pases-como-les-fue-los-ultimos-que-llegaron-como-refuerzos-n10299264.html",
         "image": "https://media.lacapital.com.ar/p/4d320f5bf981b29348ddcd311a0aa085/adjuntos/203/imagenes/103/610/0103610449/alan2lv.jpeg",
@@ -150,19 +168,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Parece un banco, pero fue el primer molino en levantar su propio laboratorio en plena peatonal Córdoba",
-        "link": "https://www.lacapital.com.ar/agro/parece-un-banco-pero-fue-el-primer-molino-levantar-su-propio-laboratorio-plena-peatonal-cordoba-n10299272.html",
-        "image": "https://media.lacapital.com.ar/p/2bf15cfc0792cbf9f4a6796b604b8d1c/adjuntos/203/imagenes/103/613/0103613995/1200x675/smart/molinos-fenix-1.png",
-        "summary": "Detrás de una fachada que parecía de banco, Molinos Fénix, del alemán Emilio Werner, instaló un laboratorio químico en pleno centro rosarino para analizar las harinas de todas sus plantas",
+        "title": "El precio de la leche al productor tocó un piso de diez años y achica el margen de los tambos",
+        "link": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
+        "image": "https://media.lacapital.com.ar/p/261c3e10cedee61490920b46dafa6ddd/adjuntos/203/imagenes/100/140/0100140694/1200x675/smart/tambojpg.jpg",
+        "summary": "La caída del consumo interno y la presión sobre los costos complican el negocio. Crea relevó que el precio que reciben los productores está más de un 20% por debajo del promedio de la última década. El impacto varía según la escala y la eficiencia de cada establecimiento. Qué…",
         "pubDate": "2026-12-26T09:15:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "El precio de la leche al productor tocó un piso de diez años y achica el margen de los tambos",
-        "link": "https://www.lacapital.com.ar/agro/el-precio-la-leche-al-productor-toco-un-piso-diez-anos-y-achica-el-margen-los-tambos-n10299381.html",
-        "image": "https://media.lacapital.com.ar/p/261c3e10cedee61490920b46dafa6ddd/adjuntos/203/imagenes/100/140/0100140694/1200x675/smart/tambojpg.jpg",
-        "summary": "La caída del consumo interno y la presión sobre los costos complican el negocio. Crea relevó que el precio que reciben los productores está más de un 20% por debajo del promedio de la última década. El impacto varía según la escala y la eficiencia de cada establecimiento. Qué…",
+        "title": "Parece un banco, pero fue el primer molino en levantar su propio laboratorio en plena peatonal Córdoba",
+        "link": "https://www.lacapital.com.ar/agro/parece-un-banco-pero-fue-el-primer-molino-levantar-su-propio-laboratorio-plena-peatonal-cordoba-n10299272.html",
+        "image": "https://media.lacapital.com.ar/p/2bf15cfc0792cbf9f4a6796b604b8d1c/adjuntos/203/imagenes/103/613/0103613995/1200x675/smart/molinos-fenix-1.png",
+        "summary": "Detrás de una fachada que parecía de banco, Molinos Fénix, del alemán Emilio Werner, instaló un laboratorio químico en pleno centro rosarino para analizar las harinas de todas sus plantas",
         "pubDate": "2026-12-26T09:15:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f98a468d63dc81ee4ceebcb1df2cd380/adjuntos/203/imagenes/103/613/0103613972/1200x675/smart/unnamed.jpg",
         "summary": "Unos 160 trabajadores realizaron tareas de barrido y recolección de residuos en parques, plazas, avenidas y sectores turísticos. El servicio de recolección se restablece a la medianoche",
         "pubDate": "2026-12-25T23:45:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los guiños argentinos que aparecieron en Harry Potter: de Maradona a la pelota Tango",
-        "link": "https://www.lacapital.com.ar/zoom/los-guinos-argentinos-que-aparecieron-harry-potter-maradona-la-pelota-tango-n10299584.html",
-        "image": "https://media.lacapital.com.ar/p/83e1736f7e0e6a800a0f18986582042c/adjuntos/203/imagenes/103/613/0103613904/1200x675/smart/maradona-harry-potter.jpg",
-        "summary": "Los detalles no pasaron inadvertidos para los fanáticos de Harry Potter. Una figurita del Diez y la pelota del 78 presentes en la producción de que habla todo el mundo",
-        "pubDate": "2026-12-25T23:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Segundo refuerzo: Newell's está cerca de abrochar la incorporación del volante Gonzalo Ríos",
-        "link": "https://www.lacapital.com.ar/ovacion/segundo-refuerzo-newells-esta-cerca-abrochar-la-incorporacion-del-volante-gonzalo-rios-n10299579.html",
-        "image": "https://media.lacapital.com.ar/p/780f4c969bea823be377a75c0ad0a4ab/adjuntos/203/imagenes/103/613/0103613766/1200x675/smart/image-8.jpg",
-        "summary": "El volante ofensivo llega proveniente de Independiente Rivadavia y firmará un contrato por tres años. El primer refuerzo fue Lorenzo Faravelli",
-        "pubDate": "2026-12-25T22:24:00+00:00",
         "approxTime": false
       }
     ]
