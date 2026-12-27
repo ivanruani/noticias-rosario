@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:31:02.053782+00:00",
+  "generatedAt": "2026-12-27T19:39:50.168502+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Ana Rosenfeld sufrió un accidente en Punta del Este y debió ser operada de urgencia",
+        "link": "https://www.lacapital.com.ar/informacion-general/ana-rosenfeld-sufrio-un-accidente-punta-del-este-y-debio-ser-operada-urgencia-n10299751.html",
+        "image": "https://media.lacapital.com.ar/p/30e1d891697ed5718f49785e2455f3e5/adjuntos/203/imagenes/103/615/0103615827/1200x675/smart/imageterro.jpg",
+        "summary": "La reconocida abogada se fracturó la tibia y el peroné tras sufrir una caída en el departamento donde pasa sus vacaciones. Wanda Nara fue a visitarla al sanatorio.",
+        "pubDate": "2026-12-27T19:39:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Central, sin apuro pero con un plan: las prioridades de Almirón en el mercado de pases",
         "link": "https://www.lacapital.com.ar/ovacion/central-apuro-pero-un-plan-las-prioridades-almiron-el-mercado-pases-n10299738.html",
         "image": "https://media.lacapital.com.ar/p/fbaf591809cd480ddf1637f8b1af1b4f/adjuntos/203/imagenes/103/615/0103615788/almicml.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9775c57073daf5e8929850ecf1d97bf7/adjuntos/203/imagenes/103/434/0103434326/1200x675/smart/autovia-2-ruta-2-costa-atlantica-radares.png",
         "summary": "Los controles alcanzarán la Autovía 2 y los corredores hacia Pinamar, Villa Gesell y Cariló. Podrán detectar desde sobrepasos indebidos hasta el uso del celular",
         "pubDate": "2026-12-27T12:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rosario registró 44 muertes viales en 2026 y las motos son el principal vehículo involucrado",
-        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-registro-44-muertes-viales-2026-y-las-motos-son-el-principal-vehiculo-involucrado-n10299703.html",
-        "image": "https://media.lacapital.com.ar/p/819af303372d04555dfacac42bf37734/adjuntos/203/imagenes/103/049/0103049064/1200x675/smart/choque-vgg.jpg",
-        "summary": "Un relevamiento preliminar del Observatorio Vial de Santa Fe contabiliza 76 víctimas fatales en el departamento Rosario. De ese total, 44 corresponden a la ciudad",
-        "pubDate": "2026-12-27T11:41:00+00:00",
         "approxTime": false
       }
     ]
