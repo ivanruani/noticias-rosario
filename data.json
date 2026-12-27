@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-27T12:31:08.366824+00:00",
+  "generatedAt": "2026-12-27T13:01:12.993208+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Inundaciones en seis provincias: la oposición reclama $1,2 billones en ayuda y Santa Fe registra más de 1.300 damnificados",
-        "link": "https://www.rosario3.com/informaciongeneral/inundaciones-en-seis-provincias-la-oposicion-reclama-12-billones-en-ayuda-y-santa-fe-registra-mas-de-1.300-damnificados-20261226-0032.html",
-        "image": "https://www.rosario3.com/__export/1798316865787/sites/rosario3/img/2026/12/26/inundaciones.jpg_928314580.jpg",
-        "summary": "La emergencia por el fenómeno de El Niño abrió un nuevo frente de disputa entre la Casa Rosada y la oposición. Hay 18.141 personas afectadas, mientras que los diputados de Unión por la Patria reclaman distribuir fondos del Tesoro",
-        "pubDate": "2026-12-26T12:00:00+00:00",
+        "title": "Santa Fe evalúa declarar la emergencia agropecuaria en las islas del Paraná por la crecida del río",
+        "link": "https://www.rosario3.com/informaciongeneral/santa-fe-evalua-declarar-la-emergencia-agropecuaria-en-las-islas-del-parana-por-la-crecida-del-rio-20261227-0004.html",
+        "image": "https://www.rosario3.com/__export/1798374694723/sites/rosario3/img/2026/12/27/islas.jpg_1825222445.jpg",
+        "summary": "La Comisión Provincial de Emergencia Agropecuaria elevará al Poder Ejecutivo la propuesta para la ganadería de carne y la apicultura en las islas del Paraná hasta el 30 de abril de 2027. La medida incorpora tecnología de polígonos móviles y un sistema inédito de alerta temprana",
+        "pubDate": "2026-12-27T12:00:00+00:00",
         "approxTime": true
       },
       {
@@ -76,11 +76,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Inundaciones en seis provincias: la oposición reclama $1,2 billones en ayuda y Santa Fe registra más de 1.300 damnificados",
+        "link": "https://www.rosario3.com/informaciongeneral/inundaciones-en-seis-provincias-la-oposicion-reclama-12-billones-en-ayuda-y-santa-fe-registra-mas-de-1.300-damnificados-20261226-0032.html",
+        "image": "https://www.rosario3.com/__export/1798316865787/sites/rosario3/img/2026/12/26/inundaciones.jpg_928314580.jpg",
+        "summary": "La emergencia por el fenómeno de El Niño abrió un nuevo frente de disputa entre la Casa Rosada y la oposición. Hay 18.141 personas afectadas, mientras que los diputados de Unión por la Patria reclaman distribuir fondos del Tesoro",
+        "pubDate": "2026-12-26T11:52:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Un físico nuclear crítico del ajuste científico denunció que fue golpeado y amenazado de muerte",
         "link": "https://www.rosario3.com/informaciongeneral/un-fisico-nuclear-critico-del-ajuste-cientifico-denuncio-que-fue-golpeado-y-amenazado-de-muerte-20261226-0038.html",
         "image": "https://www.rosario3.com/__export/1798322604655/sites/rosario3/img/2026/12/26/kreiner.jpg_1124828059.jpg",
         "summary": "El investigador Andrés Kreiner y su esposa, Ana María Llois, fueron atacados por cuatro hombres encapuchados en su vivienda. Según relató, los agresores dijeron que los habían vigilado durante un año y mencionaron datos sobre sus hijos y su actividad científica",
-        "pubDate": "2026-12-26T11:52:00+00:00",
+        "pubDate": "2026-12-26T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -89,15 +98,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/javier-milei-viajara-a-suiza-para-volver-a-participar-del-foro-de-davos-20261226-0039.html",
         "image": "https://www.rosario3.com/__export/1798325807479/sites/rosario3/img/2026/12/26/milei.jpg_2106848869.jpg",
         "summary": "El presidente tendrá su único traslado internacional durante enero para asistir al Foro Económico Mundial, en la que será su cuarta participación como jefe de Estado. En paralelo, la mayor parte del Gabinete estará de vacaciones",
-        "pubDate": "2026-12-26T11:51:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La crecida del Paraná avanza en el norte santafesino: pusieron bolsas de arena para contener el agua en Puerto Reconquista",
-        "link": "https://www.rosario3.com/informaciongeneral/la-crecida-del-parana-avanza-en-el-norte-santafesino-pusieron-bolsas-de-arena-para-contener-el-agua-en-puerto-reconquista-20261226-0020.html",
-        "image": "https://www.rosario3.com/__export/1798302956786/sites/rosario3/img/2026/12/26/puerto_reconquista_crecida_-reconquistahoy.jpg_672794304.jpg",
-        "summary": "El río llegó a los 6.20 metros y las proyecciones anticipan que seguirá creciendo durante los próximos días. El avance del agua complicó la actividad en un camping costero y genera incertidumbre en las guarderías náuticas",
         "pubDate": "2026-12-26T11:50:00+00:00",
         "approxTime": true
       },
@@ -141,8 +141,17 @@
     "lacapital": [
       {
         "source": "La Capital",
-        "title": "Fenómeno El Niño: Santa Fe propone declarar por primera vez la emergencia agropecuaria en las islas del Paraná",
-        "link": "https://www.lacapital.com.ar/la-region/fenomeno-el-nino-santa-fe-propone-declarar-primera-vez-la-emergencia-agropecuaria-las-islas-del-parana-n10299709.html",
+        "title": "Otra vuelta: 133 personas terminaron en el secundario virtual de la UNR",
+        "link": "https://www.lacapital.com.ar/la-ciudad/otra-vuelta-133-personas-terminaron-el-secundario-virtual-la-unr-n10299575.html",
+        "image": "https://media.lacapital.com.ar/p/94683fc2459cc6fc7c0f5b7e3463c82a/adjuntos/203/imagenes/103/613/0103613654/1200x675/smart/otravuelta2.webp",
+        "summary": "La propuesta destinada a jóvenes y adultos entregó diplomas. Entre los graduados se destacó Luis Jorge Verano, quien terminó la secundaria a los 80 años",
+        "pubDate": "2026-12-27T12:40:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Fenómeno El Niño: Santa Fe propone declarar por primera vez la emergencia agropecuaria en las islas",
+        "link": "https://www.lacapital.com.ar/la-region/fenomeno-el-nino-santa-fe-propone-declarar-primera-vez-la-emergencia-agropecuaria-las-islas-n10299709.html",
         "image": "https://media.lacapital.com.ar/p/0a0b8ec9e63bc08829688a7072eef2f6/adjuntos/203/imagenes/103/615/0103615559/1200x675/smart/ganaderia-islas.jpg",
         "summary": "La medida alcanzaría a la ganadería de carne y la apicultura hasta el 30 de abril de 2027, debido a la crecida extraordinaria del río",
         "pubDate": "2026-12-27T12:28:00+00:00",
@@ -262,15 +271,6 @@
         "link": "https://www.lacapital.com.ar/ovacion/newells-gonzalo-rios-es-el-segundo-refuerzo-que-esta-punto-llegar-n10299685.html",
         "image": "https://media.lacapital.com.ar/p/3c19b7ac49306296a1b2e98ad85f262e/adjuntos/203/imagenes/103/615/0103615414/image-98.png",
         "summary": "La negociación de la Lepra con Independiente Rivadavia por el mediocampista incluiría a Luciano Herrera y Fabricio Sartori",
-        "pubDate": "2026-12-27T09:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Fútbol: el 43 por ciento de los clubes argentinos cambió de entrenador para 2027",
-        "link": "https://www.lacapital.com.ar/ovacion/futbol-el-43-ciento-los-clubes-argentinos-cambio-entrenador-2027-n10299688.html",
-        "image": "https://media.lacapital.com.ar/p/383389005da1f91c197a1dceb15b5330/adjuntos/203/imagenes/103/615/0103615448/1200x675/smart/image-99.png",
-        "summary": "Un total de 13 equipos tendrá nuevo conductor el próximo año. La dupla Orsi-Gómez, que pasó por Newell’s durante esta temporada, retornó a Platense",
         "pubDate": "2026-12-27T09:10:00+00:00",
         "approxTime": false
       }
