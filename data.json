@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-27T18:31:25.570535+00:00",
+  "generatedAt": "2026-12-27T19:01:16.640951+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Red de Refugios Climáticos de Rosario para este verano: cómo funcionan y dónde está ubicados",
+        "link": "https://www.rosario3.com/informaciongeneral/red-de-refugios-climaticos-de-rosario-para-este-verano-como-funcionan-y-donde-esta-ubicados-20261227-0017.html",
+        "image": "https://www.rosario3.com/__export/1798388356576/sites/rosario3/img/2026/12/27/refugio_11.jpg_54252853.jpg",
+        "summary": "En municipio anunció que los cerca de 100 espacios que integran dependencias públicas, privadas y zonas verdes, tienen como objetivo brindar cobijo temporal a las personas ante una ola de calor u otros eventos extremos de manera gratuita",
+        "pubDate": "2026-12-27T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Run Run: la misteriosa acta 278 que complica a auditor top, los números de las investigaciones por lavado en Provincia y ¿quieren traer a Bono a cantar con Nicki Nicole al Monumento?",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/run-run-la-misteriosa-acta-278-que-complica-a-auditor-top-los-numeros-de-las-investigaciones-por-lavado-en-provincia-y-quieren-traer-a-bono-a-cantar-con-nicki-nicole-al-monumento-20261227-0016.html",
         "image": "https://www.rosario3.com/__export/1798386455200/sites/rosario3/img/2026/12/27/aapresid.jpeg_1768680215.jpeg",
         "summary": "Además: preguntas “picantes” en el aniversario de Trascender, los números del agro que no cierra, , el consultor Salvador Di Stéfano toma algo de distancia del campo, el mensaje de fin de año de Rosgan tuvo muchos destinatarios, salen al ruedo dos novedosas plataformas con…",
-        "pubDate": "2026-12-27T12:00:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Un hombre está grave tras una pelea entre vecinos en Navidad: cuatro detenidos",
-        "link": "https://www.rosario3.com/policiales/un-hombre-esta-grave-tras-una-pelea-entre-vecinos-en-navidad-cuatro-detenidos-20261227-0021.html",
-        "image": "https://www.rosario3.com/__export/1798390223957/sites/rosario3/img/2026/12/27/policrinico_eva_perxn.jpg_1825222445.jpg",
-        "summary": "La víctima, de 59 años, sufrió un traumatismo grave de cráneo y permanece internada en terapia intensiva con pronóstico reservado. Los sospechosos fueron detenidos tras cuatro allanamientos en Rosario y Fray Luis Beltrán",
         "pubDate": "2026-12-27T11:59:00+00:00",
         "approxTime": true
       },
@@ -40,11 +40,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Una sátira con montaje local: “Yiya, el musical” inicia la temporada de verano en el teatro La Comedia",
-        "link": "https://www.rosario3.com/ocio/una-satira-con-montaje-local-yiya-el-musical-inicia-la-temporada-de-verano-en-el-teatro-la-comedia-20261224-0032.html",
-        "image": "https://www.rosario3.com/__export/1798127092502/sites/rosario3/img/2026/12/24/yiya_el_musical.jpg_54252853.jpg",
-        "summary": "Tras su debut con dos presentaciones el último diciembre, la obra ganadora de la 12ª convocatoria de la Comedia Municipal Norberto Campos se presentará los sábados y domingos de enero y febrero, a las 21, con entrada gratuita. En diálogo con Rosario3, Mara Fernández habló de los…",
-        "pubDate": "2026-12-24T11:56:00+00:00",
+        "title": "Un hombre está grave tras una pelea entre vecinos en Navidad: cuatro detenidos",
+        "link": "https://www.rosario3.com/policiales/un-hombre-esta-grave-tras-una-pelea-entre-vecinos-en-navidad-cuatro-detenidos-20261227-0021.html",
+        "image": "https://www.rosario3.com/__export/1798390223957/sites/rosario3/img/2026/12/27/policrinico_eva_perxn.jpg_1825222445.jpg",
+        "summary": "La víctima, de 59 años, sufrió un traumatismo grave de cráneo y permanece internada en terapia intensiva con pronóstico reservado. Los sospechosos fueron detenidos tras cuatro allanamientos en Rosario y Fray Luis Beltrán",
+        "pubDate": "2026-12-27T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -85,11 +85,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Una sátira con montaje local: “Yiya, el musical” inicia la temporada de verano en el teatro La Comedia",
+        "link": "https://www.rosario3.com/ocio/una-satira-con-montaje-local-yiya-el-musical-inicia-la-temporada-de-verano-en-el-teatro-la-comedia-20261224-0032.html",
+        "image": "https://www.rosario3.com/__export/1798127092502/sites/rosario3/img/2026/12/24/yiya_el_musical.jpg_54252853.jpg",
+        "summary": "Tras su debut con dos presentaciones el último diciembre, la obra ganadora de la 12ª convocatoria de la Comedia Municipal Norberto Campos se presentará los sábados y domingos de enero y febrero, a las 21, con entrada gratuita. En diálogo con Rosario3, Mara Fernández habló de los…",
+        "pubDate": "2026-12-24T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Cuba al límite: ¿hasta dónde está dispuesto a llegar Trump?",
         "link": "https://www.rosario3.com/politica/cuba-al-limite-hasta-donde-esta-dispuesto-a-llegar-trump-20261226-0023.html",
         "image": "https://www.rosario3.com/__export/1798372234154/sites/rosario3/img/2026/12/27/cuba.jpg_1825222445.jpg",
         "summary": "Un año después de la captura de Nicolás Maduro, Trump vuelve a poner a Cuba bajo presión. Pero la estructura política de la isla, sus vínculos internacionales y el deterioro económico plantean un escenario muy diferente al venezolano",
-        "pubDate": "2026-12-26T11:51:00+00:00",
+        "pubDate": "2026-12-26T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/cancilleres-de-cuba-e-iran-mantuvieron-una-charla-telefonica-en-medio-de-la-escalada-de-estados-unidos-20261227-0024.html",
         "image": "https://www.rosario3.com/__export/1798393835371/sites/rosario3/img/2026/12/27/cuba_1_version1798393834879.jpg_54252875.jpg",
         "summary": "El ministro de Relaciones Exteriores de Cuba, Bruno Rodríguez, y su par iraní, Abás Araqchí, dialogaron sobre la situación en sus respectivos países “provocada por la política agresiva, ilegal e imperialista” del gobierno que encabeza Donald Trump",
-        "pubDate": "2026-12-27T11:50:00+00:00",
+        "pubDate": "2026-12-27T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/karina-milei-viaja-a-corrientes-para-supervisar-las-zonas-afectadas-por-las-inundaciones-20261227-0001.html",
         "image": "https://www.rosario3.com/__export/1798391680036/sites/rosario3/img/2026/12/27/karina_corrientes_version1798391679542.jpg_54252875.jpg",
         "summary": "La secretaria general de la Presidencia encabezó este domingo una reunión del Comité de Emergencias con los gobernadores de Corrientes y Chaco. La agenda incluyó un sobrevuelo por las localidades afectadas por las crecidas de los ríos y las lluvias persistentes",
-        "pubDate": "2026-12-27T11:49:00+00:00",
+        "pubDate": "2026-12-27T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-indec-publica-este-lunes-las-ventas-de-octubre-en-supermercados-mayoristas-y-shoppings-20261227-0008.html",
         "image": "https://www.rosario3.com/__export/1798380236662/sites/rosario3/img/2026/12/27/supermercados_version1798380236151.jpg_1192065467.jpg",
         "summary": "El Instituto Nacional de Estadística y Censos difundirá los indicadores a las 16. La batería de informes funcionará como termómetro para saber si el consumo en esos canales logró revertir el retroceso mensual –dispar por sectores– del último septiembre",
-        "pubDate": "2026-12-27T11:48:00+00:00",
+        "pubDate": "2026-12-27T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,29 @@
         "link": "https://www.rosario3.com/informaciongeneral/santa-fe-evalua-declarar-la-emergencia-agropecuaria-en-las-islas-del-parana-por-la-crecida-del-rio-20261227-0004.html",
         "image": "https://www.rosario3.com/__export/1798374694723/sites/rosario3/img/2026/12/27/islas.jpg_1825222445.jpg",
         "summary": "La Comisión Provincial de Emergencia Agropecuaria elevará al Poder Ejecutivo la propuesta para la ganadería de carne y la apicultura en las islas del Paraná hasta el 30 de abril de 2027. La medida incorpora tecnología de polígonos móviles y un sistema inédito de alerta temprana",
-        "pubDate": "2026-12-27T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Implementarán controles con drones en las rutas a la Costa Atlántica para detectar infracciones de tránsito",
-        "link": "https://www.rosario3.com/informaciongeneral/implementaran-controles-con-drones-en-las-rutas-a-la-costa-atlantica-para-detectar-infracciones-de-transito-20261227-0018.html",
-        "image": "https://www.rosario3.com/__export/1798386338714/sites/rosario3/img/2026/12/27/drones.jpg_1825222467.jpg",
-        "summary": "El operativo comenzará este lunes y abarcará 880 kilómetros de las rutas 2, 11, 63, 74 y 56. Los dispositivos registrarán maniobras peligrosas y otras faltas, pero no emitirán fotomultas automáticas. Los conductores serán interceptados por agentes",
         "pubDate": "2026-12-27T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Newell's estará atento a la reunión clave de este lunes entre Cristian Tarragona y Unión",
+        "link": "https://www.lacapital.com.ar/ovacion/newells-estara-atento-la-reunion-clave-este-lunes-cristian-tarragona-y-union-n10299735.html",
+        "image": "https://media.lacapital.com.ar/p/826d2b31f74da1bb38449e8ec2d4d2fa/adjuntos/203/imagenes/103/615/0103615720/image-100.png",
+        "summary": "La Lepra ya le acercó una propuesta al goleador, pero antes debe resolver su situación el Tate. Todo indica que no renovará por diferencias económicas",
+        "pubDate": "2026-12-27T18:51:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Quién es Mari, la mujer que donó un riñón a Jimena Barón, y qué requisitos establece la ley",
+        "link": "https://www.lacapital.com.ar/informacion-general/quien-es-mari-la-mujer-que-dono-un-rinon-jimena-baron-y-que-requisitos-establece-la-ley-n10299741.html",
+        "image": "https://media.lacapital.com.ar/p/17b0c4d0276b1a4d4949da9bc7da0419/adjuntos/203/imagenes/103/615/0103615776/1200x675/smart/imagevuelo.jpg",
+        "summary": "La cantante recibió un riñón de María Trinidad López, su niñera de la infancia. Este caso pone foco en las normas del Incucai que habilitan la donación en vida fuera del círculo familiar directo.",
+        "pubDate": "2026-12-27T18:41:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Pami cambia el retiro de medicamentos desde el 1° de enero: cómo funciona la validación digital con DNI",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/63ac9f152e8aba599b6a5ff1bad54e66/adjuntos/203/imagenes/103/609/0103609035/1200x675/smart/lunares-cuales-son-las-senales-alerta-del-melanoma-y-cuando-hay-que-consultar-al-dermatologo.jpg",
         "summary": "Una especialista de Grupo Gamma explica cómo usar la regla del ABCDE para revisarse la piel y advierte que las aplicaciones de inteligencia artificial no reemplazan la consulta",
         "pubDate": "2026-12-27T11:36:03+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Operaron en Rosario a un bebé de 4 días nacido con una cardiopatía compleja",
-        "link": "https://www.lacapital.com.ar/salud/operaron-rosario-un-bebe-4-dias-nacido-una-cardiopatia-compleja-n10299139.html",
-        "image": "https://media.lacapital.com.ar/p/84118887f465e0d824a23866989acf3a/adjuntos/203/imagenes/103/609/0103609011/1200x675/smart/operaron-rosario-un-bebe-4-dias-nacido-una-cardiopatia-compleja.jpg",
-        "summary": "El bebé nació con hipoplasia de cavidades izquierdas. La Maternidad Oroño y el Sanatorio de Niños planificaron su nacimiento y su cirugía, y recibió el alta médica a los 15 días de vida",
-        "pubDate": "2026-12-27T11:35:59+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Brad Pitt vuelve al universo de Quentin Tarantino en \"Las nuevas desventuras de Cliff Booth\"",
-        "link": "https://www.lacapital.com.ar/zoom/brad-pitt-vuelve-al-universo-quentin-tarantino-las-nuevas-desventuras-cliff-booth-n10299664.html",
-        "image": "https://media.lacapital.com.ar/p/b587eee8fc952768aa95970e8edaba6e/adjuntos/203/imagenes/103/615/0103615185/1200x675/smart/image-2026-12-26t172530877.jpg",
-        "summary": "La secuela de “Había una vez... en Hollywood” se estrenó en la previa de Nochebuena, con la dirección de David Fincher.",
-        "pubDate": "2026-12-27T11:00:00+00:00",
         "approxTime": false
       }
     ]
