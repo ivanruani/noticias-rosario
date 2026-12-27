@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-27T00:01:21.555879+00:00",
+  "generatedAt": "2026-12-27T00:31:07.511755+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Inundaciones en seis provincias: la oposición reclama $1,2 billones en ayuda y Santa Fe registra más de 1.300 damnificados",
+        "link": "https://www.rosario3.com/informaciongeneral/inundaciones-en-seis-provincias-la-oposicion-reclama-12-billones-en-ayuda-y-santa-fe-registra-mas-de-1.300-damnificados-20261226-0032.html",
+        "image": "https://www.rosario3.com/__export/1798316865787/sites/rosario3/img/2026/12/26/inundaciones.jpg_928314580.jpg",
+        "summary": "La emergencia por el fenómeno de El Niño abrió un nuevo frente de disputa entre la Casa Rosada y la oposición. Hay 18.141 personas afectadas, mientras que los diputados de Unión por la Patria reclaman distribuir fondos del Tesoro",
+        "pubDate": "2026-12-26T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "La confianza del campo en el Gobierno de Milei se deteriora de la mano de una mayor concentración: \"Hay cada vez menos productores\"",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-confianza-del-campo-en-el-gobierno-de-milei-se-deteriora-de-la-mano-de-una-mayor-concentracion-hay-cada-vez-menos-productores-20261226-0034.html",
         "image": "https://www.rosario3.com/__export/1798318631700/sites/rosario3/img/2026/12/26/campo.jpg_2106848869.jpg",
         "summary": "Las expectativas de inversión del sector se desplomaron un 30% según un relevamiento privado. Para el vicepresidente de Federación Agraria Argentina José Luis Volando, la situación se explica porque los récords productivos conviven con márgenes ajustados y una situación en la…",
-        "pubDate": "2026-12-26T12:00:00+00:00",
+        "pubDate": "2026-12-26T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-crecida-del-parana-avanza-en-el-norte-santafesino-pusieron-bolsas-de-arena-para-contener-el-agua-en-puerto-reconquista-20261226-0020.html",
         "image": "https://www.rosario3.com/__export/1798302956786/sites/rosario3/img/2026/12/26/puerto_reconquista_crecida_-reconquistahoy.jpg_672794304.jpg",
         "summary": "El río llegó a los 6.20 metros y las proyecciones anticipan que seguirá creciendo durante los próximos días. El avance del agua complicó la actividad en un camping costero y genera incertidumbre en las guarderías náuticas",
-        "pubDate": "2026-12-26T11:59:00+00:00",
+        "pubDate": "2026-12-26T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,7 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/mas-de-la-mitad-de-las-muertes-viales-en-rosario-durante-2026-involucraron-motociclistas-20261226-0021.html",
         "image": "https://www.rosario3.com/__export/1798303659656/sites/rosario3/img/2026/12/26/_dsc6286_version1798303657713.jpg_1389742079.jpg",
         "summary": "La información surge de los registros preliminares del Observatorio Vial de Santa Fe, que contabiliza 76 víctimas fatales en el departamento Rosario. En 41 de esos casos aparece una motocicleta involucrada",
-        "pubDate": "2026-12-26T11:58:00+00:00",
+        "pubDate": "2026-12-26T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,15 +44,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/javier-milei-viajara-a-suiza-para-volver-a-participar-del-foro-de-davos-20261226-0039.html",
         "image": "https://www.rosario3.com/__export/1798325807479/sites/rosario3/img/2026/12/26/milei.jpg_2106848869.jpg",
         "summary": "El presidente tendrá su único traslado internacional durante enero para asistir al Foro Económico Mundial, en la que será su cuarta participación como jefe de Estado. En paralelo, la mayor parte del Gabinete estará de vacaciones",
-        "pubDate": "2026-12-26T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Crecida del río Paraguay: continúan las evacuaciones en la frontera mientras las defensas de Formosa enfrentan una prueba extrema",
-        "link": "https://www.rosario3.com/informaciongeneral/crecida-del-rio-paraguay-continuan-las-evacuaciones-en-la-frontera-mientras-las-defensas-de-formosa-enfrentan-una-prueba-extrema-20261226-0024.html",
-        "image": "https://www.rosario3.com/__export/1798307905929/sites/rosario3/img/2026/12/26/clorinda.jpg_2106848869.jpg",
-        "summary": "La crecida vinculada al fenómeno de El Niño ya superó marcas históricas de 1983 en distintos tramos de la cuenca, obligó a iniciar una evacuación preventiva en la localidad paraguaya de Alberdi y mantiene en alerta a miles de familias del Litoral argentino",
         "pubDate": "2026-12-26T11:56:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
-        "title": "La PDI realizó cerca de 1.900 procedimientos en Rosario y secuestró 144 armas de fuego durante 2026",
-        "link": "https://www.rosario3.com/policiales/la-pdi-realizo-cerca-de-1.900-procedimientos-en-rosario-y-secuestro-144-armas-de-fuego-durante-2026-20261226-0015.html",
-        "image": "https://www.rosario3.com/__export/1798294926680/sites/rosario3/img/2026/12/26/whatsapp_image_2026-12-26_at_09_21_57.jpeg_1411860440.jpeg",
-        "summary": "El balance del ministerio de Justicia y Seguridad provincial comprende el período entre el 1° de enero y el 21 de diciembre. En la ciudad hubo 173 personas detenidas y se incautaron 1.750 celulares, más de la mitad de los secuestrados en toda Santa Fe",
+        "title": "Crecida del río Paraguay: continúan las evacuaciones en la frontera mientras las defensas de Formosa enfrentan una prueba extrema",
+        "link": "https://www.rosario3.com/informaciongeneral/crecida-del-rio-paraguay-continuan-las-evacuaciones-en-la-frontera-mientras-las-defensas-de-formosa-enfrentan-una-prueba-extrema-20261226-0024.html",
+        "image": "https://www.rosario3.com/__export/1798307905929/sites/rosario3/img/2026/12/26/clorinda.jpg_2106848869.jpg",
+        "summary": "La crecida vinculada al fenómeno de El Niño ya superó marcas históricas de 1983 en distintos tramos de la cuenca, obligó a iniciar una evacuación preventiva en la localidad paraguaya de Alberdi y mantiene en alerta a miles de familias del Litoral argentino",
         "pubDate": "2026-12-26T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Un físico nuclear crítico del ajuste científico denunció que fue golpeado y amenazado de muerte",
+        "link": "https://www.rosario3.com/informaciongeneral/un-fisico-nuclear-critico-del-ajuste-cientifico-denuncio-que-fue-golpeado-y-amenazado-de-muerte-20261226-0038.html",
+        "image": "https://www.rosario3.com/__export/1798322604655/sites/rosario3/img/2026/12/26/kreiner.jpg_1124828059.jpg",
+        "summary": "El investigador Andrés Kreiner y su esposa, Ana María Llois, fueron atacados por cuatro hombres encapuchados en su vivienda. Según relató, los agresores dijeron que los habían vigilado durante un año y mencionaron datos sobre sus hijos y su actividad científica",
+        "pubDate": "2026-12-26T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,21 +116,12 @@
         "link": "https://www.rosario3.com/informaciongeneral/agustina-cosachov-rompio-el-silencio-tras-la-condena-por-la-muerte-de-diego-maradona-este-fallo-es-totalmente-injusto-20261226-0030.html",
         "image": "https://www.rosario3.com/__export/1780000406782/sites/rosario3/img/2026/05/28/cosachov_maradona.png_786111822.png",
         "summary": "Luego de conocerse el veredicto en su contra, la psiquiatra publicó dos historias en su cuenta de Instagram para rechazar la sentencia judicial. Además, denunció años de difamaciones y expresó su deseo de que la resolución se revierta",
-        "pubDate": "2026-12-26T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Leandro Bolmaro recibió el alta médica tras sufrir una fuerte caída en un partido de Euroliga",
-        "link": "https://www.rosario3.com/deportes/leandro-bolmaro-recibio-el-alta-medica-tras-sufrir-una-fuerte-caida-en-un-partido-de-euroliga-20261226-0029.html",
-        "image": "https://www.rosario3.com/__export/1798314147281/sites/rosario3/img/2026/12/26/bolmaroalsopi.jpg_928314579.jpg",
-        "summary": "El basquetbolista cordobés había sufrido una conmoción cerebral luego de golpearse la cabeza contra el parquet durante un encuentro del Olimpia Milano. Los estudios descartaron lesiones de gravedad y podrá continuar con su recuperación fuera del hospital",
         "pubDate": "2026-12-26T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Tensión en el Caribe: un buque militar de EE.UU. navega frente a Cuba y pone en alerta defensiva en la isla",
+        "title": "Tensión en el Caribe: un buque militar de EE.UU. navega frente a Cuba y pone en alerta defensiva a la isla",
         "link": "https://www.rosario3.com/informaciongeneral/tension-en-el-caribe-un-buque-militar-de-ee.uu.-navega-frente-a-cuba-y-pone-en-alerta-defensiva-en-la-isla-20261226-0037.html",
         "image": "https://www.rosario3.com/__export/1798323701364/sites/rosario3/img/2026/12/26/buque.jpg_2106848869.jpg",
         "summary": "Tras el avistamiento del buque de guerra estadounidense USS Hershel “Woody” Williams a 12 kilómetros de sus costas y el traslado de al menos 19 aviones cisterna hacia Florida, Cuba intensificó sus preparativos defensivos con sirenas antiaéreas, simulacros y lanzacohetes en…",
