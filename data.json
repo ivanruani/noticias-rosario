@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:01:13.538218+00:00",
+  "generatedAt": "2026-12-27T18:31:25.570535+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,8 +141,17 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Pami cambia el retiro de medicamentos desde el 1° de enero: cómo funciona la validación digital con DNI",
+        "link": "https://www.lacapital.com.ar/informacion-general/pami-cambia-el-retiro-medicamentos-el-1-enero-como-funciona-la-validacion-digital-dni-n10299736.html",
+        "image": "https://media.lacapital.com.ar/p/6e784ce9ab8421e2785a3fcaec104de6/adjuntos/203/imagenes/103/615/0103615708/1200x675/smart/imagepami.jpg",
+        "summary": "Por la Resolución 638/2026 de Salud, las farmacias deberán registrar el documento de quien retire los remedios y avanzar hacia la eliminación del troquel físico.",
+        "pubDate": "2026-12-27T18:13:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Vuelo Rosario-Madrid: cayó la ocupación en noviembre y preocupa la baja demanda hacia España",
-        "link": "https://www.lacapital.com.ar/vuelo-rosario-madrid-cayo-la-ocupacion-noviembre-y-preocupa-la-baja-demanda-espana-n10299734.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/vuelo-rosario-madrid-cayo-la-ocupacion-noviembre-y-preocupa-la-baja-demanda-espana-n10299734.html",
         "image": "https://media.lacapital.com.ar/p/cda3fd028a64b491ce9676e1d43faf45/adjuntos/203/imagenes/103/439/0103439986/1200x675/smart/image-12.jpg",
         "summary": "La conexión de World2Fly transportó 3.947 pasajeros en su segundo mes de operaciones, un 26,2% menos que en octubre. Los aviones llegaron desde Madrid con el 83% de sus asientos ocupados, pero partieron de Rosario con apenas el 31%. La comparación con Córdoba.",
         "pubDate": "2026-12-27T17:44:00+00:00",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/b587eee8fc952768aa95970e8edaba6e/adjuntos/203/imagenes/103/615/0103615185/1200x675/smart/image-2026-12-26t172530877.jpg",
         "summary": "La secuela de “Había una vez... en Hollywood” se estrenó en la previa de Nochebuena, con la dirección de David Fincher.",
         "pubDate": "2026-12-27T11:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Handbol: Social Zona Sud destronó a Amistad y Unión y bordó su primera estrella en la máxima categoría",
-        "link": "https://www.lacapital.com.ar/ovacion/handbol-social-zona-sud-destrono-amistad-y-union-y-bordo-su-primera-estrella-la-maxima-categoria-n10299632.html",
-        "image": "https://media.lacapital.com.ar/p/3b716e3d32810c0c66bf9609c2bb7fc6/adjuntos/203/imagenes/103/614/0103614657/han1.jpg",
-        "summary": "El equipo de Tablada venció a los campeones del Apertura y se quedó con el torneo Clausura. “Fue una noche inolvidable\", dijo la entrenadora Ailín Barcia",
-        "pubDate": "2026-12-27T10:00:00+00:00",
         "approxTime": false
       }
     ]
