@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:01:17.953808+00:00",
+  "generatedAt": "2026-12-27T15:31:19.407324+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El Paraná volvió a subir y superó el nivel de alerta en Rosario: qué anticipa el pronóstico",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-parana-volvio-subir-y-supero-el-nivel-alerta-rosario-que-anticipa-el-pronostico-n10299724.html",
+        "image": "https://media.lacapital.com.ar/p/e4696ffe8eff5913fd608565d6367987/adjuntos/203/imagenes/103/550/0103550408/1200x675/smart/crecida-rio-parana.png",
+        "summary": "Alcanzó los 5,02 metros y se ubicó dos centímetros por encima del nivel de alerta. Las autoridades mantienen un monitoreo permanente de la situación",
+        "pubDate": "2026-12-27T15:21:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Apelando al humor, el HECA convoca a una colecta solidaria de sangre para reforzar el stock de fin de año",
         "link": "https://www.lacapital.com.ar/la-ciudad/apelando-al-humor-el-heca-convoca-una-colecta-solidaria-sangre-reforzar-el-stock-fin-ano-n10299719.html",
         "image": "https://media.lacapital.com.ar/p/522509ac6be24ea9c24ba7be036b5a9b/adjuntos/203/imagenes/103/615/0103615587/1200x675/smart/donar-sangre-heca-11.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ad3fef5a328f7ae49fc4b514f647f88a/adjuntos/203/imagenes/103/610/0103610926/1200x675/smart/imagen-l.jpg",
         "summary": "El presidente de la Corte Suprema de Justicia de Santa Fe estuvo en La Capital+. Lo que viene en la justicia santafesina, la baja de la violencia en Rosario y su relación con el gobernador",
         "pubDate": "2026-12-27T09:30:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los 17 primos que ayudan a definir el rumbo de una empresa agropecuaria familiar",
-        "link": "https://www.lacapital.com.ar/agro/los-17-primos-que-ayudan-definir-el-rumbo-una-empresa-agropecuaria-familiar-n10298751.html",
-        "image": "https://media.lacapital.com.ar/p/23ef2d4c14ead6e19dbfb9187841bda4/adjuntos/203/imagenes/103/604/0103604362/1200x675/smart/capelle-empresa-familiar.avif",
-        "summary": "El grupo Capelle creó hace 15 años un \"consejo de primos\" para formar a la tercera generación. Hoy por allí pasan todas las grandes decisiones",
-        "pubDate": "2026-12-27T09:15:00+00:00",
         "approxTime": false
       }
     ]
