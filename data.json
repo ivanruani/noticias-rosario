@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-27T13:01:12.993208+00:00",
+  "generatedAt": "2026-12-27T13:31:05.333420+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Cuando el Paraná vuelve a ocupar sus tierras",
+        "link": "https://www.rosario3.com/informaciongeneral/cuando-el-parana-vuelve-a-ocupar-sus-tierras-20261227-0005.html",
+        "image": "https://www.rosario3.com/__export/1798377547883/sites/rosario3/img/2026/12/27/whatsapp_image_2026-12-27_at_09_51_40.jpeg_1825222445.jpeg",
+        "summary": "Se esperan alturas de evacuación para los próximos días en el puerto de Rosario. Los pronósticos demandan trabajo y precaución para un ecosistema que se prepara para renovar su impiadosa belleza",
+        "pubDate": "2026-12-27T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Santa Fe evalúa declarar la emergencia agropecuaria en las islas del Paraná por la crecida del río",
         "link": "https://www.rosario3.com/informaciongeneral/santa-fe-evalua-declarar-la-emergencia-agropecuaria-en-las-islas-del-parana-por-la-crecida-del-rio-20261227-0004.html",
         "image": "https://www.rosario3.com/__export/1798374694723/sites/rosario3/img/2026/12/27/islas.jpg_1825222445.jpg",
         "summary": "La Comisión Provincial de Emergencia Agropecuaria elevará al Poder Ejecutivo la propuesta para la ganadería de carne y la apicultura en las islas del Paraná hasta el 30 de abril de 2027. La medida incorpora tecnología de polígonos móviles y un sistema inédito de alerta temprana",
-        "pubDate": "2026-12-27T12:00:00+00:00",
+        "pubDate": "2026-12-27T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,16 +26,7 @@
         "link": "https://www.rosario3.com/politica/cuba-al-limite-hasta-donde-esta-dispuesto-a-llegar-trump-20261226-0023.html",
         "image": "https://www.rosario3.com/__export/1798372234154/sites/rosario3/img/2026/12/27/cuba.jpg_1825222445.jpg",
         "summary": "Un año después de la captura de Nicolás Maduro, Trump vuelve a poner a Cuba bajo presión. Pero la estructura política de la isla, sus vínculos internacionales y el deterioro económico plantean un escenario muy diferente al venezolano",
-        "pubDate": "2026-12-26T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El último domingo del año, soleado y con 29 grados",
-        "link": "https://www.rosario3.com/informaciongeneral/el-ultimo-domingo-del-ano-soleado-y-con-29-grados-20261227-0002.html",
-        "image": "https://www.rosario3.com/__export/1798371630589/sites/rosario3/img/2026/12/27/soleado.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico anticipa buenas condiciones durante la jornada, con viento del este-sudeste. La semana comenzará con temperaturas en ascenso y mayor nubosidad, mientras que las precipitaciones podrían regresar el miércoles",
-        "pubDate": "2026-12-27T11:58:00+00:00",
+        "pubDate": "2026-12-26T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -49,19 +49,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "El precio que recibe el tambero cayó al nivel más bajo en diez años y preocupa la situación del sector lechero",
-        "link": "https://www.rosario3.com/informaciongeneral/el-precio-que-recibe-el-tambero-cayo-al-nivel-mas-bajo-en-diez-anos-y-preocupa-la-situacion-del-sector-lechero-20261226-0035.html",
-        "image": "https://www.rosario3.com/__export/1798319336499/sites/rosario3/img/2026/12/26/tamberoviejo.jpg_928314580.jpg",
-        "summary": "El valor de la leche quedó un 21,4% por debajo del promedio de la última década, medido en términos reales. En noviembre, los productores cobraron alrededor de $559 por litro. En el centro de Santa Fe, un establecimiento necesitó $580 para cubrir sus costos de producción",
-        "pubDate": "2026-12-26T11:55:00+00:00",
+        "title": "El último domingo del año, soleado y con 29 grados",
+        "link": "https://www.rosario3.com/informaciongeneral/el-ultimo-domingo-del-ano-soleado-y-con-29-grados-20261227-0002.html",
+        "image": "https://www.rosario3.com/__export/1798371630589/sites/rosario3/img/2026/12/27/soleado.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico anticipa buenas condiciones durante la jornada, con viento del este-sudeste. La semana comenzará con temperaturas en ascenso y mayor nubosidad, mientras que las precipitaciones podrían regresar el miércoles",
+        "pubDate": "2026-12-27T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Más de la mitad de las muertes viales en Rosario durante 2026 involucraron motociclistas",
-        "link": "https://www.rosario3.com/informaciongeneral/mas-de-la-mitad-de-las-muertes-viales-en-rosario-durante-2026-involucraron-motociclistas-20261226-0021.html",
-        "image": "https://www.rosario3.com/__export/1798303659656/sites/rosario3/img/2026/12/26/_dsc6286_version1798303657713.jpg_1389742079.jpg",
-        "summary": "La información surge de los registros preliminares del Observatorio Vial de Santa Fe, que contabiliza 76 víctimas fatales en el departamento Rosario. En 41 de esos casos aparece una motocicleta involucrada",
+        "title": "El precio que recibe el tambero cayó al nivel más bajo en diez años y preocupa la situación del sector lechero",
+        "link": "https://www.rosario3.com/informaciongeneral/el-precio-que-recibe-el-tambero-cayo-al-nivel-mas-bajo-en-diez-anos-y-preocupa-la-situacion-del-sector-lechero-20261226-0035.html",
+        "image": "https://www.rosario3.com/__export/1798319336499/sites/rosario3/img/2026/12/26/tamberoviejo.jpg_928314580.jpg",
+        "summary": "El valor de la leche quedó un 21,4% por debajo del promedio de la última década, medido en términos reales. En noviembre, los productores cobraron alrededor de $559 por litro. En el centro de Santa Fe, un establecimiento necesitó $580 para cubrir sus costos de producción",
         "pubDate": "2026-12-26T11:54:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El desafío hoy es incorporar la IA con buen criterio",
+        "link": "https://www.lacapital.com.ar/negocios/cuanto-le-puede-costar-una-empresa-depender-la-inteligencia-artificial-n10298849.html",
+        "image": "https://media.lacapital.com.ar/p/affa1433c50f3cc2d366456123e3c1b3/adjuntos/203/imagenes/103/607/0103607670/554b6d1f-2da2-476b-ae83-3843abc03afe.jpg",
+        "summary": "Gustavo Viceconti, CEO de NeuralSoft, comparte su mirada sobre las decisiones que implica incorporar inteligencia artificial en una empresa y las claves para que su aplicación genere valor real",
+        "pubDate": "2026-12-27T13:04:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Otra vuelta: 133 personas terminaron en el secundario virtual de la UNR",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/f2968590d36a977c3105838d67a24c18/adjuntos/203/imagenes/103/322/0103322001/1200x675/299x361:319x381/maquinaria-agricola-aapresid.jpg",
         "summary": "Un informe del Ieral analizó los cambios estructurales en el PBI. La caída de la inversión y el consumo lastra el crecimiento de los enclaves extractivos. Las claves para 2027",
         "pubDate": "2026-12-27T09:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Newell's: Gonzalo Ríos es el segundo refuerzo que está a punto de llegar",
-        "link": "https://www.lacapital.com.ar/ovacion/newells-gonzalo-rios-es-el-segundo-refuerzo-que-esta-punto-llegar-n10299685.html",
-        "image": "https://media.lacapital.com.ar/p/3c19b7ac49306296a1b2e98ad85f262e/adjuntos/203/imagenes/103/615/0103615414/image-98.png",
-        "summary": "La negociación de la Lepra con Independiente Rivadavia por el mediocampista incluiría a Luciano Herrera y Fabricio Sartori",
-        "pubDate": "2026-12-27T09:10:00+00:00",
         "approxTime": false
       }
     ]
