@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:01:17.342839+00:00",
+  "generatedAt": "2026-12-28T18:31:08.660582+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,20 +141,29 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La conexión Rosario–Madrid se recuperó en diciembre y alcanzó su mayor ocupación desde el inicio de las operaciones",
+        "link": "https://www.lacapital.com.ar/la-ciudad/la-conexion-rosariomadrid-se-recupero-diciembre-y-alcanzo-su-mayor-ocupacion-el-inicio-las-operaciones-n10299891.html",
+        "image": "https://media.lacapital.com.ar/p/24f2d659db9016c720c717ca6b8dd479/adjuntos/203/imagenes/103/617/0103617616/1200x675/smart/aeropuerto-rosario-world2fly.jpg",
+        "summary": "Con una ocupación general del 74% y del 93% en los arribos desde España, la ruta aérea recuperó los niveles de octubre y muestra señales alentadoras para la conectividad internacional de Rosario.",
+        "pubDate": "2026-12-28T18:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Controles de Navidad: un conductor de Rosario dio 2,25 gramos de alcohol en sangre y marcó el récord provincial",
+        "link": "https://www.lacapital.com.ar/la-ciudad/controles-navidad-un-conductor-rosario-dio-225-gramos-alcohol-sangre-y-marco-el-record-provincial-n10299898.html",
+        "image": "https://media.lacapital.com.ar/p/96e430c7bcab572905116d2e360d2ead/adjuntos/203/imagenes/103/617/0103617666/1200x675/smart/alcohol-fiestas-28-1.jpg",
+        "summary": "La provincia fiscalizó más de 6.300 vehículos durante el fin de semana largo y detectó 50 casos de alcoholemia positiva. El operativo volverá a desplegarse para Año Nuevo.",
+        "pubDate": "2026-12-28T17:59:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Tras los balazos en un peaje, imputaron a una banda narco que movía cocaína en avionetas",
         "link": "https://www.lacapital.com.ar/policiales/tras-los-balazos-un-peaje-imputaron-una-banda-narco-que-movia-cocaina-avionetas-n10299902.html",
         "image": "https://media.lacapital.com.ar/p/30e4481cf454650ede7025e6a57f894c/adjuntos/203/imagenes/103/617/0103617665/1200x675/smart/whatsapp-image-2026-12-28-at-101026.jpeg",
         "summary": "Entre los diez imputados hay un expolicía de la provincia de Santa Fe, un exjefe comunal y un abogado que hacía aportes en el tráfico de cocaína",
         "pubDate": "2026-12-28T17:55:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La conexión Rosario-Madrid repuntó su ocupación en diciembre impulsado por las fiestas de fin de año",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-conexion-rosario-madrid-repunto-su-ocupacion-diciembre-impulsado-las-fiestas-fin-ano-n10299891.html",
-        "image": "https://media.lacapital.com.ar/p/24f2d659db9016c720c717ca6b8dd479/adjuntos/203/imagenes/103/617/0103617616/1200x675/smart/aeropuerto-rosario-world2fly.jpg",
-        "summary": "Tras la caída en noviembre, esta conexión volvió a tener niveles altos de ocupación. En enero proyectan una consolidación de las cifras.",
-        "pubDate": "2026-12-28T17:48:00+00:00",
         "approxTime": false
       },
       {
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/160f5ccded6377ba052e96a16c2dbb0d/adjuntos/203/imagenes/103/616/0103616554/1200x675/smart/image-2.png",
         "summary": "Hábitos sencillos para poner en práctica se volvieron virales en Internet. De qué se trata esta fácil estrategia para llegar vivos a fin de año",
         "pubDate": "2026-12-28T14:04:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Historia laboral de Anses: la sección que se debe revisar para evitar errores en los aportes",
-        "link": "https://www.lacapital.com.ar/informacion-general/historia-laboral-anses-la-seccion-que-se-debe-revisar-evitar-errores-los-aportes-n10299810.html",
-        "image": "https://media.lacapital.com.ar/p/4f267fc2523bc5dd5473e0588e30fd7b/adjuntos/203/imagenes/101/156/0101156322/1200x675/smart/ansesjpg.jpg",
-        "summary": "Los trabajadores pueden consultar su historia laboral de manera online, siguiendo una serie de pasos. Cómo verificar que estén todos los datos y qué hacer si falta información",
-        "pubDate": "2026-12-28T13:51:38+00:00",
         "approxTime": false
       }
     ]
