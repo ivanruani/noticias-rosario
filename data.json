@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:01:20.156224+00:00",
+  "generatedAt": "2026-12-28T01:31:19.124259+00:00",
   "sites": {
     "rosario3": [
       {
@@ -168,6 +168,15 @@
       },
       {
         "source": "La Capital",
+        "title": "Reclamo por obras no ejecutadas, en el medio de las inundaciones",
+        "link": "https://www.lacapital.com.ar/politica/reclamo-obras-no-ejecutadas-el-medio-las-inundaciones-n10299789.html",
+        "image": "https://media.lacapital.com.ar/p/762922104de10d5177941fe7f69eeee2/adjuntos/203/imagenes/103/616/0103616192/1200x675/smart/inundacion.jpeg",
+        "summary": "Un documento de la organización Fuerza Suma denunció que se subejecutó el Fondo Fiduciario de Infraestructura Hídrica.",
+        "pubDate": "2026-12-27T23:26:28+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La conducción de la CGT se reúne este martes con la ministra Pettovello",
         "link": "https://www.lacapital.com.ar/politica/la-conduccion-la-cgt-se-reune-este-martes-la-ministra-pettovello-n10299785.html",
         "image": "https://media.lacapital.com.ar/p/6a0e2cbff1651a7a2b072004f04a8cd4/adjuntos/203/imagenes/102/982/0102982903/1200x675/smart/cgt-triunvirato.jpeg",
@@ -195,6 +204,15 @@
       },
       {
         "source": "La Capital",
+        "title": "Damnificados del caso $Libra redoblan su ofensiva para ir a la Corte",
+        "link": "https://www.lacapital.com.ar/politica/damnificados-del-caso-libra-redoblan-su-ofensiva-ir-la-corte-n10299787.html",
+        "image": "https://media.lacapital.com.ar/p/476dd5fa3e5027e6d0d7a0556e06afe0/adjuntos/203/imagenes/103/573/0103573515/javier-milei.jpg",
+        "summary": "Piden que se reabra la investigación y que les permitan ser querellantes. La entre vista de Milei con Pedro Rosenblat fue clave",
+        "pubDate": "2026-12-27T23:05:31+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El Congo ya tiene más de 14 mil casos de ébola y 7 mil muertes",
         "link": "https://www.lacapital.com.ar/informacion-general/el-congo-ya-tiene-mas-14-mil-casos-ebola-y-7-mil-muertes-n10299783.html",
         "image": "https://media.lacapital.com.ar/p/9ba0751693f3f26d8cf23fe2c15fd53c/adjuntos/203/imagenes/103/616/0103616178/2026-12-27-ebola-congo-82588163.jpg",
@@ -215,7 +233,7 @@
         "source": "La Capital",
         "title": "Crece la tensión entre EEUU y Cuba: \"Aquí no va a haber rendición\", advirtió Díaz-Canel",
         "link": "https://www.lacapital.com.ar/el-mundo/crece-la-tension-eeuu-y-cuba-aqui-no-va-haber-rendicion-advirtio-diaz-canel-n10299774.html",
-        "image": "https://media.lacapital.com.ar/p/cf218206f587a849984b09af447c6492/adjuntos/203/imagenes/103/616/0103616041/2026-12-27-cuba-82978570.jpg",
+        "image": "https://media.lacapital.com.ar/p/1ea2a36c0e274f85651553e54414db9e/adjuntos/203/imagenes/103/616/0103616335/2026-12-27-cuba.jpg",
         "summary": "Fuerzas militares norteamericanas realizan entrenamientos y despliegues en Guantánamo",
         "pubDate": "2026-12-27T22:35:00+00:00",
         "approxTime": false
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/401768e00779f873076c71a4d5322b24/adjuntos/203/imagenes/103/192/0103192883/1200x675/2715x1935:2735x1955/supermercado-descuento.jpg",
         "summary": "Tras la caída mensual registrada en septiembre, el organismo estadístico difundirá los resultados de supermercados, mayoristas y centros comerciales",
         "pubDate": "2026-12-27T20:32:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La informalidad laboral avanza y golpea con más fuerza a jóvenes y cuentapropistas",
-        "link": "https://www.lacapital.com.ar/economia/la-informalidad-laboral-avanza-y-golpea-mas-fuerza-jovenes-y-cuentapropistas-n10299744.html",
-        "image": "https://media.lacapital.com.ar/p/f9ac8ebcaf139951d7faea4afa05687d/adjuntos/203/imagenes/103/041/0103041093/1200x675/smart/empleo.png",
-        "summary": "Un informe de la UBA advierte que más de cuatro de cada diez trabajadores se desempeñan en condiciones de informalidad. Los asalariados informales perciben, en promedio, un 35,4% menos que sus pares registrados",
-        "pubDate": "2026-12-27T19:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Monotributo: quiénes podrán acceder al reintegro de Arca en 2027",
-        "link": "https://www.lacapital.com.ar/economia/monotributo-quienes-podran-acceder-al-reintegro-arca-2027-n10299747.html",
-        "image": "https://media.lacapital.com.ar/p/588f557d9dc31b8b50fa559eccd2b9a8/adjuntos/203/imagenes/100/278/0100278031/1200x675/smart/monotributopng.png",
-        "summary": "El organismo recaudador beneficiará a los pequeños contribuyentes que pagaron en término durante 2026 mediante débito automático. Los montos y los requisitos para acceder",
-        "pubDate": "2026-12-27T19:47:00+00:00",
         "approxTime": false
       }
     ]
