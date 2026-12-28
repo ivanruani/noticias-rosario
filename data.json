@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-28T08:31:28.085535+00:00",
+  "generatedAt": "2026-12-28T09:01:20.021486+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Estados Unidos lanzó un \"ataque de precisión\" contra Cuba y advierte de golpes \"más severos\"",
+        "link": "https://www.rosario3.com/informaciongeneral/estados-unidos-lanzo-un-ataque-de-precision-contra-cuba-y-advierte-de-golpes-mas-severos-20261228-0001.html",
+        "image": "https://www.rosario3.com/__export/1798447948096/sites/rosario3/img/2026/12/28/cuba2.jpg_928314581.jpg",
+        "summary": "El presidente de Estados Unidos, Donald Trump, anunció este lunes que el Ejército de su país lanzó un 'ataque de precisión' contra Cuba para eliminar su 'programa de drones y misiles ofensivos' y advirtió sobre un golpe 'mucho más contundente' si La Habana responde a la ofensiva",
+        "pubDate": "2026-12-28T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Recorte de fondos nacionales para escuelas técnicas: cómo impacta en Rosario, la ciudad más afectada de Santa Fe",
         "link": "https://www.rosario3.com/informaciongeneral/recorte-de-fondos-nacionales-para-escuelas-tecnicas-como-impacta-en-rosario-la-ciudad-mas-afectada-de-santa-fe-20261227-0030.html",
         "image": "https://www.rosario3.com/__export/1798406122172/sites/rosario3/img/2026/12/27/escuelas_tecnicas.jpg_506286608.jpg",
         "summary": "Según un informe del Cepa, el financiamiento nacional para la educación técnico profesional pasó de $11.373 millones en 2023 a apenas $693 millones en 2026. La provincia acumula una pérdida de $28.160 millones y la ciudad de Rosario encabeza el ranking de deuda con los…",
-        "pubDate": "2026-12-27T12:00:00+00:00",
+        "pubDate": "2026-12-27T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/run-run-la-misteriosa-acta-278-que-complica-a-auditor-top-los-numeros-de-las-investigaciones-por-lavado-en-provincia-y-quieren-traer-a-bono-a-cantar-con-nicki-nicole-al-monumento-20261227-0016.html",
         "image": "https://www.rosario3.com/__export/1798409644211/sites/rosario3/img/2026/12/27/lavadetin.jpg_245792686.jpg",
         "summary": "Además: preguntas “picantes” en el aniversario de Trascender, constructora que no puede cumplir un contrato por haber pasado números muy bajos, los números del agro que no cierran, el consultor Salvador Di Stéfano toma algo de distancia del campo, el mensaje de fin de año de…",
-        "pubDate": "2026-12-27T11:59:00+00:00",
+        "pubDate": "2026-12-27T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/mas-problemas-viales-por-el-nino-reducida-la-autopista-a-santa-fe-por-el-desborde-de-un-arroyo-20261227-0031.html",
         "image": "https://www.rosario3.com/__export/1798405598772/sites/rosario3/img/2026/12/27/apsv1.jpg_1846229668.jpg",
         "summary": "La mano al sur se veía afectada este domingo a la altura de Arocena, por el colapso del Colastiné. La Agencia Provincial de Seguridad Vial pide circular con precaución en un escenario marcado por las lluvias y la crecida de los ríos en toda la provincia",
-        "pubDate": "2026-12-27T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Red de Refugios Climáticos de Rosario para este verano: cómo funcionan y dónde están ubicados",
-        "link": "https://www.rosario3.com/informaciongeneral/red-de-refugios-climaticos-de-rosario-para-este-verano-como-funcionan-y-donde-esta-ubicados-20261227-0017.html",
-        "image": "https://www.rosario3.com/__export/1798388356576/sites/rosario3/img/2026/12/27/refugio_11.jpg_54252853.jpg",
-        "summary": "En municipio anunció que los cerca de 100 espacios que integran dependencias públicas, privadas y zonas verdes, tienen como objetivo brindar cobijo temporal a las personas ante una ola de calor u otros eventos extremos de manera gratuita",
         "pubDate": "2026-12-27T11:57:00+00:00",
         "approxTime": true
       },
@@ -103,10 +103,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Un hombre está grave tras una pelea entre vecinos en Navidad: cuatro detenidos",
-        "link": "https://www.rosario3.com/policiales/un-hombre-esta-grave-tras-una-pelea-entre-vecinos-en-navidad-cuatro-detenidos-20261227-0021.html",
-        "image": "https://www.rosario3.com/__export/1798390223957/sites/rosario3/img/2026/12/27/policrinico_eva_perxn.jpg_1825222445.jpg",
-        "summary": "La víctima, de 59 años, sufrió un traumatismo grave de cráneo y permanece internada en terapia intensiva con pronóstico reservado. Los sospechosos fueron detenidos tras cuatro allanamientos en Rosario y Fray Luis Beltrán",
+        "title": "Red de Refugios Climáticos de Rosario para este verano: cómo funcionan y dónde están ubicados",
+        "link": "https://www.rosario3.com/informaciongeneral/red-de-refugios-climaticos-de-rosario-para-este-verano-como-funcionan-y-donde-esta-ubicados-20261227-0017.html",
+        "image": "https://www.rosario3.com/__export/1798388356576/sites/rosario3/img/2026/12/27/refugio_11.jpg_54252853.jpg",
+        "summary": "En municipio anunció que los cerca de 100 espacios que integran dependencias públicas, privadas y zonas verdes, tienen como objetivo brindar cobijo temporal a las personas ante una ola de calor u otros eventos extremos de manera gratuita",
         "pubDate": "2026-12-27T11:49:00+00:00",
         "approxTime": true
       },
