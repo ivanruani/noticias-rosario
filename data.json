@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:01:21.110341+00:00",
+  "generatedAt": "2026-12-28T02:31:03.931625+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: lunes bastante más caluroso y con pocas nubes",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-lunes-bastante-mas-caluroso-y-pocas-nubes-n10299796.html",
+        "image": "https://media.lacapital.com.ar/p/3b09c1898628b3b312b4d2925b713f4f/adjuntos/203/imagenes/103/616/0103616357/2026-12-27-clima-by_vbenedetto-fda63a94-40dd-47fe-9e12-7fea154b7cca.jpg",
+        "summary": "El martes tendría más nubes, el miércoles podría haber tormentas y el habría jueves un importante descenso de la temperatura",
+        "pubDate": "2026-12-28T02:19:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El Siempre Sale del Quini 6 hizo un buen reparto y hay 11 ganadores santafesinos",
         "link": "https://www.lacapital.com.ar/informacion-general/el-siempre-sale-del-quini-6-hizo-un-buen-reparto-y-hay-11-ganadores-santafesinos-n10299792.html",
         "image": "https://media.lacapital.com.ar/p/b2daa3242a0bae0969ff4720dfd5bc37/adjuntos/203/imagenes/103/616/0103616271/2026-12-27-quini-6.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1d7fdda8f1fe603e7222196add4b5b9a/adjuntos/203/imagenes/103/615/0103615906/1200x675/smart/imagecolstine.jpg",
         "summary": "El desborde del arroyo Colastiné provocó una reducción de calzada a la altura de Arocena, en sentido hacia Rosario. El tránsito permanece habilitado y las autoridades viales piden extremar las precauciones.",
         "pubDate": "2026-12-27T20:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "El Indec dará a conocer nuevos datos sobre el consumo en medio de la caída de las ventas",
-        "link": "https://www.lacapital.com.ar/economia/el-indec-dara-conocer-nuevos-datos-el-consumo-medio-la-caida-las-ventas-n10299758.html",
-        "image": "https://media.lacapital.com.ar/p/401768e00779f873076c71a4d5322b24/adjuntos/203/imagenes/103/192/0103192883/1200x675/2715x1935:2735x1955/supermercado-descuento.jpg",
-        "summary": "Tras la caída mensual registrada en septiembre, el organismo estadístico difundirá los resultados de supermercados, mayoristas y centros comerciales",
-        "pubDate": "2026-12-27T20:32:00+00:00",
         "approxTime": false
       }
     ]
