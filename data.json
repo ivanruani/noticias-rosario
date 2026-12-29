@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:01:24.728897+00:00",
+  "generatedAt": "2026-12-29T16:31:10.562686+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Año nuevo: los riesgos de comer sin parar, y las compensaciones inútiles",
+        "link": "https://www.lacapital.com.ar/salud/ano-nuevo-los-riesgos-comer-parar-y-las-compensaciones-inutiles-n10300031.html",
+        "image": "https://media.lacapital.com.ar/p/2a094786f99d640d32e2b026ef1a3498/adjuntos/203/imagenes/103/618/0103618922/1200x675/smart/fiestas-excesos-comida.jpg",
+        "summary": "El error de \"no comer durante todo el día\" para \"llenarse\" después. Cómo controlar el picoteo constante. Una experta brinda claves fundamentales para fin de año",
+        "pubDate": "2026-12-29T16:10:50+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Pampita se separó de Martín Pepa: los motivos detrás de la ruptura",
         "link": "https://www.lacapital.com.ar/zoom/pampita-se-separo-martin-pepa-los-motivos-detras-la-ruptura-n10300085.html",
         "image": "https://media.lacapital.com.ar/p/ffc352a8531afa60a8d5c32cfd276f91/adjuntos/203/imagenes/103/619/0103619324/1200x675/smart/image-2026-12-29t111324741.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d607ccf684835437a19d2b3cd86cd0a5/adjuntos/203/imagenes/103/619/0103619224/image-2026-12-29t111638902.jpg",
         "summary": "Morgan Eastwood compartió una serie de fotos de su padre, acompañadas por un sentido texto de despedida",
         "pubDate": "2026-12-29T13:55:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Santa Fe cierra el año con menos homicidios desde el cambio de sistema procesal penal",
-        "link": "https://www.lacapital.com.ar/policiales/santa-fe-cierra-el-ano-menos-homicidios-el-cambio-sistema-procesal-penal-n10300024.html",
-        "image": "https://media.lacapital.com.ar/p/3059af70cdbc64f41f31692de5edc784/adjuntos/203/imagenes/103/619/0103619296/1200x675/smart/cococcioni-pablo.png",
-        "summary": "El ministro de Justicia y Seguridad de la provincia, Pablo Cococcioni, también anunció que ya se inactivaron 100 búnkeres de drogas en Rosario",
-        "pubDate": "2026-12-29T13:39:00+00:00",
         "approxTime": false
       }
     ]
