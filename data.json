@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:31:08.295786+00:00",
+  "generatedAt": "2026-12-29T18:01:20.132305+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Venado Tuerto intensificó los operativos de fumigación para combatir la proliferación de mosquitos",
+        "link": "https://www.lacapital.com.ar/la-region/venado-tuerto-intensifico-los-operativos-fumigacion-combatir-la-proliferacion-mosquitos-n10300117.html",
+        "image": "https://media.lacapital.com.ar/p/84f6b68c49770c51c61e9d76f5472900/adjuntos/203/imagenes/103/619/0103619637/1200x675/smart/venado-fumigaciones.jpg",
+        "summary": "El municipio reforzó las aplicaciones terrestres en los barrios periféricos y proyecta realizar fumigaciones aéreas en los próximos días",
+        "pubDate": "2026-12-29T17:39:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Falleció Rodolfo Agustín Maggi, exconcejal de Rosario y mentor del Complejo Cultural",
         "link": "https://www.lacapital.com.ar/politica/fallecio-rodolfo-agustin-maggi-exconcejal-rosario-y-mentor-del-complejo-cultural-n10300105.html",
         "image": "https://media.lacapital.com.ar/p/8ec73092ddc8f210738817b27fe925f3/adjuntos/203/imagenes/103/619/0103619492/1200x675/smart/rodolfo-maggi.png",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/a2e7f65cc8aa17a80d39ad352b091991/adjuntos/203/imagenes/103/619/0103619233/1200x675/smart/mockup-agro.jpg",
         "summary": "Con nuevo logo y diseño integrado en La Capital, la sección, antes Agroclave, suma más cobertura y presencia regional",
         "pubDate": "2026-12-29T14:08:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Renuevan las veredas en San Martín e Hipólito Yrigoyen, un sector de valor histórico en Villa Constitución",
-        "link": "https://www.lacapital.com.ar/la-region/renuevan-las-veredas-san-martin-e-hipolito-yrigoyen-un-sector-valor-historico-villa-constitucion-n10300068.html",
-        "image": "https://media.lacapital.com.ar/p/dd485a741754c7064a0319add541159a/adjuntos/203/imagenes/103/619/0103619238/1200x675/smart/villa-constitucion-reparacion-veredas-3.jpeg",
-        "summary": "Las obras, ejecutadas por el municipio, comenzaron el lunes 21 de diciembre en una esquina emblemática de la ciudad. Los trabajos no prevén cortes de calle, aunque podría haber interrupciones breves en el paso peatonal",
-        "pubDate": "2026-12-29T14:06:00+00:00",
         "approxTime": false
       }
     ]
