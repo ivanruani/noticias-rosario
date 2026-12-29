@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:01:21.070823+00:00",
+  "generatedAt": "2026-12-29T15:31:10.102562+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,7 +13,7 @@
       },
       {
         "source": "Rosario3",
-        "title": "Un hombre fue detenido por agredido a manguerazos a su hija adolescente",
+        "title": "Un hombre fue detenido por agredir a manguerazos a su hija adolescente",
         "link": "https://www.rosario3.com/policiales/un-hombre-fue-detenido-por-agredido-a-manguerazos-a-su-hija-adolescente-20261229-0036.html",
         "image": "https://www.rosario3.com/__export/1777939002662/sites/rosario3/img/2023/09/04/salaterapiaintensivahospitalnixos4_jpg_1756841869.jpg_928314581.jpg",
         "summary": "El ataque ocurrió en la noche de este lunes en la casa familiar de Olivé y Flynn, en Arroyito Oeste. La víctima fue asistida en el hospital de niños Zona Norte, donde se observaron moretones en distintas partes del cuerpo",
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Cómo el mundo empresarial empezó a tomarse en serio las criptomonedas",
+        "link": "https://www.lacapital.com.ar/novedades/como-el-mundo-empresarial-empezo-tomarse-serio-las-criptomonedas-n10300064.html",
+        "image": "https://media.lacapital.com.ar/p/88888ec75b13ceac55b9252982b90d9c/adjuntos/203/imagenes/103/619/0103619147/1200x675/smart/descargar-imagen-jpg-1.jpg",
+        "summary": "La evolución de las criptomonedas de activo especulativo a herramienta empresarial se consolida con servicios financieros y aplicaciones comerciales.",
+        "pubDate": "2026-12-29T15:07:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Médicos residentes del Pami, de paro con corte de tránsito en reclamo de mejores salarios",
+        "link": "https://www.lacapital.com.ar/la-ciudad/medicos-residentes-del-pami-paro-corte-transito-reclamo-mejores-salarios-n10300026.html",
+        "image": "https://media.lacapital.com.ar/p/63e0c8b7e8ebecfc294a9d112fd4a8dc/adjuntos/203/imagenes/103/619/0103619325/1200x675/smart/residentes-pami.png",
+        "summary": "La medida de fuerza afectará a los dos policlínicos de Rosario, pero se garantizará la atención de urgencias. Hubo corte de calle en Sarmiento y Tucumán",
+        "pubDate": "2026-12-29T15:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La pareja de Jimena Barón cumplió una promesa después del trasplante",
         "link": "https://www.lacapital.com.ar/zoom/la-pareja-jimena-baron-cumplio-una-promesa-despues-del-trasplante-n10300077.html",
         "image": "https://media.lacapital.com.ar/p/3dfe64c0e97e1a912062d976f6152512/adjuntos/203/imagenes/103/619/0103619295/1200x675/smart/image-2026-12-29t121727375.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/c85f40ec2545b12312fd59eca4c7d076/adjuntos/203/imagenes/103/618/0103618620/1200x675/smart/ezequiel-assales-messi.jpg",
         "summary": "\"Jugamos de los 4 a los 7 años. Salimos campeones de todo\", recordó el exvolante central de Abanderado Grandoli Ezequiel Assales, quien además remarcó el fanatismo del capitán de Inter Miami: \"Messi es de Newell's. Sueño con sacarme una foto con él y mis hijos\".",
         "pubDate": "2026-12-29T12:45:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Crisis en OCA: la Federación de Camioneros advierte sobre una deuda millonaria en Santa Fe",
-        "link": "https://www.lacapital.com.ar/la-ciudad/crisis-oca-la-federacion-camioneros-advierte-una-deuda-millonaria-santa-fe-n10300039.html",
-        "image": "https://media.lacapital.com.ar/p/036344728a62c43832dd2831252dc8b9/adjuntos/203/imagenes/103/618/0103618950/1200x675/smart/oca-camioneros.png",
-        "summary": "La organización sindical declaró el estado de alerta y movilización ante los incumplimientos salariales de la empresa postal",
-        "pubDate": "2026-12-29T12:36:59+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La ONU convocó a una reunión de urgencia tras el ataque militar de Estados Unidos a Cuba",
-        "link": "https://www.lacapital.com.ar/el-mundo/la-onu-convoco-una-reunion-urgencia-el-ataque-militar-estados-unidos-cuba-n10300032.html",
-        "image": "https://media.lacapital.com.ar/p/0a5ec4a42a3a8a674546d64c2ed67341/adjuntos/203/imagenes/103/618/0103618623/1200x675/smart/consejo-seguridad-la-onu.png",
-        "summary": "El Consejo de Seguridad sesionará este martes a pedido de Rusia, China y Cuba. La convocatoria se produjo en medio de las condenas de varios líderes internacionales",
-        "pubDate": "2026-12-29T12:04:09+00:00",
         "approxTime": false
       }
     ]
