@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:32:10.501297+00:00",
+  "generatedAt": "2026-12-29T11:01:16.445053+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Tras el ataque a Cuba, Milei llega a Estados Unidos en un viaje relámpago para apoyar a Trump",
+        "link": "https://www.rosario3.com/informaciongeneral/tras-el-ataque-a-cuba-milei-viaja-a-estados-unidos-para-reunirse-con-trump-20261228-0009.html",
+        "image": "https://www.rosario3.com/__export/1773167829273/sites/rosario3/img/2026/03/10/mileiargentinaweek.jpg_982625323.jpg",
+        "summary": "El presidente argentino participará este martes del Escudo de las Américas en Mar-a-Lago. Es su viaje número 21 al país norteamericano",
+        "pubDate": "2026-12-28T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El clima en Rosario: calor, alerta por tormentas y alivio para Año Nuevo",
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
         "image": "https://www.rosario3.com/__export/1797074974464/sites/rosario3/img/2026/11/12/calor.jpg_1768679258.jpg",
         "summary": "En la recta final de 2026, la ciudad se prepara para dos jornadas con contrastes marcados: este martes, se espera inestabilidad hacia la tarde, en tanto que el miércoles se presentará inestable, con el jueves trae un respiro térmico.",
-        "pubDate": "2026-12-29T11:59:00+00:00",
+        "pubDate": "2026-12-29T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,25 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-crecida-del-parana-golpea-a-vecinos-de-villa-gobernador-galvez-familias-permanecen-rodeadas-de-agua-20261228-0074.html",
         "image": "https://www.rosario3.com/__export/1798506697097/sites/rosario3/img/2026/12/28/vgg1.png_1825222445.png",
         "summary": "El agua ingresó a las viviendas de la bajada La Vigil y provocó importantes pérdidas materiales. Algunas familias debieron abandonar sus casas y otras permanecen en las plantas altas, mientras solicitan asistencia para afrontar la emergencia",
-        "pubDate": "2026-12-28T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "A una semana del incendio, vecinos del edificio de 9 de Julio e Italia siguen sin luz y esperan pasar meses sin gas",
-        "link": "https://www.rosario3.com/informaciongeneral/a-una-semana-del-incendio-vecinos-del-edificio-de-9-de-julio-e-italia-siguen-sin-luz-y-esperan-pasar-meses-sin-gas-20261228-0073.html",
-        "image": "https://www.rosario3.com/__export/1797944850779/sites/rosario3/img/2026/12/22/incendio_gas_italia_y_9_de_julio_-3-.jpg_506286608.jpg",
-        "summary": "Los habitantes del inmueble afectado por una fuga de gas que derivó en un impresionante incendio continúan fuera de sus hogares ante la falta total de energía eléctrica. Según les indicaron, las tareas de reparación del tablero demandarán casi un mes, mientras que no tienen…",
         "pubDate": "2026-12-28T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Gazzani, preso en ambos fueros: las causas por narcotráfico y los crímenes que le atribuyen",
-        "link": "https://www.rosario3.com/policiales/gazzani-preso-en-ambos-fueros-las-causas-por-narcotrafico-y-los-crimenes-que-le-atribuyen-20261228-0067.html",
-        "image": "https://www.rosario3.com/__export/1798493910316/sites/rosario3/img/2026/12/23/gazzani.jpg_928314580.jpg",
-        "summary": "La Justicia provincial le dictó un año de prisión preventiva y le atribuyó la coautoría del triple crimen de la familia Caminos, la instigación de una balacera en Vía Honda y la jefatura de la banda Los Menores. En el fuero federal también está imputado por el envío de cocaína…",
-        "pubDate": "2026-12-28T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -53,15 +44,24 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-consejo-de-seguridad-de-la-onu-convoco-una-reunion-de-emergencia-por-la-intervencion-de-ee.uu.-en-cuba-20261228-0075.html",
         "image": "https://www.rosario3.com/__export/1798503399383/sites/rosario3/img/2026/12/28/seguridadonu.jpg_982625323.jpg",
         "summary": "La convocatoria, solicitada por Cuba, China y Rusia, responde a lo que Moscú calificó como un 'uso ilegal de la fuerza' contra la isla. El embajador cubano ante la ONU reclamó además que la Asamblea General aborde de urgencia la ofensiva",
+        "pubDate": "2026-12-28T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "A una semana del incendio, vecinos del edificio de 9 de Julio e Italia siguen sin luz y esperan pasar meses sin gas",
+        "link": "https://www.rosario3.com/informaciongeneral/a-una-semana-del-incendio-vecinos-del-edificio-de-9-de-julio-e-italia-siguen-sin-luz-y-esperan-pasar-meses-sin-gas-20261228-0073.html",
+        "image": "https://www.rosario3.com/__export/1797944850779/sites/rosario3/img/2026/12/22/incendio_gas_italia_y_9_de_julio_-3-.jpg_506286608.jpg",
+        "summary": "Los habitantes del inmueble afectado por una fuga de gas que derivó en un impresionante incendio continúan fuera de sus hogares ante la falta total de energía eléctrica. Según les indicaron, las tareas de reparación del tablero demandarán casi un mes, mientras que no tienen…",
         "pubDate": "2026-12-28T11:55:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Cancelaron definitivamente el show de Fito Páez tras dos suspensiones por tormentas: desde enero devolverán las entradas",
-        "link": "https://www.rosario3.com/ocio/cancelaron-definitivamente-el-show-de-fito-paez-tras-dos-suspensiones-por-tormentas-desde-enero-devolveran-las-entradas-20261228-0069.html",
-        "image": "https://www.rosario3.com/__export/1798496165144/sites/rosario3/img/2026/12/28/fito_paez.jpg_1825222445.jpg",
-        "summary": "La productora informó que no fue posible encontrar una fecha para reprogramar la presentación del 22 de diciembre en el Anfiteatro Municipal y confirmó que los reembolsos podrán solicitarse desde el 4 de enero",
+        "title": "Gazzani, preso en ambos fueros: las causas por narcotráfico y los crímenes que le atribuyen",
+        "link": "https://www.rosario3.com/policiales/gazzani-preso-en-ambos-fueros-las-causas-por-narcotrafico-y-los-crimenes-que-le-atribuyen-20261228-0067.html",
+        "image": "https://www.rosario3.com/__export/1798493910316/sites/rosario3/img/2026/12/23/gazzani.jpg_928314580.jpg",
+        "summary": "La Justicia provincial le dictó un año de prisión preventiva y le atribuyó la coautoría del triple crimen de la familia Caminos, la instigación de una balacera en Vía Honda y la jefatura de la banda Los Menores. En el fuero federal también está imputado por el envío de cocaína…",
         "pubDate": "2026-12-28T11:54:00+00:00",
         "approxTime": true
       },
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Mate y reposera: la foto que compartió Messi durante sus vacaciones",
-        "link": "https://www.rosario3.com/deportes/mate-y-reposera-la-foto-que-compartio-messi-durante-sus-vacaciones-20261228-0064.html",
-        "image": "https://www.rosario3.com/__export/1798492414645/sites/rosario3/img/2026/12/28/messi.jpg_1825222445.jpg",
-        "summary": "Leo se instaló en su casa de Funes junto a Antonela Roccuzzo y sus hijos para pasar las fiestas. Este lunes mostró una postal de su descanso en la región",
+        "title": "Cancelaron definitivamente el show de Fito Páez tras dos suspensiones por tormentas: desde enero devolverán las entradas",
+        "link": "https://www.rosario3.com/ocio/cancelaron-definitivamente-el-show-de-fito-paez-tras-dos-suspensiones-por-tormentas-desde-enero-devolveran-las-entradas-20261228-0069.html",
+        "image": "https://www.rosario3.com/__export/1798496165144/sites/rosario3/img/2026/12/28/fito_paez.jpg_1825222445.jpg",
+        "summary": "La productora informó que no fue posible encontrar una fecha para reprogramar la presentación del 22 de diciembre en el Anfiteatro Municipal y confirmó que los reembolsos podrán solicitarse desde el 4 de enero",
         "pubDate": "2026-12-28T11:51:00+00:00",
         "approxTime": true
       },
@@ -130,15 +130,24 @@
       },
       {
         "source": "Rosario3",
-        "title": "Villarruel puso en duda la reelección de Milei, lamentó la \"desesperanza\" social y apuntó contra la politización de la Justicia",
-        "link": "https://www.rosario3.com/informaciongeneral/villarruel-puso-en-duda-la-reeleccion-de-milei-lamento-la-desesperanza-social-y-apunto-contra-la-politizacion-de-la-justicia-20261228-0070.html",
-        "image": "https://www.rosario3.com/__export/1798497493312/sites/rosario3/img/2026/12/28/villarruel.jpg_982625323.jpg",
-        "summary": "La vicepresidenta reapareció en una entrevista en la que marcó distancia de la Casa Rosada, advirtió sobre la “politización de la Justicia” y reclamó políticas de empleo, federalismo y soberanía de cara a 2027",
+        "title": "Mate y reposera: la foto que compartió Messi durante sus vacaciones",
+        "link": "https://www.rosario3.com/deportes/mate-y-reposera-la-foto-que-compartio-messi-durante-sus-vacaciones-20261228-0064.html",
+        "image": "https://www.rosario3.com/__export/1798492414645/sites/rosario3/img/2026/12/28/messi.jpg_1825222445.jpg",
+        "summary": "Leo se instaló en su casa de Funes junto a Antonela Roccuzzo y sus hijos para pasar las fiestas. Este lunes mostró una postal de su descanso en la región",
         "pubDate": "2026-12-28T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Internaron a Guillermo Coppola en un sanatorio privado de Buenos Aires",
+        "link": "https://www.lacapital.com.ar/zoom/internaron-guillermo-coppola-un-sanatorio-privado-buenos-aires-n10300010.html",
+        "image": "https://media.lacapital.com.ar/p/f1a6e4d4c84dcc49414d1e8323ae55e0/adjuntos/203/imagenes/103/618/0103618522/guillermo-coppola.jpg",
+        "summary": "El empresario de 78 años faltó este lunes al programa de radio y permanecerá hospitalizado al menos durante un par de días",
+        "pubDate": "2026-12-29T10:43:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Basura: instalaron 600 cestos papeleros en las esquinas de la ciudad durante 2026",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/97a057596451b6dd4ea8cad731a57073/adjuntos/203/imagenes/103/618/0103618179/image-2026-12-28t193613647.png",
         "summary": "La boxeadora de Villa Gobernador Gálvez entrena y aguarda la definición de una pelea, mientras que el formoseño combatirá en febrero por el cinturón mínimo OMB",
         "pubDate": "2026-12-28T23:24:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los demócratas prometen frenar a Trump con el nuevo Congreso",
-        "link": "https://www.lacapital.com.ar/el-mundo/los-democratas-prometen-frenar-trump-el-nuevo-congreso-n10299989.html",
-        "image": "https://media.lacapital.com.ar/p/dad84de7619d67bbe5ccb818cb5feeb3/adjuntos/203/imagenes/103/618/0103618226/2026-12-28-trump-82986453.jpg",
-        "summary": "Asumirán el control legislativo en menos de una semana. Dijeron que las acciones contra Cuba fueron un “imprudente aventurerismo militar”",
-        "pubDate": "2026-12-28T23:13:00+00:00",
         "approxTime": false
       }
     ]
