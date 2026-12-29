@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:01:25.171764+00:00",
+  "generatedAt": "2026-12-29T23:31:07.527219+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Aseguran que Raúl Castro pidió morir antes que ser capturado por EEUU",
+        "link": "https://www.lacapital.com.ar/aseguran-que-raul-castro-pidio-morir-antes-que-ser-capturado-eeuu-n10300188.html",
+        "image": "https://media.lacapital.com.ar/p/2a0ad1e36d80ffee919b74e93616f143/adjuntos/203/imagenes/103/620/0103620548/2026-12-29-raul-castro.jpg",
+        "summary": "El diario británico The Telegraph afirmó que el exmandatario habría encomendado a su entorno que lo maten antes de permitir su captura",
+        "pubDate": "2026-12-29T23:07:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Habrá una nueva copa internacional que enfrentará a Boca y Nacional",
+        "link": "https://www.lacapital.com.ar/ovacion/habra-una-nueva-copa-internacional-que-enfrentara-boca-y-nacional-n10300186.html",
+        "image": "https://media.lacapital.com.ar/p/04fd49f5daf7cda34dc4fdf4e39d3129/adjuntos/203/imagenes/103/620/0103620527/2026-12-29-boca-paredes.jpg",
+        "summary": "Los equipos ganadores de la Copa Argentina y la Copa Uruguay jugarán en cancha neutral, y aún no se sabe si será un solo partido o será ida y vuelta",
+        "pubDate": "2026-12-29T23:06:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Sortean pasajes de avión para que rosarinos que viven en el exterior puedan volver a la ciudad",
         "link": "https://www.lacapital.com.ar/la-ciudad/sortean-pasajes-avion-que-rosarinos-que-viven-el-exterior-puedan-volver-la-ciudad-n10300190.html",
         "image": "https://media.lacapital.com.ar/p/d79559e29aafe429c7891263e272920b/adjuntos/203/imagenes/103/620/0103620560/1200x675/smart/imagefly.jpg",
@@ -150,7 +168,7 @@
       },
       {
         "source": "La Capital",
-        "title": "¿Mesa adentro o afuera? Cómo estará el tiempo en Rosario para recibir el 2027",
+        "title": "¿Mesa adentro o afuera?: cómo estará el tiempo en Rosario para recibir el 2027",
         "link": "https://www.lacapital.com.ar/la-ciudad/mesa-adentro-o-afuera-como-estara-el-tiempo-rosario-recibir-el-2027-n10300187.html",
         "image": "https://media.lacapital.com.ar/p/43f2c54c18d47e9bf0c8de3c17f0a761/adjuntos/203/imagenes/103/620/0103620537/1200x675/smart/imagemesa.jpg",
         "summary": "Tras una jornada de miércoles con tormentas y fuertes ráfagas de viento, las condiciones meteorológicas cambiarán para el último día del año. Qué anticipa el pronóstico para la noche del brindis.",
@@ -186,19 +204,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Jujuy tuvo 34 muertes en cuatro días por una ola de calor",
-        "link": "https://www.lacapital.com.ar/informacion-general/jujuy-tuvo-34-muertes-cuatro-dias-una-ola-calor-n10300184.html",
-        "image": "https://media.lacapital.com.ar/p/9915df9259801d137c18ea258bc971c2/adjuntos/203/imagenes/103/620/0103620505/2026-12-29-calor-jujuy.jpg",
-        "summary": "Las víctimas eran personas mayores con patologías previas. El número es mucho más elevado que en años anteriores",
+        "title": "Brutal agresión a un nene en Santa Fe: se entregó un adolescente",
+        "link": "https://www.lacapital.com.ar/policiales/brutal-agresion-un-nene-santa-fe-se-entrego-un-adolescente-n10300179.html",
+        "image": "https://media.lacapital.com.ar/p/58aa224e8524fcf38e3b0e078dc78880/adjuntos/203/imagenes/103/620/0103620434/2026-12-29-parque-del-sur.jpg",
+        "summary": "El ataque al chico de 12 años se produjo durante un partido de fútbol. La víctima está internada en estado reservado",
         "pubDate": "2026-12-29T22:23:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Brutal agresión a un nene en Santa Fe: se entregó un adolescente",
-        "link": "https://www.lacapital.com.ar/policiales/brutal-agresion-un-nene-santa-fe-se-entrego-un-adolescente-n10300179.html",
-        "image": "https://media.lacapital.com.ar/p/58aa224e8524fcf38e3b0e078dc78880/adjuntos/203/imagenes/103/620/0103620434/2026-12-29-parque-del-sur.jpg",
-        "summary": "El ataque al chico de 12 años se produjo durante un partido de fútbol. La víctima está internada en estado reservado",
+        "title": "Jujuy tuvo 34 muertes en cuatro días por una ola de calor",
+        "link": "https://www.lacapital.com.ar/informacion-general/jujuy-tuvo-34-muertes-cuatro-dias-una-ola-calor-n10300184.html",
+        "image": "https://media.lacapital.com.ar/p/9915df9259801d137c18ea258bc971c2/adjuntos/203/imagenes/103/620/0103620505/2026-12-29-calor-jujuy.jpg",
+        "summary": "Las víctimas eran personas mayores con patologías previas. El número es mucho más elevado que en años anteriores",
         "pubDate": "2026-12-29T22:23:00+00:00",
         "approxTime": false
       },
@@ -213,10 +231,10 @@
       },
       {
         "source": "La Capital",
-        "title": "La película furor en Netflix que une a Scarlett Johansson con el director de \"Los Increíbles\"",
-        "link": "https://www.lacapital.com.ar/zoom/la-pelicula-furor-netflix-que-une-scarlett-johansson-el-director-los-increibles-n10300134.html",
-        "image": "https://media.lacapital.com.ar/p/77829e19e23072c4a6b5480f3ce179a4/adjuntos/203/imagenes/103/619/0103619841/1200x675/smart/image-2026-12-29t150409107.png",
-        "summary": "La plataforma estrenó una película animada de ciencia ficción dirigida por Brad Bird, que combina misterio, romance y extraterrestres.",
+        "title": "Ataque de Estados Unidos a Cuba: conexiones canceladas y prohibición volar sobre La Habana",
+        "link": "https://www.lacapital.com.ar/el-mundo/ataque-estados-unidos-cuba-conexiones-canceladas-y-prohibicion-volar-la-habana-n10300095.html",
+        "image": "https://media.lacapital.com.ar/p/8e3dc0e60f16c10470fb2653f2e24abe/adjuntos/203/imagenes/103/619/0103619419/1200x675/smart/aeropuerto-jose-marti-2912.jpg",
+        "summary": "El conflicto derivó en cambios abruptos en el turismo y las rutas comerciales. Desde enero de 2026, Cancillería Argentina mantiene la sugerencia de no viajar al país del Caribe",
         "pubDate": "2026-12-29T20:54:00+00:00",
         "approxTime": false
       },
@@ -231,10 +249,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Ataque de Estados Unidos a Cuba: conexiones canceladas y prohibición volar sobre La Habana",
-        "link": "https://www.lacapital.com.ar/el-mundo/ataque-estados-unidos-cuba-conexiones-canceladas-y-prohibicion-volar-la-habana-n10300095.html",
-        "image": "https://media.lacapital.com.ar/p/8e3dc0e60f16c10470fb2653f2e24abe/adjuntos/203/imagenes/103/619/0103619419/1200x675/smart/aeropuerto-jose-marti-2912.jpg",
-        "summary": "El conflicto derivó en cambios abruptos en el turismo y las rutas comerciales. Desde enero de 2026, Cancillería Argentina mantiene la sugerencia de no viajar al país del Caribe",
+        "title": "La película furor en Netflix que une a Scarlett Johansson con el director de \"Los Increíbles\"",
+        "link": "https://www.lacapital.com.ar/zoom/la-pelicula-furor-netflix-que-une-scarlett-johansson-el-director-los-increibles-n10300134.html",
+        "image": "https://media.lacapital.com.ar/p/77829e19e23072c4a6b5480f3ce179a4/adjuntos/203/imagenes/103/619/0103619841/1200x675/smart/image-2026-12-29t150409107.png",
+        "summary": "La plataforma estrenó una película animada de ciencia ficción dirigida por Brad Bird, que combina misterio, romance y extraterrestres.",
         "pubDate": "2026-12-29T20:54:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/dc2fcfa64a6074218d85345bdc24f367/adjuntos/203/imagenes/103/619/0103619993/1200x675/smart/imagemaraton.jpg",
         "summary": "La histórica competencia de aguas abiertas debía disputarse el próximo 7 de febrero, pero las condiciones del río y los pronósticos hidrológicos obligaron a postergarla. Diciembre aparece como una alternativa para su reprogramación.",
         "pubDate": "2026-12-29T20:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Una emboscada mortal a la salida del Coloso: otro crimen expuesto en la causa contra Los Menores",
-        "link": "https://www.lacapital.com.ar/policiales/una-emboscada-mortal-la-salida-del-coloso-otro-crimen-expuesto-la-causa-contra-los-menores-n10300141.html",
-        "image": "https://media.lacapital.com.ar/p/633277201dd6bc9c20e295f86509dc2d/adjuntos/203/imagenes/103/619/0103619874/1200x675/smart/gazzani-lobos-figueroa.jpg",
-        "summary": "Brian \"Chino\" Figueroa fue asesinado a tiros a la salida de un partido de Newell's en julio de 2025. Era amigo de Matías Gazzani y Luis Lobos, jefes de Los Menores",
-        "pubDate": "2026-12-29T20:19:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Retiros espirituales con drogas en Traslasierra: nueve detenidos tras un megaoperativo policial",
-        "link": "https://www.lacapital.com.ar/policiales/retiros-espirituales-drogas-traslasierra-nueve-detenidos-un-megaoperativo-policial-n10300143.html",
-        "image": "https://media.lacapital.com.ar/p/9b7115cbb2d77f6588a129fad5f31089/adjuntos/203/imagenes/103/619/0103619872/1200x675/smart/cordoba-allanamiento-rituales-2912.jpg",
-        "summary": "Dos organizaciones sufrieron la intervención de la policía de Córdoba en el marco de una causa por estupefacientes. Uno de los predios allanados tuvo la reciente visita del exdeportista Facundo Conte",
-        "pubDate": "2026-12-29T19:43:00+00:00",
         "approxTime": false
       }
     ]
