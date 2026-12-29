@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-29T00:01:25.588861+00:00",
+  "generatedAt": "2026-12-29T00:31:05.494662+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "A una semana del incendio, vecinos del edificio de 9 de Julio e Italia siguen sin luz y esperan pasar meses sin gas",
+        "link": "https://www.rosario3.com/informaciongeneral/a-una-semana-del-incendio-vecinos-del-edificio-de-9-de-julio-e-italia-siguen-sin-luz-y-esperan-pasar-meses-sin-gas-20261228-0073.html",
+        "image": "https://www.rosario3.com/__export/1797944850779/sites/rosario3/img/2026/12/22/incendio_gas_italia_y_9_de_julio_-3-.jpg_506286608.jpg",
+        "summary": "Los habitantes del inmueble afectado por una fuga de gas que derivó en un impresionante incendio continúan fuera de sus hogares ante la falta total de energía eléctrica. Según les indicaron, las tareas de reparación del tablero demandarán casi un mes, mientras que no tienen…",
+        "pubDate": "2026-12-28T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Gazzani, preso en ambos fueros: las causas por narcotráfico y los crímenes que le atribuyen",
         "link": "https://www.rosario3.com/policiales/gazzani-preso-en-ambos-fueros-las-causas-por-narcotrafico-y-los-crimenes-que-le-atribuyen-20261228-0067.html",
         "image": "https://www.rosario3.com/__export/1798493910316/sites/rosario3/img/2026/12/23/gazzani.jpg_928314580.jpg",
         "summary": "La Justicia provincial le dictó un año de prisión preventiva y le atribuyó la coautoría del triple crimen de la familia Caminos, la instigación de una balacera en Vía Honda y la jefatura de la banda Los Menores. En el fuero federal también está imputado por el envío de cocaína…",
-        "pubDate": "2026-12-28T12:00:00+00:00",
+        "pubDate": "2026-12-28T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,15 +26,6 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/consumo-supermercados-y-mayoristas-volvieron-a-caer-y-los-shoppings-mostraron-una-recuperacion-20261228-0068.html",
         "image": "https://www.rosario3.com/__export/1798495084205/sites/rosario3/img/2026/12/28/inflacixn_compras_canasta_bxsica-3566.jpg_1825222445.jpg",
         "summary": "Los datos del Indec de octubre mostraron una caída interanual en las grandes superficies comerciales y un repunte de los centros de compras, que también mejoraron respecto de septiembre",
-        "pubDate": "2026-12-28T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Otra vez alerta por tormentas fuertes en Rosario: cuándo llegan las últimas lluvias del año",
-        "link": "https://www.rosario3.com/informaciongeneral/otra-vez-alerta-por-tormentas-fuertes-en-rosario-cuando-llegan-las-ultimas-lluvias-del-ano-20261228-0061.html",
-        "image": "https://www.rosario3.com/__export/1798490577501/sites/rosario3/img/2026/12/28/lluvia.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico prevé fenómenos de variada intensidad para la mañana del miércoles, con abundantes precipitaciones, posible caída de granizo y ráfagas. Las condiciones mejorarían el jueves 31, con una jornada soleada para despedir 2026",
         "pubDate": "2026-12-28T11:58:00+00:00",
         "approxTime": true
       },
@@ -40,10 +40,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Arca aumenta más de un 30% las multas impositivas y los umbrales para delitos tributarios",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/arca-aumenta-mas-de-un-30-las-multas-impositivas-y-los-umbrales-para-delitos-tributarios-20261228-0065.html",
-        "image": "https://www.rosario3.com/__export/1798493756895/sites/rosario3/img/2026/12/28/arca.jpg_982625323.jpg",
-        "summary": "La Agencia de Recaudación y Control Aduanero oficializó los nuevos montos a partir de los cuales se configurarán los delitos contemplados en el Régimen Penal Tributario desde el 1° de enero de 2027",
+        "title": "Otra vez alerta por tormentas fuertes en Rosario: cuándo llegan las últimas lluvias del año",
+        "link": "https://www.rosario3.com/informaciongeneral/otra-vez-alerta-por-tormentas-fuertes-en-rosario-cuando-llegan-las-ultimas-lluvias-del-ano-20261228-0061.html",
+        "image": "https://www.rosario3.com/__export/1798490577501/sites/rosario3/img/2026/12/28/lluvia.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico prevé fenómenos de variada intensidad para la mañana del miércoles, con abundantes precipitaciones, posible caída de granizo y ráfagas. Las condiciones mejorarían el jueves 31, con una jornada soleada para despedir 2026",
         "pubDate": "2026-12-28T11:56:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Arca aumenta más de un 30% las multas impositivas y los umbrales para delitos tributarios",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/arca-aumenta-mas-de-un-30-las-multas-impositivas-y-los-umbrales-para-delitos-tributarios-20261228-0065.html",
+        "image": "https://www.rosario3.com/__export/1798493756895/sites/rosario3/img/2026/12/28/arca.jpg_982625323.jpg",
+        "summary": "La Agencia de Recaudación y Control Aduanero oficializó los nuevos montos a partir de los cuales se configurarán los delitos contemplados en el Régimen Penal Tributario desde el 1° de enero de 2027",
+        "pubDate": "2026-12-28T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Conmoción en Misiones: detuvieron a un hombre acusado de matar a golpes a sus hijos mellizos de un mes",
         "link": "https://www.rosario3.com/informaciongeneral/conmocion-en-misiones-detuvieron-a-un-hombre-acusado-de-matar-a-golpes-a-sus-hijos-mellizos-de-un-mes-20261228-0060.html",
         "image": "https://www.rosario3.com/__export/1798490446259/sites/rosario3/img/2026/12/28/misiones.png_786111822.png",
         "summary": "Los bebés habían nacido prematuramente y llevaban apenas cuatro días en su casa tras recibir el alta médica. Su madre denunció que fueron atacados por su padre durante una discusión de pareja. Ambos fallecieron y el acusado quedó detenido por doble homicidio calificado por el…",
-        "pubDate": "2026-12-28T11:50:00+00:00",
+        "pubDate": "2026-12-28T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/cancilleria-cuestiono-la-dictadura-que-padecen-los-cubanos-y-pidio-a-los-argentinos-no-viajar-a-la-isla-20261228-0059.html",
         "image": "https://www.rosario3.com/__export/1798488290007/sites/rosario3/img/2026/12/28/cuba.jpg_982625323.jpg",
         "summary": "El Gobierno difundió un comunicado oficial en apoyo a los cubanos, destacó la sintonía con Donald Trump y recordó los canales consulares en La Habana",
-        "pubDate": "2026-12-28T11:49:00+00:00",
+        "pubDate": "2026-12-28T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,15 +125,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/se-conocio-el-video-del-auto-que-se-incrusto-en-una-casa-de-zona-sur-si-estaba-ahi-me-mataba-20261228-0048.html",
         "image": "https://www.rosario3.com/__export/1798206912665/sites/rosario3/img/2026/12/25/whatsapp_image_2026-12-25_at_10_38_37.jpeg_982625323.jpeg",
         "summary": "Las imágenes muestran cómo el conductor perdió el control, chocó contra la vivienda y luego se retiró caminando. La dueña de la propiedad contó que estaba en la cama cuando ocurrió el impacto y aseguró que una reja y una antigua mesa de mármol evitaron que el vehículo avanzara",
-        "pubDate": "2026-12-28T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Víctimas suman argumentos para rechazar el acuerdo entre la Fiscalía y el financista Herrera",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/victimas-suman-argumentos-para-rechazar-el-acuerdo-entre-la-fiscalia-y-el-financista-herrera-20261228-0050.html",
-        "image": "https://www.rosario3.com/__export/1795973575446/sites/rosario3/img/2026/11/29/justicia_penal.jpg_54252853.jpg",
-        "summary": "Aseguran que la rebaja de penas frente a la acusación, que es del 50%, contradice las propias reglas del Ministerio Público de la Acusación (MPA) que sostiene que la pena acordada en un “juicio abreviado” no puede quedar por debajo de los dos tercios de la que se pidió en la…",
         "pubDate": "2026-12-28T11:47:00+00:00",
         "approxTime": true
       },
