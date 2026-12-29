@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-29T20:01:17.203730+00:00",
+  "generatedAt": "2026-12-29T20:31:09.782475+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Vencen 105 nichos en el cementerio El Salvador e intiman a familiares antes de cremar los restos",
+        "link": "https://www.rosario3.com/informaciongeneral/vencen-105-nichos-en-el-cementerio-el-salvador-e-intiman-a-familiares-antes-de-cremar-los-restos-20261229-0071.html",
+        "image": "https://www.rosario3.com/__export/1798572949495/sites/rosario3/img/2026/12/29/el_salvador.jpg_672794304.jpg",
+        "summary": "Las sepulturas están en el Panteón 'Seguro y Subsidio Mutual Municipal”. Son personas fallecidas entre 1972 y 1994. El Instituto de Previsión Social local avisó que venció el comodato gratuito y serán reducidos sin derecho a reclamo. El ente dio un plazo de diez días para…",
+        "pubDate": "2026-12-29T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "El calor y las lluvias complican la verdura local, pero garantizan frutas: qué dicen los productores",
         "link": "https://www.rosario3.com/informaciongeneral/el-calor-y-las-lluvias-complican-la-verdura-local-pero-garantizan-frutas-que-dicen-los-productores-20261229-0058.html",
         "image": "https://www.rosario3.com/__export/1798566520762/sites/rosario3/img/2026/12/29/verduleria_-2-.jpg_2007619420.jpg",
         "summary": "Desde el mercado mayorista en Rosario explicaron que las inundaciones en Corrientes no golpean fuerte el abastecimiento local gracias al ingreso desde Mar del Plata, Mendoza y La Plata. Los precios de referencia y el boom de las frutas de estación para Año Nuevo",
-        "pubDate": "2026-12-29T12:00:00+00:00",
+        "pubDate": "2026-12-29T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/una-imagen-de-ia-desato-la-busqueda-de-perros-varados-en-casas-inundadas-de-las-islas-cercanas-a-rosario-20261229-0050.html",
         "image": "https://www.rosario3.com/__export/1798560133400/sites/rosario3/img/2026/12/29/rioperritos.jpg_928314581.jpg",
         "summary": "A partir de la recreación de una foto con perros a la deriva que se viralizó, proteccionistas confirmaron la presencia de animales domésticos y fauna autóctona aislados en construcciones anegadas en la entrada de la Boca del Bravo. Un rescatista pidió colaboración de Prefectura…",
-        "pubDate": "2026-12-29T11:59:00+00:00",
+        "pubDate": "2026-12-29T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
         "image": "https://www.rosario3.com/__export/1798571354256/sites/rosario3/img/2026/12/29/calor_rosario.jpg_1825222445.jpg",
         "summary": "El Servicio Meteorológico mantiene un alerta amarillo para la mañana del miércoles, con lluvias abundantes, posible caída de granizo y ráfagas de hasta 90 km h. Las condiciones mejorarían durante la tarde y el jueves comenzaría con una mínima de 15 grados",
-        "pubDate": "2026-12-29T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Prefectura actualizó aranceles para embarcaciones: cuánto costará renovar la matrícula desde enero",
-        "link": "https://www.rosario3.com/informaciongeneral/prefectura-actualizo-los-aranceles-para-embarcaciones-cuanto-costara-renovar-la-matricula-desde-enero-20261229-0041.html",
-        "image": "https://www.rosario3.com/__export/1798558147982/sites/rosario3/img/2026/12/29/20250729-_dsc8020_version1798558147293.jpg_826209281.jpg",
-        "summary": "La medida comenzará a regir el 1° de enero de 2027 y alcanza a los buques y artefactos navales inscriptos en la Matrícula Nacional. El nuevo valor de la unidad arancelaria será de $463",
         "pubDate": "2026-12-29T11:57:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Una emboscada mortal a la salida del Coloso: otro crimen expuesto en la causa contra Los Menores",
+        "link": "https://www.lacapital.com.ar/policiales/una-emboscada-mortal-la-salida-del-coloso-otro-crimen-expuesto-la-causa-contra-los-menores-n10300141.html",
+        "image": "https://media.lacapital.com.ar/p/633277201dd6bc9c20e295f86509dc2d/adjuntos/203/imagenes/103/619/0103619874/1200x675/smart/gazzani-lobos-figueroa.jpg",
+        "summary": "Brian \"Chino\" Figueroa fue asesinado a tiros a la salida de un partido de Newell's en julio de 2025. Era amigo de Matías Gazzani y Luis Lobos, jefes de Los Menores",
+        "pubDate": "2026-12-29T20:19:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Retiros espirituales con drogas en Traslasierra: nueve detenidos tras un megaoperativo policial",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8105a1f4c7e75e6d24b1292c259c2c61/adjuntos/203/imagenes/103/619/0103619420/1200x675/smart/baigorria-colectivo.jpeg",
         "summary": "El municipio modificó en el trayecto del transporte urbano e interurbano en ambos sentidos. El detalle calle por calle de los desvíos y las esquinas afectadas",
         "pubDate": "2026-12-29T15:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Elecciones 2027: Pablo Javkin puso fecha para definir si competirá por un tercer mandato",
-        "link": "https://www.lacapital.com.ar/politica/elecciones-2027-pablo-javkin-puso-fecha-definir-si-competira-un-tercer-mandato-n10300081.html",
-        "image": "https://media.lacapital.com.ar/p/9976885aa698e35067c5162a3e877ba5/adjuntos/203/imagenes/103/619/0103619309/pablo-javkin.jpeg",
-        "summary": "El intendente de Rosario no quiere anunciar su decisión mientras está pendiente de la crecida del río Paraná y el efecto del fenómeno El Niño",
-        "pubDate": "2026-12-29T15:46:09+00:00",
         "approxTime": false
       }
     ]
