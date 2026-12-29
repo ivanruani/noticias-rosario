@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:01:31.981177+00:00",
+  "generatedAt": "2026-12-29T10:32:10.501297+00:00",
   "sites": {
     "rosario3": [
       {
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Más de 4.000 personas participaron de los recorridos guiados a pie por Rosario este año",
+        "link": "https://www.rosario3.com/informaciongeneral/mas-de-4.000-personas-participaron-de-los-recorridos-guiados-a-pie-por-rosario-este-ano-20261229-0008.html",
+        "image": "https://www.rosario3.com/__export/1798539683721/sites/rosario3/img/2026/12/29/pie4.jpg_928314581.jpg",
+        "summary": "El recorrido por el Parque Independencia fue el más convocante. El proyecto de la Municipalidad creció un 62 por ciento respecto de 2025",
+        "pubDate": "2026-12-29T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Consumo: supermercados y mayoristas volvieron a caer y los shoppings mostraron una recuperación",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/consumo-supermercados-y-mayoristas-volvieron-a-caer-y-los-shoppings-mostraron-una-recuperacion-20261228-0068.html",
         "image": "https://www.rosario3.com/__export/1798495084205/sites/rosario3/img/2026/12/28/inflacixn_compras_canasta_bxsica-3566.jpg_1825222445.jpg",
         "summary": "Los datos del Indec de octubre mostraron una caída interanual en las grandes superficies comerciales y un repunte de los centros de compras, que también mejoraron respecto de septiembre",
-        "pubDate": "2026-12-28T11:50:00+00:00",
+        "pubDate": "2026-12-28T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/miles-de-cubanos-marcharon-en-la-habana-contra-el-ataque-de-ee.uu.-diaz-canel-descarto-negociar-bajo-presion-20261228-0072.html",
         "image": "https://www.rosario3.com/__export/1798500370664/sites/rosario3/img/2026/12/28/cuba_1.jpg_1825222445.jpg",
         "summary": "El presidente cubano encabezó la movilización frente a la Embajada estadounidense y desmintió que su gobierno haya buscado abrir un diálogo con Washington tras la ofensiva militar. Aseguró que La Habana mantiene su disposición a un entendimiento, pero sobre la base del respeto…",
-        "pubDate": "2026-12-28T11:49:00+00:00",
+        "pubDate": "2026-12-28T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/-economia-negocios-agro-/arca-aumenta-mas-de-un-30-las-multas-impositivas-y-los-umbrales-para-delitos-tributarios-20261228-0065.html",
         "image": "https://www.rosario3.com/__export/1798493756895/sites/rosario3/img/2026/12/28/arca.jpg_982625323.jpg",
         "summary": "La Agencia de Recaudación y Control Aduanero oficializó los nuevos montos a partir de los cuales se configurarán los delitos contemplados en el Régimen Penal Tributario desde el 1° de enero de 2027",
-        "pubDate": "2026-12-28T11:48:00+00:00",
+        "pubDate": "2026-12-28T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,15 +134,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/villarruel-puso-en-duda-la-reeleccion-de-milei-lamento-la-desesperanza-social-y-apunto-contra-la-politizacion-de-la-justicia-20261228-0070.html",
         "image": "https://www.rosario3.com/__export/1798497493312/sites/rosario3/img/2026/12/28/villarruel.jpg_982625323.jpg",
         "summary": "La vicepresidenta reapareció en una entrevista en la que marcó distancia de la Casa Rosada, advirtió sobre la “politización de la Justicia” y reclamó políticas de empleo, federalismo y soberanía de cara a 2027",
-        "pubDate": "2026-12-28T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Otra vez alerta por tormentas fuertes en Rosario: cuándo llegan las últimas lluvias del año",
-        "link": "https://www.rosario3.com/informaciongeneral/otra-vez-alerta-por-tormentas-fuertes-en-rosario-cuando-llegan-las-ultimas-lluvias-del-ano-20261228-0061.html",
-        "image": "https://www.rosario3.com/__export/1798490577501/sites/rosario3/img/2026/12/28/lluvia.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico prevé fenómenos de variada intensidad para la mañana del miércoles, con abundantes precipitaciones, posible caída de granizo y ráfagas. Las condiciones mejorarían el jueves 31, con una jornada soleada para despedir 2026",
         "pubDate": "2026-12-28T11:46:00+00:00",
         "approxTime": true
       }
