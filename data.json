@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:01:20.132305+00:00",
+  "generatedAt": "2026-12-29T18:31:07.833882+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,60 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Handbol: Club del Gran Rosario ascendió en mayores, arrasó en juveniles y cerró el año con 8 títulos",
+        "link": "https://www.lacapital.com.ar/ovacion/handbol-club-del-gran-rosario-ascendio-mayores-arraso-juveniles-y-cerro-el-ano-8-titulos-n10300107.html",
+        "image": "https://media.lacapital.com.ar/p/995e102d6cb887ac09b186e8f6554911/adjuntos/203/imagenes/103/619/0103619553/han1.jpg",
+        "summary": "Tuvo un 2026 histórico con un doble título y ascenso a la elite de los varones, seis consagraciones en formativas y un subcampeonato femenino en Copa Santa Fe",
+        "pubDate": "2026-12-29T18:19:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Emocionada y frente a cámara, Jimena Barón habló de su transplante de riñón",
+        "link": "https://www.lacapital.com.ar/zoom/emocionada-y-frente-camara-jimena-baron-hablo-su-transplante-rinon-n10300110.html",
+        "image": "https://media.lacapital.com.ar/p/5c4e2751a8608a1023f9416bb3d08d74/adjuntos/203/imagenes/103/619/0103619587/1200x675/smart/el-chofer-que-murio-intentar-rescatar-las-ninas-desaparecidas-el-temporal-bahia-blanca-55.png",
+        "summary": "La actriz y cantante contó que está con las defensas bajas por el tratamiento de inmunosupresión y reveló cómo se encuentra Mari, su donante",
+        "pubDate": "2026-12-29T18:18:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Guillermo Coppola explicó qué le pasó tras ser internado de urgencia: \"Cambian los planes de fin de año\"",
+        "link": "https://www.lacapital.com.ar/zoom/guillermo-coppola-explico-que-le-paso-ser-internado-urgencia-cambian-los-planes-fin-ano-n10300093.html",
+        "image": "https://media.lacapital.com.ar/p/8f2daa684dc0306eee4b453c238bd515/adjuntos/203/imagenes/101/492/0101492448/1200x675/smart/guillermo-coppola.jpg",
+        "summary": "El exrepresentante de Diego Maradona sufrió una infección en la sangre que afectó el corazón y los pulmones. Desde el hospital contó cómo evoluciona",
+        "pubDate": "2026-12-29T18:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La ex pareja de Jorge Lanata reveló que Jimena Barón la contactó antes de su trasplante",
+        "link": "https://www.lacapital.com.ar/zoom/la-ex-pareja-jorge-lanata-revelo-que-jimena-baron-la-contacto-antes-su-trasplante-n10300099.html",
+        "image": "https://media.lacapital.com.ar/p/05fed495532513276bf4c4ecf35b1ee2/adjuntos/203/imagenes/103/619/0103619493/1200x675/smart/el-chofer-que-murio-intentar-rescatar-las-ninas-desaparecidas-el-temporal-bahia-blanca-54.png",
+        "summary": "Sarah Stewart Brown contó que la cantante se comunicó con ella meses antes de la intervención para conocer su experiencia como donante",
+        "pubDate": "2026-12-29T18:17:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El exjugador que fue convocado por Maradona a la selección y que dirigirá en la Casildense",
+        "link": "https://www.lacapital.com.ar/ovacion/el-exjugador-que-fue-convocado-maradona-la-seleccion-y-que-dirigira-la-casildense-n10300015.html",
+        "image": "https://media.lacapital.com.ar/p/ac8253b59bfc7851f0d474fcce4e2b7f/adjuntos/203/imagenes/103/619/0103619022/1200x675/smart/selfie-amigos-interior.png",
+        "summary": "Facundo Bertoglio, quien se inició en Colón y tuvo un amplio recorrido por Europa, cumplió el sueño de retirarse en el club de su ciudad, Centenario de San José de la Esquina. Ahora arrancará su camino como DT dirigiendo a Unión Deportiva Los Molinos",
+        "pubDate": "2026-12-29T18:16:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Qué trama se investiga detrás del secuestro del celular y el auto del hijo de Gonzalo Belloso",
+        "link": "https://www.lacapital.com.ar/policiales/que-trama-se-investiga-detras-del-secuestro-del-celular-y-el-auto-del-hijo-gonzalo-belloso-n10300118.html",
+        "image": "https://media.lacapital.com.ar/p/bdcca70e30bf50656c6371a6a62c522a/adjuntos/203/imagenes/103/494/0103494858/tribunales-federales-rosario.jpg",
+        "summary": "Matías Belloso entregó su celular a la Justicia en el marco de una investigación sobre el manejo de dinero de una organización ligada al juego clandestino",
+        "pubDate": "2026-12-29T18:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Venado Tuerto intensificó los operativos de fumigación para combatir la proliferación de mosquitos",
         "link": "https://www.lacapital.com.ar/la-region/venado-tuerto-intensifico-los-operativos-fumigacion-combatir-la-proliferacion-mosquitos-n10300117.html",
         "image": "https://media.lacapital.com.ar/p/84f6b68c49770c51c61e9d76f5472900/adjuntos/203/imagenes/103/619/0103619637/1200x675/smart/venado-fumigaciones.jpg",
@@ -150,11 +204,11 @@
       },
       {
         "source": "La Capital",
-        "title": "Falleció Rodolfo Agustín Maggi, exconcejal de Rosario y mentor del Complejo Cultural",
-        "link": "https://www.lacapital.com.ar/politica/fallecio-rodolfo-agustin-maggi-exconcejal-rosario-y-mentor-del-complejo-cultural-n10300105.html",
+        "title": "Falleció Rodolfo Agustín Maggi, exconcejal de Rosario y mentor del Complejo Cultural Atlas",
+        "link": "https://www.lacapital.com.ar/politica/fallecio-rodolfo-agustin-maggi-exconcejal-rosario-y-mentor-del-complejo-cultural-atlas-n10300105.html",
         "image": "https://media.lacapital.com.ar/p/8ec73092ddc8f210738817b27fe925f3/adjuntos/203/imagenes/103/619/0103619492/1200x675/smart/rodolfo-maggi.png",
         "summary": "El dirigente justicialista tenía 76 años. Tuvo una amplia trayectoria en la política y también en el sector privado",
-        "pubDate": "2026-12-29T16:43:42+00:00",
+        "pubDate": "2026-12-29T16:43:00+00:00",
         "approxTime": false
       },
       {
@@ -171,7 +225,7 @@
         "title": "Año nuevo: los riesgos de comer sin parar, y las compensaciones inútiles",
         "link": "https://www.lacapital.com.ar/salud/ano-nuevo-los-riesgos-comer-parar-y-las-compensaciones-inutiles-n10300031.html",
         "image": "https://media.lacapital.com.ar/p/2a094786f99d640d32e2b026ef1a3498/adjuntos/203/imagenes/103/618/0103618922/1200x675/smart/fiestas-excesos-comida.jpg",
-        "summary": "El error de \"no comer durante todo el día\" para \"llenarse\" después. Cómo controlar el picoteo constante. Una experta brinda claves fundamentales para fin de año",
+        "summary": "El error de \"no comer durante todo el día\" para \"llenarse\" después. Cómo controlar el picoteo constante. Una experta en nutrición brinda claves fundamentales para fin de año",
         "pubDate": "2026-12-29T16:10:50+00:00",
         "approxTime": false
       },
@@ -218,60 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/58a627169ff52a1c4e1392163ba293ca/adjuntos/203/imagenes/103/619/0103619298/1200x675/smart/lautaro-martinez.png",
         "summary": "El delantero recordó el cabezazo que le dio la victoria a Argentina en las semifinales de 2026 y habló sobre la posibilidad de llevar la camiseta \"10\" de Messi",
         "pubDate": "2026-12-29T15:29:53+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Cómo el mundo empresarial empezó a tomarse en serio las criptomonedas",
-        "link": "https://www.lacapital.com.ar/novedades/como-el-mundo-empresarial-empezo-tomarse-serio-las-criptomonedas-n10300064.html",
-        "image": "https://media.lacapital.com.ar/p/88888ec75b13ceac55b9252982b90d9c/adjuntos/203/imagenes/103/619/0103619147/1200x675/smart/descargar-imagen-jpg-1.jpg",
-        "summary": "La evolución de las criptomonedas de activo especulativo a herramienta empresarial se consolida con servicios financieros y aplicaciones comerciales.",
-        "pubDate": "2026-12-29T15:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Médicos residentes del Pami, de paro con corte de tránsito en reclamo de mejores salarios",
-        "link": "https://www.lacapital.com.ar/la-ciudad/medicos-residentes-del-pami-paro-corte-transito-reclamo-mejores-salarios-n10300026.html",
-        "image": "https://media.lacapital.com.ar/p/63e0c8b7e8ebecfc294a9d112fd4a8dc/adjuntos/203/imagenes/103/619/0103619325/1200x675/smart/residentes-pami.png",
-        "summary": "La medida de fuerza afectará a los dos policlínicos de Rosario, pero se garantizará la atención de urgencias. Hubo corte de calle en Sarmiento y Tucumán",
-        "pubDate": "2026-12-29T15:00:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La pareja de Jimena Barón cumplió una promesa después del trasplante",
-        "link": "https://www.lacapital.com.ar/zoom/la-pareja-jimena-baron-cumplio-una-promesa-despues-del-trasplante-n10300077.html",
-        "image": "https://media.lacapital.com.ar/p/3dfe64c0e97e1a912062d976f6152512/adjuntos/203/imagenes/103/619/0103619295/1200x675/smart/image-2026-12-29t121727375.jpg",
-        "summary": "Matías Palleiro mostró en redes su alegría por el buen resultado de la intervención y una novedad para la familia",
-        "pubDate": "2026-12-29T14:46:03+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Habilitaron el descuento del 15% para pagar la TGI en Rosario: ¿cómo es el trámite?",
-        "link": "https://www.lacapital.com.ar/la-ciudad/habilitaron-el-descuento-del-15-pagar-la-tgi-rosario-como-es-el-tramite-n10300065.html",
-        "image": "https://media.lacapital.com.ar/p/89ccebb5c9de17456a8ff00aa9185ef5/adjuntos/203/imagenes/103/619/0103619204/tgi.jpg",
-        "summary": "La liquidación anual estará disponible hasta el viernes 19 de febrero. Clientes del Banco Municipal pueden abonar en tres cuotas sin interés",
-        "pubDate": "2026-12-29T14:44:51+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La receta fresca y sana que vale la pena sumar al desayuno",
-        "link": "https://www.lacapital.com.ar/informacion-general/la-receta-fresca-y-sana-que-vale-la-pena-sumar-al-desayuno-n10300050.html",
-        "image": "https://media.lacapital.com.ar/p/bccf60473178982870b75864dd5edcb5/adjuntos/203/imagenes/103/539/0103539796/1200x675/smart/image-6.png",
-        "summary": "Con pocos ingredientes y en un ratito se puede preparar un desayuno sano y nutritivo, que se adapta a todos los gustos. El paso a paso",
-        "pubDate": "2026-12-29T14:10:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Agro La Capital renueva identidad, diseño y suma cobertura",
-        "link": "https://www.lacapital.com.ar/agro/agro-la-capital-renueva-identidad-diseno-y-suma-cobertura-n10300040.html",
-        "image": "https://media.lacapital.com.ar/p/a2e7f65cc8aa17a80d39ad352b091991/adjuntos/203/imagenes/103/619/0103619233/1200x675/smart/mockup-agro.jpg",
-        "summary": "Con nuevo logo y diseño integrado en La Capital, la sección, antes Agroclave, suma más cobertura y presencia regional",
-        "pubDate": "2026-12-29T14:08:00+00:00",
         "approxTime": false
       }
     ]
