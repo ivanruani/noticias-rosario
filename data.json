@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-30T21:31:23.418876+00:00",
+  "generatedAt": "2026-12-30T22:01:17.341177+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Un auto se incrustó en una farmacia tras un choque en pleno centro de Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/un-auto-se-incrusto-en-una-farmacia-tras-un-choque-en-pleno-centro-de-rosario-20261230-0071.html",
+        "image": "https://www.rosario3.com/__export/1798666606263/sites/rosario3/img/2026/12/30/farmacia.jpg_982625323.jpg",
+        "summary": "Dos vehículos protagonizaron una fuerte colisión durante la tarde de este miércoles en la intersección de Moreno y 3 de Febrero y uno de ellos terminó en el interior de un local comercial que ya había sido afectado por un episodio idéntico en 2019. Una de las empleadas requirió…",
+        "pubDate": "2026-12-30T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Qué se sabe del ataque a Dylan en Maciel: la Fiscalía lo investiga como \"intento de homicidio\" y busca identificar a los agresores",
         "link": "https://www.rosario3.com/policiales/que-se-sabe-del-ataque-a-dylan-en-maciel-la-fiscalia-lo-investiga-como-intento-de-homicidio-y-busca-identificar-a-los-agresores-20261230-0051.html",
         "image": "https://www.rosario3.com/__export/1798470447821/sites/rosario3/img/2026/12/28/dylan_maciel.jpeg_982625323.jpeg",
         "summary": "El adolescente de 17 años permanece internado en grave estado tras recibir un golpe en la cabeza durante los festejos de Navidad. La investigación, a cargo del fiscal Maximiliano Nicosia Herrero, por ahora no tiene detenidos y hay medidas en curso para esclarecer el hecho. Desde…",
-        "pubDate": "2026-12-30T12:00:00+00:00",
+        "pubDate": "2026-12-30T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Chirola Ruiz, el operador financiero de Los Menores que volvió de España y quedó preso",
+        "link": "https://www.rosario3.com/policiales/chirola-ruiz-el-operador-financiero-de-los-menores-que-volvio-de-espana-y-quedo-preso-20261230-0067.html",
+        "image": "https://www.rosario3.com/__export/1798664175900/sites/rosario3/img/2026/12/30/psa.jpg_928314581.jpg",
+        "summary": "El funense fue detenido al bajar de un avión procedente de Madrid y la Justicia Federal le dictó 160 días de prisión preventiva por venta de drogas y lavado. Lo señalan como administrador del dinero de Luis Lobos, con inversiones inmobiliarias que no puede justificar",
+        "pubDate": "2026-12-30T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,16 +35,7 @@
         "link": "https://www.rosario3.com/policiales/acusaron-a-dos-lavadores-profesionales-de-una-banda-narco-en-rosario-20261230-0031.html",
         "image": "https://www.rosario3.com/__export/1792506244783/sites/rosario3/img/2022/11/17/tribunal_federal_jpg_1756841869.jpg_928314580.jpg",
         "summary": "Fueron imputados este martes por el fiscal de la Procelac Juan Argibay Molina por haber realizado venta de dólares, de manera periódica, con conocimiento de causa y a través de una cueva de Junín al 100, a una organización que fue desbaratada en 2025 en el Gran Rosario",
-        "pubDate": "2026-12-30T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Latam suspenderá los vuelos directos entre Rosario y Lima desde mayo de 2027",
-        "link": "https://www.rosario3.com/informaciongeneral/latam-suspendera-los-vuelos-directos-entre-rosario-y-lima-desde-mayo-de-2027-20261230-0068.html",
-        "image": "https://www.rosario3.com/__export/1798663250817/sites/rosario3/img/2026/12/30/aerolinea_latam.jpg_1825222445.jpg",
-        "summary": "La compañía atribuyó la decisión al desempeño comercial de la ruta y a la planificación de sus itinerarios. Los pasajeros con reservas posteriores a esa fecha podrán modificar el recorrido, adelantar el viaje o pedir el reintegro total",
-        "pubDate": "2026-12-30T11:58:00+00:00",
+        "pubDate": "2026-12-30T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -35,16 +44,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
         "image": "https://www.rosario3.com/__export/1798654426957/sites/rosario3/img/2026/12/30/viento.jpg_2101337662.jpg",
         "summary": "El Servicio Meteorológico Nacional dejó sin efecto la advertencia naranja que regía por la mañana en Rosario y la región, pero mantiene otra amarilla por ráfagas del sector sur para la tarde de este miércoles. No se emitieron otros avisos para los próximos días",
-        "pubDate": "2026-12-29T11:57:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Tensión y vuelo contrarreloj: trasladaron a un bebé en helicóptero a Rosario pese al fuerte viento",
-        "link": "https://www.rosario3.com/informaciongeneral/operativo-contrarreloj-para-trasladar-un-bebe-en-helicoptero-a-rosario-el-viento-no-permitia-volar-20261230-0045.html",
-        "image": "https://www.rosario3.com/__export/1798650409353/sites/rosario3/img/2026/12/30/helicoptero_bebe_san_genaro_-6-.jpeg_982625323.jpeg",
-        "summary": "Se activó un código rojo por un cuadro respiratorio severo en San Genaro, mientras regía un alerta meteorológica en la región. El paciente de ocho meses pudo ser trasladado luego de casi dos horas de espera. Ingresó estabilizado al Hospital de Niños Zona Norte",
-        "pubDate": "2026-12-30T11:56:00+00:00",
+        "pubDate": "2026-12-29T11:56:00+00:00",
         "approxTime": true
       },
       {
@@ -94,10 +94,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "La Justicia intervino Grupo Razzini por vaciamiento y sospechosas operaciones patrimoniales",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-justicia-intervino-grupo-razzini-por-vaciamiento-y-sospechosas-operaciones-patrimoniales-20261230-0021.html",
-        "image": "https://www.rosario3.com/__export/1798639628844/sites/rosario3/img/2026/12/30/razzini_1.jpg_928314581.jpg",
-        "summary": "La Sindicatura de la convocatoria de acreedores descubrió movimientos irregulares y sin documentación antes y después de iniciado el concurso. El grupo empresario está liderado por la diputada nacional libertaria, Verónica Razzini, y tiene una deuda impaga superior a los 13 mil…",
+        "title": "Tensión y vuelo contrarreloj: trasladaron a un bebé en helicóptero a Rosario pese al fuerte viento",
+        "link": "https://www.rosario3.com/informaciongeneral/operativo-contrarreloj-para-trasladar-un-bebe-en-helicoptero-a-rosario-el-viento-no-permitia-volar-20261230-0045.html",
+        "image": "https://www.rosario3.com/__export/1798650409353/sites/rosario3/img/2026/12/30/helicoptero_bebe_san_genaro_-6-.jpeg_982625323.jpeg",
+        "summary": "Se activó un código rojo por un cuadro respiratorio severo en San Genaro, mientras regía un alerta meteorológica en la región. El paciente de ocho meses pudo ser trasladado luego de casi dos horas de espera. Ingresó estabilizado al Hospital de Niños Zona Norte",
         "pubDate": "2026-12-30T11:50:00+00:00",
         "approxTime": true
       },
@@ -112,19 +112,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "Recomendaciones de salud para los que viajan este verano: qué tener en cuenta y la importancia de una consulta previa",
-        "link": "https://www.rosario3.com/informaciongeneral/recomendaciones-de-salud-para-los-que-viajan-este-verano-que-tener-en-cuenta-y-la-importancia-de-una-consulta-previa-20261230-0038.html",
-        "image": "https://www.rosario3.com/__export/1798644304902/sites/rosario3/img/2026/12/30/vacunacion_salud.jpg_506286608.jpg",
-        "summary": "Ante el inicio de los viajes por vacaciones, el Ministerio de Salud provincial brindó un detalle de cuidados básicos y puso a disposición sus servicios de asistencia, vacunación y consulta a distancia a través de telesalud. Los turnos se solicitan por mensaje de WhatsApp",
+        "title": "Prisión preventiva para adolescente que golpeó a un chico en Santa Fe: cómo sigue la víctima y el duro reclamo de su mamá",
+        "link": "https://www.rosario3.com/policiales/prision-preventiva-para-adolescente-que-golpeo-a-un-chico-en-santa-fe-como-sigue-la-victima-y-el-duro-reclamo-de-su-mama-20261230-0046.html",
+        "image": "https://www.rosario3.com/__export/1798646820345/sites/rosario3/img/2026/12/30/hospital_alasia_santa_fe.jpg_506286608.jpg",
+        "summary": "El juez Héctor Aiello dispuso que el acusado, de 14 años, quede alojado en un régimen semiabierto, imputado por lesiones graves dolosas. Mercedes, la madre de Bautista, cuestionó la agresión y expresó su indignación por lo ocurrido. El nene de 12 años salió de la asistencia…",
         "pubDate": "2026-12-30T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Prisión preventiva para adolescente que golpeó a un chico en Santa Fe: cómo sigue la víctima y el duro reclamo de su mamá",
-        "link": "https://www.rosario3.com/policiales/prision-preventiva-para-adolescente-que-golpeo-a-un-chico-en-santa-fe-como-sigue-la-victima-y-el-duro-reclamo-de-su-mama-20261230-0046.html",
-        "image": "https://www.rosario3.com/__export/1798646820345/sites/rosario3/img/2026/12/30/hospital_alasia_santa_fe.jpg_506286608.jpg",
-        "summary": "El juez Héctor Aiello dispuso que el acusado, de 14 años, quede alojado en un régimen semiabierto, imputado por lesiones graves dolosas. Mercedes, la madre de Bautista, cuestionó la agresión y expresó su indignación por lo ocurrido. El nene de 12 años salió de la asistencia…",
+        "title": "El PRO respaldó la operación militar de Trump en Cuba y reclamó “cero piedad” con el régimen castrista",
+        "link": "https://www.rosario3.com/informaciongeneral/el-pro-respaldo-la-operacion-militar-de-trump-en-cuba-y-reclamo-cero-piedad-con-el-regimen-castrista-20261230-0066.html",
+        "image": "https://www.rosario3.com/__export/1770930387841/sites/rosario3/img/2026/02/12/macriii.jpg_928314580.jpg",
+        "summary": "A dos días de la ofensiva estadounidense sobre territorio cubano, el partido que conduce Mauricio Macri difundió un pronunciamiento en sintonía con la postura del gobierno de Javier Milei. Aunque reivindicó el respeto a las normas internacionales, sostuvo que la salida pasa por…",
         "pubDate": "2026-12-30T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,24 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Policías bajo sospecha en el norte santafesino: coimas, filtraciones y pruebas falsas para proteger a narcos",
+        "link": "https://www.lacapital.com.ar/policiales/policias-sospecha-el-norte-santafesino-coimas-filtraciones-y-pruebas-falsas-proteger-narcos-n10300356.html",
+        "image": "https://media.lacapital.com.ar/p/098d9f52931aeaf178686f0e5b66d452/adjuntos/203/imagenes/102/955/0102955469/1200x675/smart/reco.jpg",
+        "summary": "Tres uniformados y una civil están en prisión preventiva por presuntas maniobras para favorecer a organizaciones criminales en Reconquista, Avellaneda y Vera.",
+        "pubDate": "2026-12-30T21:53:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Escándalo en Gucci: filtraron videos de un directivo diciendo que sus clientes están \"enfermos\" y que los \"ordeñan como vacas\"",
+        "link": "https://www.lacapital.com.ar/informacion-general/escandalo-gucci-filtraron-videos-un-directivo-diciendo-que-sus-clientes-estan-enfermos-y-que-los-ordenan-como-vacas-n10300383.html",
+        "image": "https://media.lacapital.com.ar/p/331aa366d3db4f81c94ad819b8eee97f/adjuntos/203/imagenes/103/622/0103622456/1200x675/smart/imagegucci.jpg",
+        "summary": "Las acciones del grupo Kering, dueño de la casa de moda italiana, cayeron cerca de un 3% después de que se conocieran las grabaciones.",
+        "pubDate": "2026-12-30T21:39:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Detuvieron en Rafaela a una mujer acusada de integrar una banda narco",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ce85305ca94feb8a0dd09d83d16770ee/adjuntos/203/imagenes/103/621/0103621826/1200x675/smart/conicet-rosario.jpeg",
         "summary": "La línea de soja Tango 4G+ fue desarrollada en Rosario por el IICAR (Conicet y UNR) y ya fue registrada en el Inase. Rindió en promedio 4.800 kg/ha en la zona núcleo y puede transferir el rasgo a variedades comerciales.",
         "pubDate": "2026-12-30T18:33:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Alerta en Central: en México dan como confirmada la llegada de Franco Ibarra a Atlas",
-        "link": "https://www.lacapital.com.ar/ovacion/alerta-central-mexico-dan-como-confirmada-la-llegada-franco-ibarra-atlas-n10300335.html",
-        "image": "https://media.lacapital.com.ar/p/26d65ea491c2354fef51facf000c1f5f/adjuntos/203/imagenes/103/621/0103621797/ibarracml.jpeg",
-        "summary": "Según publicó un sitio azteca, el volante central canalla tiene todo acordado de palabra y esta misma semana viajaría. En Arroyito no hubo confirmación",
-        "pubDate": "2026-12-30T18:18:22+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Claudio Martín en El otro var: \"me molesta que dirigen a través de las redes sociales\"",
-        "link": "https://www.lacapital.com.ar/la-capital/claudio-martin-el-otro-var-me-molesta-que-dirigen-traves-las-redes-sociales-n10299450.html",
-        "image": "https://media.lacapital.com.ar/p/b05b2d24ad0560f3c210999442e23bc6/adjuntos/203/imagenes/103/621/0103621773/gemini_generated_image_dc632135eb906bd6.jpeg",
-        "summary": "En el programa El otro var, conducido por Yoana Don, el exárbitro Claudio Martín repasó su extensa trayectoria en el fútbol y analizó el arbitraje actual",
-        "pubDate": "2026-12-30T18:16:00+00:00",
         "approxTime": false
       }
     ]
