@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:01:21.330277+00:00",
+  "generatedAt": "2026-12-30T19:26:19.626719+00:00",
   "sites": {
     "rosario3": [
       {
@@ -112,11 +112,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Violento intento de robo a un adolescente: se defendió y evitó perder su bicicleta",
+        "link": "https://www.rosario3.com/policiales/violento-intento-de-robo-a-un-adolescente-se-defendio-y-evito-perder-su-bicicleta-20261230-0057.html",
+        "image": "https://www.rosario3.com/__export/1798655283839/sites/rosario3/img/2026/12/30/robo_bici.jpg_1073143217.jpg",
+        "summary": "Al menos cinco jóvenes abordaron al chico en Rui Barbosa al 600 y le arrojaron cascotes para quitarle el rodado. La víctima logró cubrirse y frustrar el asalto. La secuencia quedó registrada en video",
+        "pubDate": "2026-12-30T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Unidos ratificó su respaldo a Pullaro y proyectó estrategias hacia 2027",
         "link": "https://www.rosario3.com/politica/unidos-ratifico-su-respaldo-a-pullaro-y-proyecto-estrategias-hacia-2027-20261230-0044.html",
         "image": "https://www.rosario3.com/__export/1798645882407/sites/rosario3/img/2026/12/30/coalicion_unidos.jpg_928314613.jpg",
         "summary": "Dirigentes de todos los partidos de la coalición gobernante coincidieron en sostener la transformación iniciada hace tres años en Santa Fe y en revisar esquemas de cara al próximo turno electoral",
-        "pubDate": "2026-12-30T11:48:00+00:00",
+        "pubDate": "2026-12-30T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,20 @@
         "link": "https://www.rosario3.com/policiales/investigan-si-un-hombre-fue-asesinado-en-la-zona-sudoeste-de-rosario-20261230-0041.html",
         "image": "https://www.rosario3.com/__export/1787317501037/sites/rosario3/img/2022/09/13/heca.jpg_1768679258.jpg",
         "summary": "La víctima fue identificada como Amadeo R. de 57 años. Este jueves fue encontrado en Nahuel Huapi y Maitén tras haber sido, presuntamente, agredido por un hombre mientras circulaba en moto. Sufrió un traumatismo de cráneo fatal y ahora buscan a su posible asesino",
-        "pubDate": "2026-12-30T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Detención de \"Chirola\" Ruiz, financista de la banda narco Los Menores: \"Era un delincuente de guante blanco\"",
-        "link": "https://www.rosario3.com/informaciongeneral/detencion-de-chirola-ruiz-administrador-del-dinero-narco-de-los-menores-era-un-delincuente-de-guante-blanco-20261230-0022.html",
-        "image": "https://www.rosario3.com/__export/1798635441613/sites/rosario3/img/2026/06/09/angelini2.jpg_928314581.jpg",
-        "summary": "El secretario de Gestión Institucional provincial, Federico Angelini, dio detalles sobre el arresto del presunto financista y encargado de blanquear los recursos de la banda. Ruiz llegó desde España y fue apresado en el aeropuerto de Rosario el martes cerca de las 23, tras un…",
         "pubDate": "2026-12-30T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Básquet: en el año del centenario, récord de títulos ascensos y solidez institucional",
+        "link": "https://www.lacapital.com.ar/ovacion/basquet-el-ano-del-centenario-record-titulos-ascensos-y-solidez-institucional-n10300322.html",
+        "image": "https://media.lacapital.com.ar/p/a01f4f5fe21aa472e45e11ba9ce4fd29/adjuntos/203/imagenes/103/621/0103621578/basquet.jpeg",
+        "summary": "Con cerca de 4.000 partidos y 7.000 jugadores, la Asociación Rosarina de Básquet completó un calendario histórico. Temperley, bicampeón de la Superliga",
+        "pubDate": "2026-12-30T19:11:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Messi habló personalmente con un delantero argentino para convencerlo de que vaya a uno de sus clubes",
@@ -195,10 +204,10 @@
       },
       {
         "source": "La Capital",
-        "title": "El perottismo apela a la nostalgia de Billetera Santa Fe para medir el escenario electoral",
-        "link": "https://www.lacapital.com.ar/politica/el-perottismo-apela-la-nostalgia-billetera-santa-fe-medir-el-escenario-electoral-n10300309.html",
-        "image": "https://media.lacapital.com.ar/p/9fddbd4ca9c0586530d4574e1a011e29/adjuntos/203/imagenes/030/225/0030225559/1200x675/smart/billeterajpg.jpg",
-        "summary": "Vuelven a poner en agenda el programa de la gestión de Omar Perotti que reintegraba dinero por compras. La discusión: ¿Incentivo al consumo o Plan Platita?",
+        "title": "Pami: cómo solicitar pañales a domicilio y cómo renovar la solicitud",
+        "link": "https://www.lacapital.com.ar/informacion-general/pami-como-solicitar-panales-domicilio-y-como-renovar-la-solicitud-n10300301.html",
+        "image": "https://media.lacapital.com.ar/p/4e8b24afd725f8fdcebf6b7d3b19445c/adjuntos/203/imagenes/102/539/0102539501/1200x675/smart/pami-panalespng.png",
+        "summary": "A partir del nuevo sistema, los afiliados reciben los pañales en sus casas pero deben mantener su solicitud actualizada para acceder al servicio",
         "pubDate": "2026-12-30T18:03:00+00:00",
         "approxTime": false
       },
@@ -213,10 +222,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Pami: cómo solicitar pañales a domicilio y cómo renovar la solicitud",
-        "link": "https://www.lacapital.com.ar/informacion-general/pami-como-solicitar-panales-domicilio-y-como-renovar-la-solicitud-n10300301.html",
-        "image": "https://media.lacapital.com.ar/p/4e8b24afd725f8fdcebf6b7d3b19445c/adjuntos/203/imagenes/102/539/0102539501/1200x675/smart/pami-panalespng.png",
-        "summary": "A partir del nuevo sistema, los afiliados reciben los pañales en sus casas pero deben mantener su solicitud actualizada para acceder al servicio",
+        "title": "El perottismo apela a la nostalgia de Billetera Santa Fe para medir el escenario electoral",
+        "link": "https://www.lacapital.com.ar/politica/el-perottismo-apela-la-nostalgia-billetera-santa-fe-medir-el-escenario-electoral-n10300309.html",
+        "image": "https://media.lacapital.com.ar/p/9fddbd4ca9c0586530d4574e1a011e29/adjuntos/203/imagenes/030/225/0030225559/1200x675/smart/billeterajpg.jpg",
+        "summary": "Vuelven a poner en agenda el programa de la gestión de Omar Perotti que reintegraba dinero por compras. La discusión: ¿Incentivo al consumo o Plan Platita?",
         "pubDate": "2026-12-30T18:03:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/baa8752be6c704d04bd87734c44aad11/adjuntos/203/imagenes/103/621/0103621532/1200x675/smart/naranjal-1-1.jpeg",
         "summary": "En Concordia, el verano se vive a través de colores que representan la energía de sus carnavales, la calidez de su gastronomía y la tranquilidad de sus paisajes.",
         "pubDate": "2026-12-30T17:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La incierta continuidad de Cóccaro en Newell's y el futuro del delantero uruguayo",
-        "link": "https://www.lacapital.com.ar/ovacion/la-incierta-continuidad-coccaro-newells-y-el-futuro-del-delantero-uruguayo-n10300320.html",
-        "image": "https://media.lacapital.com.ar/p/a4f6096d2e15bca977b7ba5a3bec51ac/adjuntos/203/imagenes/102/928/0102928926/1200x675/smart/matias-coccaro-01.jpg",
-        "summary": "Dio a entender que en el club no hay mucho interés en que siga y dijo que tuvo un contacto con Nacional de Montevideo",
-        "pubDate": "2026-12-30T17:16:00+00:00",
         "approxTime": false
       }
     ]
