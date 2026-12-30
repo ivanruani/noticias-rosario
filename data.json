@@ -1,23 +1,41 @@
 {
-  "generatedAt": "2026-12-30T10:01:18.949158+00:00",
+  "generatedAt": "2026-12-30T10:31:06.691450+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Cayó “Chirola” Ruiz, administrador del dinero narco de Los Menores",
+        "link": "https://www.rosario3.com/policiales/cayo-chirola-ruiz-administrador-del-dinero-narco-de-los-menores-20261230-0001.html",
+        "image": "https://www.rosario3.com/__export/1798622013481/sites/rosario3/img/2026/12/30/chirola_ruiz.jpg_113259651.jpg",
+        "summary": "El joven delincuente fue aprehendido en la noche de este martes en el aeropuerto Islas Malvinas, cuando bajó de un avión proveniente de Madrid. Está sindicado como pieza clave en las maniobras de blanqueo de una parte de la organización",
+        "pubDate": "2026-12-30T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Javier Milei respaldó a Trump tras el ataque a Cuba: \"Es una dictadura asesina\"",
         "link": "https://www.rosario3.com/informaciongeneral/javier-milei-respaldo-a-trump-tras-el-ataque-a-cuba-es-una-dictadura-asesina-20261229-0087.html",
         "image": "https://www.rosario3.com/__export/1798594350188/sites/rosario3/img/2026/12/29/milei_trump.jpg_1375652280.jpg",
         "summary": "El Presidente argentino participó de la cumbre del Escudo de las Américas en Mar-a-Lago, junto a Donald Trump y Nayib Bukele. Cuestionó al gobierno cubano, lo vinculó con hechos de violencia ocurridos en la Argentina durante los años setenta y expresó su apoyo a las acciones…",
-        "pubDate": "2026-12-29T12:00:00+00:00",
+        "pubDate": "2026-12-29T11:59:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Marcha en Maciel por Dylan: familiares y amigos reclaman justicia y piden que aparezcan testigos",
-        "link": "https://www.rosario3.com/informaciongeneral/marcha-en-maciel-por-dylan-familiares-y-amigos-reclaman-justicia-y-piden-que-aparezcan-testigos-20261229-0084.html",
-        "image": "https://www.rosario3.com/__export/1798587437859/sites/rosario3/img/2026/12/29/maciel7.jpg_1825222445.jpg",
-        "summary": "La movilización partió del predio ferroviario donde ocurrió el ataque y llegó hasta la seccional policial. El adolescente permanece internado en estado crítico",
-        "pubDate": "2026-12-29T11:59:00+00:00",
+        "title": "Un camión y un colectivo chocaron en la autopista Rosario-Buenos Aires",
+        "link": "https://www.rosario3.com/informaciongeneral/un-camion-y-un-colectivo-chocaron-en-la-autopista-rosario-buenos-aires-20261230-0006.html",
+        "image": "https://www.rosario3.com/__export/1798626489090/sites/rosario3/img/2026/12/30/siniestroautopista.jpg_928314581.jpg",
+        "summary": "Esta madrugada, a la altura de Granadero Baigorria, tuvo lugar un siniestro vial con heridos leves, en la mano que va hacia Rosario. El paso vehicular avanzaba lentamente por un único carril con notorias demoras, sumado a las dificultades que provocó la llovizna registrada en la…",
+        "pubDate": "2026-12-30T11:58:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Cómo funcionarán los servicios públicos este jueves y el feriado de Año Nuevo",
+        "link": "https://www.rosario3.com/ocio/como-funcionaran-los-servicios-publicos-por-este-jueves-y-el-feriado-de-ano-nuevo-20261230-0002.html",
+        "image": "https://www.rosario3.com/__export/1798623954655/sites/rosario3/img/2026/12/30/municipalidad.jpg_54252853.jpg",
+        "summary": "Salud Pública mantendrá guardias mínimas y se reforzarán operativos de control. La recolección de residuos se hará hasta el mediodía del jueves 31 y se retomará el sábado 2 de enero",
+        "pubDate": "2026-12-30T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +44,16 @@
         "link": "https://www.rosario3.com/policiales/balearon-una-vivienda-en-zona-sur-y-los-duenos-de-la-casa-se-mostraron-sorprendidos-se-equivocaron-de-puerta-20261229-0086.html",
         "image": "https://www.rosario3.com/__export/1798587723098/sites/rosario3/img/2026/12/29/puerta_baleada_ok.jpg_928314581.jpg",
         "summary": "Dos hombres en moto dispararon más de siete veces contra el frente de una casa de Biedma al 2300. Varios proyectiles ingresaron al interior, donde estaba una familia. “No tengo problemas con nadie”, aseguró Miguel",
-        "pubDate": "2026-12-29T11:58:00+00:00",
+        "pubDate": "2026-12-29T11:56:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El clima en Rosario: alerta por tormentas fuertes para este miércoles y sol en Año Nuevo",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
-        "image": "https://www.rosario3.com/__export/1791380182964/sites/rosario3/img/2026/10/07/tormenton1_2.jpg_928314581.jpg",
-        "summary": "El Servicio Meteorológico emitió un alerta naranja para la mañana que comprende a Rosario y otros tres departamentos del sur santafesino. Se esperan lluvias intensas, posible caída de granizo y ráfagas superiores a los 90 km h",
-        "pubDate": "2026-12-29T11:57:00+00:00",
+        "title": "Marcha en Maciel por Dylan: familiares y amigos reclaman justicia y piden que aparezcan testigos",
+        "link": "https://www.rosario3.com/informaciongeneral/marcha-en-maciel-por-dylan-familiares-y-amigos-reclaman-justicia-y-piden-que-aparezcan-testigos-20261229-0084.html",
+        "image": "https://www.rosario3.com/__export/1798587437859/sites/rosario3/img/2026/12/29/maciel7.jpg_1825222445.jpg",
+        "summary": "La movilización partió del predio ferroviario donde ocurrió el ataque y llegó hasta la seccional policial. El adolescente permanece internado en estado crítico",
+        "pubDate": "2026-12-29T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -44,24 +62,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-justicia-le-prohibio-a-adorni-y-su-mujer-salir-del-pais-y-dicto-la-inhibicion-de-sus-bienes-20261229-0076.html",
         "image": "https://www.rosario3.com/__export/1798574696677/sites/rosario3/img/2026/12/29/adorni.jpg_982625323.jpg",
         "summary": "La medida, que alcanza al ex jefe de Gabinete y a su esposa Bettina Angeletti, fue dictada por el juez Javier López Biscayart en la causa que los investiga por presunta evasión",
-        "pubDate": "2026-12-29T11:56:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Una imagen de IA desató la búsqueda de perros varados en casas inundadas de las islas cercanas a Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/una-imagen-de-ia-desato-la-busqueda-de-perros-varados-en-casas-inundadas-de-las-islas-cercanas-a-rosario-20261229-0050.html",
-        "image": "https://www.rosario3.com/__export/1798560133400/sites/rosario3/img/2026/12/29/rioperritos.jpg_928314581.jpg",
-        "summary": "A partir de la recreación de una foto con perros a la deriva que se viralizó, proteccionistas confirmaron la presencia de animales domésticos y fauna autóctona aislados en construcciones anegadas en la entrada de la Boca del Bravo. Un rescatista pidió colaboración de Prefectura…",
-        "pubDate": "2026-12-29T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Alerta en comedores de Rosario: \"Nunca antes viví una crisis tan brutal como esta\"",
-        "link": "https://www.rosario3.com/informaciongeneral/alerta-en-comedores-de-rosario-nunca-antes-vivi-una-crisis-tan-brutal-como-esta-20261229-0060.html",
-        "image": "https://www.rosario3.com/__export/1798568082273/sites/rosario3/img/2026/12/29/comedor_11.jpg_1010838702.jpg",
-        "summary": "Susana Hipelmayer, de la asociación Las Infancias Primero, advirtió que se incrementó la demanda de alimentos de jubilados y de 'una clase media que antes ayudaba y hoy viene a pedir'. Registró 42 merenderos y ollas comunitarias sin provisión de mercadería porque no tienen…",
         "pubDate": "2026-12-29T11:54:00+00:00",
         "approxTime": true
       },
@@ -121,19 +121,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "El Gobierno endureció las condiciones para reincorporar personal al Estado tras el cobro de una indemnización",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-endurecio-las-condiciones-para-reincorporar-personal-al-estado-tras-el-cobro-de-una-indemnizacion-20261229-0047.html",
-        "image": "https://www.rosario3.com/__export/1798559639681/sites/rosario3/img/2026/09/28/casa_rosada_jpg_25343506.jpg_1221028662.jpg",
-        "summary": "Este martes se oficializó el decreto que modifica el régimen de contrataciones en el Sector Público Nacional. Quienes hayan recibido una compensación por su desvinculación deberán obtener una autorización especial si buscan volver antes de que transcurran 12 meses. Además, los…",
+        "title": "Alerta en comedores de Rosario: \"Nunca antes viví una crisis tan brutal como esta\"",
+        "link": "https://www.rosario3.com/informaciongeneral/alerta-en-comedores-de-rosario-nunca-antes-vivi-una-crisis-tan-brutal-como-esta-20261229-0060.html",
+        "image": "https://www.rosario3.com/__export/1798568082273/sites/rosario3/img/2026/12/29/comedor_11.jpg_1010838702.jpg",
+        "summary": "Susana Hipelmayer, de la asociación Las Infancias Primero, advirtió que se incrementó la demanda de alimentos de jubilados y de 'una clase media que antes ayudaba y hoy viene a pedir'. Registró 42 merenderos y ollas comunitarias sin provisión de mercadería porque no tienen…",
         "pubDate": "2026-12-29T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El calor y las lluvias complican la verdura local, pero garantizan frutas: qué dicen los productores",
-        "link": "https://www.rosario3.com/informaciongeneral/el-calor-y-las-lluvias-complican-la-verdura-local-pero-garantizan-frutas-que-dicen-los-productores-20261229-0058.html",
-        "image": "https://www.rosario3.com/__export/1798566520762/sites/rosario3/img/2026/12/29/verduleria_-2-.jpg_2007619420.jpg",
-        "summary": "Desde el mercado mayorista en Rosario explicaron que las inundaciones en Corrientes no golpean fuerte el abastecimiento local gracias al ingreso desde Mar del Plata, Mendoza y La Plata. Los precios de referencia y el boom de las frutas de estación para Año Nuevo",
+        "title": "Vencen 105 nichos en el cementerio El Salvador e intiman a familiares antes de cremar los restos",
+        "link": "https://www.rosario3.com/informaciongeneral/vencen-105-nichos-en-el-cementerio-el-salvador-e-intiman-a-familiares-antes-de-cremar-los-restos-20261229-0071.html",
+        "image": "https://www.rosario3.com/__export/1798572949495/sites/rosario3/img/2026/12/29/el_salvador.jpg_672794304.jpg",
+        "summary": "Las sepulturas están en el Panteón 'Seguro y Subsidio Mutual Municipal”. Son personas fallecidas entre 1972 y 1994. El Instituto de Previsión Social local avisó que venció el comodato gratuito y serán reducidos sin derecho a reclamo. El ente dio un plazo de diez días para…",
         "pubDate": "2026-12-29T11:46:00+00:00",
         "approxTime": true
       }
