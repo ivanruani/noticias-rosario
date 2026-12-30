@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:31:08.506494+00:00",
+  "generatedAt": "2026-12-30T23:01:20.462870+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Tragedia en el Jockey Club: modificaron la imputación de los cuatro acusados por la muerte de Facundo",
+        "link": "https://www.lacapital.com.ar/la-ciudad/tragedia-el-jockey-club-modificaron-la-imputacion-los-cuatro-acusados-la-muerte-facundo-n10300389.html",
+        "image": "https://media.lacapital.com.ar/p/52ebb0fe5f5d584d7565382ea4bdb294/adjuntos/203/imagenes/103/622/0103622538/2026-12-30-facundo-jockey-by_hrio-81080938.jpg",
+        "summary": "Los fiscales les atribuyeron el delito de homicidio culposo en calidad de autores. La acusación formal para llevarlos a juicio se presentará a principios de 2027.",
+        "pubDate": "2026-12-30T22:53:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "\"Yo fallé\": el desgarrador relato de la viuda del arquero del Santos sobre cómo intentó salvar a su bebé",
         "link": "https://www.lacapital.com.ar/informacion-general/yo-falle-el-desgarrador-relato-la-viuda-del-arquero-del-santos-como-intento-salvar-su-bebe-n10300386.html",
         "image": "https://media.lacapital.com.ar/p/b61ac1e46d6e8149ad64479355dd3dfb/adjuntos/203/imagenes/103/622/0103622504/1200x675/smart/imagefalle.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9b01ca66660beb55568a7dd474213e24/adjuntos/203/imagenes/103/622/0103622004/1200x675/smart/image-2.jpg",
         "summary": "El rosarino campeón del mundo se comunicó con Pablo Pino, el jugador que más goles hizo este año en todas las categorías del fútbol argentino",
         "pubDate": "2026-12-30T18:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Unidos Para Cambiar Santa Fe ratificó el rumbo de la gestión de Maximiliano Pullaro",
-        "link": "https://www.lacapital.com.ar/politica/unidos-cambiar-santa-fe-ratifico-el-rumbo-la-gestion-maximiliano-pullaro-n10300338.html",
-        "image": "https://media.lacapital.com.ar/p/74f055f7d8beec4abd7bbbca5e18b9a7/adjuntos/203/imagenes/103/621/0103621825/1200x675/smart/unidos-cambiar-santa-fe-3012.jpg",
-        "summary": "Los referentes del frente coincidieron en “continuar trabajando hacia el 2027 desde distintas alternativas y estrategias electorales para consolidar la gestión del gobierno provincial\"",
-        "pubDate": "2026-12-30T18:35:00+00:00",
         "approxTime": false
       }
     ]
