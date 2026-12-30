@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:46:59.828183+00:00",
+  "generatedAt": "2026-12-30T12:01:21.100635+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Detuvieron a siete jóvenes por la balacera contra una casa de zona sur",
+        "link": "https://www.rosario3.com/policiales/detuvieron-a-siete-jovenes-por-la-balacera-contra-una-casa-de-zona-sur-20261230-0016.html",
+        "image": "https://www.rosario3.com/__export/1798631353804/sites/rosario3/img/2026/12/30/detenidos.jpg_928314581.jpg",
+        "summary": "El comando radioeléctrico de la Policía provincial logró capturar a chicos y chicas, de entre 12 y 20 años, en el marco de la investigación del ataque a tiros contra una vivienda en Biedma 2346",
+        "pubDate": "2026-12-30T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Temporal histórico en Córdoba: inundaciones, cortes de luz y una camioneta arrastrada por el río",
         "link": "https://www.rosario3.com/informaciongeneral/temporal-historico-en-cordoba-inundaciones-cortes-de-luz-y-una-camioneta-arrastrada-por-el-rio-20261230-0007.html",
         "image": "https://www.rosario3.com/__export/1798627371252/sites/rosario3/img/2026/12/30/temporal_cba.jpg_1815390367.jpg",
         "summary": "La capital provincial sufrió intensas lluvias y granizadas este martes que dejaron más de 600 reclamos por daños en toda la ciudad y postales de alarma",
-        "pubDate": "2026-12-30T11:59:00+00:00",
+        "pubDate": "2026-12-30T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/un-camion-y-un-colectivo-chocaron-en-la-autopista-rosario-buenos-aires-20261230-0006.html",
         "image": "https://www.rosario3.com/__export/1798626489090/sites/rosario3/img/2026/12/30/siniestroautopista.jpg_928314581.jpg",
         "summary": "Esta madrugada, a la altura de Granadero Baigorria, tuvo lugar un siniestro vial con heridos leves, en la mano que va hacia Rosario. El paso vehicular avanzaba lentamente por un único carril con notorias demoras, sumado a las dificultades que provocó la llovizna registrada en la…",
-        "pubDate": "2026-12-30T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El clima en Rosario: alerta por tormentas fuertes para este miércoles y sol en Año Nuevo",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
-        "image": "https://www.rosario3.com/__export/1791380182964/sites/rosario3/img/2026/10/07/tormenton1_2.jpg_928314581.jpg",
-        "summary": "El Servicio Meteorológico emitió un alerta naranja para la mañana que comprende a Rosario y otros tres departamentos del sur santafesino. Se esperan lluvias intensas, posible caída de granizo y ráfagas superiores a los 90 km h",
-        "pubDate": "2026-12-29T11:57:00+00:00",
+        "pubDate": "2026-12-30T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -58,11 +58,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Cómo funcionarán los servicios públicos este jueves y el feriado de Año Nuevo",
-        "link": "https://www.rosario3.com/informaciongeneral/como-funcionaran-los-servicios-publicos-por-este-jueves-y-el-feriado-de-ano-nuevo-20261230-0002.html",
-        "image": "https://www.rosario3.com/__export/1798623954655/sites/rosario3/img/2026/12/30/municipalidad.jpg_54252853.jpg",
-        "summary": "Salud Pública mantendrá guardias mínimas y se reforzarán operativos de control. La recolección de residuos se hará hasta el mediodía del jueves 31 y se retomará el sábado 2 de enero",
-        "pubDate": "2026-12-30T11:54:00+00:00",
+        "title": "El clima en Rosario: alerta por tormentas fuertes para este miércoles y sol en Año Nuevo",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
+        "image": "https://www.rosario3.com/__export/1791380182964/sites/rosario3/img/2026/10/07/tormenton1_2.jpg_928314581.jpg",
+        "summary": "El Servicio Meteorológico emitió un alerta naranja para la mañana que comprende a Rosario y otros tres departamentos del sur santafesino. Se esperan lluvias intensas, posible caída de granizo y ráfagas superiores a los 90 km h",
+        "pubDate": "2026-12-29T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -85,11 +85,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Cómo funcionarán los servicios públicos este jueves y el feriado de Año Nuevo",
+        "link": "https://www.rosario3.com/informaciongeneral/como-funcionaran-los-servicios-publicos-por-este-jueves-y-el-feriado-de-ano-nuevo-20261230-0002.html",
+        "image": "https://www.rosario3.com/__export/1798623954655/sites/rosario3/img/2026/12/30/municipalidad.jpg_54252853.jpg",
+        "summary": "Salud Pública mantendrá guardias mínimas y se reforzarán operativos de control. La recolección de residuos se hará hasta el mediodía del jueves 31 y se retomará el sábado 2 de enero",
+        "pubDate": "2026-12-30T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Newell’s-Real Madrid: Maxi Rodríguez, Ariel Ortega y Batistuta, entre las leyendas que estarán en el Coloso",
         "link": "https://www.rosario3.com/deportes/newells-real-madrid-maxi-rodriguez-ariel-ortega-y-batistuta-entre-las-leyendas-que-estaran-en-el-coloso-20261229-0088.html",
         "image": "https://www.rosario3.com/__export/1798596698849/sites/rosario3/img/2026/12/29/ortega_y_bati.jpg_930824724.jpg",
         "summary": "Alejandro Torrente, uno de los organizadores del partido que se jugará en enero de 2027, adelantó a Rosario3 detalles del encuentro que conmemorará los 100 años del histórico cruce entre ambos clubes. Habrá dos tiempos de 35 minutos, actividades para los hinchas, una clínica…",
-        "pubDate": "2026-12-29T11:51:00+00:00",
+        "pubDate": "2026-12-29T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/provincia-difundio-el-cronograma-de-pago-de-haberes-de-diciembre-cuando-cobran-estatales-docentes-jubilados-y-demas-agentes-20261230-0012.html",
         "image": "https://www.rosario3.com/__export/1779393471730/sites/rosario3/img/2026/05/21/cajero.jpg_928314581.jpg",
         "summary": "Los pagos se iniciarán el lunes 4 de enero y se extenderá hasta el viernes 8. El personal policial y penitenciario, junto con el primer turno de pasivos verán la acreditación el jueves 31 de diciembre. La liquidación incluye el aumento acordado en paritaria para el segundo…",
-        "pubDate": "2026-12-30T11:50:00+00:00",
+        "pubDate": "2026-12-30T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,15 +116,6 @@
         "link": "https://www.rosario3.com/policiales/rompio-la-vidriera-de-una-concesionaria-en-navidad-y-lo-detuvieron-en-peatonal-cordoba-20261229-0072.html",
         "image": "https://www.rosario3.com/__export/1798572841901/sites/rosario3/img/2026/12/29/detenidpo.jpg_1825222445.jpg",
         "summary": "El ataque ocurrió durante la madrugada del 25 de diciembre en un local de Mitre al 500. El seguimiento de las cámaras del 911 y la intervención de policías que patrullaban a pie permitieron localizar al sospechoso en pocos minutos",
-        "pubDate": "2026-12-29T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Balearon una vivienda en zona sur y los dueños de la casa se mostraron sorprendidos: “Se equivocaron de puerta”",
-        "link": "https://www.rosario3.com/policiales/balearon-una-vivienda-en-zona-sur-y-los-duenos-de-la-casa-se-mostraron-sorprendidos-se-equivocaron-de-puerta-20261229-0086.html",
-        "image": "https://www.rosario3.com/__export/1798587723098/sites/rosario3/img/2026/12/29/puerta_baleada_ok.jpg_928314581.jpg",
-        "summary": "Dos hombres en moto dispararon más de siete veces contra el frente de una casa de Biedma al 2300. Varios proyectiles ingresaron al interior, donde estaba una familia. “No tengo problemas con nadie”, aseguró Miguel",
         "pubDate": "2026-12-29T11:48:00+00:00",
         "approxTime": true
       },
@@ -187,7 +187,7 @@
       {
         "source": "La Capital",
         "title": "Crecida del río Paraná: monitorean a diario la situación de El Mangrullo y estudian reforzar viviendas",
-        "link": "https://www.lacapital.com.ar/crecida-del-rio-parana-monitorean-diario-la-situacion-el-mangrullo-y-estudian-reforzar-viviendas-n10300103.html",
+        "link": "https://www.lacapital.com.ar/la-ciudad/crecida-del-rio-parana-monitorean-diario-la-situacion-el-mangrullo-y-estudian-reforzar-viviendas-n10300103.html",
         "image": "https://media.lacapital.com.ar/p/c5f21b1ca6a4a508c65e39c8142ed88f/adjuntos/203/imagenes/103/619/0103619879/1200x675/smart/mangrullo01.jpg",
         "summary": "El agua amenaza a las viviendas construidas sobre el brazo seco del Saladillo, donde los vecinos tienen fresca la memoria de otras inundaciones",
         "pubDate": "2026-12-30T09:10:00+00:00",
