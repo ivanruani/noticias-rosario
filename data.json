@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:26:19.626719+00:00",
+  "generatedAt": "2026-12-30T19:31:10.415355+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Los Menores, desde adentro: cómo un grupo de chicos del 7 de Septiembre se convirtió en una temida banda narco",
+        "link": "https://www.lacapital.com.ar/policiales/los-menores-adentro-como-un-grupo-chicos-del-7-septiembre-se-convirtio-una-temida-banda-narco-n10300294.html",
+        "image": "https://media.lacapital.com.ar/p/57676ce0a87b26df1f0dc98ba2044da1/adjuntos/203/imagenes/103/621/0103621393/1200x675/smart/gassi.jpg",
+        "summary": "Los vecinos del barrio de la zona noroeste de Rosario reconstruyen los orígenes de la organización liderada por Matías Gazzani. Los vínculos con Los Monos, la presunta complicidad policial y el salto de las calles del barrio a los negocios millonarios con criptomonedas.",
+        "pubDate": "2026-12-30T19:27:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Básquet: en el año del centenario, récord de títulos ascensos y solidez institucional",
         "link": "https://www.lacapital.com.ar/ovacion/basquet-el-ano-del-centenario-record-titulos-ascensos-y-solidez-institucional-n10300322.html",
         "image": "https://media.lacapital.com.ar/p/a01f4f5fe21aa472e45e11ba9ce4fd29/adjuntos/203/imagenes/103/621/0103621578/basquet.jpeg",
@@ -204,10 +213,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Pami: cómo solicitar pañales a domicilio y cómo renovar la solicitud",
-        "link": "https://www.lacapital.com.ar/informacion-general/pami-como-solicitar-panales-domicilio-y-como-renovar-la-solicitud-n10300301.html",
-        "image": "https://media.lacapital.com.ar/p/4e8b24afd725f8fdcebf6b7d3b19445c/adjuntos/203/imagenes/102/539/0102539501/1200x675/smart/pami-panalespng.png",
-        "summary": "A partir del nuevo sistema, los afiliados reciben los pañales en sus casas pero deben mantener su solicitud actualizada para acceder al servicio",
+        "title": "El perottismo apela a la nostalgia de Billetera Santa Fe para medir el escenario electoral",
+        "link": "https://www.lacapital.com.ar/politica/el-perottismo-apela-la-nostalgia-billetera-santa-fe-medir-el-escenario-electoral-n10300309.html",
+        "image": "https://media.lacapital.com.ar/p/9fddbd4ca9c0586530d4574e1a011e29/adjuntos/203/imagenes/030/225/0030225559/1200x675/smart/billeterajpg.jpg",
+        "summary": "Vuelven a poner en agenda el programa de la gestión de Omar Perotti que reintegraba dinero por compras. La discusión: ¿Incentivo al consumo o Plan Platita?",
         "pubDate": "2026-12-30T18:03:00+00:00",
         "approxTime": false
       },
@@ -222,10 +231,10 @@
       },
       {
         "source": "La Capital",
-        "title": "El perottismo apela a la nostalgia de Billetera Santa Fe para medir el escenario electoral",
-        "link": "https://www.lacapital.com.ar/politica/el-perottismo-apela-la-nostalgia-billetera-santa-fe-medir-el-escenario-electoral-n10300309.html",
-        "image": "https://media.lacapital.com.ar/p/9fddbd4ca9c0586530d4574e1a011e29/adjuntos/203/imagenes/030/225/0030225559/1200x675/smart/billeterajpg.jpg",
-        "summary": "Vuelven a poner en agenda el programa de la gestión de Omar Perotti que reintegraba dinero por compras. La discusión: ¿Incentivo al consumo o Plan Platita?",
+        "title": "Pami: cómo solicitar pañales a domicilio y cómo renovar la solicitud",
+        "link": "https://www.lacapital.com.ar/informacion-general/pami-como-solicitar-panales-domicilio-y-como-renovar-la-solicitud-n10300301.html",
+        "image": "https://media.lacapital.com.ar/p/4e8b24afd725f8fdcebf6b7d3b19445c/adjuntos/203/imagenes/102/539/0102539501/1200x675/smart/pami-panalespng.png",
+        "summary": "A partir del nuevo sistema, los afiliados reciben los pañales en sus casas pero deben mantener su solicitud actualizada para acceder al servicio",
         "pubDate": "2026-12-30T18:03:00+00:00",
         "approxTime": false
       },
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/bf133335ca175e6e7937004557aca5d9/adjuntos/203/imagenes/103/621/0103621619/1200x675/smart/metal-wine-storage-tanks-winery-1-1.jpg",
         "summary": "La industria alimentaria santafesina busca agregar valor en origen para diversificar negocios y ampliar su actividad productiva.",
         "pubDate": "2026-12-30T17:40:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Hay un destino que este verano te queda pintado",
-        "link": "https://www.lacapital.com.ar/novedades/hay-un-destino-que-este-verano-te-queda-pintado-n10300317.html",
-        "image": "https://media.lacapital.com.ar/p/baa8752be6c704d04bd87734c44aad11/adjuntos/203/imagenes/103/621/0103621532/1200x675/smart/naranjal-1-1.jpeg",
-        "summary": "En Concordia, el verano se vive a través de colores que representan la energía de sus carnavales, la calidez de su gastronomía y la tranquilidad de sus paisajes.",
-        "pubDate": "2026-12-30T17:21:00+00:00",
         "approxTime": false
       }
     ]
