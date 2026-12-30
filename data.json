@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-30T17:01:31.295239+00:00",
+  "generatedAt": "2026-12-30T17:31:09.435100+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Una artista rosarina recuperó la visión al ser operada de forma solidaria luego de contar su padecimiento a El Tres",
-        "link": "https://www.rosario3.com/informaciongeneral/una-artista-rosarina-recupero-la-vision-al-ser-operada-de-forma-solidaria-luego-de-contar-su-padecimiento-al-el-tres-20261230-0030.html",
-        "image": "https://www.rosario3.com/__export/1798639211976/sites/rosario3/img/2026/12/30/julietapinta.jpg_928314581.jpg",
-        "summary": "Tras una campaña de difusión para costear su tratamiento oftalmológico por un desprendimiento de retinas bilateral, la pintora de 36 años fue intervenida de manera gratuita por el especialista Matko Vidosevich en Rosario. La paciente, que no contaba con cobertura médica, relató…",
+        "title": "Tensión y vuelo contrarreloj: trasladaron a un bebé en helicóptero a Rosario pese al fuerte viento",
+        "link": "https://www.rosario3.com/informaciongeneral/operativo-contrarreloj-para-trasladar-un-bebe-en-helicoptero-a-rosario-el-viento-no-permitia-volar-20261230-0045.html",
+        "image": "https://www.rosario3.com/__export/1798650409353/sites/rosario3/img/2026/12/30/helicoptero_bebe_san_genaro_-6-.jpeg_982625323.jpeg",
+        "summary": "Se activó un código rojo por un cuadro respiratorio severo en San Genaro, mientras regía un alerta meteorológica en la región. El paciente de ocho meses pudo ser trasladado luego de casi dos horas de espera. Ingresó estabilizado al Hospital de Niños Zona Norte",
         "pubDate": "2026-12-30T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Acusaron a dos “lavadores profesionales” de una banda narco en Rosario",
+        "link": "https://www.rosario3.com/policiales/acusaron-a-dos-lavadores-profesionales-de-una-banda-narco-en-rosario-20261230-0031.html",
+        "image": "https://www.rosario3.com/__export/1792506244783/sites/rosario3/img/2022/11/17/tribunal_federal_jpg_1756841869.jpg_928314580.jpg",
+        "summary": "Fabio Mendoza (34) y Antonela Pensato (35) fueron imputados este martes por el fiscal de la Procelac Juan Argibay Molina por haber realizado venta de dólares, de manera periódica, con conocimiento de causa y a través de una cueva, a una organización que fue desbaratada en 2025…",
+        "pubDate": "2026-12-30T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/prision-preventiva-para-adolescente-que-golpeo-a-un-chico-en-santa-fe-como-sigue-la-victima-y-el-duro-reclamo-de-su-mama-20261230-0046.html",
         "image": "https://www.rosario3.com/__export/1798646820345/sites/rosario3/img/2026/12/30/hospital_alasia_santa_fe.jpg_506286608.jpg",
         "summary": "El juez Héctor Aiello dispuso que el acusado, de 14 años, quede alojado en un régimen semiabierto, imputado por lesiones graves dolosas. Mercedes, la madre de Bautista, cuestionó la agresión y expresó su indignación por lo ocurrido. El nene de 12 años salió de la asistencia…",
-        "pubDate": "2026-12-30T11:59:00+00:00",
+        "pubDate": "2026-12-30T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/china-lanzo-una-fuerte-advertencia-a-trump-el-abuso-de-la-fuerza-solo-abre-la-caja-de-pandora-20261230-0042.html",
         "image": "https://www.rosario3.com/__export/1798645114190/sites/rosario3/img/2026/12/30/china_1.jpg_928314581.jpg",
         "summary": "La portavoz del Ministerio de Relaciones Exteriores de China, Mao Nin, condenó el ataque de Estados Unidos y pidió que ese país “escuche el llamado de la comunidad internacional para prevenir una mayor escalada de tensiones'",
-        "pubDate": "2026-12-30T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Operativo contrarreloj para trasladar un bebé en helicóptero a Rosario: el viento no permitía volar",
-        "link": "https://www.rosario3.com/informaciongeneral/operativo-contrarreloj-para-trasladar-un-bebe-en-helicoptero-a-rosario-el-viento-no-permitia-volar-20261230-0045.html",
-        "image": "https://www.rosario3.com/__export/1798646445842/sites/rosario3/img/2026/12/30/operativo.jpg_786111823.jpg",
-        "summary": "Se activó un código rojo por un cuadro respiratorio severo en San Genaro. Mientras rige el alerta meteorológica en la región, el paciente de ocho meses permanece estabilizado a la espera de condiciones seguras para su derivación al Hospital de Niños Zona Norte",
         "pubDate": "2026-12-30T11:57:00+00:00",
         "approxTime": true
       },
@@ -94,11 +94,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Una artista rosarina recuperó la visión al ser operada de forma solidaria luego de contar su padecimiento a El Tres",
+        "link": "https://www.rosario3.com/informaciongeneral/una-artista-rosarina-recupero-la-vision-al-ser-operada-de-forma-solidaria-luego-de-contar-su-padecimiento-al-el-tres-20261230-0030.html",
+        "image": "https://www.rosario3.com/__export/1798639211976/sites/rosario3/img/2026/12/30/julietapinta.jpg_928314581.jpg",
+        "summary": "Tras una campaña de difusión para costear su tratamiento oftalmológico por un desprendimiento de retinas bilateral, la pintora de 36 años fue intervenida de manera gratuita por el especialista Matko Vidosevich en Rosario. La paciente, que no contaba con cobertura médica, relató…",
+        "pubDate": "2026-12-30T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Jubilaciones: de cuánto será la mínima con aumento y bono en enero de 2027",
         "link": "https://www.rosario3.com/informaciongeneral/jubilaciones-de-cuanto-sera-la-minima-con-aumento-y-bono-en-enero-de-2027-20261230-0023.html",
         "image": "https://www.rosario3.com/__export/1760995107573/sites/rosario3/img/2024/10/21/anses.jpg_786111823.jpg",
         "summary": "Anses estableció una suba del 1,52% para los haberes del primer mes del año, en función de la inflación de noviembre. La jubilación mínima llegará a $460.694,41 y, con el bono extraordinario de $70.000 confirmado por el Gobierno, el ingreso total ascenderá a $530.694,41",
-        "pubDate": "2026-12-30T11:50:00+00:00",
+        "pubDate": "2026-12-30T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/deportes/franco-colapinto-hizo-un-balance-de-su-primer-ano-completo-en-la-formula-1-cumplimos-muchas-metas-20261230-0043.html",
         "image": "https://www.rosario3.com/__export/1798645237928/sites/rosario3/img/2026/12/30/colapinto-balance.jpg_928314580.jpg",
         "summary": "El piloto argentino analizó el rendimiento que tuvo durante la temporada 2026 con Alpine y reveló cuáles fueron los momentos más complicados",
-        "pubDate": "2026-12-30T11:49:00+00:00",
+        "pubDate": "2026-12-30T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,7 +125,7 @@
         "link": "https://www.rosario3.com/politica/unidos-ratifico-su-respaldo-a-pullaro-y-proyecto-estrategias-hacia-2027-20261230-0044.html",
         "image": "https://www.rosario3.com/__export/1798645882407/sites/rosario3/img/2026/12/30/coalicion_unidos.jpg_928314613.jpg",
         "summary": "Dirigentes de todos los partidos de la coalición gobernante coincidieron en sostener la transformación iniciada hace tres años en Santa Fe y en revisar esquemas de cara al próximo turno electoral",
-        "pubDate": "2026-12-30T11:48:00+00:00",
+        "pubDate": "2026-12-30T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +134,65 @@
         "link": "https://www.rosario3.com/policiales/investigan-si-un-hombre-fue-asesinado-en-la-zona-sudoeste-de-rosario-20261230-0041.html",
         "image": "https://www.rosario3.com/__export/1787317501037/sites/rosario3/img/2022/09/13/heca.jpg_1768679258.jpg",
         "summary": "La víctima fue identificada como Amadeo R. de 57 años. Este jueves fue encontrado en Nahuel Huapi y Maitén tras haber sido, presuntamente, agredido por un hombre mientras circulaba en moto. Sufrió un traumatismo de cráneo fatal y ahora buscan a su posible asesino",
-        "pubDate": "2026-12-30T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "La selección argentina jugará un cuadrangular amistoso en Japón durante la primera fecha FIFA de 2027",
-        "link": "https://www.rosario3.com/deportes/la-seleccion-argentina-jugara-un-cuadrangular-amistoso-en-japon-durante-la-primera-fecha-fifa-de-2027-20261230-0033.html",
-        "image": "https://www.rosario3.com/__export/1798640154530/sites/rosario3/img/2026/12/30/argentina-en-japon.jpg_928314580.jpg",
-        "summary": "El equipo de Lionel Scaloni se enfrentará al conjunto local en la jornada inaugural de marzo y resta definir a los otros dos participantes. Además, la AFA reactivó su alianza comercial con para sumar tres presentaciones en China y distintos puntos de Asia",
         "pubDate": "2026-12-30T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Hay un destino que este verano te queda pintado",
+        "link": "https://www.lacapital.com.ar/novedades/hay-un-destino-que-este-verano-te-queda-pintado-n10300317.html",
+        "image": "https://media.lacapital.com.ar/p/baa8752be6c704d04bd87734c44aad11/adjuntos/203/imagenes/103/621/0103621532/1200x675/smart/naranjal-1-1.jpeg",
+        "summary": "En Concordia, el verano se vive a través de colores que representan la energía de sus carnavales, la calidez de su gastronomía y la tranquilidad de sus paisajes.",
+        "pubDate": "2026-12-30T17:21:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La incierta continuidad de Cóccaro en Newell's y el futuro del delantero uruguayo",
+        "link": "https://www.lacapital.com.ar/ovacion/la-incierta-continuidad-coccaro-newells-y-el-futuro-del-delantero-uruguayo-n10300320.html",
+        "image": "https://media.lacapital.com.ar/p/a4f6096d2e15bca977b7ba5a3bec51ac/adjuntos/203/imagenes/102/928/0102928926/1200x675/smart/matias-coccaro-01.jpg",
+        "summary": "Dio a entender que en el club no hay mucho interés en que siga y dijo que tuvo un contacto con Nacional de Montevideo",
+        "pubDate": "2026-12-30T17:16:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El Hospital Italiano de Rosario creó un programa pionero para deportistas amateurs",
+        "link": "https://www.lacapital.com.ar/salud/el-hospital-italiano-rosario-creo-un-programa-pionero-deportistas-amateurs-n10300300.html",
+        "image": "https://media.lacapital.com.ar/p/89e51024d02b88fb3757c71b720e7caf/adjuntos/203/imagenes/103/621/0103621430/1200x675/smart/italiano-deportistas.jpeg",
+        "summary": "La iniciativa brinda respaldo médico y asistencial a deportistas federados. Los clubes serán el nexo con la institución de salud. Todos los detalles",
+        "pubDate": "2026-12-30T17:14:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Lewandowski solicitó ayuda urgente de Nación para las localidades afectadas por inundaciones",
+        "link": "https://www.lacapital.com.ar/politica/lewandowski-solicito-ayuda-urgente-nacion-las-localidades-afectadas-inundaciones-n10300308.html",
+        "image": "https://media.lacapital.com.ar/p/bcfe5071ac3015db9052230ee3a7f62d/adjuntos/203/imagenes/100/968/0100968940/1200x675/smart/lewanjpg.jpg",
+        "summary": "La iniciativa del senador nacional por Santa Fe dijo que las jurisdicciones más afectadas son General Obligado, San Javier, Garay, La Capital y San Jerónimo",
+        "pubDate": "2026-12-30T17:09:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Código rojo en San Genaro: dificultoso operativo para trasladar en helicóptero a un niño a Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/codigo-rojo-san-genaro-dificultoso-operativo-trasladar-helicoptero-un-nino-rosario-n10300293.html",
+        "image": "https://media.lacapital.com.ar/p/b5f5faad452e5c0e068982e9cc9fee3f/adjuntos/203/imagenes/103/621/0103621481/1200x675/smart/san-genaro-emergencia-3012.jpg",
+        "summary": "El paciente de 8 meses presenta problemas respiratorios y fue trasladado junto a su madre a Rosario. Las condiciones climáticas pusieron en riesgo el vuelo",
+        "pubDate": "2026-12-30T17:06:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "\"Quería seguir en Newell's\": la confesión de Frank Kudelka al asumir como técnico de Talleres",
+        "link": "https://www.lacapital.com.ar/ovacion/queria-seguir-newells-la-confesion-frank-kudelka-al-asumir-como-tecnico-talleres-n10300315.html",
+        "image": "https://media.lacapital.com.ar/p/11fb332d494803e20a1935aeae86987a/adjuntos/203/imagenes/103/621/0103621507/1200x675/smart/image.jpg",
+        "summary": "El ex-Newell's dijo que su idea era continuar en el club del Parque y que no pudo por \"circunstancias imprevistas\"",
+        "pubDate": "2026-12-30T16:50:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Lugares de la costa para vacacionar en 2027",
@@ -159,19 +213,19 @@
       },
       {
         "source": "La Capital",
-        "title": "La temporada de Newell's, de la alarma por el descenso a la ilusión en el final del año",
-        "link": "https://www.lacapital.com.ar/ovacion/la-temporada-newells-la-alarma-el-descenso-la-ilusion-el-final-del-ano-n10300155.html",
-        "image": "https://media.lacapital.com.ar/p/48e558fd34114725eebe5d933c5cfb8b/adjuntos/203/imagenes/103/620/0103620145/image-2026-12-29t173825127.png",
-        "summary": "La Lepra atravesó un 2026 que empezó con un inicio crítico y terminó con la satisfacción de clasificar a la etapa decisiva del Clausura. Los 10 momentos de la temporada",
+        "title": "Central: 10 imágenes de un 2026 para el recuerdo, con un título incluido y mucho protagonismo",
+        "link": "https://www.lacapital.com.ar/ovacion/central-10-imagenes-un-2026-el-recuerdo-un-titulo-incluido-y-mucho-protagonismo-n10300023.html",
+        "image": "https://media.lacapital.com.ar/p/636f6dbd65a3f77e55e5be8ec607f82a/adjuntos/203/imagenes/103/618/0103618938/cencamlv.jpeg",
+        "summary": "La conquista de la Supercopa Internacional fue lo destacado en el año para el Canalla. Superávit en los clásicos y otros títulos en los que quedó ahí",
         "pubDate": "2026-12-30T16:37:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Central: 10 imágenes de un 2026 para el recuerdo, con un título incluido y mucho protagonismo",
-        "link": "https://www.lacapital.com.ar/ovacion/central-10-imagenes-un-2026-el-recuerdo-un-titulo-incluido-y-mucho-protagonismo-n10300023.html",
-        "image": "https://media.lacapital.com.ar/p/636f6dbd65a3f77e55e5be8ec607f82a/adjuntos/203/imagenes/103/618/0103618938/cencamlv.jpeg",
-        "summary": "La conquista de la Supercopa Internacional fue lo destacado en el año para el Canalla. Superávit en los clásicos y otros títulos en los que quedó ahí",
+        "title": "La temporada de Newell's, de la alarma por el descenso a la ilusión en el final del año",
+        "link": "https://www.lacapital.com.ar/ovacion/la-temporada-newells-la-alarma-el-descenso-la-ilusion-el-final-del-ano-n10300155.html",
+        "image": "https://media.lacapital.com.ar/p/48e558fd34114725eebe5d933c5cfb8b/adjuntos/203/imagenes/103/620/0103620145/image-2026-12-29t173825127.png",
+        "summary": "La Lepra atravesó un 2026 que empezó con un inicio crítico y terminó con la satisfacción de clasificar a la etapa decisiva del Clausura. Los 10 momentos de la temporada",
         "pubDate": "2026-12-30T16:37:00+00:00",
         "approxTime": false
       },
@@ -213,65 +267,11 @@
       },
       {
         "source": "La Capital",
-        "title": "Código rojo en San Genaro: dificultoso operativo para trasladar en helicóptero a un niño a Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/codigo-rojo-san-genaro-dificultoso-operativo-trasladar-helicoptero-un-nino-rosario-n10300293.html",
-        "image": "https://media.lacapital.com.ar/p/b5f5faad452e5c0e068982e9cc9fee3f/adjuntos/203/imagenes/103/621/0103621481/1200x675/smart/san-genaro-emergencia-3012.jpg",
-        "summary": "El paciente de 8 meses presenta problemas respiratorios y fue trasladado junto a su madre a Rosario. Las condiciones climáticas pusieron en riesgo el vuelo",
-        "pubDate": "2026-12-30T15:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
         "title": "Netflix estrenó la última temporada de \"Emily in Paris\" y despide una de las historias más exitosas",
         "link": "https://www.lacapital.com.ar/zoom/netflix-estreno-la-ultima-temporada-emily-in-paris-y-despide-una-las-historias-mas-exitosas-n10300285.html",
         "image": "https://media.lacapital.com.ar/p/bcfad5a0b341c35352f98fe8263af1eb/adjuntos/203/imagenes/103/621/0103621323/image-6.png",
         "summary": "Creada por Darren Star y protagonizada por Lily Collins, la historia llega a su fin después de 6 años y 6 temporadas. De qué se trata la última entrega",
         "pubDate": "2026-12-30T15:51:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Comenzaron a investigar el homicidio de un motociclista golpeado en la zona sudoeste",
-        "link": "https://www.lacapital.com.ar/policiales/comenzaron-investigar-el-homicidio-un-motociclista-golpeado-la-zona-sudoeste-n10300271.html",
-        "image": "https://media.lacapital.com.ar/p/65c77411e1968969f54c08ebdccf6ee3/adjuntos/203/imagenes/101/658/0101658532/2024-05-30-heca-74876487jpg.jpg",
-        "summary": "La víctima estaba consciente cuando los médicos fueron a auxiliarla en el barrio Acindar, pero falleció unas 12 horas después de la internación",
-        "pubDate": "2026-12-30T15:42:50+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Volver a los tiempos de MTV: la página gratuita para mirar videoclips como antes",
-        "link": "https://www.lacapital.com.ar/zoom/volver-los-tiempos-mtv-la-pagina-gratuita-mirar-videoclips-como-antes-n10300275.html",
-        "image": "https://media.lacapital.com.ar/p/e9dbb6b7682606f0184bae049e5ecc60/adjuntos/203/imagenes/103/621/0103621297/whatsapp-image-2026-12-30-at-120007.jpeg",
-        "summary": "Tras el cierre de sus canales, una plataforma permite recuperar la experiencia de prender la televisión y descubrir canciones de distintas épocas",
-        "pubDate": "2026-12-30T15:29:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Año Nuevo en Rosario: tránsito y fiestas clandestinas, los ejes principales de los operativos",
-        "link": "https://www.lacapital.com.ar/la-ciudad/ano-nuevo-rosario-transito-y-fiestas-clandestinas-los-ejes-principales-los-operativos-n10300254.html",
-        "image": "https://media.lacapital.com.ar/p/b85a3a2c3f859bc27165bf4b1d9a22c2/adjuntos/203/imagenes/102/890/0102890424/1200x675/smart/control-transito.jpeg",
-        "summary": "El municipio difundió el diagrama de cómo funcionarán los servicios esenciales durante el próximo fin de semana largo",
-        "pubDate": "2026-12-30T15:24:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Anses extendió el plazo para presentar la Libreta de la Asignación Universal por Hijo",
-        "link": "https://www.lacapital.com.ar/informacion-general/anses-extendio-el-plazo-presentar-la-libreta-la-asignacion-universal-hijo-n10300263.html",
-        "image": "https://media.lacapital.com.ar/p/4f267fc2523bc5dd5473e0588e30fd7b/adjuntos/203/imagenes/101/156/0101156322/1200x675/smart/ansesjpg.jpg",
-        "summary": "Los beneficiarios deben entregar este documento para habilitar el cobro del monto acumulado durante el año. El organismo extendió la fecha límite",
-        "pubDate": "2026-12-30T14:48:16+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La tarjeta Sube amplía el saldo de emergencia para tomar colectivos en Rosario",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-tarjeta-sube-amplia-el-saldo-emergencia-tomar-colectivos-rosario-n10300251.html",
-        "image": "https://media.lacapital.com.ar/p/6cbdb2f672063553b5e0ce3cab12c230/adjuntos/203/imagenes/101/223/0101223057/2023-11-28-sube-by_cmutti-79272599jpg.jpg",
-        "summary": "El nuevo límite permite cubrir casi el valor completo de un pasaje del Transporte Urbano de Pasajeros y pagarlo con la próxima carga",
-        "pubDate": "2026-12-30T14:40:13+00:00",
         "approxTime": false
       }
     ]
