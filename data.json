@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-30T01:31:06.080456+00:00",
+  "generatedAt": "2026-12-30T02:01:11.924448+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Javier Milei respaldó a Trump tras el ataque a Cuba: \"Es una dictadura asesina\"",
+        "link": "https://www.rosario3.com/informaciongeneral/javier-milei-respaldo-a-trump-tras-el-ataque-a-cuba-es-una-dictadura-asesina-20261229-0087.html",
+        "image": "https://www.rosario3.com/__export/1798594350188/sites/rosario3/img/2026/12/29/milei_trump.jpg_1375652280.jpg",
+        "summary": "El Presidente argentino participó de la cumbre del Escudo de las Américas en Mar-a-Lago, junto a Donald Trump y Nayib Bukele. Cuestionó al gobierno cubano, lo vinculó con hechos de violencia ocurridos en la Argentina durante los años setenta y expresó su apoyo a las acciones…",
+        "pubDate": "2026-12-29T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Marcha en Maciel por Dylan: familiares y amigos reclaman justicia y piden que aparezcan testigos",
         "link": "https://www.rosario3.com/informaciongeneral/marcha-en-maciel-por-dylan-familiares-y-amigos-reclaman-justicia-y-piden-que-aparezcan-testigos-20261229-0084.html",
         "image": "https://www.rosario3.com/__export/1798587437859/sites/rosario3/img/2026/12/29/maciel7.jpg_1825222445.jpg",
         "summary": "La movilización partió del predio ferroviario donde ocurrió el ataque y llegó hasta la seccional policial. El adolescente permanece internado en estado crítico",
-        "pubDate": "2026-12-29T12:00:00+00:00",
+        "pubDate": "2026-12-29T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/balearon-una-vivienda-en-zona-sur-y-los-duenos-de-la-casa-se-mostraron-sorprendidos-se-equivocaron-de-puerta-20261229-0086.html",
         "image": "https://www.rosario3.com/__export/1798587723098/sites/rosario3/img/2026/12/29/puerta_baleada_ok.jpg_928314581.jpg",
         "summary": "Dos hombres en moto dispararon más de siete veces contra el frente de una casa de Biedma al 2300. Varios proyectiles ingresaron al interior, donde estaba una familia. “No tengo problemas con nadie”, aseguró Miguel",
-        "pubDate": "2026-12-29T11:59:00+00:00",
+        "pubDate": "2026-12-29T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
         "image": "https://www.rosario3.com/__export/1798571354256/sites/rosario3/img/2026/12/29/calor_rosario.jpg_1825222445.jpg",
         "summary": "El Servicio Meteorológico emitió un alerta amarillo para la madrugada y naranja para la mañana del miércoles en Rosario y otros tres departamentos del sur santafesino. Se esperan lluvias intensas, posible caída de granizo y ráfagas superiores a los 90 km h",
-        "pubDate": "2026-12-29T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Vencen 105 nichos en el cementerio El Salvador e intiman a familiares antes de cremar los restos",
-        "link": "https://www.rosario3.com/informaciongeneral/vencen-105-nichos-en-el-cementerio-el-salvador-e-intiman-a-familiares-antes-de-cremar-los-restos-20261229-0071.html",
-        "image": "https://www.rosario3.com/__export/1798572949495/sites/rosario3/img/2026/12/29/el_salvador.jpg_672794304.jpg",
-        "summary": "Las sepulturas están en el Panteón 'Seguro y Subsidio Mutual Municipal”. Son personas fallecidas entre 1972 y 1994. El Instituto de Previsión Social local avisó que venció el comodato gratuito y serán reducidos sin derecho a reclamo. El ente dio un plazo de diez días para…",
         "pubDate": "2026-12-29T11:57:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El arquero de Santos chocó en una lancha en Búzios y está desaparecido",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-arquero-santos-choco-una-lancha-buzios-y-esta-desaparecido-n10300203.html",
+        "image": "https://media.lacapital.com.ar/p/3f3e1b51ca82b75f5447c174f752901c/adjuntos/203/imagenes/103/620/0103620731/2026-12-29-diogenes-arquero-santos.jpg",
+        "summary": "Diógenes Vinicius cayó al mar frente a Praia dos Ossos, en un accidente que tuvo tres muertos y más de veinte heridos",
+        "pubDate": "2026-12-30T01:38:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Marcharon en el centro de Rosario en solidaridad con el pueblo cubano",
@@ -262,15 +271,6 @@
         "link": "https://www.lacapital.com.ar/politica/rosario-2027-como-se-elegiran-los-estatuyentes-que-redactaran-la-carta-organica-la-ciudad-n10300119.html",
         "image": "https://media.lacapital.com.ar/p/09821ae1f33c350b230bd4d970bd7d6e/adjuntos/203/imagenes/103/619/0103619784/1200x675/smart/javkin-autonomia-2912-cml.jpg",
         "summary": "Los rosarinos votarán en los próximos comicios a los encargados de definir las bases institucionales del municipio. Cómo se repartirán las bancas, qué funciones tendrán y cuáles son los cambios políticos que podrían introducir.",
-        "pubDate": "2026-12-29T20:54:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La película furor en Netflix que une a Scarlett Johansson con el director de \"Los Increíbles\"",
-        "link": "https://www.lacapital.com.ar/zoom/la-pelicula-furor-netflix-que-une-scarlett-johansson-el-director-los-increibles-n10300134.html",
-        "image": "https://media.lacapital.com.ar/p/77829e19e23072c4a6b5480f3ce179a4/adjuntos/203/imagenes/103/619/0103619841/1200x675/smart/image-2026-12-29t150409107.png",
-        "summary": "La plataforma estrenó una película animada de ciencia ficción dirigida por Brad Bird, que combina misterio, romance y extraterrestres.",
         "pubDate": "2026-12-29T20:54:00+00:00",
         "approxTime": false
       }
