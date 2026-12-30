@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:31:04.798774+00:00",
+  "generatedAt": "2026-12-30T11:46:59.828183+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Rosario quedó bajo un doble alerta por tormentas y viento fuerte para este miércoles",
+        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-quedo-un-doble-alerta-tormentas-y-viento-fuerte-este-miercoles-n10300214.html",
+        "image": "https://media.lacapital.com.ar/p/f76521cefe2f091b0d27094430ed9e89/adjuntos/203/imagenes/103/045/0103045875/lluvia-1.jpg",
+        "summary": "Los avisos oficiales se actualizaron a primera hora, luego de una madrugada con lluvia y un leve descenso de temperatura en la ciudad",
+        "pubDate": "2026-12-30T11:31:01+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Un prófugo de la causa de Los Menores en el avión: detuvieron a Joaquín \"Chirola\" Ruiz",
         "link": "https://www.lacapital.com.ar/policiales/un-profugo-la-causa-los-menores-el-avion-detuvieron-joaquin-chirola-ruiz-n10300208.html",
         "image": "https://media.lacapital.com.ar/p/302940dd188652f285ef633da4dd71bf/adjuntos/203/imagenes/103/620/0103620781/joaquin-ruiz.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/20c3880c53081ce7b4702fb58babd80d/adjuntos/203/imagenes/103/620/0103620618/2026-12-29-ecobici-buenos-aires.jpg",
         "summary": "Es más caro que la tarifa de la aplicación de Ecobici pero permite pagar y desbloquear una bicicleta sin instalar otra aplicación ni registrarse en el sistema",
         "pubDate": "2026-12-30T00:08:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Aseguran que Raúl Castro pidió morir antes que ser capturado por EEUU",
-        "link": "https://www.lacapital.com.ar/aseguran-que-raul-castro-pidio-morir-antes-que-ser-capturado-eeuu-n10300188.html",
-        "image": "https://media.lacapital.com.ar/p/2a0ad1e36d80ffee919b74e93616f143/adjuntos/203/imagenes/103/620/0103620548/2026-12-29-raul-castro.jpg",
-        "summary": "El diario británico The Telegraph afirmó que el exmandatario habría encomendado a su entorno que lo maten antes de permitir su captura",
-        "pubDate": "2026-12-29T23:07:00+00:00",
         "approxTime": false
       }
     ]
