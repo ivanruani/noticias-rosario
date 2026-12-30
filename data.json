@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:01:20.462870+00:00",
+  "generatedAt": "2026-12-30T23:31:09.979859+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Confirmaron la pena a Morena Rial y le concedieron la libertad condicional",
+        "link": "https://www.lacapital.com.ar/policiales/confirmaron-la-pena-morena-rial-y-le-concedieron-la-libertad-condicional-n10300393.html",
+        "image": "https://media.lacapital.com.ar/p/ac06851cbc9cfa17ed52a04c41fde0f7/adjuntos/203/imagenes/103/622/0103622605/2026-12-30-morena-rial.jpg",
+        "summary": "La Justicia ratificó la condena de 3 años por tres casos de robo",
+        "pubDate": "2026-12-30T23:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Ocho presos por una red de extorsiones a rosarinos que buscaban servicios sexuales por internet",
+        "link": "https://www.lacapital.com.ar/policiales/ocho-presos-una-red-extorsiones-rosarinos-que-buscaban-servicios-sexuales-internet-n10300392.html",
+        "image": "https://media.lacapital.com.ar/p/9b9e152231897eaa54521e926f597971/adjuntos/203/imagenes/103/622/0103622594/1200x675/smart/imagedetenido.jpg",
+        "summary": "En la audiencia imputativa se les atribuyeron 43 hechos de extorsión, consumados o en grado de tentativa. La banda operaba desde cárceles bonaerenses y exigía falsas multas bajo amenazas de muerte en nombre de Los Monos.",
+        "pubDate": "2026-12-30T23:08:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Tragedia en el Jockey Club: modificaron la imputación de los cuatro acusados por la muerte de Facundo",
         "link": "https://www.lacapital.com.ar/la-ciudad/tragedia-el-jockey-club-modificaron-la-imputacion-los-cuatro-acusados-la-muerte-facundo-n10300389.html",
         "image": "https://media.lacapital.com.ar/p/52ebb0fe5f5d584d7565382ea4bdb294/adjuntos/203/imagenes/103/622/0103622538/2026-12-30-facundo-jockey-by_hrio-81080938.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ef628d3d5256da47b79e953b5b2b4e8e/adjuntos/203/imagenes/103/622/0103622225/1200x675/smart/imagecarcel.jpg",
         "summary": "Los vecinos del barrio de la zona noroeste de Rosario reconstruyen los orígenes de la organización liderada por Matías Gazzani. Los vínculos con Los Monos, la presunta complicidad policial y el salto de las calles del barrio a los negocios millonarios con criptomonedas.",
         "pubDate": "2026-12-30T19:27:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Básquet: en el año del centenario, récord de títulos ascensos y solidez institucional",
-        "link": "https://www.lacapital.com.ar/ovacion/basquet-el-ano-del-centenario-record-titulos-ascensos-y-solidez-institucional-n10300322.html",
-        "image": "https://media.lacapital.com.ar/p/a01f4f5fe21aa472e45e11ba9ce4fd29/adjuntos/203/imagenes/103/621/0103621578/basquet.jpeg",
-        "summary": "Con cerca de 4.000 partidos y 7.000 jugadores, la Asociación Rosarina de Básquet completó un calendario histórico. Temperley, bicampeón de la Superliga",
-        "pubDate": "2026-12-30T19:11:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Messi habló personalmente con un delantero argentino para convencerlo de que vaya a uno de sus clubes",
-        "link": "https://www.lacapital.com.ar/ovacion/messi-hablo-personalmente-un-delantero-argentino-convencerlo-que-vaya-uno-sus-clubes-n10300341.html",
-        "image": "https://media.lacapital.com.ar/p/9b01ca66660beb55568a7dd474213e24/adjuntos/203/imagenes/103/622/0103622004/1200x675/smart/image-2.jpg",
-        "summary": "El rosarino campeón del mundo se comunicó con Pablo Pino, el jugador que más goles hizo este año en todas las categorías del fútbol argentino",
-        "pubDate": "2026-12-30T18:57:00+00:00",
         "approxTime": false
       }
     ]
