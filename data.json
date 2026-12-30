@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:31:04.393341+00:00",
+  "generatedAt": "2026-12-30T10:01:18.949158+00:00",
   "sites": {
     "rosario3": [
       {
@@ -31,10 +31,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Tras una tarde agobiante, Rosario espera tormentas fuertes y un descenso de temperatura",
+        "title": "El clima en Rosario: alerta por tormentas fuertes para este miércoles y sol en Año Nuevo",
         "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-calor-alerta-por-tormentas-y-alivio-para-ano-nuevo-20261229-0001.html",
-        "image": "https://www.rosario3.com/__export/1798571354256/sites/rosario3/img/2026/12/29/calor_rosario.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico emitió un alerta amarillo para la madrugada y naranja para la mañana del miércoles en Rosario y otros tres departamentos del sur santafesino. Se esperan lluvias intensas, posible caída de granizo y ráfagas superiores a los 90 km h",
+        "image": "https://www.rosario3.com/__export/1791380182964/sites/rosario3/img/2026/10/07/tormenton1_2.jpg_928314581.jpg",
+        "summary": "El Servicio Meteorológico emitió un alerta naranja para la mañana que comprende a Rosario y otros tres departamentos del sur santafesino. Se esperan lluvias intensas, posible caída de granizo y ráfagas superiores a los 90 km h",
         "pubDate": "2026-12-29T11:57:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Rosario también tuvo su marcha en repudio al ataque militar de Estados Unidos contra Cuba",
+        "link": "https://www.lacapital.com.ar/rosario-tambien-tuvo-su-marcha-repudio-al-ataque-militar-estados-unidos-contra-cuba-n10300199.html",
+        "image": "https://media.lacapital.com.ar/p/213f5898c4b17a7bd10aed086f5cb836/adjuntos/203/imagenes/103/620/0103620695/1200x675/smart/cuba2.jpg",
+        "summary": "Distintas organizaciones se movilizaron por el centro de Rosario. Cuestionaron la ofensiva militar estadounidense y el posicionamiento del gobierno argentino",
+        "pubDate": "2026-12-30T09:50:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El periplo de la rosarina que es docente en Londres hace 20 años",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-periplo-la-rosarina-que-es-docente-londres-hace-20-anos-n10300121.html",
+        "image": "https://media.lacapital.com.ar/p/57f4c474987138eeb869bfd171d90768/adjuntos/203/imagenes/103/619/0103619785/1200x675/smart/san1.jpg",
+        "summary": "Sandra Mármora, exprofesora del Colegio Inglés y artista, se fue a Europa en 2003. Tiene a cargo el sexto grado y confía que quiere retirarse en Argentina",
+        "pubDate": "2026-12-30T09:35:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La temporada de verano ya se vive a pleno en las colonias y piletas municipales",
         "link": "https://www.lacapital.com.ar/la-ciudad/la-temporada-verano-ya-se-vive-pleno-las-colonias-y-piletas-municipales-n10300204.html",
         "image": "https://media.lacapital.com.ar/p/b1f344e0a3a5944e6fb454f7c1f578b2/adjuntos/203/imagenes/103/620/0103620741/1200x675/smart/2608abdb-5951-4688-9060-ec01dba32240.jpg",
@@ -159,19 +177,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Crecida del río Paraná: monitorean a diario la situación de El Mangrullo y estudian reforzar viviendas",
-        "link": "https://www.lacapital.com.ar/crecida-del-rio-parana-monitorean-diario-la-situacion-el-mangrullo-y-estudian-reforzar-viviendas-n10300103.html",
-        "image": "https://media.lacapital.com.ar/p/c5f21b1ca6a4a508c65e39c8142ed88f/adjuntos/203/imagenes/103/619/0103619879/1200x675/smart/mangrullo01.jpg",
-        "summary": "El agua amenaza a las viviendas construidas sobre el brazo seco del Saladillo, donde los vecinos tienen fresca la memoria de otras inundaciones",
+        "title": "Indican que a un mes de la prohibición de cuidacoches los reclamos bajaron a la mitad",
+        "link": "https://www.lacapital.com.ar/la-ciudad/indican-que-un-mes-la-prohibicion-cuidacoches-los-reclamos-bajaron-la-mitad-n10300150.html",
+        "image": "https://media.lacapital.com.ar/p/1fd3e06f8c3312fab4e2dbae4a3622ec/adjuntos/203/imagenes/103/574/0103574088/1200x675/smart/controles-cuidacoches-trapitos.png",
+        "summary": "El municipio evalúa la efectividad de la ordenanza que prohíbe la actividad de cuidacoches y se planifican programas de reinserción para enero.",
         "pubDate": "2026-12-30T09:10:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Indican que a un mes de la prohibición de cuidacoches los reclamos bajaron a la mitad",
-        "link": "https://www.lacapital.com.ar/la-ciudad/indican-que-un-mes-la-prohibicion-cuidacoches-los-reclamos-bajaron-la-mitad-n10300150.html",
-        "image": "https://media.lacapital.com.ar/p/1fd3e06f8c3312fab4e2dbae4a3622ec/adjuntos/203/imagenes/103/574/0103574088/1200x675/smart/controles-cuidacoches-trapitos.png",
-        "summary": "El municipio evalúa la efectividad de la ordenanza que prohíbe la actividad de cuidacoches y se planifican programas de reinserción para enero.",
+        "title": "Crecida del río Paraná: monitorean a diario la situación de El Mangrullo y estudian reforzar viviendas",
+        "link": "https://www.lacapital.com.ar/crecida-del-rio-parana-monitorean-diario-la-situacion-el-mangrullo-y-estudian-reforzar-viviendas-n10300103.html",
+        "image": "https://media.lacapital.com.ar/p/c5f21b1ca6a4a508c65e39c8142ed88f/adjuntos/203/imagenes/103/619/0103619879/1200x675/smart/mangrullo01.jpg",
+        "summary": "El agua amenaza a las viviendas construidas sobre el brazo seco del Saladillo, donde los vecinos tienen fresca la memoria de otras inundaciones",
         "pubDate": "2026-12-30T09:10:00+00:00",
         "approxTime": false
       },
@@ -186,19 +204,19 @@
       },
       {
         "source": "La Capital",
-        "title": "Perspectivas del mercado: la soja, entre los pronósticos de Brasil y la tensión entre Estados Unidos y China",
-        "link": "https://www.lacapital.com.ar/agro/perspectivas-del-mercado-la-soja-los-pronosticos-brasil-y-la-tension-estados-unidos-y-china-n10299949.html",
-        "image": "https://media.lacapital.com.ar/p/beb52e455111eee0f42f083cd1e4775e/adjuntos/203/imagenes/103/617/0103617855/1200x675/918x697:938x717/soja-brazil-goias-alto-paraiso-soybean.webp",
-        "summary": "Una ola de calor en el centro y norte de Brasil puso en duda la cosecha récord de soja, pero el regreso de las lluvias y la tensión comercial entre Estados Unidos y China llevaron a los fondos a recortar posiciones",
+        "title": "Central: 10 imágenes de un 2026 para el recuerdo, con un título incluido y muchísimo protagonismo",
+        "link": "https://www.lacapital.com.ar/ovacion/central-10-imagenes-un-2026-el-recuerdo-un-titulo-incluido-y-muchisimo-protagonismo-n10300023.html",
+        "image": "https://media.lacapital.com.ar/p/636f6dbd65a3f77e55e5be8ec607f82a/adjuntos/203/imagenes/103/618/0103618938/cencamlv.jpeg",
+        "summary": "La conquista de la Supercopa Internacional fue lo destacado en el año para el Canalla. Superávit en los clásicos y otros títulos en los que quedó ahí",
         "pubDate": "2026-12-30T09:00:00+00:00",
         "approxTime": false
       },
       {
         "source": "La Capital",
-        "title": "Central: 10 imágenes de un 2026 para el recuerdo, con un título incluido y muchísimo protagonismo",
-        "link": "https://www.lacapital.com.ar/ovacion/central-10-imagenes-un-2026-el-recuerdo-un-titulo-incluido-y-muchisimo-protagonismo-n10300023.html",
-        "image": "https://media.lacapital.com.ar/p/636f6dbd65a3f77e55e5be8ec607f82a/adjuntos/203/imagenes/103/618/0103618938/cencamlv.jpeg",
-        "summary": "La conquista de la Supercopa Internacional fue lo destacado en el año para el Canalla. Superávit en los clásicos y otros títulos en los que quedó ahí",
+        "title": "Perspectivas del mercado: la soja, entre los pronósticos de Brasil y la tensión entre Estados Unidos y China",
+        "link": "https://www.lacapital.com.ar/agro/perspectivas-del-mercado-la-soja-los-pronosticos-brasil-y-la-tension-estados-unidos-y-china-n10299949.html",
+        "image": "https://media.lacapital.com.ar/p/beb52e455111eee0f42f083cd1e4775e/adjuntos/203/imagenes/103/617/0103617855/1200x675/918x697:938x717/soja-brazil-goias-alto-paraiso-soybean.webp",
+        "summary": "Una ola de calor en el centro y norte de Brasil puso en duda la cosecha récord de soja, pero el regreso de las lluvias y la tensión comercial entre Estados Unidos y China llevaron a los fondos a recortar posiciones",
         "pubDate": "2026-12-30T09:00:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/04fd49f5daf7cda34dc4fdf4e39d3129/adjuntos/203/imagenes/103/620/0103620527/2026-12-29-boca-paredes.jpg",
         "summary": "Los equipos ganadores de la Copa Argentina y la Copa Uruguay jugarán en cancha neutral, y aún no se sabe si será un solo partido o será ida y vuelta",
         "pubDate": "2026-12-29T23:06:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Sortean pasajes de avión para que rosarinos que viven en el exterior puedan volver a la ciudad",
-        "link": "https://www.lacapital.com.ar/la-ciudad/sortean-pasajes-avion-que-rosarinos-que-viven-el-exterior-puedan-volver-la-ciudad-n10300190.html",
-        "image": "https://media.lacapital.com.ar/p/d79559e29aafe429c7891263e272920b/adjuntos/203/imagenes/103/620/0103620560/1200x675/smart/imagefly.jpg",
-        "summary": "La iniciativa es impulsada por la Municipalidad de Rosario junto con la aerolínea World2Fly. Está destinada a quienes residen en Europa y Asia. Cómo participar y cuándo se realizará el sorteo.",
-        "pubDate": "2026-12-29T22:57:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "¿Mesa adentro o afuera?: cómo estará el tiempo en Rosario para recibir el 2027",
-        "link": "https://www.lacapital.com.ar/la-ciudad/mesa-adentro-o-afuera-como-estara-el-tiempo-rosario-recibir-el-2027-n10300187.html",
-        "image": "https://media.lacapital.com.ar/p/43f2c54c18d47e9bf0c8de3c17f0a761/adjuntos/203/imagenes/103/620/0103620537/1200x675/smart/imagemesa.jpg",
-        "summary": "Tras una jornada de miércoles con tormentas y fuertes ráfagas de viento, las condiciones meteorológicas cambiarán para el último día del año. Qué anticipa el pronóstico para la noche del brindis.",
-        "pubDate": "2026-12-29T22:49:00+00:00",
         "approxTime": false
       }
     ]
