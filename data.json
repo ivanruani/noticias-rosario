@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:31:00.724698+00:00",
+  "generatedAt": "2026-12-31T10:01:20.459439+00:00",
   "sites": {
     "rosario3": [
       {
@@ -22,19 +22,19 @@
       },
       {
         "source": "Rosario3",
-        "title": "El Gordo Velázquez, el transero que operó en Villa Gobernador Gálvez y quedó ligado a dos homicidios en Rosario y la región",
-        "link": "https://www.rosario3.com/policiales/el-gordo-velazquez-el-transero-que-opero-en-villa-gobernador-galvez-y-quedo-ligado-a-dos-homicidios-en-rosario-y-la-region-20261230-0076.html",
-        "image": "https://www.rosario3.com/__export/1796503067073/sites/rosario3/img/2026/12/05/profugado.jpg_429292019.jpg",
-        "summary": "La banda operaba en La Tablita y Costa Esperanza y tenía una estructura dedicada al narcomenudeo, los ataques a tiros y los crímenes por encargo. Hay 14 imputados, entre ellos el presunto jefe, señalado por dos asesinatos, una tentativa de homicidio y otros hechos violentos. El…",
-        "pubDate": "2026-12-30T11:58:00+00:00",
+        "title": "El clima en Rosario: un respiro térmico para el último día del 2026",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-un-respiro-termico-para-el-ultimo-dia-del-2026-20261231-0001.html",
+        "image": "https://www.rosario3.com/__export/1798371630589/sites/rosario3/img/2026/12/27/soleado.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico Nacional pronostica para este jueves una jornada con buen tiempo, cielo algo nublado y una temperatura máxima de 27º C. El 2027 llega con algo más de calor y nubes. Las previsiones para el fin de semana",
+        "pubDate": "2026-12-31T11:58:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Latam suspenderá los vuelos directos entre Rosario y Lima desde mayo de 2027",
-        "link": "https://www.rosario3.com/informaciongeneral/latam-suspendera-los-vuelos-directos-entre-rosario-y-lima-desde-mayo-de-2027-20261230-0068.html",
-        "image": "https://www.rosario3.com/__export/1798663250817/sites/rosario3/img/2026/12/30/aerolinea_latam.jpg_1825222445.jpg",
-        "summary": "La compañía atribuyó la decisión al desempeño comercial de la ruta y a la planificación de sus itinerarios. Los pasajeros con reservas posteriores a esa fecha podrán modificar el recorrido, adelantar el viaje o pedir el reintegro total",
+        "title": "El Gordo Velázquez, el transero que operó en Villa Gobernador Gálvez y quedó ligado a dos homicidios en Rosario y la región",
+        "link": "https://www.rosario3.com/policiales/el-gordo-velazquez-el-transero-que-opero-en-villa-gobernador-galvez-y-quedo-ligado-a-dos-homicidios-en-rosario-y-la-region-20261230-0076.html",
+        "image": "https://www.rosario3.com/__export/1796503067073/sites/rosario3/img/2026/12/05/profugado.jpg_429292019.jpg",
+        "summary": "La banda operaba en La Tablita y Costa Esperanza y tenía una estructura dedicada al narcomenudeo, los ataques a tiros y los crímenes por encargo. Hay 14 imputados, entre ellos el presunto jefe, señalado por dos asesinatos, una tentativa de homicidio y otros hechos violentos. El…",
         "pubDate": "2026-12-30T11:57:00+00:00",
         "approxTime": true
       },
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El Hospital Animal de Rosario amplió sus instalaciones y sumó prestaciones de alta complejidad",
+        "link": "https://www.lacapital.com.ar/el-hospital-animal-rosario-amplio-sus-instalaciones-y-sumo-prestaciones-alta-complejidad-n10300399.html",
+        "image": "https://media.lacapital.com.ar/p/3167fd0b9cc1aa93f98b95360cb3231f/adjuntos/203/imagenes/103/622/0103622642/1200x675/smart/image-31.jpg",
+        "summary": "El municipio inauguró una nueva etapa en el hospital veterinario, con equipos de diagnóstico por imágenes, quirófanos mejorados, internación y aislamiento",
+        "pubDate": "2026-12-31T09:40:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Ya se venden los pasajes para el crucero fluvial que unirá Rosario, Paraná y Santa Fe",
+        "link": "https://www.lacapital.com.ar/la-ciudad/ya-se-venden-los-pasajes-el-crucero-fluvial-que-unira-rosario-parana-y-santa-fe-n10300316.html",
+        "image": "https://media.lacapital.com.ar/p/0a90a112b0ed15e85d10454a83bc4e23/adjuntos/203/imagenes/103/621/0103621852/1200x675/smart/crucero-fluvial1.webp",
+        "summary": "El primer viaje desde Rosario será el 15 de marzo. Los pasajeros embarcarán desde los muelles de la Estación Fluvial para navegar durante dos días",
+        "pubDate": "2026-12-31T09:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Turismo de reuniones: los eventos en Rosario aumentaron un 32% en 2026",
         "link": "https://www.lacapital.com.ar/la-ciudad/turismo-reuniones-los-eventos-rosario-aumentaron-un-32-2026-n10300296.html",
         "image": "https://media.lacapital.com.ar/p/ed54e139055d20b6058a0edd9d700732/adjuntos/203/imagenes/103/621/0103621429/1200x675/smart/82558879.jpg",
@@ -159,10 +177,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Los taxis eléctricos se suman por goteo y piden más crédito",
-        "link": "https://www.lacapital.com.ar/la-ciudad/los-taxis-electricos-se-suman-goteo-y-piden-mas-credito-n10300358.html",
-        "image": "https://media.lacapital.com.ar/p/931ccc9d4250d01952ba1e4421566267/adjuntos/203/imagenes/103/622/0103622368/1200x675/smart/taxielectrico.jpg",
-        "summary": "Los taxis eléctricos e híbridos suman unidades, pero el sector reclama mayor acceso al crédito prendario para facilitar la renovación de unidades",
+        "title": "Inteligencia artificial: cómo recibir cada mañana el clima y los precios en el celular",
+        "link": "https://www.lacapital.com.ar/agro/inteligencia-artificial-como-recibir-cada-manana-el-clima-y-los-precios-el-celular-n10300174.html",
+        "image": "https://media.lacapital.com.ar/p/4c8b013d83254c599bd97fba6fe17885/adjuntos/203/imagenes/103/620/0103620423/1200x675/935x546:955x566/nokia-1100-el-campo.png",
+        "summary": "La inteligencia artificial está en su momento Nokia 1100: le falta mucho, pero ya es muy útil. El paso que sigue es pasar de preguntarle cosas a encargarle una tarea diaria. Se puede probar gratis y se configura en minutos.",
         "pubDate": "2026-12-31T09:10:00+00:00",
         "approxTime": false
       },
@@ -177,10 +195,10 @@
       },
       {
         "source": "La Capital",
-        "title": "Inteligencia artificial: cómo recibir cada mañana el clima y los precios en el celular",
-        "link": "https://www.lacapital.com.ar/agro/inteligencia-artificial-como-recibir-cada-manana-el-clima-y-los-precios-el-celular-n10300174.html",
-        "image": "https://media.lacapital.com.ar/p/4c8b013d83254c599bd97fba6fe17885/adjuntos/203/imagenes/103/620/0103620423/1200x675/935x546:955x566/nokia-1100-el-campo.png",
-        "summary": "La inteligencia artificial está en su momento Nokia 1100: le falta mucho, pero ya es muy útil. El paso que sigue es pasar de preguntarle cosas a encargarle una tarea diaria. Se puede probar gratis y se configura en minutos.",
+        "title": "Los taxis eléctricos se suman por goteo y piden más crédito",
+        "link": "https://www.lacapital.com.ar/la-ciudad/los-taxis-electricos-se-suman-goteo-y-piden-mas-credito-n10300358.html",
+        "image": "https://media.lacapital.com.ar/p/931ccc9d4250d01952ba1e4421566267/adjuntos/203/imagenes/103/622/0103622368/1200x675/smart/taxielectrico.jpg",
+        "summary": "Los taxis eléctricos e híbridos suman unidades, pero el sector reclama mayor acceso al crédito prendario para facilitar la renovación de unidades",
         "pubDate": "2026-12-31T09:10:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8bceb45fa3cc2ec0703ea49b7ae43695/adjuntos/203/imagenes/103/622/0103622678/2026-12-30-dolce.jpg",
         "summary": "El dirigente socialista avanza en la articulación de un espacio multipartidario con referentes del PDP, la UCR, el PRO, UNO y el PS. La Fundación 2124, su experiencia en la gestión provincial y sus antecedentes electorales forman parte de su construcción política hacia 2027",
         "pubDate": "2026-12-30T23:45:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Confirmaron la pena a Morena Rial y le concedieron la libertad condicional",
-        "link": "https://www.lacapital.com.ar/policiales/confirmaron-la-pena-morena-rial-y-le-concedieron-la-libertad-condicional-n10300393.html",
-        "image": "https://media.lacapital.com.ar/p/ac06851cbc9cfa17ed52a04c41fde0f7/adjuntos/203/imagenes/103/622/0103622605/2026-12-30-morena-rial.jpg",
-        "summary": "La Justicia ratificó la condena de 3 años por tres casos de robo",
-        "pubDate": "2026-12-30T23:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ocho presos por una red de extorsiones a rosarinos que buscaban servicios sexuales por internet",
-        "link": "https://www.lacapital.com.ar/policiales/ocho-presos-una-red-extorsiones-rosarinos-que-buscaban-servicios-sexuales-internet-n10300392.html",
-        "image": "https://media.lacapital.com.ar/p/9b9e152231897eaa54521e926f597971/adjuntos/203/imagenes/103/622/0103622594/1200x675/smart/imagedetenido.jpg",
-        "summary": "En la audiencia imputativa se les atribuyeron 43 hechos de extorsión, consumados o en grado de tentativa. La banda operaba desde cárceles bonaerenses y exigía falsas multas bajo amenazas de muerte en nombre de Los Monos.",
-        "pubDate": "2026-12-30T23:08:00+00:00",
         "approxTime": false
       }
     ]
