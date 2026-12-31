@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-31T11:31:06.127546+00:00",
+  "generatedAt": "2026-12-31T12:01:24.884711+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Cuando el río suena: el Paraná superó los seis metros en la ciudad de Santa Fe y avanza sobre el borde de la bota",
+        "link": "https://www.rosario3.com/informaciongeneral/cuando-el-rio-suena-el-parana-supero-los-seis-metros-en-la-ciudad-de-santa-fe-y-avanza-sobre-el-borde-de-la-bota-20261231-0006.html",
+        "image": "https://www.rosario3.com/__export/1798715959743/sites/rosario3/img/2026/12/31/sfe.jpg_928314581.jpg",
+        "summary": "El caudal fluvial alcanzó una marca de 6,05 metros frente al puerto santafesino, un registro que sobrepasó los umbrales de evacuación antes de lo proyectado. La compleja situación en parajes costeros como Alto Verde, San José del Rincón, Arroyo Leyes y Helvecia, y el impacto del…",
+        "pubDate": "2026-12-31T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "El año en 10 títulos: las notas más leídas de Rosario3 en 2026",
         "link": "https://www.rosario3.com/especiales/el-ano-en-10-titulos-las-notas-mas-leidas-de-rosario3-en-2026-20261229-0063.html",
         "image": "https://www.rosario3.com/__export/1798572922389/sites/rosario3/img/2026/12/29/leidas.jpg_884507103.jpg",
         "summary": "Despedidas históricas, polémicas virales, investigaciones y relatos conmovedores. Qué pasó en cada uno de los sucesos que marcaron la agenda y generaron mayor impacto en este diario digital",
-        "pubDate": "2026-12-29T12:00:00+00:00",
+        "pubDate": "2026-12-29T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,16 +26,7 @@
         "link": "https://www.rosario3.com/especiales/las-imagenes-de-este-2026-que-se-va-el-ano-resumido-en-las-fotos-mas-impactantes-de-rosario3-20261228-0066.html",
         "image": "https://www.rosario3.com/__export/1798567676989/sites/rosario3/img/2026/12/28/okfinal.jpg_349986996.jpg",
         "summary": "El 2026 fue un año de grandes coberturas periodísticas y fotográficas, al ritmo de los grandes eventos que se vivieron en la ciudad, el país y el planeta. El Mundial, la histórica visita del Papa León XIV, los Juegos Suramericanos, las repercusiones por las muertes de Jorge…",
-        "pubDate": "2026-12-28T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El clima en Rosario: un respiro térmico para el último día del 2026",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-un-respiro-termico-para-el-ultimo-dia-del-2026-20261231-0001.html",
-        "image": "https://www.rosario3.com/__export/1798371630589/sites/rosario3/img/2026/12/27/soleado.jpg_1825222445.jpg",
-        "summary": "El Servicio Meteorológico Nacional pronostica para este jueves una jornada con buen tiempo, cielo algo nublado y una temperatura máxima de 27º C. El 2027 llega con algo más de calor y nubes. Las previsiones para el fin de semana",
-        "pubDate": "2026-12-31T11:58:00+00:00",
+        "pubDate": "2026-12-28T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -58,11 +58,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "La venta de autos cayó 10,2% en 2026, pese a la recuperación de los últimos meses: cuáles fueron los más vendidos",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-venta-de-autos-cayo-102-en-2026-pese-a-la-recuperacion-de-los-ultimos-meses-cuales-fueron-los-mas-vendidos-20261230-0078.html",
-        "image": "https://www.rosario3.com/__export/1798679168173/sites/rosario3/img/2026/12/30/cronos.jpg_1825222445.jpg",
-        "summary": "Se patentaron 549.716 vehículos durante el año, con Toyota al frente del ranking de marcas y el Fiat Cronos como el modelo más elegido",
-        "pubDate": "2026-12-30T11:54:00+00:00",
+        "title": "El estremecedor relato de la esposa del arquero de Santos que murió en Brasil: \"No pude agarrar a mi hijo, fallé\"",
+        "link": "https://www.rosario3.com/deportes/el-estremecedor-relato-de-la-esposa-del-arquero-de-santos-que-murio-en-brasil-no-pude-agarrar-a-mi-hijo-falle-20261231-0008.html",
+        "image": "https://www.rosario3.com/__export/1798716678245/sites/rosario3/img/2026/12/31/diogenes_vinicius.jpg_928314579.jpg",
+        "summary": "María Clara Coutinho publicó en sus redes sociales un comunicado donde describió los instantes previos al incidente en Búzios en el que murió su marido, Diógenes Vinicius, el hijo de 11 meses de ambos, la niñera y su suegra",
+        "pubDate": "2026-12-31T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -85,11 +85,29 @@
       },
       {
         "source": "Rosario3",
+        "title": "El clima en Rosario: un respiro térmico para el último día del 2026",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-un-respiro-termico-para-el-ultimo-dia-del-2026-20261231-0001.html",
+        "image": "https://www.rosario3.com/__export/1798371630589/sites/rosario3/img/2026/12/27/soleado.jpg_1825222445.jpg",
+        "summary": "El Servicio Meteorológico Nacional pronostica para este jueves una jornada con buen tiempo, cielo algo nublado y una temperatura máxima de 27º C. El 2027 llega con algo más de calor y nubes. Las previsiones para el fin de semana",
+        "pubDate": "2026-12-31T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "La industria y el comercio profundizaron la caída de la actividad económica en Santa Fe",
         "link": "https://www.rosario3.com/-economia-negocios-agro-/la-industria-y-el-comercio-profundizaron-la-caida-de-la-actividad-economica-en-santa-fe-20261230-0072.html",
         "image": "https://www.rosario3.com/__export/1798666956044/sites/rosario3/img/2026/12/30/industria.jpg_1825222445.jpg",
         "summary": "El indicador del Ipec registró una contracción interanual del 3% en octubre y acumuló una caída del 1,3% entre enero y octubre. La industria manufacturera fue el sector que más aportó al retroceso, mientras que solo cuatro actividades mostraron variaciones positivas",
-        "pubDate": "2026-12-30T11:51:00+00:00",
+        "pubDate": "2026-12-30T11:50:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "La venta de autos cayó 10,2% en 2026, pese a la recuperación de los últimos meses: cuáles fueron los más vendidos",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-venta-de-autos-cayo-102-en-2026-pese-a-la-recuperacion-de-los-ultimos-meses-cuales-fueron-los-mas-vendidos-20261230-0078.html",
+        "image": "https://www.rosario3.com/__export/1798679168173/sites/rosario3/img/2026/12/30/cronos.jpg_1825222445.jpg",
+        "summary": "Se patentaron 549.716 vehículos durante el año, con Toyota al frente del ranking de marcas y el Fiat Cronos como el modelo más elegido",
+        "pubDate": "2026-12-30T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/violento-choque-frontal-en-la-ruta-18-un-auto-quedo-destruido-tras-impactar-contra-un-camion-20261230-0077.html",
         "image": "https://www.rosario3.com/__export/1798674093745/sites/rosario3/img/2026/12/30/whatsapp_image_2026-12-30_at_20_14_10.jpeg_982625323.jpeg",
         "summary": "La conductora del auto se habría cruzado de carril e impactó contra el transporte de carga, que circulaba en sentido Pergamino-Rosario. El camionero y su pareja resultaron ilesos",
-        "pubDate": "2026-12-30T11:50:00+00:00",
+        "pubDate": "2026-12-30T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +125,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/un-auto-se-incrusto-en-una-farmacia-tras-un-choque-en-pleno-centro-de-rosario-20261230-0071.html",
         "image": "https://www.rosario3.com/__export/1798666606263/sites/rosario3/img/2026/12/30/farmacia.jpg_982625323.jpg",
         "summary": "Dos vehículos protagonizaron una fuerte colisión durante la tarde de este miércoles en la intersección de Moreno y 3 de Febrero y uno de ellos terminó en el interior de un local comercial que ya había sido afectado por un episodio idéntico en 2019. Una de las empleadas requirió…",
-        "pubDate": "2026-12-30T11:49:00+00:00",
+        "pubDate": "2026-12-30T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -116,29 +134,20 @@
         "link": "https://www.rosario3.com/informaciongeneral/latam-suspendera-los-vuelos-directos-entre-rosario-y-lima-desde-mayo-de-2027-20261230-0068.html",
         "image": "https://www.rosario3.com/__export/1798663250817/sites/rosario3/img/2026/12/30/aerolinea_latam.jpg_1825222445.jpg",
         "summary": "La compañía atribuyó la decisión al desempeño comercial de la ruta y a la planificación de sus itinerarios. Los pasajeros con reservas posteriores a esa fecha podrán modificar el recorrido, adelantar el viaje o pedir el reintegro total",
-        "pubDate": "2026-12-30T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Ola de calor en el norte argentino: al menos 40 muertes vinculadas a las temperaturas extremas",
-        "link": "https://www.rosario3.com/informaciongeneral/ola-de-calor-en-el-norte-argentino-al-menos-40-muertes-vinculadas-a-las-temperaturas-extremas-20261230-0064.html",
-        "image": "https://www.rosario3.com/__export/1798661597953/sites/rosario3/img/2026/12/30/caloragua.jpg_982625323.jpg",
-        "summary": "Jujuy registró 34 fallecimientos de adultos mayores entre el 24 y el 27 de diciembre, mientras que Salta reportó otros seis casos. Las sensaciones térmicas alcanzaron los 55 grados en algunas localidades y los cortes de luz y agua agravaron la emergencia sanitaria",
-        "pubDate": "2026-12-30T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Avanza la obra para poner en funcionamiento el estadio Arena de Rosario para más de 10 mil espectadores",
-        "link": "https://www.rosario3.com/informaciongeneral/avanza-la-obra-para-poner-en-funcionamiento-el-estadio-arena-de-rosario-para-mas-de-10-mil-espectadores-20261230-0062.html",
-        "image": "https://www.rosario3.com/__export/1798659789892/sites/rosario3/img/2026/12/30/rosario_arena_-14-.jpeg_1378162447.jpeg",
-        "summary": "Con cerca de 40 trabajadores en actividad y tres frentes de obra simultáneos, el proyecto comienza a materializar una nueva infraestructura para espectáculos, entretenimiento y convenciones",
         "pubDate": "2026-12-30T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Quini 6 vacante: de cuánto será el pozo acumulado del primer sorteo de 2027",
+        "link": "https://www.lacapital.com.ar/informacion-general/quini-6-vacante-cuanto-sera-el-pozo-acumulado-del-primer-sorteo-2027-n10300424.html",
+        "image": "https://media.lacapital.com.ar/p/32d2f865c708157b94d719e0231cf1f2/adjuntos/203/imagenes/103/180/0103180768/2026-05-27-quini-6.jpg",
+        "summary": "No hubo afortunados entre los principales premios de las modalidades más importantes, pero la contracara fue el Siempre Sale con 18 ganadores",
+        "pubDate": "2026-12-31T11:34:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Timbúes despidió el año junto al comercio local con música, premios y una multitudinaria celebración",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/7f753aa0af648aade3b384335bba11d4/adjuntos/203/imagenes/103/622/0103622770/2026-12-30-quini-6.jpg",
         "summary": "Hubo dos ganadores santafesinos entre los que acertaron cinco números en el Siempre Sale",
         "pubDate": "2026-12-31T00:32:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Avanza la obra para poner en funcionamiento el estadio Arena de Rosario para más de 10 mil espectadores",
-        "link": "https://www.lacapital.com.ar/la-ciudad/avanza-la-obra-poner-funcionamiento-el-estadio-arena-rosario-mas-10-mil-espectadores-n10300406.html",
-        "image": "https://media.lacapital.com.ar/p/9a210e0e59da0e87940d83b21748df47/adjuntos/203/imagenes/103/622/0103622724/2026-12-30-javkin-invencible-1.jpg",
-        "summary": "Con cerca de 40 trabajadores en actividad y tres frentes de obra simultáneos, el proyecto comienza a materializar una nueva infraestructura para espectáculos, entretenimiento y convenciones",
-        "pubDate": "2026-12-31T00:14:21+00:00",
         "approxTime": false
       }
     ]
