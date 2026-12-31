@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:31:09.979859+00:00",
+  "generatedAt": "2026-12-31T00:01:35.268613+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Carlos Dolce: la arquitectura política de una amplia avenida en Villa Gobernador Gálvez",
+        "link": "https://www.lacapital.com.ar/politica/carlos-dolce-la-arquitectura-politica-una-amplia-avenida-villa-gobernador-galvez-n10300398.html",
+        "image": "https://media.lacapital.com.ar/p/8bceb45fa3cc2ec0703ea49b7ae43695/adjuntos/203/imagenes/103/622/0103622678/2026-12-30-dolce.jpg",
+        "summary": "El dirigente socialista avanza en la articulación de un espacio multipartidario con referentes del PDP, la UCR, el PRO, UNO y el PS. La Fundación 2124, su experiencia en la gestión provincial y sus antecedentes electorales forman parte de su construcción política hacia 2027",
+        "pubDate": "2026-12-30T23:45:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Confirmaron la pena a Morena Rial y le concedieron la libertad condicional",
         "link": "https://www.lacapital.com.ar/policiales/confirmaron-la-pena-morena-rial-y-le-concedieron-la-libertad-condicional-n10300393.html",
         "image": "https://media.lacapital.com.ar/p/ac06851cbc9cfa17ed52a04c41fde0f7/adjuntos/203/imagenes/103/622/0103622605/2026-12-30-morena-rial.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/1dd7f1b9c882031a9375accd7c265510/adjuntos/203/imagenes/103/622/0103622160/rios2.jpg",
         "summary": "El volante, ex Independiente Rivadavia de Mendoza, pasó la revisión médica y tuvo su primera práctica en Rosario. Ya es uno más en el mundo leproso",
         "pubDate": "2026-12-30T19:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los Menores, desde adentro: cómo nació la temida banda narco en el barrio 7 de Septiembre",
-        "link": "https://www.lacapital.com.ar/policiales/los-menores-adentro-como-nacio-la-temida-banda-narco-el-barrio-7-septiembre-n10300294.html",
-        "image": "https://media.lacapital.com.ar/p/ef628d3d5256da47b79e953b5b2b4e8e/adjuntos/203/imagenes/103/622/0103622225/1200x675/smart/imagecarcel.jpg",
-        "summary": "Los vecinos del barrio de la zona noroeste de Rosario reconstruyen los orígenes de la organización liderada por Matías Gazzani. Los vínculos con Los Monos, la presunta complicidad policial y el salto de las calles del barrio a los negocios millonarios con criptomonedas.",
-        "pubDate": "2026-12-30T19:27:00+00:00",
         "approxTime": false
       }
     ]
