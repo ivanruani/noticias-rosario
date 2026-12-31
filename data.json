@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:01:18.440118+00:00",
+  "generatedAt": "2026-12-31T02:31:13.221977+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El tiempo en Rosario: fin de año despejado y con 27º de máxima",
+        "link": "https://www.lacapital.com.ar/el-tiempo-rosario-fin-ano-despejado-y-27-maxima-n10300417.html",
+        "image": "https://media.lacapital.com.ar/p/cd88130ccc9111e86795f9046aa26df7/adjuntos/203/imagenes/103/622/0103622860/2026-12-30-clima-by-vbenedetto-80591043.jpg",
+        "summary": "2027 empezaría con algunas nubes, vientos leves y la temperatura trepando a 30º",
+        "pubDate": "2026-12-31T02:25:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "A la ola de calor, Rio de Janeiro le suma cortes de electricidad",
+        "link": "https://www.lacapital.com.ar/informacion-general/a-la-ola-calor-rio-janeiro-le-suma-cortes-electricidad-n10300416.html",
+        "image": "https://media.lacapital.com.ar/p/45e7523fef9175bbe9d2d2d0c3aad632/adjuntos/203/imagenes/103/622/0103622838/2026-12-30-rio-janeiro-82991684.jpg",
+        "summary": "Muchos cariocas y turistas eligieron quedarse en la playa por la noche para mitigar el calor",
+        "pubDate": "2026-12-31T02:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Se despertó el Manchester United de Pochettino y sumó dos victorias al hilo",
         "link": "https://www.lacapital.com.ar/ovacion/se-desperto-el-manchester-united-pochettino-y-sumo-dos-victorias-al-hilo-n10300414.html",
         "image": "https://media.lacapital.com.ar/p/43140a9602fe9bc592a5f2800940d54b/adjuntos/203/imagenes/103/622/0103622817/2026-12-30-pochettino.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/35133efca1d04273f8b455dcff465dcb/adjuntos/203/imagenes/103/622/0103622032/1200x675/smart/leon-xiv-3012.jpg",
         "summary": "El líder de la iglesia católica exigió el fin de la tensión entre ambos países e instó a un camino de diálogo y paz",
         "pubDate": "2026-12-30T21:22:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La creciente del río Paraná impacta en la flora y la fauna del humedal",
-        "link": "https://www.lacapital.com.ar/la-ciudad/la-creciente-del-rio-parana-impacta-la-flora-y-la-fauna-del-humedal-n10300132.html",
-        "image": "https://media.lacapital.com.ar/p/3b5c9d20bec6189ecac65c9e2b759063/adjuntos/203/imagenes/103/619/0103619793/1200x675/smart/image-2026-12-29t150835795.jpg",
-        "summary": "Si bien crece la biodiversidad, hay animales en peligro por su acceso a la traza Rosario-Victoria, a las ciudades de la costa santafesina y por la caza furtiva",
-        "pubDate": "2026-12-30T21:21:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La actividad económica de Santa Fe sumó su cuarta caída consecutiva en octubre",
-        "link": "https://www.lacapital.com.ar/economia/la-actividad-economica-santa-fe-sumo-su-cuarta-caida-consecutiva-octubre-n10300347.html",
-        "image": "https://media.lacapital.com.ar/p/b04bbc51f15a71c45ae1305b0b3c19ba/adjuntos/203/imagenes/103/487/0103487707/1200x675/536x350:556x370/industria.jpeg",
-        "summary": "El indicador que difundió el Ipec mostró una contracción de 3% en el décimo mes del año. En el acumulado de 2026 el derrumbe es del 1,3%. Fuerte incidencia de la debacle industrial",
-        "pubDate": "2026-12-30T21:20:00+00:00",
         "approxTime": false
       }
     ]
