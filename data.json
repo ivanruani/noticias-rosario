@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:01:25.557434+00:00",
+  "generatedAt": "2026-12-31T11:31:06.127546+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Timbúes despidió el año junto al comercio local con música, premios y una multitudinaria celebración",
+        "link": "https://www.lacapital.com.ar/la-region/timbues-despidio-el-ano-junto-al-comercio-local-musica-premios-y-una-multitudinaria-celebracion-n10300377.html",
+        "image": "https://media.lacapital.com.ar/p/4676a8d4e2487bc0926b299b3fff96db/adjuntos/203/imagenes/103/622/0103622367/1200x675/smart/timbues-fiesta.jpg",
+        "summary": "El Parque Urbano Comunal fue escenario de una jornada que reunió a familias, emprendedores y comerciantes y se entregaron los premios del concurso de vidrieras",
+        "pubDate": "2026-12-31T11:00:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El Hospital Animal de Rosario amplió sus instalaciones y sumó prestaciones de alta complejidad",
         "link": "https://www.lacapital.com.ar/el-hospital-animal-rosario-amplio-sus-instalaciones-y-sumo-prestaciones-alta-complejidad-n10300399.html",
         "image": "https://media.lacapital.com.ar/p/3167fd0b9cc1aa93f98b95360cb3231f/adjuntos/203/imagenes/103/622/0103622642/1200x675/smart/image-31.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9a210e0e59da0e87940d83b21748df47/adjuntos/203/imagenes/103/622/0103622724/2026-12-30-javkin-invencible-1.jpg",
         "summary": "Con cerca de 40 trabajadores en actividad y tres frentes de obra simultáneos, el proyecto comienza a materializar una nueva infraestructura para espectáculos, entretenimiento y convenciones",
         "pubDate": "2026-12-31T00:14:21+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Carlos Dolce: la arquitectura política de una amplia avenida en Villa Gobernador Gálvez",
-        "link": "https://www.lacapital.com.ar/politica/carlos-dolce-la-arquitectura-politica-una-amplia-avenida-villa-gobernador-galvez-n10300398.html",
-        "image": "https://media.lacapital.com.ar/p/8bceb45fa3cc2ec0703ea49b7ae43695/adjuntos/203/imagenes/103/622/0103622678/2026-12-30-dolce.jpg",
-        "summary": "El dirigente socialista avanza en la articulación de un espacio multipartidario con referentes del PDP, la UCR, el PRO, UNO y el PS. La Fundación 2124, su experiencia en la gestión provincial y sus antecedentes electorales forman parte de su construcción política hacia 2027",
-        "pubDate": "2026-12-30T23:45:00+00:00",
         "approxTime": false
       }
     ]
