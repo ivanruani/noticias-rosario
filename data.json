@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:01:18.130243+00:00",
+  "generatedAt": "2026-12-31T01:31:12.928433+00:00",
   "sites": {
     "rosario3": [
       {
@@ -85,10 +85,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "Avanza la obra para poner en funcionamiento el estadio Arena de Rosario para más de 10 mil espectadores",
-        "link": "https://www.rosario3.com/informaciongeneral/avanza-la-obra-para-poner-en-funcionamiento-el-estadio-arena-de-rosario-para-mas-de-10-mil-espectadores-20261230-0062.html",
-        "image": "https://www.rosario3.com/__export/1798659789892/sites/rosario3/img/2026/12/30/rosario_arena_-14-.jpeg_1378162447.jpeg",
-        "summary": "Con cerca de 40 trabajadores en actividad y tres frentes de obra simultáneos, el proyecto comienza a materializar una nueva infraestructura para espectáculos, entretenimiento y convenciones",
+        "title": "La venta de autos cayó 10,2% en 2026, pese a la recuperación de los últimos meses: cuáles fueron los más vendidos",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/la-venta-de-autos-cayo-102-en-2026-pese-a-la-recuperacion-de-los-ultimos-meses-cuales-fueron-los-mas-vendidos-20261230-0078.html",
+        "image": "https://www.rosario3.com/__export/1798679168173/sites/rosario3/img/2026/12/30/cronos.jpg_1825222445.jpg",
+        "summary": "Se patentaron 549.716 vehículos durante el año, con Toyota al frente del ranking de marcas y el Fiat Cronos como el modelo más elegido",
         "pubDate": "2026-12-30T11:51:00+00:00",
         "approxTime": true
       },
@@ -121,10 +121,10 @@
       },
       {
         "source": "Rosario3",
-        "title": "El director de IA de Meta dijo que los humanos son \"retrasados\" y que la tecnología \"va a ser mejor para ganar dinero\"",
-        "link": "https://www.rosario3.com/tecnologia/el-director-de-ia-de-meta-dijo-que-los-humanos-son-retrasados-y-que-la-tecnologia-va-a-ser-mejor-para-ganar-dinero-20261230-0059.html",
-        "image": "https://www.rosario3.com/__export/1798657961634/sites/rosario3/img/2026/12/30/wang.jpg_982625323.jpg",
-        "summary": "Durante una conversación de 45 minutos sobre una amplia variedad de temas, Alexandr Wang describió en reiteradas ocasiones a la inteligencia artificial como una tecnología que reemplazaría a los trabajadores y que podría tener consecuencias negativas para la sociedad",
+        "title": "Avanza la obra para poner en funcionamiento el estadio Arena de Rosario para más de 10 mil espectadores",
+        "link": "https://www.rosario3.com/informaciongeneral/avanza-la-obra-para-poner-en-funcionamiento-el-estadio-arena-de-rosario-para-mas-de-10-mil-espectadores-20261230-0062.html",
+        "image": "https://www.rosario3.com/__export/1798659789892/sites/rosario3/img/2026/12/30/rosario_arena_-14-.jpeg_1378162447.jpeg",
+        "summary": "Con cerca de 40 trabajadores en actividad y tres frentes de obra simultáneos, el proyecto comienza a materializar una nueva infraestructura para espectáculos, entretenimiento y convenciones",
         "pubDate": "2026-12-30T11:47:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Se despertó el Manchester United de Pochettino y sumó dos victorias al hilo",
+        "link": "https://www.lacapital.com.ar/ovacion/se-desperto-el-manchester-united-pochettino-y-sumo-dos-victorias-al-hilo-n10300414.html",
+        "image": "https://media.lacapital.com.ar/p/43140a9602fe9bc592a5f2800940d54b/adjuntos/203/imagenes/103/622/0103622817/2026-12-30-pochettino.jpg",
+        "summary": "Después de pasar Navidad en el último lugar de la tabla derrotó a Nottingham Forest y a Sunderland",
+        "pubDate": "2026-12-31T01:22:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "La Plata: un poste cayó sobre un motociclista y lo mató",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/b04bbc51f15a71c45ae1305b0b3c19ba/adjuntos/203/imagenes/103/487/0103487707/1200x675/536x350:556x370/industria.jpeg",
         "summary": "El indicador que difundió el Ipec mostró una contracción de 3% en el décimo mes del año. En el acumulado de 2026 el derrumbe es del 1,3%. Fuerte incidencia de la debacle industrial",
         "pubDate": "2026-12-30T21:20:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La UCR prepara una agenda nacional para conmemorar los 100 años del nacimiento de Raúl Alfonsín",
-        "link": "https://www.lacapital.com.ar/politica/la-ucr-prepara-una-agenda-nacional-conmemorar-los-100-anos-del-nacimiento-raul-alfonsin-n10300376.html",
-        "image": "https://media.lacapital.com.ar/p/0cf3c7563636266e24cb74acda53ae74/adjuntos/203/imagenes/103/622/0103622366/1200x675/smart/imageraul.jpg",
-        "summary": "Bajo el lema “Pongamos los valores de moda”, el partido realizará actividades durante todo 2027. Leonel Chiarella anunció que el acto central tendrá lugar el 12 de marzo en la ciudad de Buenos Aires.",
-        "pubDate": "2026-12-30T21:07:00+00:00",
         "approxTime": false
       }
     ]
