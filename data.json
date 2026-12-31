@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-31T19:01:18.246079+00:00",
+  "generatedAt": "2026-12-31T19:31:05.418108+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Autos y motos: se podrán transferir sin ir al Registro y la inscripción de los 0 km será digital",
+        "link": "https://www.rosario3.com/-economia-negocios-agro-/autos-y-motos-se-podran-transferir-sin-ir-al-registro-y-la-inscripcion-de-los-0-km-sera-digital-20261231-0028.html",
+        "image": "https://www.rosario3.com/__export/1798729818250/sites/rosario3/img/2026/12/31/whatsapp_image_2023-01-23_at_12_51_47.jpeg_928314580.jpeg",
+        "summary": "La nueva modalidad permitirá completar los trámites de compraventa de vehículos usados de manera remota, con validación biométrica y firma digital. Además, la inscripción inicial de autos y motos nuevos será obligatoriamente online desde febrero",
+        "pubDate": "2026-12-31T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "El arduo trabajo de evacuar el ganado de las islas en medio de la crecida del Paraná",
         "link": "https://www.rosario3.com/informaciongeneral/el-arduo-trabajo-de-evacuar-el-ganado-de-las-islas-en-medio-de-la-crecida-del-parana-20261231-0014.html",
         "image": "https://www.rosario3.com/__export/1798720643149/sites/rosario3/img/2026/12/31/ganado1.jpg_928314581.jpg",
         "summary": "El transportista fluvial Ignacio Guidobaldi detalló el operativo que se despliega en el humedal por el avance hídrico. El proceso se inició en otoño de manera preventiva por el fenómeno de El Niño con los animales de consumo y actualmente atraviesa su etapa final con el retiro…",
-        "pubDate": "2026-12-31T12:00:00+00:00",
+        "pubDate": "2026-12-31T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Crecida del Paraná: las imágenes de la costanera de Santa Fe bajo agua",
+        "link": "https://www.rosario3.com/informaciongeneral/crecida-del-parana-las-imagenes-de-la-costanera-de-santa-fe-bajo-agua-20261231-0037.html",
+        "image": "https://www.rosario3.com/__export/1798736336320/sites/rosario3/img/2026/12/31/costa_santa_fe_1.jpg_928314581.jpg",
+        "summary": "La altura del río en la capital provincial marcó 6,09 metros este 31 de diciembre, muy por encima de los niveles de alerta y de evacuación. La masa hídrica cubrió por completo el Paseo de los Pescadores, en la Costanera Oeste",
+        "pubDate": "2026-12-31T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -17,24 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/parques-nacionales-aumentan-las-multas-por-hacer-fuego-en-zonas-protegidas-durante-una-emergencia-20261231-0034.html",
         "image": "https://www.rosario3.com/__export/1798733134036/sites/rosario3/img/2026/12/31/trabajo_coordinado_fuego_pn_ibera_01.jpg_928314580.jpg",
         "summary": "Las sanciones ordinarias irán de los $4 millones a los $24 millones para quienes incumplan las restricciones vigentes. En los casos de mayor gravedad, las multas podrán llegar a los $140 millones",
-        "pubDate": "2026-12-31T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Paraná crece y complica a los pescadores, pero el río promete revancha",
-        "link": "https://www.rosario3.com/informaciongeneral/el-parana-crece-y-complica-a-los-pescadores-pero-el-rio-promete-revancha-20261231-0022.html",
-        "image": "https://www.rosario3.com/__export/1798723220365/sites/rosario3/img/2026/12/31/pesca1.jpg_928314581.jpg",
-        "summary": "Frente al avance del agua que complica a familias costeras y paraliza la actividad comercial en la zona de Villa Gobernador Gálvez y el sur provincial, los trabajadores del sector afrontan semanas críticas por el arrastre de ramas y camalotes. Sin embargo, destacan el beneficio…",
-        "pubDate": "2026-12-31T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "\"¿Cómo hacemos para confiar en la Justicia?”: la dura crítica de la madre de Facundo Gorga por la readecuación de las imputaciones",
-        "link": "https://www.rosario3.com/policiales/como-hacemos-para-confiar-en-la-justicia-la-dura-critica-de-la-madre-de-facundo-gorga-por-la-readecuacion-de-las-imputaciones-20261231-0029.html",
-        "image": "https://www.rosario3.com/__export/1798730450015/sites/rosario3/img/2024/01/05/pileta_jockey_club.jpg_701006904.jpg",
-        "summary": "Luego de que el MPA desestimara investigar a las autoridades del Jockey Club, donde en 2024 falleció Facundo a sus diez años, su mamá, María José Chena, cuestionó semejante decisión y la poca “empatía” de comunicarla apenas unos días antes del nuevo aniversario de la muerte. 'El…",
         "pubDate": "2026-12-31T11:57:00+00:00",
         "approxTime": true
       },
@@ -94,20 +94,38 @@
       },
       {
         "source": "Rosario3",
-        "title": "Matilda Blanco sobre la moda en las fiestas: \"Hay mucha gente que está en el medio del agua y va a empezar el año con la ropa que puede\"",
-        "link": "https://www.rosario3.com/ocio/matilda-blanco-sobre-la-moda-en-las-fiestas-hay-mucha-gente-que-esta-en-el-medio-del-agua-y-va-a-empezar-el-ano-con-la-ropa-que-puede-20261231-0039.html",
-        "image": "https://www.rosario3.com/__export/1798739332678/sites/rosario3/img/2026/12/31/matilda.jpg_1825221572.jpg",
-        "summary": "La asesora de imagen cuestionó las exigencias de estrenar ropa para el 31 de diciembre y apuntó a las inundaciones en el Litoral",
+        "title": "\"¿Cómo hacemos para confiar en la Justicia?”: la dura crítica de la madre de Facundo Gorga por la readecuación de las imputaciones",
+        "link": "https://www.rosario3.com/policiales/como-hacemos-para-confiar-en-la-justicia-la-dura-critica-de-la-madre-de-facundo-gorga-por-la-readecuacion-de-las-imputaciones-20261231-0029.html",
+        "image": "https://www.rosario3.com/__export/1798730450015/sites/rosario3/img/2024/01/05/pileta_jockey_club.jpg_701006904.jpg",
+        "summary": "Luego de que el MPA desestimara investigar a las autoridades del Jockey Club, donde en 2024 falleció Facundo a sus diez años, su mamá, María José Chena, cuestionó semejante decisión y la poca “empatía” de comunicarla apenas unos días antes del nuevo aniversario de la muerte. 'El…",
         "pubDate": "2026-12-31T11:50:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Anmat inhibió a un laboratorio y ordenó retirar del mercado dos lotes de fentanilo y uno de ranitidina",
-        "link": "https://www.rosario3.com/informaciongeneral/anmat-inhibio-a-un-laboratorio-y-ordeno-retirar-del-mercado-dos-lotes-de-fentanilo-y-uno-de-ranitidina-20261231-0025.html",
-        "image": "https://www.rosario3.com/__export/1798725015222/sites/rosario3/img/2026/12/31/fentanilo_larjan_1.png_928314580.png",
-        "summary": "La medida alcanza a productos elaborados por Veinfar. Los análisis detectaron contaminación bacteriana en ampollas de fentanilo y determinaron que una muestra no cumplía con el ensayo de esterilidad. La agencia sanitaria también ratificó la suspensión de las actividades…",
+        "title": "Operativo en vísperas de Año Nuevo: rescataron a once turistas atrapados en una caverna",
+        "link": "https://www.rosario3.com/informaciongeneral/operativo-en-visperas-de-ano-nuevo-rescataron-a-once-turistas-atrapados-en-una-caverna-20261231-0044.html",
+        "image": "https://www.rosario3.com/__export/1798741888215/sites/rosario3/img/2026/12/31/rusia1.jpg_672122467.jpg",
+        "summary": "Habían quedado bloqueados bajo tierra tras un derrumbe en la entrada de una cueva en Siberia, Rusia. Pese al susto y a tratarse de un día festivo, los equipos de emergencia lograron sacarlos ilesos",
         "pubDate": "2026-12-31T11:49:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Matilda Blanco sobre la moda en las fiestas: \"Hay mucha gente que está en el medio del agua y va a empezar el año con la ropa que puede\"",
+        "link": "https://www.rosario3.com/ocio/matilda-blanco-sobre-la-moda-en-las-fiestas-hay-mucha-gente-que-esta-en-el-medio-del-agua-y-va-a-empezar-el-ano-con-la-ropa-que-puede-20261231-0039.html",
+        "image": "https://www.rosario3.com/__export/1798739332678/sites/rosario3/img/2026/12/31/matilda.jpg_1825221572.jpg",
+        "summary": "La asesora de imagen cuestionó las exigencias de estrenar ropa para el 31 de diciembre y apuntó a las inundaciones en el Litoral",
+        "pubDate": "2026-12-31T11:48:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "El Paraná crece y complica a los pescadores, pero el río promete revancha",
+        "link": "https://www.rosario3.com/informaciongeneral/el-parana-crece-y-complica-a-los-pescadores-pero-el-rio-promete-revancha-20261231-0022.html",
+        "image": "https://www.rosario3.com/__export/1798723220365/sites/rosario3/img/2026/12/31/pesca1.jpg_928314581.jpg",
+        "summary": "Frente al avance del agua que complica a familias costeras y paraliza la actividad comercial en la zona de Villa Gobernador Gálvez y el sur provincial, los trabajadores del sector afrontan semanas críticas por el arrastre de ramas y camalotes. Sin embargo, destacan el beneficio…",
+        "pubDate": "2026-12-31T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -116,29 +134,29 @@
         "link": "https://www.rosario3.com/policiales/red-de-extorsionadores-en-webs-sexuales-suma-106-denuncias-no-descartan-mas-victimas-que-callan-por-verguenza-20261231-0024.html",
         "image": "https://www.rosario3.com/__export/1798723903287/sites/rosario3/img/2026/12/31/detenidos_extorsiones.jpg_1010838703.jpg",
         "summary": "Catorce delincuentes, de los cuales cuatro ya estaban presos, fueron imputados por una investigación de Cibercrimen del Ministerio Público de la Acusación. Se hacían pasar por trabajadoras sexuales y luego se contactaban en nombre de Los Monos para intimidar a las víctimas, que…",
-        "pubDate": "2026-12-31T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El Gobierno autorizó a Litoral Gas a subir su tarifa desde enero del 2027: cuánto costará en Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/el-gobierno-autorizo-a-litoral-gas-a-subir-su-tarifa-desde-enero-del-2027-cuanto-costara-en-rosario-20261231-0020.html",
-        "image": "https://www.rosario3.com/__export/1790339758856/sites/rosario3/img/2025/08/31/litoral_gas_factura.jpg_1698891681.jpg",
-        "summary": "El nuevo cuadro tarifario rige desde este viernes y contempla una suba del 1,2% en los cargos fijos y de casi el 4,8% en el valor del metro cúbico para la mayoría de las categorías residenciales",
-        "pubDate": "2026-12-31T11:47:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "AUH: Ansés cambiará el sistema para cobrar el porcentaje retenido desde 2027",
-        "link": "https://www.rosario3.com/informaciongeneral/auh-anses-cambiara-el-sistema-para-cobrar-el-porcentaje-retenido-desde-2027-20261231-0018.html",
-        "image": "https://www.rosario3.com/__export/1771969352776/sites/rosario3/img/2025/06/25/anses.jpg_491084682.jpg",
-        "summary": "El organismo implementará un mecanismo de verificación automática de los controles de salud, vacunación y educación. La información se cruzará con datos de distintos organismos públicos y, si se cumplen los requisitos, el monto retenido se pagará junto con la asignación mensual",
         "pubDate": "2026-12-31T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Grandes shows en Rosario: cuánto cuestan y cuánto arriesga una productora",
+        "link": "https://www.lacapital.com.ar/la-capital/grandes-shows-rosario-cuanto-cuestan-y-cuanto-arriesga-una-productora-n10297373.html",
+        "image": "https://media.lacapital.com.ar/p/d3d1805ddd6c5c0a30797240969739ce/adjuntos/203/imagenes/103/621/0103621415/gaston-abiad.jpeg",
+        "summary": "Gastón Abiad cuenta cómo MA Producciones se consolidó en el negocio de los grandes recitales y qué cambió para que Rosario recuperara su lugar en el circuito de artistas internacionales",
+        "pubDate": "2026-12-31T19:21:23+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "La apertura de la Puerta del Perdón en Santiago de Compostela marcó el inicio del Año Santo",
+        "link": "https://www.lacapital.com.ar/informacion-general/la-apertura-la-puerta-del-perdon-santiago-compostela-marco-el-inicio-del-ano-santo-n10300524.html",
+        "image": "https://media.lacapital.com.ar/p/79b9d5cbd3fd13b9a5ac11f2772ff95d/adjuntos/203/imagenes/103/623/0103623620/2026-12-31-ano-santo-santiago.jpg",
+        "summary": "El Año Santo se celebra cada vez que el 25 de julio, día de la festividad de Santiago, coincide en domingo, algo que no volverá a suceder hasta 2032",
+        "pubDate": "2026-12-31T19:08:18+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Juicio por robo violento en Aldao: Fiscalía pide 10 años de condena",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0f794aa0eb1bc615b172e87fd7d9b451/adjuntos/203/imagenes/100/158/0100158641/1200x675/smart/ansespng.png",
         "summary": "Quienes estén desempleados podrán inscribirse para recibir ayuda económica, siempre y cuando cumplan con los requisitos exigidos en diciembre",
         "pubDate": "2026-12-31T16:41:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Central aún no movió el mercado de pases, pero hay un puesto que tiene entre ceja y ceja",
-        "link": "https://www.lacapital.com.ar/ovacion/central-aun-no-movio-el-mercado-pases-pero-hay-un-puesto-que-tiene-ceja-y-ceja-n10300281.html",
-        "image": "https://media.lacapital.com.ar/p/f4e1d9a737288aa42c2be6d3bfefbd3e/adjuntos/203/imagenes/103/621/0103621747/almironmb.jpeg",
-        "summary": "Por la baja de Julián Fernández y la posibilidad de que llegue alguna oferta tentadora por Campaz, en el Canalla trabajan en a búsqueda de un extremo",
-        "pubDate": "2026-12-31T16:15:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Tras la muerte del arquero del Santos, Neymar y su pareja tomaron una drástica decisión para Año Nuevo",
-        "link": "https://www.lacapital.com.ar/ovacion/tras-la-muerte-del-arquero-del-santos-neymar-y-su-pareja-tomaron-una-drastica-decision-ano-nuevo-n10300474.html",
-        "image": "https://media.lacapital.com.ar/p/455affdb87046ff95fda7ce98195d511/adjuntos/203/imagenes/103/623/0103623365/1200x675/smart/neymar-junto-diogenes-junior.png",
-        "summary": "La pareja anunció que permanecerá de luto y no participará de las celebraciones de fin de año. La determinación llegó luego del nacimiento de su hija y la tragedia del futbolista",
-        "pubDate": "2026-12-31T16:06:00+00:00",
         "approxTime": false
       }
     ]
