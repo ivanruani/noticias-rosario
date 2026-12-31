@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:31:05.662998+00:00",
+  "generatedAt": "2026-12-31T00:59:23.599638+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "La Plata: un poste cayó sobre un motociclista y lo mató",
+        "link": "https://www.lacapital.com.ar/informacion-general/la-plata-un-poste-cayo-un-motociclista-y-lo-mato-n10300412.html",
+        "image": "https://media.lacapital.com.ar/p/aff045cf48afcafdcd333fd8bb03a1d6/adjuntos/203/imagenes/103/622/0103622803/1200x675/smart/2026-12-30-poste-la-plata.jpg",
+        "summary": "La víctima mortal tenía 43 años. Su hija sufrió heridas menores",
+        "pubDate": "2026-12-31T00:43:51+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "El Quini 6 quedó vacante y arranca el 2027 con un superpozo acumulado",
+        "link": "https://www.lacapital.com.ar/informacion-general/el-quini-6-quedo-vacante-y-arranca-el-2027-un-superpozo-acumulado-n10300409.html",
+        "image": "https://media.lacapital.com.ar/p/7f753aa0af648aade3b384335bba11d4/adjuntos/203/imagenes/103/622/0103622770/2026-12-30-quini-6.jpg",
+        "summary": "Hubo dos ganadores santafesinos entre los que acertaron cinco números en el Siempre Sale",
+        "pubDate": "2026-12-31T00:32:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Avanza la obra para poner en funcionamiento el estadio Arena de Rosario para más de 10 mil espectadores",
         "link": "https://www.lacapital.com.ar/la-ciudad/avanza-la-obra-poner-funcionamiento-el-estadio-arena-rosario-mas-10-mil-espectadores-n10300406.html",
         "image": "https://media.lacapital.com.ar/p/9a210e0e59da0e87940d83b21748df47/adjuntos/203/imagenes/103/622/0103622724/2026-12-30-javkin-invencible-1.jpg",
@@ -234,7 +252,7 @@
         "title": "La creciente del río Paraná impacta en la flora y la fauna del humedal",
         "link": "https://www.lacapital.com.ar/la-ciudad/la-creciente-del-rio-parana-impacta-la-flora-y-la-fauna-del-humedal-n10300132.html",
         "image": "https://media.lacapital.com.ar/p/3b5c9d20bec6189ecac65c9e2b759063/adjuntos/203/imagenes/103/619/0103619793/1200x675/smart/image-2026-12-29t150835795.jpg",
-        "summary": "Si bien crece la biodiversidad, hay animales en peligro por su acceso a la traza Rosario - Victoria, a las ciudades de la costa santafesina y la caza furtiva",
+        "summary": "Si bien crece la biodiversidad, hay animales en peligro por su acceso a la traza Rosario-Victoria, a las ciudades de la costa santafesina y por la caza furtiva",
         "pubDate": "2026-12-30T21:21:00+00:00",
         "approxTime": false
       },
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/0cf3c7563636266e24cb74acda53ae74/adjuntos/203/imagenes/103/622/0103622366/1200x675/smart/imageraul.jpg",
         "summary": "Bajo el lema “Pongamos los valores de moda”, el partido realizará actividades durante todo 2027. Leonel Chiarella anunció que el acto central tendrá lugar el 12 de marzo en la ciudad de Buenos Aires.",
         "pubDate": "2026-12-30T21:07:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Rosario pierde una conexión internacional: Latam levanta su vuelo directo a Lima",
-        "link": "https://www.lacapital.com.ar/la-ciudad/rosario-pierde-una-conexion-internacional-latam-levanta-su-vuelo-directo-lima-n10300368.html",
-        "image": "https://media.lacapital.com.ar/p/f55846a26c796da2ebd65939dbb1b7d5/adjuntos/203/imagenes/103/622/0103622292/1200x675/smart/latam-peru-3012.jpg",
-        "summary": "La aerolínea suspenderá la ruta a partir del 2 de mayo de 2027 debido a los bajos niveles de ocupación y su insuficiente rendimiento comercial. Mantendrá los vuelos a San Pablo y ofreció tres alternativas a los pasajeros afectados.",
-        "pubDate": "2026-12-30T20:56:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Ciudadanía argentina por dinero: Caputo negó que esté en riesgo el ingreso a Europa sin visa",
-        "link": "https://www.lacapital.com.ar/informacion-general/ciudadania-argentina-dinero-caputo-nego-que-este-riesgo-el-ingreso-europa-visa-n10300366.html",
-        "image": "https://media.lacapital.com.ar/p/2b1f8cf8df78544e2926227b1c8db9f9/adjuntos/203/imagenes/101/230/0101230740/1200x675/smart/pasaportejpeg.jpeg",
-        "summary": "La Comisión Europea puso bajo la lupa el programa que permite a extranjeros acceder a la nacionalidad argentina a cambio de inversiones desde 500 mil dólares. El ministro de Economía descartó que exista un proceso de suspensión de la exención de visados.",
-        "pubDate": "2026-12-30T20:41:00+00:00",
         "approxTime": false
       }
     ]
