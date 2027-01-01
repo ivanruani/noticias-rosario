@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:01:16.866576+00:00",
+  "generatedAt": "2027-01-01T13:31:02.177806+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "El río Paraná quedó a 10 centímetros del nivel de evacuación frente a Rosario",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-rio-parana-quedo-10-centimetros-del-nivel-evacuacion-frente-rosario-n10300565.html",
+        "image": "https://media.lacapital.com.ar/p/6622c1bff3b064d0b6799d4fcf3d962d/adjuntos/203/imagenes/103/619/0103619638/1200x675/smart/rio-parana-crecida-creciente.jpeg",
+        "summary": "La segunda medición de 2027 coincide con los pronósticos oficiales sobre la crecida durante los primeros días de enero",
+        "pubDate": "2027-01-01T13:19:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Marco Ruben anunció su retiro definitivo con un saludo de Año Nuevo dedicado a Central",
         "link": "https://www.lacapital.com.ar/ovacion/marco-ruben-anuncio-su-retiro-definitivo-un-saludo-ano-nuevo-dedicado-central-n10300559.html",
         "image": "https://media.lacapital.com.ar/p/d44d2a4ab8ce02ec9529b67df475d531/adjuntos/203/imagenes/103/413/0103413974/mrr7.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/25ddbc59f2508e61bb3ae0dd2b05a47a/adjuntos/203/imagenes/100/704/0100704914/1200x675/smart/ni-una-menosjpg.jpg",
         "summary": "Según el relevamiento de MuMaLá, la provincia registró 2,6 femicidios cada 100.000 mujeres y encabezó el ranking nacional",
         "pubDate": "2026-12-31T18:31:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Panaderías de Rosario cerraron diciembre con ventas un 15 % por debajo de 2025",
-        "link": "https://www.lacapital.com.ar/la-ciudad/panaderias-rosario-cerraron-diciembre-ventas-un-15-debajo-2025-n10300502.html",
-        "image": "https://media.lacapital.com.ar/p/a50645ad81252f8709af8b3de4485f2c/adjuntos/203/imagenes/027/824/0027824993/1200x675/smart/panaderiajpg.jpg",
-        "summary": "El consumo de panificados no logró repuntar durante todo el año y las fiestas tampoco revirtieron la tendencia. Las ventas siguieron en baja y algunos comercios redujeron su personal hasta un 10 %",
-        "pubDate": "2026-12-31T18:28:00+00:00",
         "approxTime": false
       }
     ]
