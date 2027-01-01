@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:31:15.859824+00:00",
+  "generatedAt": "2027-01-01T22:01:07.290858+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Balacera en Tablada: un siniestro vial derivó en la detención de nueve sospechosos",
+        "link": "https://www.lacapital.com.ar/policiales/balacera-tablada-un-siniestro-vial-derivo-la-detencion-nueve-sospechosos-n10300606.html",
+        "image": "https://media.lacapital.com.ar/p/de9431e2e7d9936d1dcc36774038797d/adjuntos/203/imagenes/103/624/0103624988/1200x675/smart/imagetabla.jpg",
+        "summary": "La Policía identificó una motocicleta que habría sido utilizada en el ataque a tiros contra el ingreso a un pasillo. Un siniestro vial permitió avanzar con la investigación y concretar las detenciones.",
+        "pubDate": "2027-01-01T21:30:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Estafas inmobiliarias en Rafaela: condenaron a dos hermanos a 17 años de prisión y a su madre a seis",
         "link": "https://www.lacapital.com.ar/policiales/estafas-inmobiliarias-rafaela-condenaron-dos-hermanos-17-anos-prision-y-su-madre-seis-n10300596.html",
         "image": "https://media.lacapital.com.ar/p/99a5367e0f8c3c0db9e9d23711fd8a7a/adjuntos/203/imagenes/103/624/0103624987/1200x675/smart/imagerafa.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/e3802dee5c0e4ec4edb6d2df3965dfff/adjuntos/203/imagenes/103/624/0103624802/camalotes-assa-planta-potabilizadora.jpg",
         "summary": "Assa anunció un operativo de limpieza especial en la planta potabilizadora debido a la acumulación de camalotes en el río Paraná",
         "pubDate": "2027-01-01T16:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un turista rosarino murió en Mar del Plata tras una supuesta caída cerca de Playa Grande",
-        "link": "https://www.lacapital.com.ar/informacion-general/un-turista-rosarino-murio-mar-del-plata-una-supuesta-caida-cerca-playa-grande-n10300588.html",
-        "image": "https://media.lacapital.com.ar/p/460fdf4e8fa2f16e518097d2b3d01ab2/adjuntos/203/imagenes/103/624/0103624916/1200x675/smart/imagemuerto.jpg",
-        "summary": "El cuerpo del hombre de 42 años fue hallado a primera hora de la mañana de Año Nuevo, delante de un paredón costero",
-        "pubDate": "2027-01-01T15:59:00+00:00",
         "approxTime": false
       }
     ]
