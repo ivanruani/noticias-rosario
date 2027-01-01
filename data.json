@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:01:09.772648+00:00",
+  "generatedAt": "2027-01-01T12:31:08.323396+00:00",
   "sites": {
     "rosario3": [
       {
@@ -130,15 +130,24 @@
       },
       {
         "source": "Rosario3",
-        "title": "Detectaron al picudo rojo de las palmeras, una plaga que avanza con \"saltos de kilómetros\"",
-        "link": "https://www.rosario3.com/informaciongeneral/detectaron-al-picudo-rojo-de-las-palmeras-una-plaga-que-avanza-con-saltos-de-kilometros-20261231-0050.html",
-        "image": "https://www.rosario3.com/__export/1798744952147/sites/rosario3/img/2026/12/31/picudo_rojo.jpg_928314580.jpg",
-        "summary": "El Senasa confirmó una segunda aparición en el departamento Concordia, provincia de Entre Ríos, a unos 160 kilómetros del primer hallazgo. Alertan sobre la rápida expansión del insecto exótico invasor",
+        "title": "Crecida del Paraná: las imágenes de la costanera de Santa Fe bajo agua",
+        "link": "https://www.rosario3.com/informaciongeneral/crecida-del-parana-las-imagenes-de-la-costanera-de-santa-fe-bajo-agua-20261231-0037.html",
+        "image": "https://www.rosario3.com/__export/1798736336320/sites/rosario3/img/2026/12/31/costa_santa_fe_1.jpg_928314581.jpg",
+        "summary": "La altura del río en la capital provincial marcó 6,09 metros este 31 de diciembre, muy por encima de los niveles de alerta y de evacuación. La masa hídrica cubrió por completo el Paseo de los Pescadores, en la Costanera Oeste",
         "pubDate": "2026-12-31T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Marco Ruben anunció su retiro definitivo con un brindis de Año Nuevo dedicado a Central",
+        "link": "https://www.lacapital.com.ar/ovacion/marco-ruben-anuncio-su-retiro-definitivo-un-brindis-ano-nuevo-dedicado-central-n10300559.html",
+        "image": "https://media.lacapital.com.ar/p/d44d2a4ab8ce02ec9529b67df475d531/adjuntos/203/imagenes/103/413/0103413974/mrr7.jpeg",
+        "summary": "El máximo goleador de la historia profesional canalla confirmó la decisión a través de un video publicado en las últimas horas de 2026",
+        "pubDate": "2027-01-01T12:25:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Científicos del Conicet logran hallazgos para mejorar la formación de semillas y la resiliencia de cultivos",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/a50645ad81252f8709af8b3de4485f2c/adjuntos/203/imagenes/027/824/0027824993/1200x675/smart/panaderiajpg.jpg",
         "summary": "El consumo de panificados no logró repuntar durante todo el año y las fiestas tampoco revirtieron la tendencia. Las ventas siguieron en baja y algunos comercios redujeron su personal hasta un 10 %",
         "pubDate": "2026-12-31T18:28:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Facundo Mallo sigue en la mira de Nacional: cuál es la condición que pone Central para su salida",
-        "link": "https://www.lacapital.com.ar/ovacion/facundo-mallo-sigue-la-mira-nacional-cual-es-la-condicion-que-pone-central-su-salida-n10300497.html",
-        "image": "https://media.lacapital.com.ar/p/ef80033632090b38ba9dd09231c96543/adjuntos/203/imagenes/103/623/0103623522/mallo2.jpg",
-        "summary": "El club uruguayo quiere llevarse al zaguero central y desde Arroyito hay predisposición, pero la intención es que sea a partir de una venta",
-        "pubDate": "2026-12-31T18:27:00+00:00",
         "approxTime": false
       }
     ]
