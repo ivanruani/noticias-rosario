@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:01:13.173399+00:00",
+  "generatedAt": "2027-01-01T15:31:19.304108+00:00",
   "sites": {
     "rosario3": [
       {
@@ -13,11 +13,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Cuatro heridos de bala durante la madrugada de Año Nuevo, incluyendo a un adolescente y un niño de 10 años",
+        "link": "https://www.rosario3.com/policiales/cuatro-heridos-de-bala-durante-la-madrugada-de-ano-nuevo-incluyendo-a-un-adolescente-y-un-nino-de-10-anos-20270101-0008.html",
+        "image": "https://www.rosario3.com/__export/1785944892837/sites/rosario3/img/2023/06/09/sies_accidente.jpg_928314580.jpg",
+        "summary": "Tres ataques armados y un presunto episodio por una bala perdida registrados entre la 1:20 y las 4:20 del 1 de enero en Rosario, Granadero Baigorria y Villa Gobernador Gálvez dejaron a un adolescente de 17 años con riesgo de vida y a otras tres personas heridas, entre ellas un…",
+        "pubDate": "2027-01-01T11:59:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "El río Paraná quedó a 10 centímetros del nivel de evacuación frente a Rosario",
         "link": "https://www.rosario3.com/informaciongeneral/el-rio-parana-quedo-a-10-centimetros-del-nivel-de-evacuacion-frente-a-rosario-20270101-0006.html",
         "image": "https://www.rosario3.com/__export/1798052589883/sites/rosario3/img/2026/11/13/crecida_del_paranx.jpg_1411859453.jpg",
         "summary": "Prefectura registró 5,20 metros este 1 de enero: el umbral no implica un traslado masivo automático, pero sí activa controles más estrictos mientras el INA proyecta nuevas subas. Los detalles",
-        "pubDate": "2027-01-01T11:59:00+00:00",
+        "pubDate": "2027-01-01T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/ciberataque-a-prisma-y-bloqueos-preventivos-en-tarjetas-guia-practica-para-operar-y-no-caer-en-estafas-20270101-0003.html",
         "image": "https://www.rosario3.com/__export/1798807604201/sites/rosario3/img/2027/01/01/tarjetas.jpg_2106848869.jpg",
         "summary": "Tras el acceso no autorizado a Prisma Medios de Pago notificado al Banco Central el 30 de diciembre, entidades bancarias activaron restricciones y reimpresiones sin costo. Qué saber sobre cuotas, billeteras digitales, reclamos y phishing",
-        "pubDate": "2027-01-01T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Verano en Rosario: precios de las piletas municipales, dónde están y qué horarios tienen",
-        "link": "https://www.rosario3.com/informaciongeneral/verano-en-rosario-precios-de-las-piletas-municipales-donde-estan-y-que-horarios-tienen-20261230-0034.html",
-        "image": "https://www.rosario3.com/__export/1798651133988/sites/rosario3/img/2026/12/30/verano_piletas_colonia_vacaciones.jpg_506286608.jpg",
-        "summary": "La Municipalidad ofrece actividades recreativas en 15 polideportivos y nueve clubes de la ciudad. Las piletas funcionan hasta el 28 de febrero y las colonias se extenderán hasta el 13 de febrero. Hay propuestas para chicos, adolescentes y adultos mayores, además de natación y…",
-        "pubDate": "2026-12-30T11:57:00+00:00",
+        "pubDate": "2027-01-01T11:57:00+00:00",
         "approxTime": true
       },
       {
@@ -85,11 +85,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Arrancó 2027, un año cargado de actividad deportiva: tres mundiales y Panamericanos",
-        "link": "https://www.rosario3.com/deportes/arranco-2027-un-ano-cargado-de-actividad-deportiva-tres-mundiales-y-panamericanos-20261229-0038.html",
-        "image": "https://www.rosario3.com/__export/1798557722296/sites/rosario3/img/2026/11/29/arg-basquet.jpg_928314580.jpg",
-        "summary": "Habrá Juegos Panamericanos y mundiales de básquet y rugby masculinos y fútbol femenino entre varios eventos relevantes que aquí repasamos",
-        "pubDate": "2026-12-29T11:51:00+00:00",
+        "title": "Verano en Rosario: precios de las piletas municipales, dónde están y qué horarios tienen",
+        "link": "https://www.rosario3.com/informaciongeneral/verano-en-rosario-precios-de-las-piletas-municipales-donde-estan-y-que-horarios-tienen-20261230-0034.html",
+        "image": "https://www.rosario3.com/__export/1798651133988/sites/rosario3/img/2026/12/30/verano_piletas_colonia_vacaciones.jpg_506286608.jpg",
+        "summary": "La Municipalidad ofrece actividades recreativas en 15 polideportivos y nueve clubes de la ciudad. Las piletas funcionan hasta el 28 de febrero y las colonias se extenderán hasta el 13 de febrero. Hay propuestas para chicos, adolescentes y adultos mayores, además de natación y…",
+        "pubDate": "2026-12-30T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -103,20 +103,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "Delfina, la primera bebé de 2027 en la Argentina: nació a las 00.00 en Santiago del Estero",
-        "link": "https://www.rosario3.com/informaciongeneral/delfina-la-primera-bebe-de-2027-en-la-argentina-nacio-a-las-00.00-en-santiago-del-estero-20270101-0005.html",
-        "image": "https://www.rosario3.com/__export/1798809585614/sites/rosario3/img/2027/01/01/image_-49-.jpg_928314580.jpg",
-        "summary": "La recién nacida pesó 4.070 gramos en el Hospital Regional Dr. Ramón Carrillo. En Santa Fe, 45 segundos después nació Felipe. Peor un minuto más tarde nació Isabela Aurora en Resistencia",
-        "pubDate": "2027-01-01T11:49:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El mensaje de Año Nuevo de Javier Milei: “Es momento de cruzar el Rubicón”",
-        "link": "https://www.rosario3.com/informaciongeneral/el-mensaje-de-ano-nuevo-de-javier-milei-es-momento-de-cruzar-el-rubicon-20270101-0004.html",
-        "image": "https://www.rosario3.com/__export/1797937006955/sites/rosario3/img/2026/10/02/milei-6abf78a54c895_1.jpg_1221028669.jpg",
-        "summary": "El Presidente auguró una recuperación de los salarios con las jubilaciones en 2027. Además lanzó un mensaje electoral: “Si en octubre ratificamos el rumbo, 2028 puede ser histórico”",
-        "pubDate": "2027-01-01T11:48:00+00:00",
+        "title": "Arrancó 2027, un año cargado de actividad deportiva: tres mundiales y Panamericanos",
+        "link": "https://www.rosario3.com/deportes/arranco-2027-un-ano-cargado-de-actividad-deportiva-tres-mundiales-y-panamericanos-20261229-0038.html",
+        "image": "https://www.rosario3.com/__export/1798557722296/sites/rosario3/img/2026/11/29/arg-basquet.jpg_928314580.jpg",
+        "summary": "Habrá Juegos Panamericanos y mundiales de básquet y rugby masculinos y fútbol femenino entre varios eventos relevantes que aquí repasamos",
+        "pubDate": "2026-12-29T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -125,20 +116,38 @@
         "link": "https://www.rosario3.com/deportes/torneo-del-interior-2027-zonas-confirmadas-nuevo-formato-fixture-completo-y-revalidas-del-tdi-b-20261231-0004.html",
         "image": "https://www.rosario3.com/__export/1798713308089/sites/rosario3/img/2026/12/31/rugby_torneo_del_interior_capitanes_final_2026_crxdito_prensa_uar_ramiro_vega_version1798713307574.jpg_54252875.jpg",
         "summary": "La Unión Argentina de Rugby oficializó el calendario del certamen más federal del rugby argentino —confirmando el adelanto de Rosario3 del pasado 18 de diciembre—, que se disputará del 20 de marzo al 9 de octubre. Con dos zonas de ocho equipos, nuevo sistema de ascensos y…",
-        "pubDate": "2026-12-31T11:47:00+00:00",
+        "pubDate": "2026-12-31T11:48:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "El clima en Rosario: 2027 comenzó con buen tiempo en la ciudad, aunque el pronóstico anticipa inestabilidad para el fin de semana",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-2027-comenzo-con-buen-tiempo-en-la-ciudad-aunque-el-pronostico-anticipa-inestabilidad-para-el-fin-de-semana-20270101-0001.html",
-        "image": "https://www.rosario3.com/__export/1798803400608/sites/rosario3/img/2027/01/01/clima.jpg_2106848869.jpg",
-        "summary": "El pronóstico del Servicio Meteorológico Nacional anticipa una máxima de 29° C para este viernes 1 de enero, un ascenso hasta los 31° C el sábado y probabilidad de lluvias para el domingo. Los primeros días hábiles del año, en tanto, llegarían con más calor",
-        "pubDate": "2027-01-01T11:46:00+00:00",
+        "title": "Delfina, la primera bebé de 2027 en la Argentina: nació a las 00.00 en Santiago del Estero",
+        "link": "https://www.rosario3.com/informaciongeneral/delfina-la-primera-bebe-de-2027-en-la-argentina-nacio-a-las-00.00-en-santiago-del-estero-20270101-0005.html",
+        "image": "https://www.rosario3.com/__export/1798809585614/sites/rosario3/img/2027/01/01/image_-49-.jpg_928314580.jpg",
+        "summary": "La recién nacida pesó 4.070 gramos en el Hospital Regional Dr. Ramón Carrillo. En Santa Fe, 45 segundos después nació Felipe. Peor un minuto más tarde nació Isabela Aurora en Resistencia",
+        "pubDate": "2027-01-01T11:47:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Reportan que un ciberataque a Prisma expuso datos de un millón de tarjetas de crédito y débito",
+        "link": "https://www.rosario3.com/informaciongeneral/reportan-que-un-ciberataque-a-prisma-expuso-datos-de-un-millon-de-tarjetas-de-credito-y-debito-20261231-0058.html",
+        "image": "https://www.rosario3.com/__export/1798754262749/sites/rosario3/img/2026/12/06/720_-_2026-12-06t115623_174.jpg_1221030427.jpg",
+        "summary": "La filtración habría alcanzado a tarjetas Visa, Mastercard y American Express emitidas por bancos y billeteras virtuales. Prisma reconoció un acceso no autorizado a sus sistemas. Recomiendan estar atentos a los avisos",
+        "pubDate": "2026-12-31T11:46:00+00:00",
         "approxTime": true
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "La estafa de Año Nuevo: lo persiguieron por la calle porque vendía fernet trucho",
+        "link": "https://www.lacapital.com.ar/policiales/la-estafa-ano-nuevo-lo-persiguieron-la-calle-porque-vendia-fernet-trucho-n10300571.html",
+        "image": "https://media.lacapital.com.ar/p/ae54921f731fb464d1cd48978ef33a32/adjuntos/203/imagenes/103/624/0103624314/fernet-san-martin-alzugaray.jpeg",
+        "summary": "Una vecina de la zona sur le había comprado seis botellas al hombre de 40 años y al día siguiente lo denunció ante la policía",
+        "pubDate": "2027-01-01T14:59:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El ex-Newell's que salió campeón en Mendoza y ahora se despidió de un club de San Juan",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/79b9d5cbd3fd13b9a5ac11f2772ff95d/adjuntos/203/imagenes/103/623/0103623620/2026-12-31-ano-santo-santiago.jpg",
         "summary": "El Año Santo se celebra cada vez que el 25 de julio, día de la festividad de Santiago, coincide en domingo, algo que no volverá a suceder hasta 2032",
         "pubDate": "2026-12-31T19:08:18+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Juicio por robo violento en Aldao: Fiscalía pide 10 años de condena",
-        "link": "https://www.lacapital.com.ar/policiales/juicio-robo-violento-aldao-fiscalia-pide-10-anos-condena-n10300509.html",
-        "image": "https://media.lacapital.com.ar/p/9f41c820a46a0cc5021b41bc3ec13bf5/adjuntos/203/imagenes/103/623/0103623538/1200x675/smart/bojin.jpg",
-        "summary": "El juicio se realiza en los Tribunales de San Lorenzo por un robo ocurrido en febrero de 2025, donde el botín incluyó armas y dinero",
-        "pubDate": "2026-12-31T18:42:00+00:00",
         "approxTime": false
       }
     ]
