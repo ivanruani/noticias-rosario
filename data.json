@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:01:31.483851+00:00",
+  "generatedAt": "2027-01-01T16:31:02.373312+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Un rosarino murió en Mar del Plata tras una supuesta caída cerca de Playa Grande",
+        "link": "https://www.lacapital.com.ar/informacion-general/un-rosarino-murio-mar-del-plata-una-supuesta-caida-cerca-playa-grande-n10300588.html",
+        "image": "https://media.lacapital.com.ar/p/6920c1a4fe928bbafb1df1bb46e2c4d6/adjuntos/203/imagenes/103/624/0103624721/caida-mar-del-plata-2.jpg",
+        "summary": "El cuerpo del hombre de 42 años fue hallado a primera hora de la mañana de Año Nuevo, delante de un paredón costero",
+        "pubDate": "2027-01-01T15:59:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Exportaciones: rige el nuevo reglamento europeo sobre deforestación",
         "link": "https://www.lacapital.com.ar/agro/exportaciones-rige-el-nuevo-reglamento-europeo-deforestacion-n10300487.html",
         "image": "https://media.lacapital.com.ar/p/f33e5e735dae453f40373df53476b34d/adjuntos/203/imagenes/030/609/0030609898/1200x675/smart/ganaderia-las-islasjpg.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/141958e459ebbf370cc57af7de9aeb47/adjuntos/203/imagenes/103/623/0103623667/2026-12-31-sydney-82992425.jpg",
         "summary": "El atolón de Kiritimati fue el primero en celebrar Año Nuevo, Samoa Americana será el último. En el medio, más de ocho mil millones de personas pedirán por un año mejor",
         "pubDate": "2026-12-31T19:56:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Grandes shows en Rosario: cuánto cuestan y cuánto arriesga una productora",
-        "link": "https://www.lacapital.com.ar/la-capital/grandes-shows-rosario-cuanto-cuestan-y-cuanto-arriesga-una-productora-n10297373.html",
-        "image": "https://media.lacapital.com.ar/p/d3d1805ddd6c5c0a30797240969739ce/adjuntos/203/imagenes/103/621/0103621415/gaston-abiad.jpeg",
-        "summary": "Gastón Abiad cuenta cómo MA Producciones se consolidó en el negocio de los grandes recitales y qué cambió para que Rosario recuperara su lugar en el circuito de artistas internacionales",
-        "pubDate": "2026-12-31T19:21:23+00:00",
         "approxTime": false
       }
     ]
