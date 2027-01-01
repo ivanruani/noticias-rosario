@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:01:18.875793+00:00",
+  "generatedAt": "2027-01-01T09:31:15.216138+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Científicos del Conicet logran hallazgos para mejorar la formación de semillas y la resiliencia de cultivos",
+        "link": "https://www.lacapital.com.ar/agro/cientificos-del-conicet-logran-hallazgos-mejorar-la-formacion-semillas-y-la-resiliencia-cultivos-n10299762.html",
+        "image": "https://media.lacapital.com.ar/p/974a4145f2f0a97b09f81fee5c3c9ea2/adjuntos/203/imagenes/103/618/0103618306/1200x675/906x545:926x565/de-izq-der-franco-santin-mariana-obertello-jorge-muschietti-y-juan-goutman-del-ingebi-algunos-los-coautores-del-articulo-publicado-plant-physiology.png",
+        "summary": "La investigación del Conicet desvela mecanismos moleculares que podrían reforzar la fertilidad de las semillas y la tolerancia de los cultivos al estrés ambiental.",
+        "pubDate": "2027-01-01T09:15:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "¿Dónde se produce el maíz y la soja en Estados Unidos?",
+        "link": "https://www.lacapital.com.ar/agro/donde-se-produce-el-maiz-y-la-soja-estados-unidos-n10299766.html",
+        "image": "https://media.lacapital.com.ar/p/fce234a75dfa2fbd4364665ae66a80ab/adjuntos/305/imagenes/100/780/0100780566/1200x675/smart/maiz-bioestimulantejpg.jpg",
+        "summary": "Los estados de Iowa, Illinois, Nebraska, Minnesota e Indiana explican el 61% de la producción de maíz y el 52% de la soja de Estados Unidos. Entre julio y agosto, el estado del tiempo sobre esa región define los rindes de buena parte de la cosecha",
+        "pubDate": "2027-01-01T09:10:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "El tiempo en Rosario: 2027 arranca con algunas nubes y la máxima en ascenso",
         "link": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-2027-arranca-algunas-nubes-y-la-maxima-ascenso-n10300547.html",
         "image": "https://media.lacapital.com.ar/p/225676104ed6088c21c966dd8fcc48c9/adjuntos/203/imagenes/103/623/0103623831/2026-12-31-clima-by_vbenedetto-81916066.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/ef80033632090b38ba9dd09231c96543/adjuntos/203/imagenes/103/623/0103623522/mallo2.jpg",
         "summary": "El club uruguayo quiere llevarse al zaguero central y desde Arroyito hay predisposición, pero la intención es que sea a partir de una venta",
         "pubDate": "2026-12-31T18:27:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Los menores de 15 años no podrán tener cuentas de redes sociales en Grecia",
-        "link": "https://www.lacapital.com.ar/los-menores-15-anos-no-podran-tener-cuentas-redes-sociales-grecia-n10300513.html",
-        "image": "https://media.lacapital.com.ar/p/f0af8db7eb1af8e6b85357efd670596f/adjuntos/203/imagenes/103/623/0103623595/2026-12-31-grecia-redes-sociales.jpg",
-        "summary": "Se convertirá en el primer país de la Unión Europea en aplicar una prohibición nacional de este tipo",
-        "pubDate": "2026-12-31T17:48:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Morena Rial habló tras recibir la libertad condicional: \"Ahora a seguir estudiando, enfocarme en mis hijos\"",
-        "link": "https://www.lacapital.com.ar/zoom/morena-rial-hablo-recibir-la-libertad-condicional-ahora-seguir-estudiando-enfocarme-mis-hijos-n10300493.html",
-        "image": "https://media.lacapital.com.ar/p/090aec1328e62e50cfbd75d51f5f88bc/adjuntos/203/imagenes/103/023/0103023847/2026-03-10-morena-rial.jpg",
-        "summary": "La hija de Jorge Rial contó cómo recibió la noticia y adelantó que quiere comenzar a trabajar",
-        "pubDate": "2026-12-31T17:17:00+00:00",
         "approxTime": false
       }
     ]
