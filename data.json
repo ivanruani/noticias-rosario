@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2027-01-01T16:31:02.373312+00:00",
+  "generatedAt": "2027-01-01T17:01:16.290573+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Año Nuevo trágico en Mar del Plata: un turista rosarino murió tras caer de un murallón",
+        "link": "https://www.rosario3.com/informaciongeneral/ano-nuevo-tragico-en-mar-del-plata-un-turista-rosarino-murio-tras-caer-de-un-murallon-20270101-0010.html",
+        "image": "https://www.rosario3.com/__export/1798820558226/sites/rosario3/img/2027/01/01/image_-51-.jpg_1768679257.jpg",
+        "summary": "Sucedió en uno de los paseos frente a la costa de Playa Grande. Según informaron medios de la localidad balnearia, tenía 42 años y había salido a bailar con sus amigos. El hecho se registró durante las primeras horas del viernes",
+        "pubDate": "2027-01-01T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Adiós al efectivo en peajes nacionales: qué cambia desde este viernes en Santa Fe y cuáles son las rutas afectadas",
         "link": "https://www.rosario3.com/informaciongeneral/adios-al-efectivo-en-peajes-nacionales-que-cambia-desde-este-viernes-en-santa-fe-y-cuales-son-las-rutas-afectadas-20261231-0021.html",
         "image": "https://www.rosario3.com/__export/1767617316575/sites/rosario3/img/2026/01/05/peajes_costa_atlxntica.jpg_928314580.jpg",
         "summary": "Desde este 1 de enero de 2027 rige el fin del efectivo en los peajes de rutas nacionales concesionadas, en paralelo al reordenamiento de la Red Federal de Concesiones en la provincia. Cuáles pasan a ser los únicos medios de pago habilitados",
-        "pubDate": "2026-12-31T12:00:00+00:00",
+        "pubDate": "2026-12-31T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/policiales/cuatro-heridos-de-bala-durante-la-madrugada-de-ano-nuevo-incluyendo-a-un-adolescente-y-un-nino-de-10-anos-20270101-0008.html",
         "image": "https://www.rosario3.com/__export/1785944892837/sites/rosario3/img/2023/06/09/sies_accidente.jpg_928314580.jpg",
         "summary": "Tres ataques armados y un presunto episodio por una bala perdida registrados entre la 1:20 y las 4:20 del 1 de enero en Rosario, Granadero Baigorria y Villa Gobernador Gálvez dejaron a un adolescente de 17 años con riesgo de vida y a otras tres personas heridas, entre ellas un…",
-        "pubDate": "2027-01-01T11:59:00+00:00",
+        "pubDate": "2027-01-01T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-rio-parana-quedo-a-10-centimetros-del-nivel-de-evacuacion-frente-a-rosario-20270101-0006.html",
         "image": "https://www.rosario3.com/__export/1798052589883/sites/rosario3/img/2026/11/13/crecida_del_paranx.jpg_1411859453.jpg",
         "summary": "Prefectura registró 5,20 metros este 1 de enero: el umbral no implica un traslado masivo automático, pero sí activa controles más estrictos mientras el INA proyecta nuevas subas. Los detalles",
-        "pubDate": "2027-01-01T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Ciberataque a Prisma y bloqueos preventivos en tarjetas: guía práctica para operar y no caer en estafas",
-        "link": "https://www.rosario3.com/informaciongeneral/ciberataque-a-prisma-y-bloqueos-preventivos-en-tarjetas-guia-practica-para-operar-y-no-caer-en-estafas-20270101-0003.html",
-        "image": "https://www.rosario3.com/__export/1798807604201/sites/rosario3/img/2027/01/01/tarjetas.jpg_2106848869.jpg",
-        "summary": "Tras el acceso no autorizado a Prisma Medios de Pago notificado al Banco Central el 30 de diciembre, entidades bancarias activaron restricciones y reimpresiones sin costo. Qué saber sobre cuotas, billeteras digitales, reclamos y phishing",
         "pubDate": "2027-01-01T11:57:00+00:00",
         "approxTime": true
       },
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "Advierten sobre posibles problemas con el agua este viernes en Rosario por mantenimiento",
+        "link": "https://www.lacapital.com.ar/la-ciudad/advierten-posibles-problemas-el-agua-este-viernes-rosario-mantenimiento-n10300595.html",
+        "image": "https://media.lacapital.com.ar/p/e3802dee5c0e4ec4edb6d2df3965dfff/adjuntos/203/imagenes/103/624/0103624802/camalotes-assa-planta-potabilizadora.jpg",
+        "summary": "Assa anunció un operativo de limpieza especial en la planta potabilizadora debido a la acumulación de camalotes en el río Paraná",
+        "pubDate": "2027-01-01T16:50:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "Un rosarino murió en Mar del Plata tras una supuesta caída cerca de Playa Grande",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/6ef4f93c893e8b7b71c789c015159ae5/adjuntos/203/imagenes/103/151/0103151903/1200x675/727x205:747x225/deudas-135.jpg",
         "summary": "Un informe de Mate puso en foco el endeudamiento en la provincia. El 89 % de los estatales de Rosario tiene algún tipo de crédito. Policías, penitenciarios y trabajadores de la salud encabezan el ranking de morosidad en el sector público local",
         "pubDate": "2026-12-31T20:01:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Brindis, buenos deseos y fuegos artificiales: el mundo celebra la llegada de 2027",
-        "link": "https://www.lacapital.com.ar/informacion-general/brindis-buenos-deseos-y-fuegos-artificiales-el-mundo-celebra-la-llegada-2027-n10300527.html",
-        "image": "https://media.lacapital.com.ar/p/141958e459ebbf370cc57af7de9aeb47/adjuntos/203/imagenes/103/623/0103623667/2026-12-31-sydney-82992425.jpg",
-        "summary": "El atolón de Kiritimati fue el primero en celebrar Año Nuevo, Samoa Americana será el último. En el medio, más de ocho mil millones de personas pedirán por un año mejor",
-        "pubDate": "2026-12-31T19:56:00+00:00",
         "approxTime": false
       }
     ]
