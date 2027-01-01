@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2027-01-01T14:01:11.563403+00:00",
+  "generatedAt": "2027-01-01T14:31:01.616911+00:00",
   "sites": {
     "rosario3": [
       {
         "source": "Rosario3",
-        "title": "Verano en Rosario: precios de las piletas municipales, dónde están y qué horarios tienen",
-        "link": "https://www.rosario3.com/informaciongeneral/verano-en-rosario-precios-de-las-piletas-municipales-donde-estan-y-que-horarios-tienen-20261230-0034.html",
-        "image": "https://www.rosario3.com/__export/1798651133988/sites/rosario3/img/2026/12/30/verano_piletas_colonia_vacaciones.jpg_506286608.jpg",
-        "summary": "La Municipalidad ofrece actividades recreativas en 15 polideportivos y nueve clubes de la ciudad. Las piletas funcionan hasta el 28 de febrero y las colonias se extenderán hasta el 13 de febrero. Hay propuestas para chicos, adolescentes y adultos mayores, además de natación y…",
-        "pubDate": "2026-12-30T12:00:00+00:00",
+        "title": "Adiós al efectivo en peajes nacionales: qué cambia desde este viernes en Santa Fe y cuáles son las rutas afectadas",
+        "link": "https://www.rosario3.com/informaciongeneral/adios-al-efectivo-en-peajes-nacionales-que-cambia-desde-este-viernes-en-santa-fe-y-cuales-son-las-rutas-afectadas-20261231-0021.html",
+        "image": "https://www.rosario3.com/__export/1767617316575/sites/rosario3/img/2026/01/05/peajes_costa_atlxntica.jpg_928314580.jpg",
+        "summary": "Desde este 1 de enero de 2027 rige el fin del efectivo en los peajes de rutas nacionales concesionadas, en paralelo al reordenamiento de la Red Federal de Concesiones en la provincia. Cuáles pasan a ser los únicos medios de pago habilitados",
+        "pubDate": "2026-12-31T12:00:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "El río Paraná quedó a 10 centímetros del nivel de evacuación frente a Rosario",
+        "link": "https://www.rosario3.com/informaciongeneral/el-rio-parana-quedo-a-10-centimetros-del-nivel-de-evacuacion-frente-a-rosario-20270101-0006.html",
+        "image": "https://www.rosario3.com/__export/1798052589883/sites/rosario3/img/2026/11/13/crecida_del_paranx.jpg_1411859453.jpg",
+        "summary": "Prefectura registró 5,20 metros este 1 de enero: el umbral no implica un traslado masivo automático, pero sí activa controles más estrictos mientras el INA proyecta nuevas subas. Los detalles",
+        "pubDate": "2027-01-01T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,25 +26,34 @@
         "link": "https://www.rosario3.com/informaciongeneral/ciberataque-a-prisma-y-bloqueos-preventivos-en-tarjetas-guia-practica-para-operar-y-no-caer-en-estafas-20270101-0003.html",
         "image": "https://www.rosario3.com/__export/1798807604201/sites/rosario3/img/2027/01/01/tarjetas.jpg_2106848869.jpg",
         "summary": "Tras el acceso no autorizado a Prisma Medios de Pago notificado al Banco Central el 30 de diciembre, entidades bancarias activaron restricciones y reimpresiones sin costo. Qué saber sobre cuotas, billeteras digitales, reclamos y phishing",
-        "pubDate": "2027-01-01T11:59:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El clima en Rosario: 2027 comenzó con buen tiempo en la ciudad, aunque el pronóstico anticipa inestabilidad para el fin de semana",
-        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-2027-comenzo-con-buen-tiempo-en-la-ciudad-aunque-el-pronostico-anticipa-inestabilidad-para-el-fin-de-semana-20270101-0001.html",
-        "image": "https://www.rosario3.com/__export/1798803400608/sites/rosario3/img/2027/01/01/clima.jpg_2106848869.jpg",
-        "summary": "El pronóstico del Servicio Meteorológico Nacional anticipa una máxima de 29° C para este viernes 1 de enero, un ascenso hasta los 31° C el sábado y probabilidad de lluvias para el domingo. Los primeros días hábiles del año, en tanto, llegarían con más calor",
         "pubDate": "2027-01-01T11:58:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "Desde enero bajan gradualmente las retenciones al campo: cómo quedan las alícuotas para la soja, el maíz y el girasol",
-        "link": "https://www.rosario3.com/-economia-negocios-agro-/desde-enero-bajan-gradualmente-las-retenciones-al-campo-como-quedan-las-alicuotas-para-la-soja-el-maiz-y-el-girasol-20261231-0054.html",
-        "image": "https://www.rosario3.com/__export/1798748103438/sites/rosario3/img/2026/12/31/soja_campo_retenciones.jpg_1825222445.jpg",
-        "summary": "El esquema oficial establece recortes mensuales, trimestrales y semestrales durante 2027 y 2028, hasta alcanzar nuevas tasas de exportación para los principales cultivos y sus derivados",
-        "pubDate": "2026-12-31T11:57:00+00:00",
+        "title": "Verano en Rosario: precios de las piletas municipales, dónde están y qué horarios tienen",
+        "link": "https://www.rosario3.com/informaciongeneral/verano-en-rosario-precios-de-las-piletas-municipales-donde-estan-y-que-horarios-tienen-20261230-0034.html",
+        "image": "https://www.rosario3.com/__export/1798651133988/sites/rosario3/img/2026/12/30/verano_piletas_colonia_vacaciones.jpg_506286608.jpg",
+        "summary": "La Municipalidad ofrece actividades recreativas en 15 polideportivos y nueve clubes de la ciudad. Las piletas funcionan hasta el 28 de febrero y las colonias se extenderán hasta el 13 de febrero. Hay propuestas para chicos, adolescentes y adultos mayores, además de natación y…",
+        "pubDate": "2026-12-30T11:57:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Qué hacer en Rosario: un fin de semana a pura cumbia, música frente al río, cine y paseos de verano",
+        "link": "https://www.rosario3.com/ocio/que-hacer-en-rosario-un-fin-de-semana-a-pura-cumbia-musica-frente-al-rio-cine-y-paseos-de-verano-20270101-0002.html",
+        "image": "https://www.rosario3.com/__export/1798807871890/sites/rosario3/img/2027/01/01/agenda_1.jpg_1551159601.jpg",
+        "summary": "Sergio Torres, Uriel Lozano y Coty protagonizan la agenda musical del primer fin de semana de 2027. También habrá recitales gratuitos, muestras, cine y propuestas para disfrutar en familia",
+        "pubDate": "2027-01-01T11:56:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
+        "title": "Cómo funcionarán los servicios públicos este viernes 1 de enero",
+        "link": "https://www.rosario3.com/informaciongeneral/como-funcionaran-los-servicios-publicos-por-este-jueves-y-el-feriado-de-ano-nuevo-20261230-0002.html",
+        "image": "https://www.rosario3.com/__export/1798127733163/sites/rosario3/img/2022/12/06/micro.jpg_1768679258.jpg",
+        "summary": "Salud Pública mantendrá guardias mínimas y se reforzarán operativos de control. La recolección de residuos se retomará el sábado 2 de enero",
+        "pubDate": "2026-12-30T11:55:00+00:00",
         "approxTime": true
       },
       {
@@ -44,25 +62,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/delfina-la-primera-bebe-de-2027-en-la-argentina-nacio-a-las-00.00-en-santiago-del-estero-20270101-0005.html",
         "image": "https://www.rosario3.com/__export/1798809585614/sites/rosario3/img/2027/01/01/image_-49-.jpg_928314580.jpg",
         "summary": "La recién nacida pesó 4.070 gramos en el Hospital Regional Dr. Ramón Carrillo. En Santa Fe, 45 segundos después nació Felipe. Peor un minuto más tarde nació Isabela Aurora en Resistencia",
-        "pubDate": "2027-01-01T11:56:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Dólar tarjeta: cómo recuperar las percepciones del 30% aplicadas durante 2026",
-        "link": "https://www.rosario3.com/informaciongeneral/dolar-tarjeta-como-recuperar-las-percepciones-del-30-aplicadas-durante-2026-20261231-0059.html",
-        "image": "https://www.rosario3.com/__export/1798758782683/sites/rosario3/img/2026/12/31/devolucion_percepciones.jpg_1825222445.jpg",
-        "summary": "Arca habilita desde este jueves 1° de enero el trámite para solicitar el reintegro de los importes retenidos por consumos en moneda extranjera, pasajes, servicios turísticos y plataformas digitales",
-        "pubDate": "2026-12-31T11:55:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Arrancó 2027, un año cargado de actividad deportiva: tres mundiales y Panamericanos",
-        "link": "https://www.rosario3.com/deportes/arranco-2027-un-ano-cargado-de-actividad-deportiva-tres-mundiales-y-panamericanos-20261229-0038.html",
-        "image": "https://www.rosario3.com/__export/1798557722296/sites/rosario3/img/2026/11/29/arg-basquet.jpg_928314580.jpg",
-        "summary": "Habrá Juegos Panamericanos y mundiales de básquet y rugby masculinos y fútbol femenino entre varios eventos relevantes que aquí repasamos",
-        "pubDate": "2026-12-29T11:54:00+00:00",
+        "pubDate": "2027-01-01T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -85,11 +85,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Arrancó 2027, un año cargado de actividad deportiva: tres mundiales y Panamericanos",
+        "link": "https://www.rosario3.com/deportes/arranco-2027-un-ano-cargado-de-actividad-deportiva-tres-mundiales-y-panamericanos-20261229-0038.html",
+        "image": "https://www.rosario3.com/__export/1798557722296/sites/rosario3/img/2026/11/29/arg-basquet.jpg_928314580.jpg",
+        "summary": "Habrá Juegos Panamericanos y mundiales de básquet y rugby masculinos y fútbol femenino entre varios eventos relevantes que aquí repasamos",
+        "pubDate": "2026-12-29T11:51:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Estrenos de año nuevo: los cines de Rosario renuevan su cartelera con Jumanji y producciones de drama y terror",
         "link": "https://www.rosario3.com/ocio/estrenos-de-ano-nuevo-los-cines-de-rosario-renuevan-su-cartelera-con-jumanji-y-producciones-de-drama-y-terror-20261230-0073.html",
         "image": "https://www.rosario3.com/__export/1798674908024/sites/rosario3/img/2026/12/30/portadaestrenos.jpg_506286608.jpg",
         "summary": "Las salas de la ciudad, que trasladaron la renovación de títulos para este viernes porque permanecieron cerradas durante el jueves 31, proyectan Jumanji: en el mundo real, El ser querido, Cobarde y Sanguine: sangre maldita",
-        "pubDate": "2026-12-30T11:51:00+00:00",
+        "pubDate": "2026-12-30T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,16 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/el-mensaje-de-ano-nuevo-de-javier-milei-es-momento-de-cruzar-el-rubicon-20270101-0004.html",
         "image": "https://www.rosario3.com/__export/1797937006955/sites/rosario3/img/2026/10/02/milei-6abf78a54c895_1.jpg_1221028669.jpg",
         "summary": "El Presidente auguró una recuperación de los salarios con las jubilaciones en 2027. Además lanzó un mensaje electoral: “Si en octubre ratificamos el rumbo, 2028 puede ser histórico”",
-        "pubDate": "2027-01-01T11:50:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "¿2027 será el año en que por fin encuentren a Nessie? Los avistamientos del monstruo del Lago Ness llegaron a un récord",
-        "link": "https://www.rosario3.com/informaciongeneral/2027-sera-el-ano-en-que-por-fin-encuentren-a-nessie-los-avistamientos-del-monstruo-del-lago-ness-llegaron-a-un-record-20261229-0054.html",
-        "image": "https://www.rosario3.com/__export/1798562945152/sites/rosario3/img/2026/12/29/nessie.png_786111822.png",
-        "summary": "Los avistamientos del monstruo del Lago Ness alcanzaron un nivel récord en 2026 y renovaron la esperanza de que pronto se pueda confirmar, por fin, la existencia de la mítica criatura escocesa",
-        "pubDate": "2026-12-29T11:49:00+00:00",
+        "pubDate": "2027-01-01T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -121,11 +121,11 @@
       },
       {
         "source": "Rosario3",
-        "title": "La creciente de los ríos mantiene en alerta a Entre Ríos: diez localidades superaron los niveles de evacuación",
-        "link": "https://www.rosario3.com/informaciongeneral/la-creciente-de-los-rios-mantiene-en-alerta-a-entre-rios-diez-localidades-superaron-los-niveles-de-evacuacion-20261231-0052.html",
-        "image": "https://www.rosario3.com/__export/1798746971978/sites/rosario3/img/2026/12/31/entre_rios_inundado.jpg_879139882.jpg",
-        "summary": "El relevamiento de Defensa Civil confirmó que las marcas del Paraná, el Uruguay y el Gualeguay superaron los límites establecidos en distintos puntos de la provincia. Hay familias evacuadas, autoevacuadas y personas aisladas. En Paraná, el río llegó a los 6,02 metros",
-        "pubDate": "2026-12-31T11:47:00+00:00",
+        "title": "El clima en Rosario: 2027 comenzó con buen tiempo en la ciudad, aunque el pronóstico anticipa inestabilidad para el fin de semana",
+        "link": "https://www.rosario3.com/informaciongeneral/el-clima-en-rosario-2027-comenzo-con-buen-tiempo-en-la-ciudad-aunque-el-pronostico-anticipa-inestabilidad-para-el-fin-de-semana-20270101-0001.html",
+        "image": "https://www.rosario3.com/__export/1798803400608/sites/rosario3/img/2027/01/01/clima.jpg_2106848869.jpg",
+        "summary": "El pronóstico del Servicio Meteorológico Nacional anticipa una máxima de 29° C para este viernes 1 de enero, un ascenso hasta los 31° C el sábado y probabilidad de lluvias para el domingo. Los primeros días hábiles del año, en tanto, llegarían con más calor",
+        "pubDate": "2027-01-01T11:47:00+00:00",
         "approxTime": true
       },
       {
@@ -139,6 +139,15 @@
       }
     ],
     "lacapital": [
+      {
+        "source": "La Capital",
+        "title": "El primer bebé de 2027 nacido en Rosario rompió el prode de los nombres",
+        "link": "https://www.lacapital.com.ar/la-ciudad/el-primer-bebe-2027-nacido-rosario-rompio-el-prode-los-nombres-n10300574.html",
+        "image": "https://media.lacapital.com.ar/p/1e6b44f76ead00b35bd125160e7a6eed/adjuntos/203/imagenes/103/624/0103624384/pablo-javkin-2.jpeg",
+        "summary": "El niño quedó internado en el área de neonatología de la Maternidad Martin y el intendente Pablo Javkin fue a saludar a Mariana, su mamá",
+        "pubDate": "2027-01-01T14:25:00+00:00",
+        "approxTime": false
+      },
       {
         "source": "La Capital",
         "title": "El río Paraná quedó a 10 centímetros del nivel de evacuación frente a Rosario",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/4d7130b79074a3b47aedb20398017885/adjuntos/203/imagenes/103/465/0103465509/1200x675/smart/image-2026-10-13t123928310.jpg",
         "summary": "Después de hacer pública la denuncia por los maltratos que sufrió durante su infancia, Valentín Yankelevich compartió un balance del 2026",
         "pubDate": "2026-12-31T18:38:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un estudio reveló que Santa Fe cerró 2026 con la tasa de femicidios más alta del país",
-        "link": "https://www.lacapital.com.ar/policiales/un-estudio-revelo-que-santa-fe-cerro-2026-la-tasa-femicidios-mas-alta-del-pais-n10300506.html",
-        "image": "https://media.lacapital.com.ar/p/25ddbc59f2508e61bb3ae0dd2b05a47a/adjuntos/203/imagenes/100/704/0100704914/1200x675/smart/ni-una-menosjpg.jpg",
-        "summary": "Según el relevamiento de MuMaLá, la provincia registró 2,6 femicidios cada 100.000 mujeres y encabezó el ranking nacional",
-        "pubDate": "2026-12-31T18:31:00+00:00",
         "approxTime": false
       }
     ]
