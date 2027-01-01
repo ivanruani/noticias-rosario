@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:31:19.304108+00:00",
+  "generatedAt": "2027-01-01T16:01:31.483851+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Exportaciones: rige el nuevo reglamento europeo sobre deforestación",
+        "link": "https://www.lacapital.com.ar/agro/exportaciones-rige-el-nuevo-reglamento-europeo-deforestacion-n10300487.html",
+        "image": "https://media.lacapital.com.ar/p/f33e5e735dae453f40373df53476b34d/adjuntos/203/imagenes/030/609/0030609898/1200x675/smart/ganaderia-las-islasjpg.jpg",
+        "summary": "La Unión Europea comenzó a aplicar el régimen que exige certificar que un conjunto de productos que ingresan a ese mercado no porovengan de zonas deforestadas. Soja, carne y madera son las principales cadenas alcanzadas en Argentina. Cómo funcionan las plataformas que aseguran…",
+        "pubDate": "2027-01-01T15:35:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "La estafa de Año Nuevo: lo persiguieron por la calle porque vendía fernet trucho",
         "link": "https://www.lacapital.com.ar/policiales/la-estafa-ano-nuevo-lo-persiguieron-la-calle-porque-vendia-fernet-trucho-n10300571.html",
         "image": "https://media.lacapital.com.ar/p/ae54921f731fb464d1cd48978ef33a32/adjuntos/203/imagenes/103/624/0103624314/fernet-san-martin-alzugaray.jpeg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/d3d1805ddd6c5c0a30797240969739ce/adjuntos/203/imagenes/103/621/0103621415/gaston-abiad.jpeg",
         "summary": "Gastón Abiad cuenta cómo MA Producciones se consolidó en el negocio de los grandes recitales y qué cambió para que Rosario recuperara su lugar en el circuito de artistas internacionales",
         "pubDate": "2026-12-31T19:21:23+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "La apertura de la Puerta del Perdón en Santiago de Compostela marcó el inicio del Año Santo",
-        "link": "https://www.lacapital.com.ar/informacion-general/la-apertura-la-puerta-del-perdon-santiago-compostela-marco-el-inicio-del-ano-santo-n10300524.html",
-        "image": "https://media.lacapital.com.ar/p/79b9d5cbd3fd13b9a5ac11f2772ff95d/adjuntos/203/imagenes/103/623/0103623620/2026-12-31-ano-santo-santiago.jpg",
-        "summary": "El Año Santo se celebra cada vez que el 25 de julio, día de la festividad de Santiago, coincide en domingo, algo que no volverá a suceder hasta 2032",
-        "pubDate": "2026-12-31T19:08:18+00:00",
         "approxTime": false
       }
     ]
