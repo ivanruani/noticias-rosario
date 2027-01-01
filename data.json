@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:31:06.549106+00:00",
+  "generatedAt": "2027-01-01T18:01:13.347300+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Casamiento confirmado: Mauro Icardi se comprometió con la China Suárez",
+        "link": "https://www.lacapital.com.ar/zoom/casamiento-confirmado-mauro-icardi-se-comprometio-la-china-suarez-n10300605.html",
+        "image": "https://media.lacapital.com.ar/p/1fe4c5863adfd9fa55babc312553b905/adjuntos/203/imagenes/103/624/0103624872/mauro-icardi-y-la-china-suarez.jpg",
+        "summary": "El futbolista rosarino y la actriz anunciaron la boda después del festejo de Año Nuevo en Estados Unidos",
+        "pubDate": "2027-01-01T17:53:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Anunciaron la muerte de otro joven futbolista brasileño luego de una cirugía urgente",
+        "link": "https://www.lacapital.com.ar/ovacion/anunciaron-la-muerte-otro-joven-futbolista-brasileno-luego-una-cirugia-urgente-n10300597.html",
+        "image": "https://media.lacapital.com.ar/p/5db45149c85542dc58390efb9eeac461/adjuntos/203/imagenes/103/624/0103624825/arthur-sales.jpg",
+        "summary": "Arthur Sales había enfrentado a PSG en la final de la Copa Intercontinental. Días más tarde lo hospitalizaron por una lesión en la cabeza",
+        "pubDate": "2027-01-01T17:33:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Advierten sobre posibles problemas con el agua este viernes en Rosario por mantenimiento",
         "link": "https://www.lacapital.com.ar/la-ciudad/advierten-posibles-problemas-el-agua-este-viernes-rosario-mantenimiento-n10300595.html",
         "image": "https://media.lacapital.com.ar/p/e3802dee5c0e4ec4edb6d2df3965dfff/adjuntos/203/imagenes/103/624/0103624802/camalotes-assa-planta-potabilizadora.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/8650181536d46fd97a0e8fc2424840dd/adjuntos/203/imagenes/103/603/0103603286/1200x675/smart/image-70.jpg",
         "summary": "El servicio se normalizará el sábado 2 con operativos intensivos de higiene urbana en toda la ciudad",
         "pubDate": "2026-12-31T20:54:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un alud sepultó una aldea de Cachemira: hay al menos 65 muertos",
-        "link": "https://www.lacapital.com.ar/informacion-general/un-alud-sepulto-una-aldea-cachemira-hay-al-menos-65-muertos-n10300536.html",
-        "image": "https://media.lacapital.com.ar/p/2e47677e659dd9f789eea54b116095e1/adjuntos/203/imagenes/103/623/0103623720/2026-12-31-alud-cachemira.jpg",
-        "summary": "La aldea de GG Sheikh está en territorio indio, cerca de la Línea de Control que delimita la zona controlada por Pakistán",
-        "pubDate": "2026-12-31T20:47:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Un cuarto de los deudores santafesinos está en situación de morosidad",
-        "link": "https://www.lacapital.com.ar/economia/un-cuarto-los-deudores-santafesinos-esta-situacion-morosidad-n10300522.html",
-        "image": "https://media.lacapital.com.ar/p/6ef4f93c893e8b7b71c789c015159ae5/adjuntos/203/imagenes/103/151/0103151903/1200x675/727x205:747x225/deudas-135.jpg",
-        "summary": "Un informe de Mate puso en foco el endeudamiento en la provincia. El 89 % de los estatales de Rosario tiene algún tipo de crédito. Policías, penitenciarios y trabajadores de la salud encabezan el ranking de morosidad en el sector público local",
-        "pubDate": "2026-12-31T20:01:00+00:00",
         "approxTime": false
       }
     ]
