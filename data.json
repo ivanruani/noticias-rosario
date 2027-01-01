@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2027-01-01T20:01:30.200744+00:00",
+  "generatedAt": "2027-01-01T20:31:03.644370+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "La invasión de camalotes complica el disfrute del río en La Florida",
+        "link": "https://www.rosario3.com/informaciongeneral/la-invasion-de-camalotes-complica-el-disfrute-del-rio-en-la-florida-20270101-0020.html",
+        "image": "https://www.rosario3.com/__export/1798834274955/sites/rosario3/img/2027/01/01/florida_camalote.jpg_928314581.jpg",
+        "summary": "La llegada de grandes cantidades de vegetación flotante afecta distintos sectores de la costa rosarina y complica el ingreso al agua en el balneario. El fenómeno se da en el marco de la crecida del Paraná, que sigue generando consecuencias en la región",
+        "pubDate": "2027-01-01T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Renata, la primera beba de Rosario del 2027: nació a las 00.13",
         "link": "https://www.rosario3.com/informaciongeneral/renata-la-primera-beba-de-rosario-del-2027-nacio-a-las-00.13-20270101-0015.html",
         "image": "https://www.rosario3.com/__export/1798826058341/sites/rosario3/img/2027/01/01/image_-55-.jpg_928314580.jpg",
         "summary": "La pequeña nació por parto natural en el Hospital Provincial y pesó 3,20 kilos. “Estamos muy contentos imagínate recibir el año así”, dijo a Rosario3",
-        "pubDate": "2027-01-01T12:00:00+00:00",
+        "pubDate": "2027-01-01T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/verano-2027-en-santa-fe-mas-de-50-propuestas-para-recorrer-la-provincia-20270101-0007.html",
         "image": "https://www.rosario3.com/__export/1770661045379/sites/rosario3/img/2026/02/09/carnaval_3.jpg_1768679257.jpg",
         "summary": "Entre enero y febrero, localidades de norte a sur ofrecerán fiestas populares, carnavales, festivales, encuentros gastronómicos y actividades deportivas",
-        "pubDate": "2027-01-01T11:59:00+00:00",
+        "pubDate": "2027-01-01T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,16 +35,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/adios-al-efectivo-en-peajes-nacionales-que-cambia-desde-este-viernes-en-santa-fe-y-cuales-son-las-rutas-afectadas-20261231-0021.html",
         "image": "https://www.rosario3.com/__export/1767617316575/sites/rosario3/img/2026/01/05/peajes_costa_atlxntica.jpg_928314580.jpg",
         "summary": "Desde este 1 de enero de 2027 rige el fin del efectivo en los peajes de rutas nacionales concesionadas, en paralelo al reordenamiento de la Red Federal de Concesiones en la provincia. Cuáles pasan a ser los únicos medios de pago habilitados",
-        "pubDate": "2026-12-31T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El río Paraná quedó a 10 centímetros del nivel de evacuación frente a Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/el-rio-parana-quedo-a-10-centimetros-del-nivel-de-evacuacion-frente-a-rosario-20270101-0006.html",
-        "image": "https://www.rosario3.com/__export/1798052589883/sites/rosario3/img/2026/11/13/crecida_del_paranx.jpg_1411859453.jpg",
-        "summary": "Prefectura registró 5,20 metros este 1 de enero: el umbral no implica un traslado masivo automático, pero sí activa controles más estrictos mientras el INA proyecta nuevas subas. Los detalles",
-        "pubDate": "2027-01-01T11:57:00+00:00",
+        "pubDate": "2026-12-31T11:57:00+00:00",
         "approxTime": true
       },
       {
