@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T13:01:07.838796+00:00",
+  "generatedAt": "2027-01-02T13:31:03.449527+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Giovani Lo Celso volvió a entrenar en España tras la reunión con el presidente de Central",
+        "link": "https://www.lacapital.com.ar/ovacion/giovani-lo-celso-volvio-entrenar-espana-la-reunion-el-presidente-central-n10300689.html",
+        "image": "https://media.lacapital.com.ar/p/9ee9a2f76350df8cecce4fc4d620d156/adjuntos/203/imagenes/103/625/0103625240/giovani-lo-celso.jpg",
+        "summary": "El futbolista de Betis terminó sus vacaciones en Rosario y celebró Año Nuevo en Europa, junto a su familia",
+        "pubDate": "2027-01-02T13:08:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Confirmaron el primer crimen del año en Rosario tras un tiroteo con dos detenidos",
         "link": "https://www.lacapital.com.ar/policiales/confirmaron-el-primer-crimen-del-ano-rosario-un-tiroteo-dos-detenidos-n10300682.html",
         "image": "https://media.lacapital.com.ar/p/fde16facfb5c2ae9d2df1d05b3debfd7/adjuntos/203/imagenes/103/104/0103104482/heca-riojpg.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9f6f647ab04ddcc2e0f5273c4fe565b9/adjuntos/203/imagenes/103/625/0103625063/1200x675/smart/image-5.jpg",
         "summary": "El volante central canalla está muy cerca de emigrar al fútbol mexicano y en el inicio de este 2027 las dirigencias intercambiaron los papeles correspondientes",
         "pubDate": "2027-01-02T00:19:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Provincias: calificadora de riesgo alerta sobre los desafíos financieros",
-        "link": "https://www.lacapital.com.ar/economia/provincias-calificadora-riesgo-alerta-los-desafios-financieros-n10300662.html",
-        "image": "https://media.lacapital.com.ar/p/0588610d74a996e7ca71c2bc8a462b05/adjuntos/203/imagenes/103/407/0103407025/1200x675/smart/image.png",
-        "summary": "La firma de evaluación crediticia FIX alertó sobre la presión que tendrán los distritos que deben devolver adelantos de coparticipación",
-        "pubDate": "2027-01-02T00:05:00+00:00",
         "approxTime": false
       }
     ]
