@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:01:15.807484+00:00",
+  "generatedAt": "2027-01-02T00:31:14.163761+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,24 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Franco Ibarra: Central y Atlas de México aceleraron las negociaciones y la venta es inminente",
+        "link": "https://www.lacapital.com.ar/ovacion/franco-ibarra-central-y-atlas-mexico-aceleraron-las-negociaciones-y-la-venta-es-inminente-n10300664.html",
+        "image": "https://media.lacapital.com.ar/p/9f6f647ab04ddcc2e0f5273c4fe565b9/adjuntos/203/imagenes/103/625/0103625063/1200x675/smart/image-5.jpg",
+        "summary": "El volante central canalla está muy cerca de emigrar al fútbol mexicano y en el inicio de este 2027 las dirigencias intercambiaron los papeles correspondientes",
+        "pubDate": "2027-01-02T00:19:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
+        "title": "Provincias: calificadora de riesgo alerta sobre los desafíos financieros",
+        "link": "https://www.lacapital.com.ar/economia/provincias-calificadora-riesgo-alerta-los-desafios-financieros-n10300662.html",
+        "image": "https://media.lacapital.com.ar/p/0588610d74a996e7ca71c2bc8a462b05/adjuntos/203/imagenes/103/407/0103407025/1200x675/smart/image.png",
+        "summary": "La firma de evaluación crediticia FIX alertó sobre la presión que tendrán los distritos que deben devolver adelantos de coparticipación",
+        "pubDate": "2027-01-02T00:05:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "Trump justificó los nuevos ataques contra Irán y lanzó una dura amenaza ante posibles represalias",
         "link": "https://www.lacapital.com.ar/el-mundo/trump-justifico-los-nuevos-ataques-contra-iran-y-lanzo-una-dura-amenaza-posibles-represalias-n10300661.html",
         "image": "https://media.lacapital.com.ar/p/dad84de7619d67bbe5ccb818cb5feeb3/adjuntos/203/imagenes/103/618/0103618226/2026-12-28-trump-82986453.jpg",
@@ -254,24 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/9a0e40c69c22947ef48506f23cb8c8f3/adjuntos/203/imagenes/103/624/0103624922/1200x675/smart/imageferaido.jpg",
         "summary": "El año tendrá 16 feriados nacionales y ocho fines de semana largos garantizados. Todavía resta que el gobierno nacional defina los días puente con fines turísticos y el eventual traslado de una fecha conmemorativa.",
         "pubDate": "2027-01-01T19:16:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Muerte del arquero de Santos: el conductor de la lancha culpó a la esposa del futbolista y a la niñera",
-        "link": "https://www.lacapital.com.ar/informacion-general/muerte-del-arquero-santos-el-conductor-la-lancha-culpo-la-esposa-del-futbolista-y-la-ninera-n10300620.html",
-        "image": "https://media.lacapital.com.ar/p/6d1cec8be5b350557bfcd596ab1ffdcc/adjuntos/203/imagenes/103/624/0103624921/1200x675/smart/imagearquero.jpg",
-        "summary": "El piloto, que permanece detenido por la tragedia en Búzios, aseguró que ambas mujeres se levantaron para calmar al bebé de 11 meses y desestabilizaron la embarcación. Su versión contradice los testimonios de los sobrevivientes.",
-        "pubDate": "2027-01-01T19:02:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Milei elogió a Pedro Rosemblat y aseguró: \"Vamos a ganar la elección sin tener que hacer plan platita\"",
-        "link": "https://www.lacapital.com.ar/politica/milei-elogio-pedro-rosemblat-y-aseguro-vamos-ganar-la-eleccion-tener-que-hacer-plan-platita-n10300616.html",
-        "image": "https://media.lacapital.com.ar/p/613adedda201629067fbcce1098f4065/adjuntos/203/imagenes/103/624/0103624919/1200x675/smart/imagejavier.jpg",
-        "summary": "El mandatario participó en el programa de Sergio “Tronco” Figliuolo emitido durante la madrugada de este viernes 1 de enero. Defendió el plan económico y se refirió, entre otros temas, a su relación con Donald Trump",
-        "pubDate": "2027-01-01T18:50:00+00:00",
         "approxTime": false
       }
     ]
