@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2027-01-02T00:31:14.163761+00:00",
+  "generatedAt": "2027-01-02T01:01:19.413359+00:00",
   "sites": {
     "rosario3": [
+      {
+        "source": "Rosario3",
+        "title": "Salud mental en Rosario: el SIES recibe cada vez más llamados y advierte sobre las señales de alerta que pueden pasar inadvertidas",
+        "link": "https://www.rosario3.com/informaciongeneral/salud-mental-en-rosario-el-sies-recibe-cada-vez-mas-llamados-y-advierte-sobre-las-senales-de-alerta-que-pueden-pasar-inadvertidas-20270101-0027.html",
+        "image": "https://www.rosario3.com/__export/1798847983033/sites/rosario3/img/2027/01/01/salud_mental_navidad.jpg_928314580.jpg",
+        "summary": "Las personas mayores de 50 años son quienes más utilizan el servicio y destacó la importancia de aprender a reconocer cambios de comportamiento en el entorno cercano. El coordinador del área de Salud Mental del SIES, Facundo Zamarreño, explicó cómo funciona la línea 107 para…",
+        "pubDate": "2027-01-01T12:00:00+00:00",
+        "approxTime": true
+      },
       {
         "source": "Rosario3",
         "title": "Santa Fe cerró 2026 con la cifra más baja de homicidios del siglo y un fuerte descenso de los crímenes en Rosario",
         "link": "https://www.rosario3.com/informaciongeneral/santa-fe-cerro-2026-con-la-cifra-mas-baja-de-homicidios-del-siglo-y-un-fuerte-descenso-de-los-crimenes-en-rosario-20270101-0018.html",
         "image": "https://www.rosario3.com/__export/1798829480260/sites/rosario3/img/2027/01/01/policixa.jpg_2106848869.jpg",
         "summary": "En el marco del Plan de Seguridad que implementa el Gobierno de la provincia, los homicidios disminuyeron cerca del 60% respecto de 2023. En la ciudad la baja rondó el 69%, mientras que en la capital provincial superó el 39%, consolidando una marcada reducción de la violencia…",
-        "pubDate": "2027-01-01T12:00:00+00:00",
+        "pubDate": "2027-01-01T11:59:00+00:00",
         "approxTime": true
       },
       {
@@ -17,7 +26,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/la-invasion-de-camalotes-complica-el-disfrute-del-rio-en-la-florida-20270101-0020.html",
         "image": "https://www.rosario3.com/__export/1798834274955/sites/rosario3/img/2027/01/01/florida_camalote.jpg_928314581.jpg",
         "summary": "La llegada de grandes cantidades de vegetación flotante afecta distintos sectores de la costa rosarina y complica el ingreso al agua en el balneario. El fenómeno se da en el marco de la crecida del Paraná, que sigue generando consecuencias en la región",
-        "pubDate": "2027-01-01T11:59:00+00:00",
+        "pubDate": "2027-01-01T11:58:00+00:00",
         "approxTime": true
       },
       {
@@ -26,15 +35,6 @@
         "link": "https://www.rosario3.com/policiales/una-juntada-con-demasiado-alcohol-en-navidad-termino-con-un-hombre-al-borde-de-la-muerte-y-otro-preso-20270101-0021.html",
         "image": "https://www.rosario3.com/__export/1798836159129/sites/rosario3/img/2027/01/01/massa_400_-1-.jpg_672794304.jpg",
         "summary": "Días atrás, una reunión en barrio La Florida terminó con un hombre de 59 años gravemente herido tras recibir dos trompadas y golpear la cabeza contra el piso. Permanece internado en terapia intensiva. El agresor quedó en prisión preventiva por tentativa de homicidio y también…",
-        "pubDate": "2027-01-01T11:58:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "Verano 2027 en Santa Fe: más de 50 propuestas para recorrer la provincia",
-        "link": "https://www.rosario3.com/informaciongeneral/verano-2027-en-santa-fe-mas-de-50-propuestas-para-recorrer-la-provincia-20270101-0007.html",
-        "image": "https://www.rosario3.com/__export/1770661045379/sites/rosario3/img/2026/02/09/carnaval_3.jpg_1768679257.jpg",
-        "summary": "Entre enero y febrero, localidades de norte a sur ofrecerán fiestas populares, carnavales, festivales, encuentros gastronómicos y actividades deportivas",
         "pubDate": "2027-01-01T11:57:00+00:00",
         "approxTime": true
       },
@@ -49,11 +49,20 @@
       },
       {
         "source": "Rosario3",
+        "title": "Verano 2027 en Santa Fe: más de 50 propuestas para recorrer la provincia",
+        "link": "https://www.rosario3.com/informaciongeneral/verano-2027-en-santa-fe-mas-de-50-propuestas-para-recorrer-la-provincia-20270101-0007.html",
+        "image": "https://www.rosario3.com/__export/1770661045379/sites/rosario3/img/2026/02/09/carnaval_3.jpg_1768679257.jpg",
+        "summary": "Entre enero y febrero, localidades de norte a sur ofrecerán fiestas populares, carnavales, festivales, encuentros gastronómicos y actividades deportivas",
+        "pubDate": "2027-01-01T11:55:00+00:00",
+        "approxTime": true
+      },
+      {
+        "source": "Rosario3",
         "title": "Femicidio seguido de suicidio: subieron una historia juntos, pasaron Año Nuevo y a la madrugada él la mató",
         "link": "https://www.rosario3.com/policiales/femicidio-seguido-de-suicidio-subieron-una-historia-juntos-pasaron-ano-nuevo-y-a-la-madrugada-el-la-mato-20270101-0025.html",
         "image": "https://www.rosario3.com/__export/1798843017086/sites/rosario3/img/2027/01/01/ig_femicidio_san_javier.jpg_672794304.jpg",
         "summary": "La pareja de adolescentes había pasado junta los festejos de Año Nuevo e incluso compartió una foto en Instagram. Horas más tarde, una discusión terminó con la adolescente de 17 años asesinada con una escopeta en una vivienda de San Javier. Su novio, de 18, murió horas después",
-        "pubDate": "2027-01-01T11:55:00+00:00",
+        "pubDate": "2027-01-01T11:54:00+00:00",
         "approxTime": true
       },
       {
@@ -62,7 +71,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/fito-paez-recibio-el-2027-con-un-mensaje-de-preocupacion-social-y-un-llamado-a-resistir-hay-mucha-gente-pasandola-mal-20270101-0022.html",
         "image": "https://www.rosario3.com/__export/1798835909177/sites/rosario3/img/2027/01/01/fito_mensaje.jpg_928314580.jpg",
         "summary": "El músico rosarino planteó la necesidad de defender el pensamiento propio. También cuestionó la influencia de las redes sociales y los “monstruos financieros” y recordó a Luis Alberto Spinetta",
-        "pubDate": "2027-01-01T11:54:00+00:00",
+        "pubDate": "2027-01-01T11:53:00+00:00",
         "approxTime": true
       },
       {
@@ -71,7 +80,7 @@
         "link": "https://www.rosario3.com/ocio/que-hacer-en-rosario-un-fin-de-semana-a-pura-cumbia-musica-frente-al-rio-cine-y-paseos-de-verano-20270101-0002.html",
         "image": "https://www.rosario3.com/__export/1798807871890/sites/rosario3/img/2027/01/01/agenda_1.jpg_1551159601.jpg",
         "summary": "Sergio Torres, Uriel Lozano y Coty protagonizan la agenda musical del primer fin de semana de 2027. También habrá recitales gratuitos, muestras, cine y propuestas para disfrutar en familia",
-        "pubDate": "2027-01-01T11:53:00+00:00",
+        "pubDate": "2027-01-01T11:52:00+00:00",
         "approxTime": true
       },
       {
@@ -80,7 +89,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/renata-la-primera-beba-de-rosario-del-2027-nacio-a-las-00.13-20270101-0015.html",
         "image": "https://www.rosario3.com/__export/1798826058341/sites/rosario3/img/2027/01/01/image_-55-.jpg_928314580.jpg",
         "summary": "La pequeña nació por parto natural en el Hospital Provincial y pesó 3,20 kilos. “Estamos muy contentos imagínate recibir el año así”, dijo a Rosario3",
-        "pubDate": "2027-01-01T11:52:00+00:00",
+        "pubDate": "2027-01-01T11:51:00+00:00",
         "approxTime": true
       },
       {
@@ -89,7 +98,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/volco-un-auto-cerca-de-oliveros-murio-una-mujer-y-cinco-jovenes-resultaron-heridas-20270101-0013.html",
         "image": "https://www.rosario3.com/__export/1798821250937/sites/rosario3/img/2027/01/01/image_-53-.jpg_928314580.jpg",
         "summary": "El siniestro ocurrió este viernes por la mañana en la ruta nacional 11. En el vehículo viajaban seis mujeres de entre 17 y 30 años. La más grave se encuentra internada en el Hospital Eva Perón, con diversas fracturas",
-        "pubDate": "2027-01-01T11:51:00+00:00",
+        "pubDate": "2027-01-01T11:50:00+00:00",
         "approxTime": true
       },
       {
@@ -98,7 +107,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/ano-nuevo-tragico-en-mar-del-plata-un-turista-rosarino-murio-tras-caer-de-un-murallon-20270101-0010.html",
         "image": "https://www.rosario3.com/__export/1798820558226/sites/rosario3/img/2027/01/01/image_-51-.jpg_1768679257.jpg",
         "summary": "Sucedió en uno de los paseos frente a la costa de Playa Grande. Según informaron medios de la localidad balnearia, tenía 42 años y había salido a bailar con sus amigos. El hecho se registró durante las primeras horas del viernes",
-        "pubDate": "2027-01-01T11:50:00+00:00",
+        "pubDate": "2027-01-01T11:49:00+00:00",
         "approxTime": true
       },
       {
@@ -107,7 +116,7 @@
         "link": "https://www.rosario3.com/informaciongeneral/israel-bombardeo-gaza-en-el-comienzo-de-2027-al-menos-14-palestinos-muertos-20270101-0024.html",
         "image": "https://www.rosario3.com/__export/1798838485713/sites/rosario3/img/2027/01/01/gazabajofuego.jpg_928314582.jpg",
         "summary": "Los ataques se registraron en distintos puntos de la Franja y entre las víctimas hay siete integrantes de una misma familia, incluidos dos menores de 4 y 15 años. El Ejército israelí aseguró que sus operaciones estuvieron dirigidas contra milicianos de Hamás y otros grupos…",
-        "pubDate": "2027-01-01T11:49:00+00:00",
+        "pubDate": "2027-01-01T11:48:00+00:00",
         "approxTime": true
       },
       {
@@ -116,25 +125,16 @@
         "link": "https://www.rosario3.com/policiales/cuatro-heridos-de-bala-durante-la-madrugada-de-ano-nuevo-incluyendo-a-un-adolescente-y-un-nino-de-10-anos-20270101-0008.html",
         "image": "https://www.rosario3.com/__export/1785944892837/sites/rosario3/img/2023/06/09/sies_accidente.jpg_928314580.jpg",
         "summary": "Tres ataques armados y un presunto episodio por una bala perdida registrados entre la 1:20 y las 4:20 del 1 de enero en Rosario, Granadero Baigorria y Villa Gobernador Gálvez dejaron a un adolescente de 17 años con riesgo de vida y a otras tres personas heridas, entre ellas un…",
-        "pubDate": "2027-01-01T11:48:00+00:00",
-        "approxTime": true
-      },
-      {
-        "source": "Rosario3",
-        "title": "El río Paraná quedó a 10 centímetros del nivel de evacuación frente a Rosario",
-        "link": "https://www.rosario3.com/informaciongeneral/el-rio-parana-quedo-a-10-centimetros-del-nivel-de-evacuacion-frente-a-rosario-20270101-0006.html",
-        "image": "https://www.rosario3.com/__export/1798052589883/sites/rosario3/img/2026/11/13/crecida_del_paranx.jpg_1411859453.jpg",
-        "summary": "Prefectura registró 5,20 metros este 1 de enero: el umbral no implica un traslado masivo automático, pero sí activa controles más estrictos mientras el INA proyecta nuevas subas. Los detalles",
         "pubDate": "2027-01-01T11:47:00+00:00",
         "approxTime": true
       },
       {
         "source": "Rosario3",
-        "title": "La China Suárez y Mauro Icardi se casan: así le propuso casamiento con un lujoso anillo",
-        "link": "https://www.rosario3.com/ocio/la-china-suarez-y-mauro-icardi-se-casan-asi-le-propuso-casamiento-con-un-lujoso-anillo-20270101-0017.html",
-        "image": "https://www.rosario3.com/__export/1798827524847/sites/rosario3/img/2027/01/01/china.jpg_928314581.jpg",
-        "summary": "El futbolista rosarino compartió una romántica imagen en la que se lo ve arrodillado frente a la actriz, con un anillo en la mano. Mirá",
-        "pubDate": "2027-01-01T11:46:00+00:00",
+        "title": "Adiós al efectivo en peajes nacionales: qué cambia desde este viernes en Santa Fe y cuáles son las rutas afectadas",
+        "link": "https://www.rosario3.com/informaciongeneral/adios-al-efectivo-en-peajes-nacionales-que-cambia-desde-este-viernes-en-santa-fe-y-cuales-son-las-rutas-afectadas-20261231-0021.html",
+        "image": "https://www.rosario3.com/__export/1767617316575/sites/rosario3/img/2026/01/05/peajes_costa_atlxntica.jpg_928314580.jpg",
+        "summary": "Desde este 1 de enero de 2027 rige el fin del efectivo en los peajes de rutas nacionales concesionadas, en paralelo al reordenamiento de la Red Federal de Concesiones en la provincia. Cuáles pasan a ser los únicos medios de pago habilitados",
+        "pubDate": "2026-12-31T11:46:00+00:00",
         "approxTime": true
       }
     ],
