@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:31:05.966219+00:00",
+  "generatedAt": "2027-01-02T00:01:15.807484+00:00",
   "sites": {
     "rosario3": [
       {
@@ -141,6 +141,15 @@
     "lacapital": [
       {
         "source": "La Capital",
+        "title": "Trump justificó los nuevos ataques contra Irán y lanzó una dura amenaza ante posibles represalias",
+        "link": "https://www.lacapital.com.ar/el-mundo/trump-justifico-los-nuevos-ataques-contra-iran-y-lanzo-una-dura-amenaza-posibles-represalias-n10300661.html",
+        "image": "https://media.lacapital.com.ar/p/dad84de7619d67bbe5ccb818cb5feeb3/adjuntos/203/imagenes/103/618/0103618226/2026-12-28-trump-82986453.jpg",
+        "summary": "El presidente estadounidense acusó a Teherán de desarrollar armas nucleares. Advirtió que destruirá la infraestructura energética iraní si el régimen ataca instalaciones de otros países de la región.",
+        "pubDate": "2027-01-01T23:47:00+00:00",
+        "approxTime": false
+      },
+      {
+        "source": "La Capital",
         "title": "En Central por ahora todas fueron despedidas antes de reanudar los trabajos",
         "link": "https://www.lacapital.com.ar/ovacion/en-central-ahora-todas-fueron-despedidas-antes-reanudar-los-trabajos-n10300659.html",
         "image": "https://media.lacapital.com.ar/p/5f078dbba947854415dec0a933a00945/adjuntos/203/imagenes/103/625/0103625061/1200x675/smart/image-4.jpg",
@@ -263,15 +272,6 @@
         "image": "https://media.lacapital.com.ar/p/613adedda201629067fbcce1098f4065/adjuntos/203/imagenes/103/624/0103624919/1200x675/smart/imagejavier.jpg",
         "summary": "El mandatario participó en el programa de Sergio “Tronco” Figliuolo emitido durante la madrugada de este viernes 1 de enero. Defendió el plan económico y se refirió, entre otros temas, a su relación con Donald Trump",
         "pubDate": "2027-01-01T18:50:00+00:00",
-        "approxTime": false
-      },
-      {
-        "source": "La Capital",
-        "title": "Una selfie antes de desaparecer: qué se sabe de la muerte del turista rosarino en Mar del Plata",
-        "link": "https://www.lacapital.com.ar/informacion-general/una-selfie-antes-desaparecer-que-se-sabe-la-muerte-del-turista-rosarino-mar-del-plata-n10300613.html",
-        "image": "https://media.lacapital.com.ar/p/a23135adf088a335c4f8debbab669b53/adjuntos/203/imagenes/103/624/0103624912/1200x675/smart/imageplaya.jpg",
-        "summary": "Fernando Chiappero había viajado con su pareja y amigos para recibir el Año Nuevo. Lo perdieron de vista a la salida de un boliche y fueron a denunciar su desaparición. La principal hipótesis de la Justicia y las incógnitas que rodean el caso.",
-        "pubDate": "2027-01-01T18:20:00+00:00",
         "approxTime": false
       }
     ]
